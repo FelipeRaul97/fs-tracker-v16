@@ -384,6 +384,13 @@
       <div style="overflow-x:auto" id="puerta-lineas"></div>
       <div class="chart-note">P modelo = probabilidad media que el engine daba a esa línea; Acierto = lo que pasó.</div>
     </div>
+    <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Remates totales del partido — Más / Menos</div>
+    <p style="font-size:12px;color:var(--text3);margin:0 0 10px">Los remates de los dos equipos sumados (mercado «Remates totales» de Betano). Solo observación (desde 2026-11-29): no es PICK ni REMATE;
+      se registran todas las líneas que calcula el engine, con cuota las que Betano publica. Lo que Betano no publica no se consulta.</p>
+    <div class="card card-full" style="margin-bottom:16px">
+      <div class="card-title">Remates totales del partido — ¿está calibrado y rinde frente a la cuota?</div>
+      <div id="rem-total"></div>
+    </div>
     <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Cómo elegir la línea — REMATE y mercados por equipo</div>
     <p style="font-size:12px;color:var(--text3);margin:0 0 10px">Reglas candidatas, detalle de la regla vigente y qué mercados por equipo rinden si pasaran el filtro de PICK.</p>
     <div class="grid2" style="margin-bottom:16px">
@@ -1012,6 +1019,7 @@
   </div>
 
   <!--D2_M2-->
+  <!--D2_PAT-->
   <div class="tab-panel" id="tab-diagnostico">
     <div class="grid2" style="margin-bottom:16px">
       <div class="card card-full">
@@ -6517,11 +6525,133 @@ function renderM2(){
   const ps=document.getElementById('m2-partido'); if(ps) ps.onchange=()=>{ _m2Partido=ps.value; renderM2(); };
   document.querySelectorAll('select.m2-tipo').forEach(s=>{ s.onchange=()=>{ _m2Tipo=s.value; const y=window.scrollY; renderM2(); window.scrollTo(0,y); }; });
 }
+// ── Remates TOTALES del partido, Más / Menos (2026-11-29, a pedido; solo observación) ─────────────────────────────────────────
+// Cada entrada nueva trae `remates_total` {mu_total, items:[{lado,linea,prob,cuota|null,ev_pct,acerto}]}: TODAS las líneas que calculó el engine
+// (con o sin cuota) y su acierto al cerrar (local_S + visit_S frente a la línea). La calibración usa todas las líneas; el ROI, solo las cotizadas.
+// No hay regla de selección: primero hay que ver si el modelo le gana a la cuota en algún lado o tramo.
+function _remTotLineas(){
+  const L=[];
+  _DATA.filter(p=>p.resultado_partido&&p.remates_total&&p.remates_total.items).forEach(p=>{
+    const mu=+p.remates_total.mu_total;
+    p.remates_total.items.forEach(i=>{
+      if(i.acerto==null) return;
+      L.push({id:+p.id,lado:i.lado,linea:+i.linea,prob:+i.prob,pm:(+i.prob)/100,win:!!i.acerto,cuota:i.cuota!=null?+i.cuota:null,ev:i.ev_pct!=null?+i.ev_pct:null,
+              mu,k:+i.linea-(Math.floor(mu)-0.5),real:p.remates_total.real});
+    });
+  });
+  return L;
+}
+function _remRenderTotal(){
+  const el=document.getElementById('rem-total'); if(!el) return;
+  const A=_remTotLineas();
+  const nPart=new Set(A.map(x=>x.id)).size;
+  if(!A.length){ el.innerHTML='<p class="empty">Sin partidos cerrados con remates totales todavía. Se llena solo al cerrar los partidos cargados desde 2026-11-29.</p>'; return; }
+  const C=A.filter(x=>x.cuota!=null);
+  const tt=(t,x)=>'<div style="font-size:12px;color:var(--text3);margin:16px 0 6px;font-weight:600">'+t+'</div>'+x;
+  // media esperada vs real (un dato por partido)
+  const part=new Map(); _DATA.filter(p=>p.resultado_partido&&p.remates_total&&p.remates_total.real!=null).forEach(p=>part.set(p.id,[+p.remates_total.mu_total,+p.remates_total.real]));
+  const np=part.size, mE=np?[...part.values()].reduce((t,v)=>t+v[0],0)/np:null, mR=np?[...part.values()].reduce((t,v)=>t+v[1],0)/np:null;
+  const resumen='<p style="font-size:12px;margin:0 0 4px"><b>'+nPart+'</b> partido'+(nPart===1?'':'s')+' cerrado'+(nPart===1?'':'s')+' · <b>'+A.length+'</b> líneas Más/Menos registradas · <b>'+C.length+'</b> con cuota'
+    +(np?' · media esperada <b>'+mE.toFixed(1)+'</b> remates frente a <b>'+mR.toFixed(1)+'</b> reales ('+(mE-mR>=0?'+':'')+(mE-mR).toFixed(1)+')':'')+'</p>';
+  // ① calibración: Over de todas las líneas por tramo de probabilidad (Under es el complemento exacto)
+  const O=A.filter(x=>x.lado==='over');
+  const tr=[[0.25,0.35],[0.35,0.45],[0.45,0.55],[0.55,0.65],[0.65,0.751]];
+  const cal='<div class="table-wrap table-wrap-scroll"><table class="hm-table"><thead><tr><th style="text-align:left">P(Más) que daba el modelo</th><th class="num">Líneas</th><th class="num">El modelo daba</th><th class="num">Real</th><th class="num">Dif.</th></tr></thead><tbody>'
+    +tr.map(([a,b])=>{ const l=O.filter(x=>x.pm>=a&&x.pm<b); if(!l.length) return '<tr><td style="text-align:left">'+Math.round(a*100)+'–'+Math.round(Math.min(b,0.75)*100)+' %</td><td class="num">0</td><td class="num">—</td><td class="num">—</td><td class="num">—</td></tr>';
+      const pm=l.reduce((t,x)=>t+x.pm,0)/l.length*100, re=l.filter(x=>x.win).length/l.length*100, d=re-pm;
+      return '<tr style="'+(l.length<15?'opacity:.55':'')+'"><td style="text-align:left">'+Math.round(a*100)+'–'+Math.round(Math.min(b,0.75)*100)+' %</td><td class="num">'+l.length+'</td><td class="num">'+pm.toFixed(1)+'%</td><td class="num">'+re.toFixed(1)+'%</td><td class="num '+(Math.abs(d)<=5?'':(d>0?'pl-pos':'pl-neg'))+'">'+(d>=0?'+':'')+d.toFixed(1)+'</td></tr>'; }).join('')
+    +'</tbody></table></div>';
+  // ② ROI de lo cotizado por lado y EV
+  const f=(n,fn,b)=>_hipFila(n,C.filter(fn),{b});
+  const roi=_hipTabla('Líneas con cuota (1u por línea)',
+      f('Más (todas)',x=>x.lado==='over')+f('Menos (todas)',x=>x.lado==='under')
+    +f('Más con EV &gt; 0',x=>x.lado==='over'&&x.ev>0)+f('Menos con EV &gt; 0',x=>x.lado==='under'&&x.ev>0)
+    +f('Más con EV ≤ 0',x=>x.lado==='over'&&x.ev<=0)+f('Menos con EV ≤ 0',x=>x.lado==='under'&&x.ev<=0)
+    +_hipFila('Todas las líneas cotizadas',C,{sub:1}));
+  // ③ por posición de la línea frente a la media esperada del modelo (k=0: la línea justo debajo de la media)
+  const ks=[['3 o más por debajo',k=>k<=-3],['2 por debajo',k=>k===-2],['1 por debajo',k=>k===-1],['en la media (X−0,5)',k=>k===0],['1 por encima',k=>k===1],['2 o más por encima',k=>k>=2]];
+  const pos=_hipTabla('Posición de la línea frente a la media esperada',ks.map(([n,fn])=>
+      _hipFila('Más · '+n,C.filter(x=>x.lado==='over'&&fn(x.k)))+_hipFila('Menos · '+n,C.filter(x=>x.lado==='under'&&fn(x.k)))).join(''));
+  el.innerHTML=resumen
+    +tt('① ¿Cumple lo que promete? Acierto real del «Más» por tramo de probabilidad (todas las líneas, con o sin cuota; el «Menos» es el complemento). Filas con menos de 15 líneas, atenuadas',cal)
+    +tt('② ¿Rinde frente a la cuota? ROI de las líneas con cuota de Betano, por lado y EV que veía el modelo',roi)
+    +tt('③ ROI por posición de la línea frente a la media que esperaba el modelo (X = media redondeada hacia abajo)',pos)
+    +'<p style="font-size:12px;color:var(--text3);margin:8px 0 0">Referencia previa (5.061 partidos, sin cuotas): con la dispersión propia del total, el modelo mejora entre +2,5 % y +3,0 % de log-loss sobre la tasa base. '
+    +'Si en ① «Dif.» se aleja de ±5 en varios tramos con 15+ líneas, hay que recalibrar. Sobre el ROI no se concluye hasta acumular ~40 partidos con cuotas: las líneas de un mismo partido se parecen entre sí.</p>';
+}
 function renderRemates(){
   renderRemateMercados();      // REMATE y A PUERTA por cuota y por línea
+  _remRenderTotal();           // remates totales del partido, Más / Menos (observación)
   _remRenderDiag(); _remRenderCand(); _remRenderM2C(); _remRenderResumen(); _remRenderLF(); _remRenderLP(); _remRenderRA(); _remRenderK1(); _remSimRender('r'); _remSimRender('s'); _remFbRender('r'); _remFbRender('s'); _remValRender();
   renderMejoras();             // reglas de elección de línea y mercados por equipo (viven en este tab desde 2026-11-08)
   if(ES_D2) renderHipotesis(); // R1 y S1 (en el d2)
+}
+// ── Patrones PICK (solo d2, 2026-11-29, a pedido) ────────────────────────────────────────────────────────────────────────────
+// Solo medición: no cambia ningún PICK. Cinco reglas de «no apostar» escritas ANTES de ver partidos nuevos; no se cambian umbrales ni mercados.
+// Salieron de mirar los partidos #001–#101 del d2 (la muestra en la que se pensó: su resultado sale optimista); la prueba real son los
+// partidos con id > PAT_CORTE_ID. Cuotas: Over 1.5 y victoria del favorito (mayor λ final) del propio partido, tal como se cotizaron en Betano.
+//   A · Over 1.5 / 2.5 / 3.5 cuando Over 1.5 cotiza ≥ 1.30        B · Over 1.5 / 2.5 / 3.5 cuando el favorito cotiza ≥ 2.30
+//   C · hándicap +2 / +3 cuando el favorito cotiza en [1.40, 1.60)   D · BTTS cuando Over 1.5 cotiza en [1.15, 1.25)
+//   E · cualquier PICK cuando Over 1.5 cotiza en [1.15, 1.20)  (banda donde más perdieron los PICK; vista al analizar, igual de optimista)
+// Una regla «se sostiene» si, con PAT_N partidos elegibles (los que cumplen su condición) posteriores a la fijación, los PICK que bloquearía
+// pierden: ROI + ±90% < 0 y u/partido + ±90% < 0. «Descartada» si bloquearía ganadoras (ROI − ±90% > 0). El contraste son los mismos mercados
+// fuera de la condición: si rinden igual de mal, el problema es el mercado y no la condición.
+const PAT_FECHA='2026-11-29', PAT_CORTE_ID=101, PAT_N=40;
+const PAT_OVER=['over15','over25','over35'];
+const PAT_REGLAS=[
+  {k:'A',nom:'A · sin Over 1.5 / 2.5 / 3.5 cuando Over 1.5 cotiza ≥ 1.30',cond:c=>c.o15!=null&&c.o15>=1.30,mk:m=>PAT_OVER.includes(m),fuera:'Over 1.5 / 2.5 / 3.5 con Over 1.5 &lt; 1.30'},
+  {k:'B',nom:'B · sin Over 1.5 / 2.5 / 3.5 cuando el favorito cotiza ≥ 2.30',cond:c=>c.fav!=null&&c.fav>=2.30,mk:m=>PAT_OVER.includes(m),fuera:'Over 1.5 / 2.5 / 3.5 con favorito &lt; 2.30'},
+  {k:'C',nom:'C · sin hándicap +2 / +3 cuando el favorito cotiza entre 1.40 y 1.60',cond:c=>c.fav!=null&&c.fav>=1.40&&c.fav<1.60,mk:m=>m==='hcp2_des'||m==='hcp3_des',fuera:'hándicap +2 / +3 con favorito fuera de 1.40–1.60'},
+  {k:'D',nom:'D · sin BTTS cuando Over 1.5 cotiza entre 1.15 y 1.25',cond:c=>c.o15!=null&&c.o15>=1.15&&c.o15<1.25,mk:m=>m==='btts',fuera:'BTTS con Over 1.5 fuera de 1.15–1.25'},
+  {k:'E',nom:'E · ningún PICK cuando Over 1.5 cotiza entre 1.15 y 1.20',cond:c=>c.o15!=null&&c.o15>=1.15&&c.o15<1.20,mk:()=>true,fuera:'todos los PICK con Over 1.5 fuera de 1.15–1.20'}
+];
+function _patCuotas(p){
+  let o15=null, vl=null, vv=null;
+  const mira=x=>{ if(!x||!x.cuota) return; const c=+x.cuota;
+    if(x.mercado==='over15'&&o15==null) o15=c; else if(x.mercado==='victoria_local'&&vl==null) vl=c; else if(x.mercado==='victoria_visit'&&vv==null) vv=c; };
+  (p.watchlist||[]).forEach(mira); (p.apuestas||[]).forEach(mira);
+  const ok=p.lambda_final_l!=null&&p.lambda_final_v!=null, loc=ok&&+p.lambda_final_l>=+p.lambda_final_v;
+  return {o15,fav:ok?(loc?vl:vv):null};
+}
+function renderPatrones(){
+  const el=document.getElementById('pat-out'); if(!el) return;
+  const cerr=_DATA.filter(p=>p.resultado_partido), picks=[];
+  cerr.forEach(p=>{ const c=_patCuotas(p);
+    (p.apuestas||[]).forEach(a=>{ if(a.tipo==='PICK'&&(a.estado==='GANADA'||a.estado==='PERDIDA')) picks.push({id:+p.id,cuota:+a.cuota,win:a.estado==='GANADA',m:a.mercado,c}); }); });
+  const pad=n=>String(n).padStart(3,'0'), cn=pad(PAT_CORTE_ID), cn1=pad(PAT_CORTE_ID+1);
+  const pre=l=>l.filter(x=>x.id<=PAT_CORTE_ID), nue=l=>l.filter(x=>x.id>PAT_CORTE_ID);
+  const cuotasNue=cerr.filter(p=>+p.id>PAT_CORTE_ID).map(p=>_patCuotas(p));
+  const R=PAT_REGLAS.map(r=>{
+    const bloq=picks.filter(x=>r.cond(x.c)&&r.mk(x.m)), fuera=picks.filter(x=>!r.cond(x.c)&&r.mk(x.m));
+    const eleg=cuotasNue.filter(c=>r.cond(c)).length, s=_mejSt(nue(bloq));
+    let ver='<span style="color:var(--text3)">sin concluir'+(eleg<PAT_N?' (faltan '+(PAT_N-eleg)+' partidos)':'')+'</span>';
+    if(eleg>=PAT_N&&s&&s.moe!=null&&s.pmoe!=null){
+      if(s.roi+s.moe<0&&s.pu+s.pmoe<0) ver='<b class="pl-pos">Se sostiene</b> <span style="color:var(--text3);font-size:11px">(lo bloqueado pierde)</span>';
+      else if(s.roi-s.moe>0) ver='<b class="pl-neg">Descartada</b> <span style="color:var(--text3);font-size:11px">(bloquearía ganadoras)</span>';
+    }
+    return {r,bloq,fuera,eleg,s,ver};
+  });
+  const resumen='<div class="table-wrap table-wrap-scroll"><table class="hm-table"><thead><tr><th style="text-align:left">Regla</th><th class="num">Partidos elegibles desde la fijación</th>'
+    +'<th class="num">PICK bloqueados (prueba real)</th><th class="num">P&amp;L de lo bloqueado</th><th style="text-align:left">Veredicto</th></tr></thead><tbody>'
+    +R.map(x=>{ const b=nue(x.bloq), u=b.reduce((s,y)=>s+(y.win?y.cuota-1:-1),0), pct=Math.min(100,x.eleg/PAT_N*100);
+      return '<tr><td style="text-align:left">'+x.r.nom+'</td><td class="num"><div style="display:flex;align-items:center;gap:8px;justify-content:flex-end"><div style="flex:0 0 70px;height:6px;border-radius:3px;background:var(--surface2);overflow:hidden"><div style="width:'+pct+'%;height:100%;background:var(--accent,#378add)"></div></div><b>'+x.eleg+'</b> / '+PAT_N+'</div></td>'
+        +'<td class="num">'+b.length+'</td><td class="num">'+(b.length?_mejU(u):'<span style="color:var(--text3)">—</span>')+'</td><td style="text-align:left">'+x.ver+'</td></tr>'; }).join('')
+    +'</tbody></table></div>';
+  const detalle=R.map(x=>_hipFila(x.r.nom+' <span style="color:var(--text3);font-size:11px">· PICK bloqueados · muestra en la que se pensó (#001–#'+cn+')</span>',pre(x.bloq),{sub:1})
+    +_hipFila('<b>'+x.r.nom+'</b> <span style="color:var(--text3);font-size:11px">· PICK bloqueados · PRUEBA REAL (#'+cn1+' en adelante)</span>',nue(x.bloq),{b:1})
+    +_hipFila('Contraste: '+x.r.fuera+' <span style="color:var(--text3);font-size:11px">· PRUEBA REAL</span>',nue(x.fuera),{sub:1})).join('');
+  const quedan=(ks)=>{ const rs=R.filter(x=>ks.includes(x.r.k)); return picks.filter(p=>!rs.some(x=>x.r.cond(p.c)&&x.r.mk(p.m))); };
+  const bloqueados=(ks)=>{ const rs=R.filter(x=>ks.includes(x.r.k)); return picks.filter(p=>rs.some(x=>x.r.cond(p.c)&&x.r.mk(p.m))); };
+  const tot=_hipFila('Todos los PICK del dashboard 2 · #001–#'+cn,pre(picks),{sub:1})+_hipFila('<b>Todos los PICK del dashboard 2</b> · PRUEBA REAL',nue(picks),{b:1})
+    +['ABCD','ABCDE'].map(ks=>{ const k=ks.split(''); const nom='A–'+k[k.length-1];
+      return _hipFila('PICK bloqueados por '+nom+' juntas · #001–#'+cn,pre(bloqueados(k)),{sub:1})+_hipFila('<b>PICK bloqueados por '+nom+' juntas</b> · PRUEBA REAL',nue(bloqueados(k)),{b:1})
+        +_hipFila('PICK que quedan con '+nom+' · #001–#'+cn,pre(quedan(k)),{sub:1})+_hipFila('<b>PICK que quedan con '+nom+'</b> · PRUEBA REAL',nue(quedan(k)),{b:1}); }).join('');
+  el.innerHTML='<p style="font-size:12px;margin:0 0 10px">Fijadas el '+PAT_FECHA+'. <b>Prueba real</b> = partidos con id &gt; '+PAT_CORTE_ID+' ('+cuotasNue.length+' cerrados). '
+    +'Se sostiene solo con <b>'+PAT_N+'</b> partidos elegibles y si lo que bloquea pierde (ROI + ±90% &lt; 0 <b>y</b> u/partido + ±90% &lt; 0). Los umbrales salieron de mirar #001–#'+cn
+    +': esa fila es optimista y no cuenta. A y B bloquean pocos PICK porque el dashboard 2 ya limita los Over por λ total; con pocos PICK el ±90% queda ancho y la regla tarda en concluir.</p>'
+    +'<div style="font-size:12px;font-weight:600;margin:0 0 6px">Estado de cada regla</div>'+resumen
+    +'<div style="font-size:12px;font-weight:600;margin:16px 0 6px">Detalle por regla (solo PICK)</div>'+_hipTabla('Regla',detalle)
+    +'<div style="font-size:12px;font-weight:600;margin:16px 0 6px">Efecto en el total de PICK</div>'+_hipTabla('Qué se habría apostado',tot);
 }
 function renderAll(){
   _d2OcultarReglasD1();
@@ -6534,6 +6664,7 @@ function renderAll(){
   if(active==='mercados'){renderCuotaROI();renderMercadoCuotaHeatmap();renderTipoStats();renderMercadoFreq();renderCombosPorPar();}
   if(active==='remates'){renderRemates();}
   if(active==='m2'){renderM2();}
+  if(active==='pat'){renderPatrones();}
   if(active==='ligas'){renderLigaTipo();renderLigaRollingROI();renderMercadoLigaHeatmap();renderLigaCards();}
   if(active==='watchlist'){renderWatchlist(); _hipRenderRazon();}
   if(active==='hipotesis'){renderHipotesis();}
