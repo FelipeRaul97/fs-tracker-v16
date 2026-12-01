@@ -1020,6 +1020,7 @@
 
   <!--D2_M2-->
   <!--D2_PAT-->
+  <!--D2_STX-->
   <div class="tab-panel" id="tab-diagnostico">
     <div class="grid2" style="margin-bottom:16px">
       <div class="card card-full">
@@ -6657,6 +6658,97 @@ function renderPatrones(){
     +'<div style="font-size:12px;font-weight:600;margin:16px 0 6px">Detalle por regla (solo PICK)</div>'+_hipTabla('Regla',detalle)
     +'<div style="font-size:12px;font-weight:600;margin:16px 0 6px">Efecto en el total de PICK</div>'+_hipTabla('Qué se habría apostado',tot);
 }
+// ── Estadísticas de Betano (solo d2, 2026-12-01, a pedido) ─────────────────────────────────────────────────────────────────────
+// Solo observación: faltas, offsides, saques de meta y de banda, tackles, pases y palo (total y por equipo) de la tab «Estadísticas» de Betano.
+// Cada entrada nueva trae `stats_extra` {mu:{estadística:{local,visit,total:{mu,k}}}, items:[{estadistica,ambito,lado,linea,cuota,prob,ev_pct,acerto}], real:{estadística:{local,visit}}}:
+// solo las líneas que Betano cotizó (con la P del modelo de cada una). Nunca es PICK. Se llena sola al cerrar (datos reales de SofaScore, data/extra/partidos.jsonl).
+// No hay reglas candidatas todavía: este tab sirve para armarlas (¿está calibrado?, ¿dónde discrepan modelo y casa?, ¿rinde algún tramo?), con los partidos acumulados.
+const STX_FECHA='2026-12-01', STX_N=40, STX_MARGEN=1.06;
+const STX_NOM={faltas:'Faltas',offsides:'Offsides',saques_meta:'Saques de meta',saques_banda:'Saques de banda',tackles:'Tackles',pases:'Pases',palo:'Palo'};
+const STX_AMB={total:'Total',local:'Local',visit:'Visita'};
+function _stxReal(s,est,amb){
+  const r=s&&s.real&&s.real[est]; if(!r||r.local==null||r.visit==null) return null;
+  return amb==='total'?+r.local+ +r.visit:(amb==='local'?+r.local:+r.visit);
+}
+function _stxLineas(){
+  const L=[];
+  _DATA.forEach(p=>{ const s=p.stats_extra; if(!s||!s.items) return;
+    s.items.forEach(i=>{ const m=s.mu&&s.mu[i.estadistica]&&s.mu[i.estadistica][i.ambito];
+      L.push({id:+p.id,partido:p.partido,cerrado:!!p.resultado_partido,est:i.estadistica,amb:i.ambito,lado:i.lado,linea:+i.linea,cuota:+i.cuota,
+              pm:i.prob/100,pc:1/(+i.cuota)/STX_MARGEN,ev:i.ev_pct,win:i.acerto==null?null:!!i.acerto,mu:m?+m.mu:null,real:_stxReal(s,i.estadistica,i.ambito)}); }); });
+  return L;
+}
+function renderStatsExtra(){
+  const el=document.getElementById('stx-out'); if(!el) return;
+  const A=_stxLineas(), P=_DATA.filter(p=>p.stats_extra&&p.stats_extra.items), cer=P.filter(p=>p.resultado_partido&&p.stats_extra.real);
+  if(!P.length){ el.innerHTML='<p class="empty">Todavía no hay partidos con estadísticas de Betano. Se registran desde el primer partido analizado con <code>leerExtra()</code> (a partir del '+STX_FECHA+').</p>'; return; }
+  const R=A.filter(x=>x.win!=null), pct=Math.min(100,cer.length/STX_N*100);
+  const tt=(t,x)=>'<div style="font-size:12px;color:var(--text3);margin:16px 0 6px;font-weight:600">'+t+'</div>'+x;
+  const dif=(a,b,d,pp)=>{ const v=a-b; return '<td class="num '+(Math.abs(v)<=(pp||0)?'':(v>0?'pl-pos':'pl-neg'))+'">'+(v>=0?'+':'')+v.toFixed(d)+'</td>'; };
+  const resumen='<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 8px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+pct+'%;height:100%;background:var(--accent,#378add)"></div></div>'
+    +'<span><b>'+cer.length+'</b> de '+STX_N+' partidos cerrados con estadísticas · <b>'+P.length+'</b> registrados · <b>'+A.length+'</b> líneas cotizadas · <b>'+R.length+'</b> ya resueltas</span></div>'
+    +'<p style="font-size:12px;margin:0 0 4px">Con menos de ~'+STX_N+' partidos ninguna cifra de ROI concluye: las líneas de un mismo partido se parecen entre sí y se cuentan como apuestas distintas. Las tablas ① y ② (¿predice y está calibrado?) se leen antes que el ROI.</p>';
+  // ① media esperada frente a la real, por estadística (un dato por partido para el total; por equipo, los dos equipos juntos)
+  const ests=Object.keys(STX_NOM);
+  const f1=ests.map(est=>{
+    const tot=[], eq=[];
+    cer.forEach(p=>{ const s=p.stats_extra, m=s.mu&&s.mu[est]; if(!m) return; const rt=_stxReal(s,est,'total'); if(rt==null) return;
+      tot.push([+m.total.mu,rt]); eq.push([+m.local.mu,_stxReal(s,est,'local')],[+m.visit.mu,_stxReal(s,est,'visit')]); });
+    if(!tot.length) return '<tr style="opacity:.55"><td style="text-align:left">'+STX_NOM[est]+'</td><td class="num">0</td><td class="num" colspan="7">—</td></tr>';
+    const me=a=>a.reduce((t,v)=>t+v[0],0)/a.length, mr=a=>a.reduce((t,v)=>t+v[1],0)/a.length, mae=a=>a.reduce((t,v)=>t+Math.abs(v[0]-v[1]),0)/a.length;
+    const d=est==='pases'?0:1;
+    return '<tr><td style="text-align:left">'+STX_NOM[est]+'</td><td class="num">'+tot.length+'</td><td class="num">'+me(tot).toFixed(d)+'</td><td class="num">'+mr(tot).toFixed(d)+'</td>'+dif(me(tot),mr(tot),d,0)
+      +'<td class="num">'+mae(tot).toFixed(d)+'</td><td class="num">'+me(eq).toFixed(d)+' / '+mr(eq).toFixed(d)+'</td>'+dif(me(eq),mr(eq),d,0)+'</tr>'; }).join('');
+  const t1='<div class="table-wrap table-wrap-scroll"><table class="hm-table"><thead><tr><th style="text-align:left">Estadística</th><th class="num">Partidos</th><th class="num">Esperado (total)</th><th class="num">Real (total)</th><th class="num">Dif.</th>'
+    +'<th class="num">Error abs. medio</th><th class="num">Por equipo: esperado / real</th><th class="num">Dif.</th></tr></thead><tbody>'+f1+'</tbody></table></div>';
+  // ② calibración: probabilidad del modelo frente a frecuencia real (todas las líneas cotizadas, Más y Menos)
+  const cal=(l)=>{ if(!l.length) return null; const pm=l.reduce((t,x)=>t+x.pm,0)/l.length*100, re=l.filter(x=>x.win).length/l.length*100; return {n:l.length,pm,re,d:re-pm}; };
+  const filaCal=(n,l)=>{ const c=cal(l); if(!c) return '<tr style="opacity:.55"><td style="text-align:left">'+n+'</td><td class="num">0</td><td class="num" colspan="3">—</td></tr>';
+    return '<tr style="'+(c.n<15?'opacity:.55':'')+'"><td style="text-align:left">'+n+'</td><td class="num">'+c.n+'</td><td class="num">'+c.pm.toFixed(1)+'%</td><td class="num">'+c.re.toFixed(1)+'%</td><td class="num '+(Math.abs(c.d)<=5?'':(c.d>0?'pl-pos':'pl-neg'))+'">'+(c.d>=0?'+':'')+c.d.toFixed(1)+'</td></tr>'; };
+  const cabCal='<div class="table-wrap table-wrap-scroll"><table class="hm-table"><thead><tr><th style="text-align:left">%T%</th><th class="num">Líneas</th><th class="num">El modelo daba</th><th class="num">Real</th><th class="num">Dif. (pp)</th></tr></thead><tbody>';
+  const RO=R.filter(x=>x.lado==='over');   // solo el «Más» de cada línea: el «Menos» es su complemento y juntarlos da siempre ~50 %
+  const t2a=cabCal.replace('%T%','Por estadística (el «Más» de cada línea)')+ests.map(e=>filaCal(STX_NOM[e],RO.filter(x=>x.est===e))).join('')+filaCal('<b>Todas</b>',RO)+'</tbody></table></div>';
+  const tr=[[0,.2],[.2,.35],[.35,.5],[.5,.65],[.65,.8],[.8,1.01]];
+  const t2b=cabCal.replace('%T%','Por tramo de P(Más) del modelo (todas las estadísticas)')+tr.map(([a,b])=>filaCal(Math.round(a*100)+'–'+Math.round(Math.min(b,1)*100)+' %',RO.filter(x=>x.pm>=a&&x.pm<b))).join('')+'</tbody></table></div>';
+  // ③ ROI frente a la cuota (1u por línea cotizada)
+  const f=(n,fn,o)=>_hipFila(n,R.filter(fn),o);
+  const t3=_hipTabla('Líneas con cuota (1u por línea)',
+    ests.map(e=>f(STX_NOM[e]+' · Menos',x=>x.est===e&&x.lado==='under')+f(STX_NOM[e]+' · Más',x=>x.est===e&&x.lado==='over')).join('')
+    +f('Todas · Menos',x=>x.lado==='under',{b:1})+f('Todas · Más',x=>x.lado==='over',{b:1})
+    +f('Todas · EV &gt; 0',x=>x.ev>0,{b:1})+f('Todas · EV ≤ 0',x=>x.ev<=0,{sub:1})
+    +['total','local','visit'].map(a=>f('Ámbito '+STX_AMB[a]+' · todas',x=>x.amb===a,{sub:1})).join(''));
+  // ④ dónde discrepan el modelo y la casa: P del modelo − P implícita de la cuota (margen supuesto 6 %)
+  const bd=[['Modelo ≥ 10 pp por debajo de la casa',x=>(x.pm-x.pc)*100<=-10],['Modelo 5 a 10 pp por debajo',x=>(x.pm-x.pc)*100>-10&&(x.pm-x.pc)*100<=-5],['Modelo 0 a 5 pp por debajo',x=>(x.pm-x.pc)*100>-5&&(x.pm-x.pc)*100<=0],
+            ['Modelo 0 a 5 pp por encima',x=>(x.pm-x.pc)*100>0&&(x.pm-x.pc)*100<5],['Modelo 5 a 10 pp por encima',x=>(x.pm-x.pc)*100>=5&&(x.pm-x.pc)*100<10],['Modelo ≥ 10 pp por encima de la casa',x=>(x.pm-x.pc)*100>=10]];
+  const t4=_hipTabla('P del modelo − P implícita de la cuota (÷ 1.06)',bd.map(([n,fn])=>f(n,fn)).join(''));
+  // ⑤ posición de la línea frente a la media esperada del modelo (relativa, para poder juntar estadísticas)
+  const rel=x=>x.mu?(x.linea-x.mu)/x.mu*100:null;
+  const bp=[['Línea ≥ 20 % por debajo de la media',x=>rel(x)!=null&&rel(x)<=-20],['Línea 8 a 20 % por debajo',x=>rel(x)!=null&&rel(x)>-20&&rel(x)<=-8],['Línea dentro de ±8 % de la media',x=>rel(x)!=null&&rel(x)>-8&&rel(x)<8],
+            ['Línea 8 a 20 % por encima',x=>rel(x)!=null&&rel(x)>=8&&rel(x)<20],['Línea ≥ 20 % por encima de la media',x=>rel(x)!=null&&rel(x)>=20]];
+  const t5=_hipTabla('Posición de la línea frente a la media del modelo',
+    bp.map(([n,fn])=>f('Menos · '+n,x=>x.lado==='under'&&fn(x))).join('')+bp.map(([n,fn])=>f('Más · '+n,x=>x.lado==='over'&&fn(x))).join(''));
+  // ⑥ todas las líneas cotizadas de un partido (también los que aún no se cierran)
+  const sel=document.getElementById('stx-sel'), cur=sel?sel.value:'';
+  const opts=P.slice().sort((a,b)=>+b.id-+a.id).map(p=>'<option value="'+p.id+'"'+(String(p.id)===cur?' selected':'')+'>#'+p.id+' · '+p.partido+(p.resultado_partido?'':' (pendiente)')+'</option>').join('');
+  const idSel=cur||String(P.slice().sort((a,b)=>+b.id-+a.id)[0].id);
+  const dl=A.filter(x=>String(x.id)===idSel).sort((a,b)=>ests.indexOf(a.est)-ests.indexOf(b.est)||['total','local','visit'].indexOf(a.amb)-['total','local','visit'].indexOf(b.amb)||a.linea-b.linea||(a.lado==='under'?-1:1));
+  const t6='<div style="margin:0 0 8px;font-size:12px"><label>Partido: <select id="stx-sel" onchange="renderStatsExtra()">'+opts+'</select></label></div>'
+    +'<div class="table-wrap table-wrap-scroll"><table class="hm-table"><thead><tr><th style="text-align:left">Estadística</th><th style="text-align:left">Ámbito</th><th class="num">Línea</th><th style="text-align:left">Lado</th><th class="num">Cuota</th>'
+    +'<th class="num">Modelo</th><th class="num">Casa</th><th class="num">Dif. (pp)</th><th class="num">EV</th><th class="num">Media modelo</th><th class="num">Real</th><th style="text-align:left">Resultado</th></tr></thead><tbody>'
+    +dl.map(x=>{ const d=(x.pm-x.pc)*100; return '<tr><td style="text-align:left">'+STX_NOM[x.est]+'</td><td style="text-align:left">'+STX_AMB[x.amb]+'</td><td class="num">'+x.linea+'</td><td style="text-align:left">'+(x.lado==='over'?'Más':'Menos')
+      +'</td><td class="num">'+x.cuota.toFixed(2)+'</td><td class="num">'+(x.pm*100).toFixed(0)+'%</td><td class="num">'+(x.pc*100).toFixed(0)+'%</td><td class="num '+(Math.abs(d)<5?'':(d>0?'pl-pos':'pl-neg'))+'">'+(d>=0?'+':'')+d.toFixed(0)
+      +'</td><td class="num '+(x.ev>0?'pl-pos':'')+'">'+(x.ev>=0?'+':'')+x.ev.toFixed(1)+'%</td><td class="num">'+(x.mu!=null?x.mu.toFixed(x.est==='pases'?0:1):'—')+'</td><td class="num">'+(x.real!=null?x.real:'—')
+      +'</td><td style="text-align:left">'+(x.win==null?'<span style="color:var(--text3)">pendiente</span>':(x.win?'<b class="pl-pos">acertó</b>':'<span class="pl-neg">falló</span>'))+'</td></tr>'; }).join('')
+    +'</tbody></table></div>';
+  el.innerHTML=resumen
+    +tt('① ¿Predice la media? Esperado del modelo frente a lo real (un dato por partido; por equipo, los dos equipos juntos)',t1)
+    +tt('② ¿Está calibrado? P(Más) del modelo frente a lo que pasó (el «Menos» es el complemento exacto). Filas con menos de 15 líneas, atenuadas',t2a+'<div style="height:10px"></div>'+t2b)
+    +tt('③ ¿Rinde frente a la cuota? ROI de las líneas cotizadas por estadística y lado',t3)
+    +tt('④ ¿Dónde discrepan el modelo y la casa? ROI según P del modelo menos P implícita de la cuota (margen supuesto 6 %; pases solo publica «Más»)',t4)
+    +tt('⑤ ¿Importa dónde queda la línea? Posición frente a la media esperada (en % de la media, para juntar estadísticas)',t5)
+    +tt('⑥ Todas las líneas cotizadas de un partido',t6)
+    +'<p style="font-size:12px;color:var(--text3);margin:12px 0 0">Los datos reales son de SofaScore y Betano liquida con otro proveedor: pases, tackles y offsides pueden diferir en definición. Con los primeros cierres hay que comparar la línea de Betano con la media real antes de fiarse de un ROI.</p>';
+}
 function renderAll(){
   _d2OcultarReglasD1();
   renderMetrics();
@@ -6669,6 +6761,7 @@ function renderAll(){
   if(active==='remates'){renderRemates();}
   if(active==='m2'){renderM2();}
   if(active==='pat'){renderPatrones();}
+  if(active==='stx'){renderStatsExtra();}
   if(active==='ligas'){renderLigaTipo();renderLigaRollingROI();renderMercadoLigaHeatmap();renderLigaCards();}
   if(active==='watchlist'){renderWatchlist(); _hipRenderRazon();}
   if(active==='hipotesis'){renderHipotesis();}
