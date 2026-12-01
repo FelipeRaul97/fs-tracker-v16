@@ -6793,7 +6793,7 @@ function _remRenderTotal(){
   const kMin=Math.min(-3,...C.map(x=>x.k)), kMax=Math.max(3,...C.map(x=>x.k)), ks=[];
   for(let kk=kMin;kk<=kMax;kk++) ks.push([kk===0?'en la media (X−0,5)':(kk<0?(-kk)+' por debajo':kk+' por encima'),k=>k===kk]);
   const pos=_hipTabla('Posición de la línea frente a la media esperada',ks.map(([n,fn])=>
-      _hipFila('Más · '+n,C.filter(x=>x.lado==='over'&&fn(x.k)))+_hipFila('Menos · '+n,C.filter(x=>x.lado==='under'&&fn(x.k)))).join(''));
+      _hipFila('Menos · '+n,C.filter(x=>x.lado==='under'&&fn(x.k)))+_hipFila('Más · '+n,C.filter(x=>x.lado==='over'&&fn(x.k)))).join(''));   // 2026-11-30: de menos a más (posición ascendente; en cada posición, Menos y luego Más)
   el.innerHTML=resumen
     +tt('① ¿Cumple lo que promete? Acierto real del «Más» por tramo de probabilidad (todas las líneas, con o sin cuota; el «Menos» es el complemento). Filas con menos de 15 líneas, atenuadas',cal)
     +tt('② ¿Rinde frente a la cuota? ROI de las líneas con cuota de Betano, por lado y EV que veía el modelo',roi)
