@@ -6788,7 +6788,10 @@ function _remRenderTotal(){
     +f('Más con EV ≤ 0',x=>x.lado==='over'&&x.ev<=0)+f('Menos con EV ≤ 0',x=>x.lado==='under'&&x.ev<=0)
     +_hipFila('Todas las líneas cotizadas',C,{sub:1}));
   // ③ por posición de la línea frente a la media esperada del modelo (k=0: la línea justo debajo de la media)
-  const ks=[['3 o más por debajo',k=>k<=-3],['2 por debajo',k=>k===-2],['1 por debajo',k=>k===-1],['en la media (X−0,5)',k=>k===0],['1 por encima',k=>k===1],['2 o más por encima',k=>k>=2]];
+  // Una fila por línea (desdoblado 2026-11-30, a pedido): cada línea es una apuesta distinta, no se agrupan «2 o más por encima».
+  // Siempre de −3 a +3; si Betano publica líneas más lejos de la media, se agregan las filas que falten.
+  const kMin=Math.min(-3,...C.map(x=>x.k)), kMax=Math.max(3,...C.map(x=>x.k)), ks=[];
+  for(let kk=kMin;kk<=kMax;kk++) ks.push([kk===0?'en la media (X−0,5)':(kk<0?(-kk)+' por debajo':kk+' por encima'),k=>k===kk]);
   const pos=_hipTabla('Posición de la línea frente a la media esperada',ks.map(([n,fn])=>
       _hipFila('Más · '+n,C.filter(x=>x.lado==='over'&&fn(x.k)))+_hipFila('Menos · '+n,C.filter(x=>x.lado==='under'&&fn(x.k)))).join(''));
   el.innerHTML=resumen
