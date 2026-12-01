@@ -5463,7 +5463,7 @@ function renderHipotesis(){
   if(!document.getElementById('hip-resumen')) return;
   const B=_hipBets(), D=_mejDatos();
   _mejRenderHipotesis(D); _mejRenderD2Combo();      // tarjetas que viven en este tab; la de hipotesis fija _hipBajas
-  _hipRenderResumen(B); _hipRenderRemate(B); _hipRenderPuerta(B); _hipRenderCuota(B); _hipRenderAcum(B); _hipRenderUnderEq(); _hipRenderComboCand();
+  _hipRenderResumen(B); _hipRenderRemate(B); _hipRenderPuerta(B); _hipRenderCuota(B); _hipRenderAcum(B); _hipRenderUnderEq(); _hipRenderOver05(); _hipRenderComboCand();
 }
 // Por que NO se apostó cada selección de goles del watchlist (lo contrario de una hipótesis). ROI < 0 = el descarte acertó.
 function _hipRazon(p,w){
@@ -6032,6 +6032,48 @@ function _hipRenderUnderEq(){
     +'<p style="font-size:12px;margin:0 0 10px">'+(elegibles<UEQ_N?'Faltan <b>'+(UEQ_N-elegibles)+'</b> partidos elegibles para decidir. ':'')
     +'Se sostiene solo si, en la fila PRUEBA REAL de A (y de B), ROI − ±90% &gt; 0 y u/partido − ±90% &gt; 0, <b>y además</b> C pierde y D no rinde lo mismo que A. Los umbrales (0.4, Under 2.5/3.5/4.5) salieron de mirar #001–#'+cn+': esa fila es optimista.</p>'
     +_hipTabla('Regla (todas las líneas cotizadas de goles simples)',filas);
+}
+// ── Candidata O05 — Over 0.5 del local por rango de cuota (solo d2, 2026-12-01, a pedido) ───────────────────────────────────
+// Regla escrita ANTES de ver partidos nuevos: no se cambian rangos. Salió de mirar el d1 (258 partidos, 222 Over 0.5 de local y 204 de visita
+// con cuota; PICK + watchlist, 1u): la muestra en la que se pensó es optimista, la prueba real son los partidos con id > O05_CORTE_ID.
+//   A · local con cuota < 1.10 (d1: 41 apuestas, acierto 97.6%, +3.7%). Es el local con λ alta: el modelo se queda corto (promete 92%, acierta 97%).
+//   B · local con cuota 1.40–1.80 (d1: 46 apuestas, acierto 76%, +13.7% ±16; z≈1.4; salto aislado entre tramos que pierden: sospechoso de azar).
+//   C · control: visita con cuota < 1.10 (d1: n=13, sin conclusión).   D · control: visita con cuota 1.40–1.80 (d1: −21%; el 1.55–1.80 perdió −37%).
+// Se sostiene solo si en PRUEBA REAL de A (o B) ROI − ±90% > 0 y u/partido − ±90% > 0 con O05_N apuestas, y los controles C/D no ganan. No se apuesta.
+const O05_FECHA='2026-12-01', O05_CORTE_ID=106, O05_N=40;
+function _o05Lineas(){
+  const L=[];
+  _DATA.filter(p=>p.resultado_partido).forEach(p=>(p.watchlist||[]).forEach(w=>{
+    if(w.tipo||w.acerto==null||!w.cuota) return;
+    if(w.mercado!=='over05_local'&&w.mercado!=='over05_visit') return;
+    L.push({id:+p.id,cuota:+w.cuota,win:!!w.acerto,lado:w.mercado==='over05_local'?'L':'V'});
+  }));
+  return L;
+}
+function _hipRenderOver05(){
+  const el=document.getElementById('hip-o05'); if(!el) return;
+  const L=_o05Lineas(), loc=L.filter(x=>x.lado==='L'), vis=L.filter(x=>x.lado==='V');
+  const bajo=x=>x.cuota<1.10, medio=x=>x.cuota>=1.40&&x.cuota<1.80;
+  const A=loc.filter(bajo), B=loc.filter(medio), C=vis.filter(bajo), Dd=vis.filter(medio);
+  const pre=l=>l.filter(x=>x.id<=O05_CORTE_ID), nue=l=>l.filter(x=>x.id>O05_CORTE_ID);
+  const cn=String(O05_CORTE_ID).padStart(3,'0'), cn1=String(O05_CORTE_ID+1).padStart(3,'0');
+  const par2=(n,l)=>_hipFila(n+' <span style="color:var(--text3);font-size:11px">· muestra en la que se pensó (#001–#'+cn+')</span>',pre(l),{sub:1})
+    +_hipFila('<b>'+n+'</b> <span style="color:var(--text3);font-size:11px">· PRUEBA REAL (#'+cn1+' en adelante)</span>',nue(l),{b:1});
+  const filas=par2('A · local con cuota &lt; 1.10',A)+par2('B · local con cuota 1.40–1.80',B)
+    +par2('C · control: visita con cuota &lt; 1.10',C)+par2('D · control: visita con cuota 1.40–1.80',Dd)
+    +_hipFila('Referencia · todos los Over 0.5 de local (#001–#'+cn+')',pre(loc),{sub:1})+_hipFila('Referencia · todos los Over 0.5 de local — PRUEBA REAL',nue(loc),{sub:1})
+    +_hipFila('Referencia · todos los Over 0.5 de visita (#001–#'+cn+')',pre(vis),{sub:1})+_hipFila('Referencia · todos los Over 0.5 de visita — PRUEBA REAL',nue(vis),{sub:1});
+  const R=[[1,1.05],[1.05,1.10],[1.10,1.20],[1.20,1.30],[1.30,1.40],[1.40,1.55],[1.55,1.80],[1.80,99]];
+  const rg=l=>R.map(([a,b])=>_hipFila(a.toFixed(2)+(b>=99?' o más':'–'+b.toFixed(2)),l.filter(x=>x.cuota>=a&&x.cuota<b))).join('');
+  const nA=nue(A).length, nB=nue(B).length, pct=Math.min(100,Math.min(nA,nB)/O05_N*100);
+  const nuevos=_DATA.filter(p=>p.resultado_partido&&+p.id>O05_CORTE_ID).length;
+  el.innerHTML='<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 10px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+pct+'%;height:100%;background:var(--accent,#378add)"></div></div>'
+    +'<span>Regla A: <b>'+nA+'</b> de '+O05_N+' apuestas · regla B: <b>'+nB+'</b> de '+O05_N+' desde la fijación ('+O05_FECHA+', partido #'+cn1+' en adelante); '+nuevos+' partidos cerrados en total</span></div>'
+    +'<p style="font-size:12px;margin:0 0 10px">Se sostiene solo si, en la fila PRUEBA REAL de A (o de B) con '+O05_N+' apuestas, ROI − ±90% &gt; 0 y u/partido − ±90% &gt; 0, <b>y además</b> C y D no ganan. '
+    +'Los rangos salieron de mirar el d1 (el de B en particular, tras ver una tabla de 17 tramos: es el que más sospecho de azar), así que las filas de la muestra en la que se pensó son optimistas. En el d1, local sin filtro dio −1.0% y visita −11.9%.</p>'
+    +_hipTabla('Regla (Over 0.5 por equipo, líneas simples cotizadas)',filas)
+    +'<div style="font-size:12px;color:var(--text3);margin:16px 0 6px;font-weight:600">Todos los Over 0.5 de LOCAL por rango de cuota (muestra completa de este dashboard)</div>'+_hipTabla('Cuota',rg(loc))
+    +'<div style="font-size:12px;color:var(--text3);margin:16px 0 6px;font-weight:600">Todos los Over 0.5 de VISITA por rango de cuota (muestra completa de este dashboard)</div>'+_hipTabla('Cuota',rg(vis));
 }
 // ── Candidatas de elección del COMBO A–D (solo d2, 2026-11-27, a pedido) ────────────────────────────────────────────────────
 // Qué se mide: no un par suelto en todos los partidos, sino la REGLA que elige UNA combinada por partido. Se escriben ahora, antes de ver
