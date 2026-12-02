@@ -255315,7 +255315,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 16.5,
-        "etiqueta": "local_remates_over16.5",
+        "etiqueta": "Real Sociedad Remates Over 16.5",
         "cuota": 4.3,
         "prob": 41.4,
         "ev_pct": 78.0,
@@ -255328,7 +255328,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates",
         "linea": 16.5,
-        "etiqueta": "visit_remates_over16.5",
+        "etiqueta": "Real Madrid Remates Over 16.5",
         "cuota": 1.62,
         "prob": 35.2,
         "ev_pct": -43.0,
@@ -255341,7 +255341,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates",
         "linea": 17.5,
-        "etiqueta": "visit_remates_over17.5",
+        "etiqueta": "Real Madrid Remates Over 17.5",
         "cuota": 1.9,
         "prob": 28.7,
         "ev_pct": -45.5,
@@ -255354,7 +255354,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates_puerta",
         "linea": 7.5,
-        "etiqueta": "visit_remates_puerta_over7.5",
+        "etiqueta": "Real Madrid Remates a puerta Over 7.5",
         "cuota": 2.25,
         "prob": 25.6,
         "ev_pct": -42.4,
@@ -255367,7 +255367,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates",
         "linea": 18.5,
-        "etiqueta": "visit_remates_over18.5",
+        "etiqueta": "Real Madrid Remates Over 18.5",
         "cuota": 2.3,
         "prob": 22.9,
         "ev_pct": -47.3,
@@ -255380,7 +255380,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates_puerta",
         "linea": 7.5,
-        "etiqueta": "local_remates_puerta_over7.5",
+        "etiqueta": "Real Sociedad Remates a puerta Over 7.5",
         "cuota": 7.7,
         "prob": 19.0,
         "ev_pct": 46.3,
@@ -255393,7 +255393,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates",
         "linea": 19.5,
-        "etiqueta": "visit_remates_over19.5",
+        "etiqueta": "Real Madrid Remates Over 19.5",
         "cuota": 2.82,
         "prob": 18.0,
         "ev_pct": -49.2,
@@ -255406,7 +255406,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates_puerta",
         "linea": 8.5,
-        "etiqueta": "visit_remates_puerta_over8.5",
+        "etiqueta": "Real Madrid Remates a puerta Over 8.5",
         "cuota": 3.1,
         "prob": 16.0,
         "ev_pct": -50.4,
@@ -258602,7 +258602,7 @@ const TRACKER_DATA = [
         "tipo": "PUERTA",
         "mercado": "local_remates_puerta",
         "linea": 8.5,
-        "etiqueta": "local_remates_puerta_over8.5",
+        "etiqueta": "Barcelona Remates a puerta Over 8.5",
         "lado": "local",
         "cuota": 2.85,
         "prob": 35.9,
@@ -258683,7 +258683,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 16.5,
-        "etiqueta": "local_remates_over16.5",
+        "etiqueta": "Barcelona Remates Over 16.5",
         "cuota": 1.27,
         "prob": 68.9,
         "ev_pct": -12.5,
@@ -258696,7 +258696,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 17.5,
-        "etiqueta": "local_remates_over17.5",
+        "etiqueta": "Barcelona Remates Over 17.5",
         "cuota": 1.42,
         "prob": 62.6,
         "ev_pct": -11.1,
@@ -258709,7 +258709,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 18.5,
-        "etiqueta": "local_remates_over18.5",
+        "etiqueta": "Barcelona Remates Over 18.5",
         "cuota": 1.6,
         "prob": 56.2,
         "ev_pct": -10.1,
@@ -258722,7 +258722,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 19.5,
-        "etiqueta": "local_remates_over19.5",
+        "etiqueta": "Barcelona Remates Over 19.5",
         "cuota": 1.85,
         "prob": 49.7,
         "ev_pct": -8.1,
@@ -258735,7 +258735,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates_puerta",
         "linea": 7.5,
-        "etiqueta": "local_remates_puerta_over7.5",
+        "etiqueta": "Barcelona Remates a puerta Over 7.5",
         "cuota": 2.07,
         "prob": 48.6,
         "ev_pct": 0.6,
@@ -258748,7 +258748,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 20.5,
-        "etiqueta": "local_remates_over20.5",
+        "etiqueta": "Barcelona Remates Over 20.5",
         "cuota": 2.22,
         "prob": 43.5,
         "ev_pct": -3.4,
@@ -258761,7 +258761,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 21.5,
-        "etiqueta": "local_remates_over21.5",
+        "etiqueta": "Barcelona Remates Over 21.5",
         "cuota": 2.67,
         "prob": 37.5,
         "ev_pct": 0.1,
@@ -258774,7 +258774,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates_puerta",
         "linea": 8.5,
-        "etiqueta": "local_remates_puerta_over8.5",
+        "etiqueta": "Barcelona Remates a puerta Over 8.5",
         "cuota": 2.85,
         "prob": 35.9,
         "ev_pct": 2.3,
@@ -258788,7 +258788,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 22.5,
-        "etiqueta": "local_remates_over22.5",
+        "etiqueta": "Barcelona Remates Over 22.5",
         "cuota": 3.35,
         "prob": 31.9,
         "ev_pct": 6.9,
@@ -258801,7 +258801,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_corners_equipo",
         "linea": 8.5,
-        "etiqueta": "local_corners_equipo_over8.5",
+        "etiqueta": "Barcelona Corners equipo Over 8.5",
         "cuota": 5.2,
         "prob": 26.1,
         "ev_pct": 35.7,
@@ -258814,7 +258814,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates_puerta",
         "linea": 9.5,
-        "etiqueta": "local_remates_puerta_over9.5",
+        "etiqueta": "Barcelona Remates a puerta Over 9.5",
         "cuota": 4.05,
         "prob": 25.1,
         "ev_pct": 1.7,
@@ -258827,7 +258827,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_corners_equipo",
         "linea": 9.5,
-        "etiqueta": "local_corners_equipo_over9.5",
+        "etiqueta": "Barcelona Corners equipo Over 9.5",
         "cuota": 7.3,
         "prob": 18.3,
         "ev_pct": 33.6,
@@ -258840,7 +258840,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates_puerta",
         "linea": 10.5,
-        "etiqueta": "local_remates_puerta_over10.5",
+        "etiqueta": "Barcelona Remates a puerta Over 10.5",
         "cuota": 5.8,
         "prob": 16.7,
         "ev_pct": -3.1,
@@ -261034,7 +261034,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 16.5,
-        "etiqueta": "local_remates_over16.5",
+        "etiqueta": "Chelsea Remates Over 16.5",
         "cuota": 1.7,
         "prob": 54.0,
         "ev_pct": -8.2,
@@ -261047,7 +261047,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 17.5,
-        "etiqueta": "local_remates_over17.5",
+        "etiqueta": "Chelsea Remates Over 17.5",
         "cuota": 2.02,
         "prob": 47.0,
         "ev_pct": -5.1,
@@ -261060,7 +261060,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 18.5,
-        "etiqueta": "local_remates_over18.5",
+        "etiqueta": "Chelsea Remates Over 18.5",
         "cuota": 2.45,
         "prob": 40.2,
         "ev_pct": -1.5,
@@ -261073,7 +261073,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 19.5,
-        "etiqueta": "local_remates_over19.5",
+        "etiqueta": "Chelsea Remates Over 19.5",
         "cuota": 3.05,
         "prob": 33.9,
         "ev_pct": 3.4,
@@ -261086,7 +261086,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates_puerta",
         "linea": 7.5,
-        "etiqueta": "local_remates_puerta_over7.5",
+        "etiqueta": "Chelsea Remates a puerta Over 7.5",
         "cuota": 2.95,
         "prob": 30.4,
         "ev_pct": -10.3,
@@ -261099,7 +261099,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 20.5,
-        "etiqueta": "local_remates_over20.5",
+        "etiqueta": "Chelsea Remates Over 20.5",
         "cuota": 3.85,
         "prob": 28.2,
         "ev_pct": 8.6,
@@ -261112,7 +261112,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_corners_equipo",
         "linea": 8.5,
-        "etiqueta": "local_corners_equipo_over8.5",
+        "etiqueta": "Chelsea Corners equipo Over 8.5",
         "cuota": 4.4,
         "prob": 25.4,
         "ev_pct": 11.8,
@@ -261125,7 +261125,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates_puerta",
         "linea": 8.5,
-        "etiqueta": "local_remates_puerta_over8.5",
+        "etiqueta": "Chelsea Remates a puerta Over 8.5",
         "cuota": 4.3,
         "prob": 19.8,
         "ev_pct": -14.9,
@@ -261138,7 +261138,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_corners_equipo",
         "linea": 9.5,
-        "etiqueta": "local_corners_equipo_over9.5",
+        "etiqueta": "Chelsea Corners equipo Over 9.5",
         "cuota": 6.3,
         "prob": 17.8,
         "ev_pct": 12.1,
@@ -264094,7 +264094,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 16.5,
-        "etiqueta": "local_remates_over16.5",
+        "etiqueta": "Manchester City Remates Over 16.5",
         "cuota": 1.82,
         "prob": 41.0,
         "ev_pct": -25.4,
@@ -264107,7 +264107,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 17.5,
-        "etiqueta": "local_remates_over17.5",
+        "etiqueta": "Manchester City Remates Over 17.5",
         "cuota": 2.2,
         "prob": 34.1,
         "ev_pct": -25.0,
@@ -264120,7 +264120,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 18.5,
-        "etiqueta": "local_remates_over18.5",
+        "etiqueta": "Manchester City Remates Over 18.5",
         "cuota": 2.7,
         "prob": 27.9,
         "ev_pct": -24.7,
@@ -264133,7 +264133,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_corners_equipo",
         "linea": 8.5,
-        "etiqueta": "local_corners_equipo_over8.5",
+        "etiqueta": "Manchester City Corners equipo Over 8.5",
         "cuota": 4.85,
         "prob": 23.8,
         "ev_pct": 15.4,
@@ -264146,7 +264146,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 19.5,
-        "etiqueta": "local_remates_over19.5",
+        "etiqueta": "Manchester City Remates Over 19.5",
         "cuota": 3.4,
         "prob": 22.5,
         "ev_pct": -23.5,
@@ -264159,7 +264159,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates_puerta",
         "linea": 7.5,
-        "etiqueta": "local_remates_puerta_over7.5",
+        "etiqueta": "Manchester City Remates a puerta Over 7.5",
         "cuota": 3.25,
         "prob": 21.7,
         "ev_pct": -29.5,
@@ -264172,7 +264172,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_corners_equipo",
         "linea": 9.5,
-        "etiqueta": "local_corners_equipo_over9.5",
+        "etiqueta": "Manchester City Corners equipo Over 9.5",
         "cuota": 7.0,
         "prob": 16.5,
         "ev_pct": 15.5,
@@ -267508,7 +267508,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates",
         "linea": 16.5,
-        "etiqueta": "visit_remates_over16.5",
+        "etiqueta": "Nottingham Forest Remates Over 16.5",
         "cuota": 2.57,
         "prob": 26.5,
         "ev_pct": -31.9,
@@ -267521,7 +267521,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates",
         "linea": 17.5,
-        "etiqueta": "visit_remates_over17.5",
+        "etiqueta": "Nottingham Forest Remates Over 17.5",
         "cuota": 3.25,
         "prob": 20.7,
         "ev_pct": -32.7,
@@ -267534,7 +267534,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates",
         "linea": 18.5,
-        "etiqueta": "visit_remates_over18.5",
+        "etiqueta": "Nottingham Forest Remates Over 18.5",
         "cuota": 4.25,
         "prob": 15.9,
         "ev_pct": -32.4,
@@ -271007,7 +271007,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 16.5,
-        "etiqueta": "local_remates_over16.5",
+        "etiqueta": "Liverpool Remates Over 16.5",
         "cuota": 1.3,
         "prob": 56.6,
         "ev_pct": -26.4,
@@ -271020,7 +271020,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 17.5,
-        "etiqueta": "local_remates_over17.5",
+        "etiqueta": "Liverpool Remates Over 17.5",
         "cuota": 1.44,
         "prob": 49.6,
         "ev_pct": -28.6,
@@ -271033,7 +271033,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 18.5,
-        "etiqueta": "local_remates_over18.5",
+        "etiqueta": "Liverpool Remates Over 18.5",
         "cuota": 1.65,
         "prob": 42.8,
         "ev_pct": -29.4,
@@ -271046,7 +271046,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 19.5,
-        "etiqueta": "local_remates_over19.5",
+        "etiqueta": "Liverpool Remates Over 19.5",
         "cuota": 1.93,
         "prob": 36.4,
         "ev_pct": -29.7,
@@ -271059,7 +271059,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 20.5,
-        "etiqueta": "local_remates_over20.5",
+        "etiqueta": "Liverpool Remates Over 20.5",
         "cuota": 2.3,
         "prob": 30.5,
         "ev_pct": -29.9,
@@ -271072,7 +271072,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates_puerta",
         "linea": 7.5,
-        "etiqueta": "local_remates_puerta_over7.5",
+        "etiqueta": "Liverpool Remates a puerta Over 7.5",
         "cuota": 2.72,
         "prob": 26.7,
         "ev_pct": -27.4,
@@ -271085,7 +271085,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_corners_equipo",
         "linea": 8.5,
-        "etiqueta": "local_corners_equipo_over8.5",
+        "etiqueta": "Liverpool Corners equipo Over 8.5",
         "cuota": 3.05,
         "prob": 26.4,
         "ev_pct": -19.5,
@@ -271098,7 +271098,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 21.5,
-        "etiqueta": "local_remates_over21.5",
+        "etiqueta": "Liverpool Remates Over 21.5",
         "cuota": 2.8,
         "prob": 25.2,
         "ev_pct": -29.4,
@@ -271111,7 +271111,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 22.5,
-        "etiqueta": "local_remates_over22.5",
+        "etiqueta": "Liverpool Remates Over 22.5",
         "cuota": 3.5,
         "prob": 20.5,
         "ev_pct": -28.3,
@@ -271124,7 +271124,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_corners_equipo",
         "linea": 9.5,
-        "etiqueta": "local_corners_equipo_over9.5",
+        "etiqueta": "Liverpool Corners equipo Over 9.5",
         "cuota": 4.35,
         "prob": 18.6,
         "ev_pct": -19.1,
@@ -271137,7 +271137,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates_puerta",
         "linea": 8.5,
-        "etiqueta": "local_remates_puerta_over8.5",
+        "etiqueta": "Liverpool Remates a puerta Over 8.5",
         "cuota": 3.95,
         "prob": 16.8,
         "ev_pct": -33.6,
@@ -273992,7 +273992,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates",
         "linea": 16.5,
-        "etiqueta": "visit_remates_over16.5",
+        "etiqueta": "Arsenal Remates Over 16.5",
         "cuota": 3.1,
         "prob": 32.2,
         "ev_pct": -0.2,
@@ -274005,7 +274005,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates",
         "linea": 17.5,
-        "etiqueta": "visit_remates_over17.5",
+        "etiqueta": "Arsenal Remates Over 17.5",
         "cuota": 4.0,
         "prob": 25.9,
         "ev_pct": 3.6,
@@ -277904,7 +277904,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates",
         "linea": 16.5,
-        "etiqueta": "visit_remates_over16.5",
+        "etiqueta": "Manchester United Remates Over 16.5",
         "cuota": 2.65,
         "prob": 33.3,
         "ev_pct": -11.8,
@@ -277917,7 +277917,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 16.5,
-        "etiqueta": "local_remates_over16.5",
+        "etiqueta": "Newcastle United Remates Over 16.5",
         "cuota": 2.67,
         "prob": 27.2,
         "ev_pct": -27.4,
@@ -277930,7 +277930,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates",
         "linea": 17.5,
-        "etiqueta": "visit_remates_over17.5",
+        "etiqueta": "Manchester United Remates Over 17.5",
         "cuota": 3.4,
         "prob": 26.9,
         "ev_pct": -8.5,
@@ -277943,7 +277943,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 17.5,
-        "etiqueta": "local_remates_over17.5",
+        "etiqueta": "Newcastle United Remates Over 17.5",
         "cuota": 3.4,
         "prob": 21.4,
         "ev_pct": -27.2,
@@ -281851,7 +281851,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 16.5,
-        "etiqueta": "local_remates_over16.5",
+        "etiqueta": "Aston Villa Remates Over 16.5",
         "cuota": 1.78,
         "prob": 43.1,
         "ev_pct": -23.3,
@@ -281864,7 +281864,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 17.5,
-        "etiqueta": "local_remates_over17.5",
+        "etiqueta": "Aston Villa Remates Over 17.5",
         "cuota": 2.12,
         "prob": 36.2,
         "ev_pct": -23.3,
@@ -281877,7 +281877,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 18.5,
-        "etiqueta": "local_remates_over18.5",
+        "etiqueta": "Aston Villa Remates Over 18.5",
         "cuota": 2.57,
         "prob": 29.8,
         "ev_pct": -23.4,
@@ -281890,7 +281890,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 19.5,
-        "etiqueta": "local_remates_over19.5",
+        "etiqueta": "Aston Villa Remates Over 19.5",
         "cuota": 3.25,
         "prob": 24.2,
         "ev_pct": -21.4,
@@ -281903,7 +281903,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_corners_equipo",
         "linea": 8.5,
-        "etiqueta": "local_corners_equipo_over8.5",
+        "etiqueta": "Aston Villa Corners equipo Over 8.5",
         "cuota": 5.1,
         "prob": 17.6,
         "ev_pct": -10.2,
@@ -281916,7 +281916,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates_puerta",
         "linea": 7.5,
-        "etiqueta": "local_remates_puerta_over7.5",
+        "etiqueta": "Aston Villa Remates a puerta Over 7.5",
         "cuota": 4.9,
         "prob": 16.0,
         "ev_pct": -21.6,
@@ -285864,7 +285864,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 16.5,
-        "etiqueta": "local_remates_over16.5",
+        "etiqueta": "Bournemouth Remates Over 16.5",
         "cuota": 3.4,
         "prob": 32.8,
         "ev_pct": 11.5,
@@ -285877,7 +285877,7 @@ const TRACKER_DATA = [
       {
         "mercado": "local_remates",
         "linea": 17.5,
-        "etiqueta": "local_remates_over17.5",
+        "etiqueta": "Bournemouth Remates Over 17.5",
         "cuota": 4.4,
         "prob": 26.4,
         "ev_pct": 16.2,
@@ -285890,7 +285890,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates",
         "linea": 16.5,
-        "etiqueta": "visit_remates_over16.5",
+        "etiqueta": "Brighton Remates Over 16.5",
         "cuota": 3.75,
         "prob": 23.4,
         "ev_pct": -12.3,
