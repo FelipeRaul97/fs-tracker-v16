@@ -6945,6 +6945,8 @@ function renderPatrones(){
 // solo las líneas que Betano cotizó (con la P del modelo de cada una). Nunca es PICK. Se llena sola al cerrar (datos reales de SofaScore, data/extra/partidos.jsonl).
 // No hay reglas candidatas todavía: este tab sirve para armarlas (¿está calibrado?, ¿dónde discrepan modelo y casa?, ¿rinde algún tramo?), con los partidos acumulados.
 const STX_FECHA='2026-12-01', STX_N=40, STX_MARGEN=1.06;
+// Escalera de lineas (2026-12-02, a pedido): linea central = la del «Mas» con cuota mas cercana a 1.90; posiciones -3..+3. Regla fijada con los 11 partidos #107-#117.
+const STX_ESC_CORTE_ID=117, STX_ESC_CENTRAL=1.90, STX_ESC_EST=['saques_meta','saques_banda','tackles','faltas','offsides'];
 const STX_NOM={faltas:'Faltas',offsides:'Offsides',saques_meta:'Saques de meta',saques_banda:'Saques de banda',tackles:'Tackles',pases:'Pases',palo:'Palo'};
 const STX_AMB={total:'Total',local:'Local',visit:'Visita'};
 function _stxReal(s,est,amb){
@@ -7021,6 +7023,62 @@ function renderStatsExtra(){
       +'</td><td class="num '+(x.ev>0?'pl-pos':'')+'">'+(x.ev>=0?'+':'')+x.ev.toFixed(1)+'%</td><td class="num">'+(x.mu!=null?x.mu.toFixed(x.est==='pases'?0:1):'—')+'</td><td class="num">'+(x.real!=null?x.real:'—')
       +'</td><td style="text-align:left">'+(x.win==null?'<span style="color:var(--text3)">pendiente</span>':(x.win?'<b class="pl-pos">acertó</b>':'<span class="pl-neg">falló</span>'))+'</td></tr>'; }).join('')
     +'</tbody></table></div>';
+  // ⑦ Escalera de lineas: linea central (Mas con cuota mas cercana a 1.90) y posiciones -3..+3 pasos, ambito Total; un dato por partido y estadistica en cada posicion
+  const ESC=[]; // {id,est,amb,pos,lado,cuota,win,central:{...}}
+  _DATA.forEach(p=>{ const sx=p.stats_extra; if(!sx||!sx.items) return;
+    STX_ESC_EST.forEach(est=>['total','local','visit'].forEach(amb=>{
+      const it=sx.items.filter(i=>i.estadistica===est&&i.ambito===amb);
+      const ov={}, un={}; it.forEach(i=>{ (i.lado==='over'?ov:un)[+i.linea]=i; });
+      const ls=Object.keys(ov).map(Number).sort((a,b)=>a-b); if(!ls.length) return;
+      let c=0; ls.forEach((l,k)=>{ if(Math.abs(+ov[l].cuota-STX_ESC_CENTRAL)<Math.abs(+ov[ls[c]].cuota-STX_ESC_CENTRAL)) c=k; });
+      const mu=sx.mu&&sx.mu[est]&&sx.mu[est][amb]; const real=_stxReal(sx,est,amb);
+      for(let k=-3;k<=3;k++){ const l=ls[c+k]; if(l==null) continue;
+        [['over',ov[l]],['under',un[l]]].forEach(([lado,i])=>{ if(!i) return;
+          ESC.push({id:+p.id,est,amb,pos:k,lado,linea:l,cuota:+i.cuota,win:i.acerto==null?null:!!i.acerto,
+            central:ls[c],cOver:+ov[ls[c]].cuota,cUnder:un[ls[c]]?+un[ls[c]].cuota:null,mu:mu?+mu.mu:null,real}); }); } })); });
+  const escPartidos=new Set(ESC.filter(x=>x.amb==='total'&&x.win!=null).map(x=>x.id)), escReal=[...escPartidos].filter(i=>i>STX_ESC_CORTE_ID).length;
+  const escF=(n,fn,pool,o)=>_hipFila(n,pool.filter(x=>x.win!=null&&fn(x)),o);
+  const escTabla=(pool,titulo)=>{
+    const T=pool.filter(x=>x.amb==='total'), pc=k=>(k>0?'+':'')+k, lab=k=>k===0?'central':pc(k)+(k<0?' (línea más baja)':' (línea más alta)');
+    let h='';
+    ['under','over'].forEach(l=>{ for(let k=-3;k<=3;k++) h+=escF((l==='under'?'Menos':'Más')+' · posición '+lab(k),x=>x.lado===l&&x.pos===k,T,k===0?{b:1}:{}); });
+    h+=escF('Menos · las 7 posiciones',x=>x.lado==='under',T,{b:1})+escF('Más · las 7 posiciones',x=>x.lado==='over',T,{b:1});
+    return _hipTabla(titulo,h);
+  };
+  const escEst=(pool,titulo)=>{
+    const T=pool.filter(x=>x.amb==='total'); let h='';
+    STX_ESC_EST.forEach(e=>{ ['under','over'].forEach(l=>{
+      const nom=STX_NOM[e]+' · '+(l==='under'?'Menos':'Más')+(e==='faltas'&&l==='under'?' (contra-control)':'');
+      h+=escF(nom+' · central',x=>x.est===e&&x.lado===l&&x.pos===0,T,{b:1})
+        +escF(nom+' · 3 líneas más bajas',x=>x.est===e&&x.lado===l&&x.pos<0,T,{sub:1})+escF(nom+' · 3 líneas más altas',x=>x.est===e&&x.lado===l&&x.pos>0,T,{sub:1}); }); });
+    return _hipTabla(titulo,h);
+  };
+  const escCtl=(pool,titulo)=>{
+    let h=''; [['local','Local'],['visit','Visita']].forEach(([a,n])=>['under','over'].forEach(l=>{
+      h+=escF('Control · '+n+' · '+(l==='under'?'Menos':'Más')+' · central',x=>x.amb===a&&x.lado===l&&x.pos===0,pool,{sub:1}); }));
+    return _hipTabla(titulo,h);
+  };
+  const escSesgo=(pool)=>{
+    const Cz=pool.filter(x=>x.amb==='total'&&x.pos===0&&x.lado==='over'), mean=a=>a.length?a.reduce((s,v)=>s+v,0)/a.length:null;
+    const fm=(v,d)=>v==null?'—':(v>=0?'+':'')+v.toFixed(d);
+    const filas=STX_ESC_EST.map(e=>{ const z=Cz.filter(x=>x.est===e); if(!z.length) return '<tr style="opacity:.55"><td style="text-align:left">'+STX_NOM[e]+'</td><td class="num">0</td><td class="num" colspan="5">—</td></tr>';
+      const pares=z.filter(x=>x.cUnder!=null), mg=pares.length?mean(pares.map(x=>1/x.cOver+1/x.cUnder-1))*100:null;
+      const fair=pares.length?mean(pares.map(x=>(1/x.cOver)/(1/x.cOver+1/x.cUnder)))*100:null;
+      const R=z.filter(x=>x.real!=null), hit=R.length?R.filter(x=>x.real>x.central).length/R.length*100:null;
+      return '<tr><td style="text-align:left">'+STX_NOM[e]+'</td><td class="num">'+z.length+'</td><td class="num">'+(mg==null?'—':mg.toFixed(1)+'%')+'</td><td class="num">'+(fair==null?'—':fair.toFixed(0)+'%')+'</td><td class="num">'+(hit==null?'—':hit.toFixed(0)+'%')+'</td>'
+        +'<td class="num">'+fm(mean(R.map(x=>x.real-x.central)),1)+'</td><td class="num">'+fm(mean(R.filter(x=>x.mu!=null).map(x=>x.real-x.mu)),1)+'</td></tr>'; }).join('');
+    return '<div class="table-wrap table-wrap-scroll"><table class="hm-table"><thead><tr><th style="text-align:left">Línea central (Total)</th><th class="num">Partidos</th><th class="num" title="1/cuota Más + 1/cuota Menos − 1, medio">Margen</th><th class="num" title="P(Más) de la casa sin margen, media">Más sin margen</th><th class="num" title="Veces que lo real superó la línea central">Más real</th><th class="num" title="Media de (real − línea central): sesgo de la línea de la casa">Real − línea</th><th class="num" title="Media de (real − media del modelo)">Real − modelo</th></tr></thead><tbody>'+filas+'</tbody></table></div>';
+  };
+  const poolP=ESC.filter(x=>x.id<=STX_ESC_CORTE_ID), poolR=ESC.filter(x=>x.id>STX_ESC_CORTE_ID);
+  const escPct=Math.min(100,escReal/STX_N*100);
+  const t7='<p style="font-size:12px;color:var(--text3);margin:0 0 8px">Regla fijada el 2026-12-02 con los 11 partidos #107–#117: por estadística (saques de meta, saques de banda, tackles, faltas, offsides; pases queda fuera porque la definición de Betano y la de SofaScore no son comparables, y palo casi no ocurre) y partido, <b>línea central</b> = la del «Más» con cuota más cercana a '+STX_ESC_CENTRAL.toFixed(2)
+      +'; las posiciones −3 … +3 son las líneas vecinas de la escalera. 1u por línea. <b>Un dato por partido y estadística en cada posición</b>; la columna «u / partido» suma las estadísticas de un mismo partido como una sola observación. Es solo medición: <b>nunca es PICK, REMATE ni COMBO</b> y no cambia ningún parámetro del modelo. Local y visita van de control (no son apuestas). Faltas «Menos» es el contra-control (la que ya rindió en el piloto); Betano suele publicar una sola línea de faltas del Total, así que ahí solo existe la posición central.</p>'
+    +'<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 8px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+escPct+'%;height:100%;background:var(--accent,#378add)"></div></div><span><b>'+escReal+'</b> de '+STX_N+' partidos cerrados posteriores al #'+STX_ESC_CORTE_ID+' (prueba real)</span></div>'
+    +'<div style="font-size:12px;font-weight:600;margin:10px 0 4px">PRUEBA REAL (partidos con id &gt; '+STX_ESC_CORTE_ID+')</div>'+escTabla(poolR,'Total · por posición de la escalera')
+    +'<div style="height:8px"></div>'+escEst(poolR,'Por estadística (Total)')+'<div style="height:8px"></div>'+escCtl(poolR,'Controles (no son apuestas)')
+    +'<div style="font-size:12px;font-weight:600;margin:16px 0 4px">Muestra en la que se pensó (#107–#'+STX_ESC_CORTE_ID+', optimista: la regla se fijó mirando estos partidos)</div>'+escTabla(poolP,'Total · por posición de la escalera')
+    +'<div style="height:8px"></div>'+escEst(poolP,'Por estadística (Total)')+'<div style="height:8px"></div>'+escCtl(poolP,'Controles (no son apuestas)')
+    +'<div style="font-size:12px;font-weight:600;margin:16px 0 4px">Sesgo de la línea central de la casa (todos los partidos; «Más real» = veces que lo real superó la línea)</div>'+escSesgo(ESC);
   el.innerHTML=resumen
     +tt('① ¿Predice la media? Esperado del modelo frente a lo real (un dato por partido; por equipo, los dos equipos juntos)',t1)
     +tt('② ¿Está calibrado? P(Más) del modelo frente a lo que pasó (el «Menos» es el complemento exacto). Filas con menos de 15 líneas, atenuadas',t2a+'<div style="height:10px"></div>'+t2b)
@@ -7028,6 +7086,7 @@ function renderStatsExtra(){
     +tt('④ ¿Dónde discrepan el modelo y la casa? ROI según P del modelo menos P implícita de la cuota (margen supuesto 6 %; pases solo publica «Más»)',t4)
     +tt('⑤ ¿Importa dónde queda la línea? Posición frente a la media esperada (en % de la media, para juntar estadísticas)',t5)
     +tt('⑥ Todas las líneas cotizadas de un partido',t6)
+    +tt('⑦ Escalera de líneas: línea central y 3 posiciones a cada lado (Más y Menos, solo observación)',t7)
     +'<p style="font-size:12px;color:var(--text3);margin:12px 0 0">Los datos reales son de SofaScore y Betano liquida con otro proveedor: pases, tackles y offsides pueden diferir en definición. Con los primeros cierres hay que comparar la línea de Betano con la media real antes de fiarse de un ROI.</p>';
 }
 function renderAll(){
