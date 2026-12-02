@@ -262021,7 +262021,737 @@ const TRACKER_DATA = [
       ]
     },
     "id_origen": "266",
-    "reglas_d2": "hipotesis-2026-11-02"
+    "reglas_d2": "hipotesis-2026-11-02",
+    "cierre": {
+      "capturado": "2026-12-02T14:37:15-05:00",
+      "minutos_antes": 52.7,
+      "fuente": "betano",
+      "n_ini": 162,
+      "n_fin": 180,
+      "n_comun": 162,
+      "mov": {
+        "Atletico Madrid Corners equipo Over 2.5": [
+          1.3,
+          1.3
+        ],
+        "Atletico Madrid Corners equipo Over 3.5": [
+          1.75,
+          1.75
+        ],
+        "Atletico Madrid Corners equipo Over 4.5": [
+          2.6,
+          2.6
+        ],
+        "Atletico Madrid Corners equipo Over 5.5": [
+          4.05,
+          4.1
+        ],
+        "Atletico Madrid Remates Over 10.5": [
+          2.15,
+          2.0
+        ],
+        "Atletico Madrid Remates Over 11.5": [
+          2.8,
+          2.57
+        ],
+        "Atletico Madrid Remates Over 12.5": [
+          3.8,
+          3.45
+        ],
+        "Atletico Madrid Remates Over 13.5": [
+          5.2,
+          4.7
+        ],
+        "Atletico Madrid Remates Over 7.5": [
+          1.23,
+          1.2
+        ],
+        "Atletico Madrid Remates Over 8.5": [
+          1.42,
+          1.36
+        ],
+        "Atletico Madrid Remates Over 9.5": [
+          1.7,
+          1.62
+        ],
+        "Atletico Madrid Remates a puerta Over 2.5": [
+          1.27,
+          1.27
+        ],
+        "Atletico Madrid Remates a puerta Over 3.5": [
+          1.67,
+          1.67
+        ],
+        "Atletico Madrid Remates a puerta Over 4.5": [
+          2.45,
+          2.45
+        ],
+        "Atletico Madrid Remates a puerta Over 5.5": [
+          3.85,
+          3.85
+        ],
+        "BTTS": [
+          1.5,
+          1.47
+        ],
+        "Barcelona Corners equipo Over 3.5": [
+          1.17,
+          1.16
+        ],
+        "Barcelona Corners equipo Over 4.5": [
+          1.38,
+          1.38
+        ],
+        "Barcelona Corners equipo Over 5.5": [
+          1.75,
+          1.75
+        ],
+        "Barcelona Corners equipo Over 6.5": [
+          2.4,
+          2.4
+        ],
+        "Barcelona Corners equipo Over 7.5": [
+          3.45,
+          3.5
+        ],
+        "Barcelona Corners equipo Over 8.5": [
+          5.2,
+          5.1
+        ],
+        "Barcelona Corners equipo Over 9.5": [
+          7.3,
+          7.3
+        ],
+        "Barcelona Remates Over 16.5": [
+          1.27,
+          1.25
+        ],
+        "Barcelona Remates Over 17.5": [
+          1.42,
+          1.38
+        ],
+        "Barcelona Remates Over 18.5": [
+          1.6,
+          1.55
+        ],
+        "Barcelona Remates Over 19.5": [
+          1.85,
+          1.8
+        ],
+        "Barcelona Remates Over 20.5": [
+          2.22,
+          2.12
+        ],
+        "Barcelona Remates Over 21.5": [
+          2.67,
+          2.55
+        ],
+        "Barcelona Remates Over 22.5": [
+          3.35,
+          3.15
+        ],
+        "Barcelona Remates a puerta Over 10.5": [
+          5.8,
+          5.8
+        ],
+        "Barcelona Remates a puerta Over 5.5": [
+          1.31,
+          1.31
+        ],
+        "Barcelona Remates a puerta Over 6.5": [
+          1.6,
+          1.6
+        ],
+        "Barcelona Remates a puerta Over 7.5": [
+          2.07,
+          2.07
+        ],
+        "Barcelona Remates a puerta Over 8.5": [
+          2.85,
+          2.85
+        ],
+        "Barcelona Remates a puerta Over 9.5": [
+          4.05,
+          4.05
+        ],
+        "DO Barcelona o Empate": [
+          1.14,
+          1.14
+        ],
+        "DO Empate o Atletico Madrid": [
+          2.95,
+          2.95
+        ],
+        "Empate": [
+          5.1,
+          5.2
+        ],
+        "Local Faltas Over 11.5": [
+          2.05,
+          2.05
+        ],
+        "Local Faltas Under 11.5": [
+          1.72,
+          1.72
+        ],
+        "Local Offsides Over 0.5": [
+          1.17,
+          1.17
+        ],
+        "Local Offsides Over 1.5": [
+          1.75,
+          1.75
+        ],
+        "Local Offsides Over 2.5": [
+          3.2,
+          3.2
+        ],
+        "Local Offsides Under 0.5": [
+          4.7,
+          4.7
+        ],
+        "Local Offsides Under 1.5": [
+          2.0,
+          2.0
+        ],
+        "Local Offsides Under 2.5": [
+          1.32,
+          1.32
+        ],
+        "Local Tackles Over 14.5": [
+          1.57,
+          1.57
+        ],
+        "Local Tackles Over 15.5": [
+          1.85,
+          1.85
+        ],
+        "Local Tackles Over 16.5": [
+          2.25,
+          2.25
+        ],
+        "Local Tackles Under 14.5": [
+          2.32,
+          2.32
+        ],
+        "Local Tackles Under 15.5": [
+          1.9,
+          1.9
+        ],
+        "Local Tackles Under 16.5": [
+          1.6,
+          1.6
+        ],
+        "Over 0.5 Atletico Madrid": [
+          1.4,
+          1.39
+        ],
+        "Over 0.5 Barcelona": [
+          1.06,
+          1.06
+        ],
+        "Over 1.5": [
+          1.11,
+          1.1
+        ],
+        "Over 2.5": [
+          1.35,
+          1.33
+        ],
+        "Over 3.5": [
+          1.85,
+          1.8
+        ],
+        "Over 6.5 corners": [
+          1.14,
+          1.14
+        ],
+        "Over 7.5 corners": [
+          1.27,
+          1.27
+        ],
+        "Remates totales Over 26.5": [
+          1.34,
+          1.29
+        ],
+        "Remates totales Over 27.5": [
+          1.47,
+          1.4
+        ],
+        "Remates totales Over 28.5": [
+          1.62,
+          1.55
+        ],
+        "Remates totales Over 29.5": [
+          1.83,
+          1.72
+        ],
+        "Remates totales Over 30.5": [
+          2.1,
+          1.95
+        ],
+        "Remates totales Over 31.5": [
+          2.45,
+          2.27
+        ],
+        "Remates totales Over 32.5": [
+          2.9,
+          2.65
+        ],
+        "Remates totales Over 33.5": [
+          3.45,
+          3.15
+        ],
+        "Remates totales Under 26.5": [
+          3.1,
+          3.4
+        ],
+        "Remates totales Under 27.5": [
+          2.57,
+          2.82
+        ],
+        "Remates totales Under 28.5": [
+          2.2,
+          2.37
+        ],
+        "Remates totales Under 29.5": [
+          1.9,
+          2.05
+        ],
+        "Remates totales Under 30.5": [
+          1.67,
+          1.78
+        ],
+        "Remates totales Under 31.5": [
+          1.5,
+          1.6
+        ],
+        "Remates totales Under 32.5": [
+          1.38,
+          1.44
+        ],
+        "Remates totales Under 33.5": [
+          1.28,
+          1.33
+        ],
+        "Total Faltas Over 23.5": [
+          1.8,
+          1.8
+        ],
+        "Total Faltas Under 23.5": [
+          1.95,
+          1.95
+        ],
+        "Total Offsides Over 3.5": [
+          1.25,
+          1.25
+        ],
+        "Total Offsides Over 4.5": [
+          1.55,
+          1.55
+        ],
+        "Total Offsides Over 5.5": [
+          2.12,
+          2.12
+        ],
+        "Total Offsides Over 6.5": [
+          3.05,
+          3.05
+        ],
+        "Total Offsides Over 7.5": [
+          4.65,
+          4.65
+        ],
+        "Total Offsides Under 3.5": [
+          3.7,
+          3.7
+        ],
+        "Total Offsides Under 4.5": [
+          2.35,
+          2.35
+        ],
+        "Total Offsides Under 5.5": [
+          1.67,
+          1.67
+        ],
+        "Total Offsides Under 6.5": [
+          1.34,
+          1.34
+        ],
+        "Total Offsides Under 7.5": [
+          1.17,
+          1.17
+        ],
+        "Total Palo Over 0.5": [
+          1.8,
+          1.8
+        ],
+        "Total Palo Over 1.5": [
+          3.65,
+          3.65
+        ],
+        "Total Palo Under 0.5": [
+          1.95,
+          1.95
+        ],
+        "Total Palo Under 1.5": [
+          1.18,
+          1.18
+        ],
+        "Total Tackles Over 32.5": [
+          1.55,
+          1.55
+        ],
+        "Total Tackles Over 33.5": [
+          1.72,
+          1.72
+        ],
+        "Total Tackles Over 34.5": [
+          1.95,
+          1.95
+        ],
+        "Total Tackles Over 35.5": [
+          2.25,
+          2.25
+        ],
+        "Total Tackles Over 36.5": [
+          2.57,
+          2.57
+        ],
+        "Total Tackles Under 32.5": [
+          2.35,
+          2.35
+        ],
+        "Total Tackles Under 33.5": [
+          2.05,
+          2.05
+        ],
+        "Total Tackles Under 34.5": [
+          1.78,
+          1.78
+        ],
+        "Total Tackles Under 35.5": [
+          1.6,
+          1.6
+        ],
+        "Total Tackles Under 36.5": [
+          1.47,
+          1.47
+        ],
+        "Under 2.5": [
+          3.25,
+          3.35
+        ],
+        "Under 3.5": [
+          1.95,
+          2.02
+        ],
+        "Under 4.5": [
+          1.44,
+          1.45
+        ],
+        "Victoria Atletico Madrid": [
+          6.2,
+          6.2
+        ],
+        "Victoria Barcelona": [
+          1.44,
+          1.44
+        ],
+        "Visita Faltas Over 12.5": [
+          1.83,
+          1.83
+        ],
+        "Visita Faltas Under 12.5": [
+          1.9,
+          1.9
+        ],
+        "Visita Offsides Over 2.5": [
+          1.42,
+          1.42
+        ],
+        "Visita Offsides Over 3.5": [
+          2.0,
+          2.0
+        ],
+        "Visita Offsides Over 4.5": [
+          3.15,
+          3.15
+        ],
+        "Visita Offsides Under 2.5": [
+          2.77,
+          2.77
+        ],
+        "Visita Offsides Under 3.5": [
+          1.75,
+          1.75
+        ],
+        "Visita Offsides Under 4.5": [
+          1.33,
+          1.33
+        ],
+        "Visita Tackles Over 17.5": [
+          1.62,
+          1.62
+        ],
+        "Visita Tackles Over 18.5": [
+          1.91,
+          1.91
+        ],
+        "Visita Tackles Over 19.5": [
+          2.3,
+          2.3
+        ],
+        "Visita Tackles Under 17.5": [
+          2.2,
+          2.2
+        ],
+        "Visita Tackles Under 18.5": [
+          1.83,
+          1.83
+        ],
+        "Visita Tackles Under 19.5": [
+          1.57,
+          1.57
+        ],
+        "btts+do1x": [
+          1.72,
+          1.7
+        ],
+        "btts+hcp3_visit": [
+          1.83,
+          1.85
+        ],
+        "btts+visit_remates_puerta_over2.5": [
+          1.7,
+          1.67
+        ],
+        "do1x+hcp3_visit": [
+          1.62,
+          1.65
+        ],
+        "do1x+over05_local": [
+          1.16,
+          1.16
+        ],
+        "do1x+over05_visit": [
+          1.7,
+          1.7
+        ],
+        "do1x+over15": [
+          1.25,
+          1.24
+        ],
+        "do1x+under45": [
+          1.67,
+          1.67
+        ],
+        "do1x+visit_remates_puerta_over2.5": [
+          1.47,
+          1.45
+        ],
+        "hcp2_des": [
+          1.8,
+          1.82
+        ],
+        "hcp3_des": [
+          1.34,
+          1.35
+        ],
+        "local_remates_puerta_over4.5+over15": [
+          1.22,
+          1.2
+        ],
+        "over05_local+hcp2_visit": [
+          2.07,
+          2.07
+        ],
+        "over05_local+hcp3_visit": [
+          1.47,
+          1.5
+        ],
+        "over05_visit+hcp2_visit": [
+          2.12,
+          2.12
+        ],
+        "over05_visit+hcp3_visit": [
+          1.67,
+          1.7
+        ],
+        "over05_visit+visit_remates_puerta_over2.5": [
+          1.57,
+          1.57
+        ],
+        "over05_visit+visit_remates_puerta_over3.5": [
+          1.98,
+          1.95
+        ],
+        "over15+do1x": [
+          1.25,
+          1.24
+        ],
+        "over15+hcp3_visit": [
+          1.55,
+          1.55
+        ],
+        "over15+over05_visit": [
+          1.44,
+          1.44
+        ],
+        "over15+under45": [
+          1.7,
+          1.7
+        ],
+        "over15+visit_remates_puerta_over2.5": [
+          1.36,
+          1.34
+        ],
+        "over25+btts": [
+          1.67,
+          1.67
+        ],
+        "over25+do1x": [
+          1.52,
+          1.5
+        ],
+        "over25+hcp3_visit": [
+          2.02,
+          2.05
+        ],
+        "over25+over05_local": [
+          1.34,
+          1.33
+        ],
+        "over25+over05_visit": [
+          1.62,
+          1.62
+        ],
+        "over25+visit_remates_puerta_over2.5": [
+          1.6,
+          1.57
+        ],
+        "under45+do1x": [
+          1.67,
+          1.67
+        ],
+        "under45+hcp3_visit": [
+          1.72,
+          1.75
+        ],
+        "under45+over05_local": [
+          1.6,
+          1.6
+        ],
+        "visit_corners_equipo_over2.5+visit_remates_over7.5": [
+          1.52,
+          1.47
+        ],
+        "visit_corners_equipo_over2.5+visit_remates_over8.5": [
+          1.7,
+          1.62
+        ],
+        "visit_remates_over7.5+visit_remates_puerta_over2.5": [
+          1.4,
+          1.38
+        ],
+        "visit_remates_over7.5+visit_remates_puerta_over3.5": [
+          1.75,
+          1.72
+        ],
+        "visit_remates_over8.5+visit_remates_puerta_over2.5": [
+          1.57,
+          1.5
+        ],
+        "visit_remates_over9.5+visit_remates_puerta_over2.5": [
+          1.83,
+          1.75
+        ],
+        "visit_remates_puerta_over2.5+over05_local": [
+          1.33,
+          1.32
+        ],
+        "visit_remates_puerta_over3.5+over05_local": [
+          1.72,
+          1.72
+        ],
+        "visit_remates_puerta_over3.5+over15": [
+          1.75,
+          1.72
+        ]
+      },
+      "apuestas_alt": [
+        {
+          "tipo": "PICK",
+          "mercado": "do1x",
+          "linea": null,
+          "etiqueta": "DO Barcelona o Empate",
+          "cuota": 1.14,
+          "prob": 83.1,
+          "ev_pct": -5.3,
+          "hipotesis": "H6"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "over15",
+          "linea": null,
+          "etiqueta": "Over 1.5",
+          "cuota": 1.1,
+          "prob": 89.1,
+          "ev_pct": -2.0,
+          "hipotesis": "H1"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "over25",
+          "linea": null,
+          "etiqueta": "Over 2.5",
+          "cuota": 1.33,
+          "prob": 72.8,
+          "ev_pct": -3.2,
+          "hipotesis": "H2"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "over35",
+          "linea": null,
+          "etiqueta": "Over 3.5",
+          "cuota": 1.8,
+          "prob": 54.0,
+          "ev_pct": -2.8,
+          "hipotesis": "H3"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "btts",
+          "linea": null,
+          "etiqueta": "BTTS",
+          "cuota": 1.47,
+          "prob": 65.8,
+          "ev_pct": -3.3,
+          "hipotesis": "H4"
+        },
+        {
+          "tipo": "PUERTA",
+          "mercado": "local_remates_puerta",
+          "linea": 8.5,
+          "etiqueta": "Barcelona Remates a puerta Over 8.5",
+          "lado": "local",
+          "cuota": 2.85,
+          "prob": 35.9,
+          "ev_pct": 2.3,
+          "gap_media": 0.88,
+          "equipo_favorito": true,
+          "hipotesis": "S1"
+        }
+      ],
+      "igual": true,
+      "cambios": [
+        "PICK BTTS: cuota 1.5 -> 1.47",
+        "PICK Over 1.5: cuota 1.11 -> 1.1",
+        "PICK Over 2.5: cuota 1.35 -> 1.33",
+        "PICK Over 3.5: cuota 1.85 -> 1.8"
+      ]
+    }
   },
   {
     "id": "110",
@@ -285988,7 +286718,1207 @@ const TRACKER_DATA = [
       ]
     },
     "id_origen": "271",
-    "reglas_d2": "hipotesis-2026-11-02"
+    "reglas_d2": "hipotesis-2026-11-02",
+    "cierre": {
+      "capturado": "2026-12-02T14:39:07-05:00",
+      "minutos_antes": 35.9,
+      "fuente": "betano",
+      "n_ini": 279,
+      "n_fin": 303,
+      "n_comun": 279,
+      "mov": {
+        "Arsenal Corners equipo Over 2.5": [
+          1.08,
+          1.08
+        ],
+        "Arsenal Corners equipo Over 3.5": [
+          1.22,
+          1.22
+        ],
+        "Arsenal Corners equipo Over 4.5": [
+          1.5,
+          1.5
+        ],
+        "Arsenal Corners equipo Over 5.5": [
+          1.95,
+          1.98
+        ],
+        "Arsenal Corners equipo Over 6.5": [
+          2.8,
+          2.82
+        ],
+        "Arsenal Corners equipo Over 7.5": [
+          4.05,
+          4.1
+        ],
+        "Arsenal Remates Over 11.5": [
+          1.25,
+          1.25
+        ],
+        "Arsenal Remates Over 12.5": [
+          1.42,
+          1.42
+        ],
+        "Arsenal Remates Over 13.5": [
+          1.65,
+          1.65
+        ],
+        "Arsenal Remates Over 14.5": [
+          1.98,
+          1.98
+        ],
+        "Arsenal Remates Over 15.5": [
+          2.45,
+          2.45
+        ],
+        "Arsenal Remates Over 16.5": [
+          3.1,
+          3.1
+        ],
+        "Arsenal Remates Over 17.5": [
+          4.0,
+          4.0
+        ],
+        "Arsenal Remates a puerta Over 3.5": [
+          1.33,
+          1.33
+        ],
+        "Arsenal Remates a puerta Over 4.5": [
+          1.72,
+          1.72
+        ],
+        "Arsenal Remates a puerta Over 5.5": [
+          2.42,
+          2.42
+        ],
+        "Arsenal Remates a puerta Over 6.5": [
+          3.65,
+          3.65
+        ],
+        "BTTS": [
+          1.67,
+          1.62
+        ],
+        "Brentford Corners equipo Over 2.5": [
+          1.25,
+          1.25
+        ],
+        "Brentford Corners equipo Over 3.5": [
+          1.6,
+          1.6
+        ],
+        "Brentford Corners equipo Over 4.5": [
+          2.3,
+          2.27
+        ],
+        "Brentford Corners equipo Over 5.5": [
+          3.6,
+          3.55
+        ],
+        "Brentford Corners equipo Over 6.5": [
+          5.5,
+          5.5
+        ],
+        "Brentford Corners equipo Over 7.5": [
+          8.25,
+          8.25
+        ],
+        "Brentford Remates Over 10.5": [
+          1.44,
+          1.44
+        ],
+        "Brentford Remates Over 11.5": [
+          1.72,
+          1.72
+        ],
+        "Brentford Remates Over 12.5": [
+          2.12,
+          2.12
+        ],
+        "Brentford Remates Over 13.5": [
+          2.7,
+          2.7
+        ],
+        "Brentford Remates Over 14.5": [
+          3.55,
+          3.55
+        ],
+        "Brentford Remates Over 15.5": [
+          4.75,
+          4.75
+        ],
+        "Brentford Remates Over 9.5": [
+          1.26,
+          1.26
+        ],
+        "Brentford Remates a puerta Over 2.5": [
+          1.38,
+          1.38
+        ],
+        "Brentford Remates a puerta Over 3.5": [
+          1.93,
+          1.93
+        ],
+        "Brentford Remates a puerta Over 4.5": [
+          3.0,
+          3.0
+        ],
+        "Brentford Remates a puerta Over 5.5": [
+          4.9,
+          4.9
+        ],
+        "Brentford Remates a puerta Over 6.5": [
+          7.8,
+          7.8
+        ],
+        "DO Brentford o Empate": [
+          1.87,
+          1.8
+        ],
+        "DO Empate o Arsenal": [
+          1.29,
+          1.31
+        ],
+        "Empate": [
+          3.55,
+          3.5
+        ],
+        "Local Faltas Over 12.5": [
+          1.87,
+          1.67
+        ],
+        "Local Faltas Under 12.5": [
+          1.87,
+          2.12
+        ],
+        "Local Offsides Over 0.5": [
+          1.28,
+          1.28
+        ],
+        "Local Offsides Over 1.5": [
+          2.22,
+          2.22
+        ],
+        "Local Offsides Over 2.5": [
+          4.55,
+          4.55
+        ],
+        "Local Offsides Under 0.5": [
+          3.5,
+          3.5
+        ],
+        "Local Offsides Under 1.5": [
+          1.62,
+          1.62
+        ],
+        "Local Offsides Under 2.5": [
+          1.17,
+          1.17
+        ],
+        "Local Pases Over 392.5": [
+          1.87,
+          1.87
+        ],
+        "Local Saques de banda Over 12.5": [
+          1.23,
+          1.23
+        ],
+        "Local Saques de banda Over 13.5": [
+          1.37,
+          1.37
+        ],
+        "Local Saques de banda Over 14.5": [
+          1.57,
+          1.57
+        ],
+        "Local Saques de banda Over 15.5": [
+          1.85,
+          1.85
+        ],
+        "Local Saques de banda Over 16.5": [
+          2.25,
+          2.25
+        ],
+        "Local Saques de banda Over 17.5": [
+          2.8,
+          2.8
+        ],
+        "Local Saques de banda Over 18.5": [
+          3.55,
+          3.55
+        ],
+        "Local Saques de banda Under 12.5": [
+          3.9,
+          3.9
+        ],
+        "Local Saques de banda Under 13.5": [
+          2.95,
+          2.95
+        ],
+        "Local Saques de banda Under 14.5": [
+          2.32,
+          2.32
+        ],
+        "Local Saques de banda Under 15.5": [
+          1.9,
+          1.9
+        ],
+        "Local Saques de banda Under 16.5": [
+          1.6,
+          1.6
+        ],
+        "Local Saques de banda Under 17.5": [
+          1.4,
+          1.4
+        ],
+        "Local Saques de banda Under 18.5": [
+          1.27,
+          1.27
+        ],
+        "Local Saques de meta Over 10.5": [
+          3.55,
+          3.55
+        ],
+        "Local Saques de meta Over 11.5": [
+          5.0,
+          5.0
+        ],
+        "Local Saques de meta Over 5.5": [
+          1.15,
+          1.15
+        ],
+        "Local Saques de meta Over 6.5": [
+          1.3,
+          1.3
+        ],
+        "Local Saques de meta Over 7.5": [
+          1.55,
+          1.55
+        ],
+        "Local Saques de meta Over 8.5": [
+          1.95,
+          1.95
+        ],
+        "Local Saques de meta Over 9.5": [
+          2.57,
+          2.57
+        ],
+        "Local Saques de meta Under 10.5": [
+          1.27,
+          1.27
+        ],
+        "Local Saques de meta Under 11.5": [
+          1.15,
+          1.15
+        ],
+        "Local Saques de meta Under 5.5": [
+          5.0,
+          5.0
+        ],
+        "Local Saques de meta Under 6.5": [
+          3.35,
+          3.35
+        ],
+        "Local Saques de meta Under 7.5": [
+          2.35,
+          2.35
+        ],
+        "Local Saques de meta Under 8.5": [
+          1.8,
+          1.8
+        ],
+        "Local Saques de meta Under 9.5": [
+          1.47,
+          1.47
+        ],
+        "Local Tackles Over 14.5": [
+          1.7,
+          1.7
+        ],
+        "Local Tackles Over 15.5": [
+          2.02,
+          2.02
+        ],
+        "Local Tackles Over 16.5": [
+          2.5,
+          2.5
+        ],
+        "Local Tackles Under 14.5": [
+          2.07,
+          2.07
+        ],
+        "Local Tackles Under 15.5": [
+          1.75,
+          1.75
+        ],
+        "Local Tackles Under 16.5": [
+          1.5,
+          1.5
+        ],
+        "Over 0.5 Arsenal": [
+          1.19,
+          1.2
+        ],
+        "Over 0.5 Brentford": [
+          1.42,
+          1.36
+        ],
+        "Over 1.5": [
+          1.27,
+          1.26
+        ],
+        "Over 2.5": [
+          1.82,
+          1.78
+        ],
+        "Over 3.5": [
+          2.95,
+          2.87
+        ],
+        "Over 6.5 corners": [
+          1.15,
+          1.15
+        ],
+        "Over 7.5 corners": [
+          1.29,
+          1.28
+        ],
+        "Remates totales Over 24.5": [
+          1.5,
+          1.5
+        ],
+        "Remates totales Over 25.5": [
+          1.67,
+          1.67
+        ],
+        "Remates totales Over 26.5": [
+          1.91,
+          1.91
+        ],
+        "Remates totales Over 27.5": [
+          2.22,
+          2.22
+        ],
+        "Remates totales Over 28.5": [
+          2.65,
+          2.65
+        ],
+        "Remates totales Over 29.5": [
+          3.15,
+          3.15
+        ],
+        "Remates totales Over 30.5": [
+          3.85,
+          3.85
+        ],
+        "Remates totales Under 24.5": [
+          2.5,
+          2.5
+        ],
+        "Remates totales Under 25.5": [
+          2.12,
+          2.12
+        ],
+        "Remates totales Under 26.5": [
+          1.83,
+          1.83
+        ],
+        "Remates totales Under 27.5": [
+          1.62,
+          1.62
+        ],
+        "Remates totales Under 28.5": [
+          1.45,
+          1.45
+        ],
+        "Remates totales Under 29.5": [
+          1.33,
+          1.33
+        ],
+        "Remates totales Under 30.5": [
+          1.24,
+          1.24
+        ],
+        "Total Faltas Over 22.5": [
+          1.83,
+          1.83
+        ],
+        "Total Faltas Under 22.5": [
+          1.9,
+          1.9
+        ],
+        "Total Offsides Over 1.5": [
+          1.12,
+          1.12
+        ],
+        "Total Offsides Over 2.5": [
+          1.38,
+          1.38
+        ],
+        "Total Offsides Over 3.5": [
+          1.93,
+          1.93
+        ],
+        "Total Offsides Over 4.5": [
+          3.0,
+          3.0
+        ],
+        "Total Offsides Over 5.5": [
+          4.9,
+          4.9
+        ],
+        "Total Offsides Under 1.5": [
+          5.7,
+          5.7
+        ],
+        "Total Offsides Under 2.5": [
+          2.9,
+          2.9
+        ],
+        "Total Offsides Under 3.5": [
+          1.82,
+          1.82
+        ],
+        "Total Offsides Under 4.5": [
+          1.36,
+          1.36
+        ],
+        "Total Offsides Under 5.5": [
+          1.15,
+          1.15
+        ],
+        "Total Palo Over 0.5": [
+          1.9,
+          1.9
+        ],
+        "Total Palo Over 1.5": [
+          4.0,
+          4.0
+        ],
+        "Total Palo Under 0.5": [
+          1.85,
+          1.85
+        ],
+        "Total Palo Under 1.5": [
+          1.15,
+          1.15
+        ],
+        "Total Pases Over 946.5": [
+          1.87,
+          1.87
+        ],
+        "Total Saques de banda Over 25.5": [
+          1.07,
+          1.07
+        ],
+        "Total Saques de banda Over 27.5": [
+          1.15,
+          1.15
+        ],
+        "Total Saques de banda Over 29.5": [
+          1.29,
+          1.29
+        ],
+        "Total Saques de banda Over 31.5": [
+          1.52,
+          1.52
+        ],
+        "Total Saques de banda Over 33.5": [
+          1.91,
+          1.91
+        ],
+        "Total Saques de banda Over 35.5": [
+          2.55,
+          2.55
+        ],
+        "Total Saques de banda Over 37.5": [
+          3.5,
+          3.5
+        ],
+        "Total Saques de banda Over 39.5": [
+          5.0,
+          5.0
+        ],
+        "Total Saques de banda Over 41.5": [
+          7.1,
+          7.1
+        ],
+        "Total Saques de banda Under 25.5": [
+          7.5,
+          7.5
+        ],
+        "Total Saques de banda Under 27.5": [
+          5.0,
+          5.0
+        ],
+        "Total Saques de banda Under 29.5": [
+          3.4,
+          3.4
+        ],
+        "Total Saques de banda Under 31.5": [
+          2.42,
+          2.42
+        ],
+        "Total Saques de banda Under 33.5": [
+          1.83,
+          1.83
+        ],
+        "Total Saques de banda Under 35.5": [
+          1.47,
+          1.47
+        ],
+        "Total Saques de banda Under 37.5": [
+          1.27,
+          1.27
+        ],
+        "Total Saques de banda Under 39.5": [
+          1.15,
+          1.15
+        ],
+        "Total Saques de banda Under 41.5": [
+          1.08,
+          1.08
+        ],
+        "Total Saques de meta Over 12.5": [
+          1.2,
+          1.2
+        ],
+        "Total Saques de meta Over 13.5": [
+          1.33,
+          1.33
+        ],
+        "Total Saques de meta Over 14.5": [
+          1.5,
+          1.5
+        ],
+        "Total Saques de meta Over 15.5": [
+          1.75,
+          1.75
+        ],
+        "Total Saques de meta Over 16.5": [
+          2.12,
+          2.12
+        ],
+        "Total Saques de meta Over 17.5": [
+          2.62,
+          2.62
+        ],
+        "Total Saques de meta Over 18.5": [
+          3.3,
+          3.3
+        ],
+        "Total Saques de meta Over 19.5": [
+          4.25,
+          4.25
+        ],
+        "Total Saques de meta Over 20.5": [
+          5.5,
+          5.5
+        ],
+        "Total Saques de meta Under 12.5": [
+          4.15,
+          4.15
+        ],
+        "Total Saques de meta Under 13.5": [
+          3.15,
+          3.15
+        ],
+        "Total Saques de meta Under 14.5": [
+          2.45,
+          2.45
+        ],
+        "Total Saques de meta Under 15.5": [
+          2.0,
+          2.0
+        ],
+        "Total Saques de meta Under 16.5": [
+          1.67,
+          1.67
+        ],
+        "Total Saques de meta Under 17.5": [
+          1.45,
+          1.45
+        ],
+        "Total Saques de meta Under 18.5": [
+          1.3,
+          1.3
+        ],
+        "Total Saques de meta Under 19.5": [
+          1.2,
+          1.2
+        ],
+        "Total Saques de meta Under 20.5": [
+          1.13,
+          1.13
+        ],
+        "Total Tackles Over 27.5": [
+          1.44,
+          1.44
+        ],
+        "Total Tackles Over 28.5": [
+          1.6,
+          1.6
+        ],
+        "Total Tackles Over 29.5": [
+          1.8,
+          1.8
+        ],
+        "Total Tackles Over 30.5": [
+          2.05,
+          2.05
+        ],
+        "Total Tackles Over 31.5": [
+          2.4,
+          2.4
+        ],
+        "Total Tackles Under 27.5": [
+          2.67,
+          2.67
+        ],
+        "Total Tackles Under 28.5": [
+          2.27,
+          2.27
+        ],
+        "Total Tackles Under 29.5": [
+          1.95,
+          1.95
+        ],
+        "Total Tackles Under 30.5": [
+          1.72,
+          1.72
+        ],
+        "Total Tackles Under 31.5": [
+          1.53,
+          1.53
+        ],
+        "Under 2.5": [
+          2.0,
+          2.05
+        ],
+        "Under 3.5": [
+          1.4,
+          1.42
+        ],
+        "Under 4.5": [
+          1.16,
+          1.17
+        ],
+        "Victoria Arsenal": [
+          1.98,
+          2.05
+        ],
+        "Victoria Brentford": [
+          3.85,
+          3.65
+        ],
+        "Visita Faltas Over 10.5": [
+          2.1,
+          2.47
+        ],
+        "Visita Faltas Under 10.5": [
+          1.67,
+          1.5
+        ],
+        "Visita Offsides Over 1.5": [
+          1.5,
+          1.5
+        ],
+        "Visita Offsides Over 2.5": [
+          2.42,
+          2.42
+        ],
+        "Visita Offsides Over 3.5": [
+          4.45,
+          4.45
+        ],
+        "Visita Offsides Under 1.5": [
+          2.5,
+          2.5
+        ],
+        "Visita Offsides Under 2.5": [
+          1.52,
+          1.52
+        ],
+        "Visita Offsides Under 3.5": [
+          1.18,
+          1.18
+        ],
+        "Visita Pases Over 542.5": [
+          1.87,
+          1.87
+        ],
+        "Visita Saques de banda Over 14.5": [
+          1.25,
+          1.25
+        ],
+        "Visita Saques de banda Over 15.5": [
+          1.39,
+          1.39
+        ],
+        "Visita Saques de banda Over 16.5": [
+          1.57,
+          1.57
+        ],
+        "Visita Saques de banda Over 17.5": [
+          1.85,
+          1.85
+        ],
+        "Visita Saques de banda Over 18.5": [
+          2.22,
+          2.22
+        ],
+        "Visita Saques de banda Over 19.5": [
+          2.72,
+          2.72
+        ],
+        "Visita Saques de banda Over 20.5": [
+          3.4,
+          3.4
+        ],
+        "Visita Saques de banda Under 14.5": [
+          3.7,
+          3.7
+        ],
+        "Visita Saques de banda Under 15.5": [
+          2.87,
+          2.87
+        ],
+        "Visita Saques de banda Under 16.5": [
+          2.3,
+          2.3
+        ],
+        "Visita Saques de banda Under 17.5": [
+          1.9,
+          1.9
+        ],
+        "Visita Saques de banda Under 18.5": [
+          1.62,
+          1.62
+        ],
+        "Visita Saques de banda Under 19.5": [
+          1.42,
+          1.42
+        ],
+        "Visita Saques de banda Under 20.5": [
+          1.29,
+          1.29
+        ],
+        "Visita Saques de meta Over 10.5": [
+          5.3,
+          5.3
+        ],
+        "Visita Saques de meta Over 4.5": [
+          1.13,
+          1.13
+        ],
+        "Visita Saques de meta Over 5.5": [
+          1.28,
+          1.28
+        ],
+        "Visita Saques de meta Over 6.5": [
+          1.53,
+          1.53
+        ],
+        "Visita Saques de meta Over 7.5": [
+          1.95,
+          1.95
+        ],
+        "Visita Saques de meta Over 8.5": [
+          2.65,
+          2.65
+        ],
+        "Visita Saques de meta Over 9.5": [
+          3.7,
+          3.7
+        ],
+        "Visita Saques de meta Under 10.5": [
+          1.13,
+          1.13
+        ],
+        "Visita Saques de meta Under 4.5": [
+          5.5,
+          5.5
+        ],
+        "Visita Saques de meta Under 5.5": [
+          3.5,
+          3.5
+        ],
+        "Visita Saques de meta Under 6.5": [
+          2.4,
+          2.4
+        ],
+        "Visita Saques de meta Under 7.5": [
+          1.78,
+          1.78
+        ],
+        "Visita Saques de meta Under 8.5": [
+          1.45,
+          1.45
+        ],
+        "Visita Saques de meta Under 9.5": [
+          1.25,
+          1.25
+        ],
+        "Visita Tackles Over 13.5": [
+          1.55,
+          1.55
+        ],
+        "Visita Tackles Over 14.5": [
+          1.85,
+          1.85
+        ],
+        "Visita Tackles Over 15.5": [
+          2.25,
+          2.25
+        ],
+        "Visita Tackles Under 13.5": [
+          2.35,
+          2.35
+        ],
+        "Visita Tackles Under 14.5": [
+          1.9,
+          1.9
+        ],
+        "Visita Tackles Under 15.5": [
+          1.6,
+          1.6
+        ],
+        "btts+hcp2_visit": [
+          1.75,
+          1.7
+        ],
+        "btts+hcp3_local": [
+          1.75,
+          1.7
+        ],
+        "btts+local_remates_puerta_over2.5": [
+          1.98,
+          1.93
+        ],
+        "btts+visit_remates_puerta_over2.5": [
+          1.75,
+          1.7
+        ],
+        "dox2+hcp3_local": [
+          1.47,
+          1.5
+        ],
+        "dox2+over05_visit": [
+          1.39,
+          1.42
+        ],
+        "dox2+under45": [
+          1.5,
+          1.53
+        ],
+        "hcp2_des": [
+          1.3,
+          1.28
+        ],
+        "hcp2_local+visit_remates_puerta_over3.5": [
+          1.85,
+          1.82
+        ],
+        "hcp3_des": [
+          1.1,
+          1.09
+        ],
+        "local_corners_equipo_over2.5+local_remates_over10.5": [
+          1.67,
+          1.67
+        ],
+        "local_corners_equipo_over2.5+local_remates_over11.5": [
+          1.98,
+          1.95
+        ],
+        "local_corners_equipo_over2.5+local_remates_over12.5": [
+          2.4,
+          2.35
+        ],
+        "local_corners_equipo_over2.5+local_remates_over9.5": [
+          1.5,
+          1.47
+        ],
+        "local_corners_equipo_over3.5+local_remates_over10.5": [
+          2.07,
+          2.05
+        ],
+        "local_corners_equipo_over3.5+local_remates_over11.5": [
+          2.37,
+          2.35
+        ],
+        "local_corners_equipo_over3.5+local_remates_over9.5": [
+          1.85,
+          1.85
+        ],
+        "local_remates_over10.5+local_remates_puerta_over2.5": [
+          1.75,
+          1.72
+        ],
+        "local_remates_over10.5+local_remates_puerta_over3.5": [
+          2.25,
+          2.25
+        ],
+        "local_remates_over11.5+local_remates_puerta_over3.5": [
+          2.55,
+          2.55
+        ],
+        "local_remates_over9.5+local_remates_puerta_over2.5": [
+          1.57,
+          1.55
+        ],
+        "local_remates_over9.5+local_remates_puerta_over3.5": [
+          2.07,
+          2.07
+        ],
+        "local_remates_puerta_over2.5+over05_local": [
+          1.7,
+          1.62
+        ],
+        "local_remates_puerta_over3.5+over05_local": [
+          2.25,
+          2.18
+        ],
+        "local_remates_puerta_over3.5+over15": [
+          2.15,
+          2.18
+        ],
+        "over05_local+hcp2_local": [
+          1.62,
+          1.55
+        ],
+        "over05_local+hcp2_visit": [
+          1.57,
+          1.53
+        ],
+        "over05_local+hcp3_local": [
+          1.47,
+          1.4
+        ],
+        "over05_visit+hcp2_local": [
+          1.65,
+          1.62
+        ],
+        "over05_visit+hcp2_visit": [
+          1.23,
+          1.25
+        ],
+        "over05_visit+hcp3_local": [
+          1.33,
+          1.33
+        ],
+        "over05_visit+local_remates_puerta_over2.5": [
+          1.6,
+          1.62
+        ],
+        "over05_visit+local_remates_puerta_over3.5": [
+          2.22,
+          2.25
+        ],
+        "over05_visit+visit_remates_puerta_over2.5": [
+          1.26,
+          1.27
+        ],
+        "over05_visit+visit_remates_puerta_over3.5": [
+          1.45,
+          1.47
+        ],
+        "over15+dox2": [
+          1.62,
+          1.62
+        ],
+        "over15+hcp2_local": [
+          1.78,
+          1.72
+        ],
+        "over15+hcp3_local": [
+          1.42,
+          1.4
+        ],
+        "over15+local_remates_puerta_over2.5": [
+          1.6,
+          1.6
+        ],
+        "over15+over05_local": [
+          1.52,
+          1.47
+        ],
+        "over15+over05_visit": [
+          1.33,
+          1.33
+        ],
+        "over15+under45": [
+          1.53,
+          1.55
+        ],
+        "over15+visit_remates_puerta_over2.5": [
+          1.34,
+          1.33
+        ],
+        "over25+local_remates_puerta_over2.5": [
+          2.18,
+          2.12
+        ],
+        "over25+over05_visit": [
+          1.83,
+          1.8
+        ],
+        "over25+visit_remates_puerta_over2.5": [
+          1.85,
+          1.83
+        ],
+        "under35+hcp2_local": [
+          1.67,
+          1.67
+        ],
+        "under35+hcp2_visit": [
+          1.5,
+          1.53
+        ],
+        "under35+hcp3_local": [
+          1.5,
+          1.5
+        ],
+        "under45+dox2": [
+          1.5,
+          1.53
+        ],
+        "under45+hcp2_local": [
+          1.47,
+          1.45
+        ],
+        "under45+hcp2_visit": [
+          1.25,
+          1.28
+        ],
+        "under45+hcp3_local": [
+          1.24,
+          1.24
+        ],
+        "under45+over05_local": [
+          1.75,
+          1.67
+        ],
+        "under45+over05_visit": [
+          1.42,
+          1.47
+        ],
+        "visit_corners_equipo_over2.5+visit_remates_over11.5": [
+          1.3,
+          1.32
+        ],
+        "visit_corners_equipo_over2.5+visit_remates_over12.5": [
+          1.47,
+          1.47
+        ],
+        "visit_corners_equipo_over3.5+visit_remates_over11.5": [
+          1.44,
+          1.45
+        ],
+        "visit_corners_equipo_over3.5+visit_remates_over12.5": [
+          1.6,
+          1.62
+        ],
+        "visit_corners_equipo_over3.5+visit_remates_puerta_over3.5": [
+          1.57,
+          1.6
+        ],
+        "visit_remates_over11.5+visit_remates_puerta_over3.5": [
+          1.47,
+          1.5
+        ],
+        "visit_remates_over12.5+visit_remates_puerta_over3.5": [
+          1.65,
+          1.65
+        ],
+        "visit_remates_puerta_over2.5+over05_local": [
+          1.55,
+          1.47
+        ],
+        "visit_remates_puerta_over3.5+over05_local": [
+          1.82,
+          1.75
+        ],
+        "visit_remates_puerta_over3.5+over15": [
+          1.53,
+          1.53
+        ]
+      },
+      "apuestas_alt": [
+        {
+          "tipo": "PICK",
+          "mercado": "dox2",
+          "linea": null,
+          "etiqueta": "DO Empate o Arsenal",
+          "cuota": 1.31,
+          "prob": 74.4,
+          "ev_pct": -2.5,
+          "hipotesis": "H6"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "under35",
+          "linea": null,
+          "etiqueta": "Under 3.5",
+          "cuota": 1.42,
+          "prob": 66.5,
+          "ev_pct": -5.6,
+          "cuota_justa": 1.51,
+          "cuota_segura": 1.64,
+          "acierto_hist": 66.3,
+          "n_hist": 341,
+          "hipotesis": "H5a"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "hcp2_des",
+          "linea": null,
+          "etiqueta": "HCP +2 Brentford",
+          "cuota": 1.28,
+          "prob": 72.2,
+          "ev_pct": -7.6,
+          "hipotesis": "H7"
+        },
+        {
+          "tipo": "REMATE",
+          "mercado": "local_remates",
+          "linea": 13.5,
+          "etiqueta": "Brentford Remates Over 13.5",
+          "lado": "local",
+          "cuota": 2.7,
+          "prob": 51.8,
+          "ev_pct": 39.9,
+          "gap_media": -0.62,
+          "equipo_favorito": false,
+          "cruzaron_ambos": false,
+          "hipotesis": "R1",
+          "cuota_justa": 1.98,
+          "cuota_segura": 2.32,
+          "acierto_hist": 50.6,
+          "n_hist": 166
+        },
+        {
+          "tipo": "PUERTA",
+          "mercado": "local_remates_puerta",
+          "linea": 4.5,
+          "etiqueta": "Brentford Remates a puerta Over 4.5",
+          "lado": "local",
+          "cuota": 3.0,
+          "prob": 44.9,
+          "ev_pct": 34.7,
+          "gap_media": 0.08,
+          "equipo_favorito": false,
+          "hipotesis": "S1"
+        }
+      ],
+      "igual": false,
+      "cambios": [
+        "PICK DO Empate o Arsenal: cuota 1.29 -> 1.31",
+        "PICK HCP +2 Brentford: cuota 1.3 -> 1.28",
+        "SALE PICK HCP +3 Brentford (cuota 1.1)",
+        "PICK Under 3.5: cuota 1.4 -> 1.42"
+      ]
+    }
   },
   {
     "id": "115",
@@ -290480,7 +292410,1182 @@ const TRACKER_DATA = [
       ]
     },
     "id_origen": "272",
-    "reglas_d2": "hipotesis-2026-11-02"
+    "reglas_d2": "hipotesis-2026-11-02",
+    "cierre": {
+      "capturado": "2026-12-02T14:40:53-05:00",
+      "minutos_antes": 34.1,
+      "fuente": "betano",
+      "n_ini": 276,
+      "n_fin": 300,
+      "n_comun": 276,
+      "mov": {
+        "BTTS": [
+          1.47,
+          1.47
+        ],
+        "DO Empate o Manchester United": [
+          1.6,
+          1.62
+        ],
+        "DO Newcastle United o Empate": [
+          1.47,
+          1.45
+        ],
+        "Empate": [
+          3.7,
+          3.65
+        ],
+        "Local Faltas Over 12.5": [
+          1.72,
+          1.72
+        ],
+        "Local Faltas Under 12.5": [
+          2.05,
+          2.05
+        ],
+        "Local Offsides Over 0.5": [
+          1.2,
+          1.2
+        ],
+        "Local Offsides Over 1.5": [
+          1.9,
+          1.9
+        ],
+        "Local Offsides Over 2.5": [
+          3.65,
+          3.65
+        ],
+        "Local Offsides Under 0.5": [
+          4.2,
+          4.2
+        ],
+        "Local Offsides Under 1.5": [
+          1.83,
+          1.83
+        ],
+        "Local Offsides Under 2.5": [
+          1.26,
+          1.26
+        ],
+        "Local Pases Over 442.5": [
+          1.87,
+          1.87
+        ],
+        "Local Saques de banda Over 13.5": [
+          1.24,
+          1.24
+        ],
+        "Local Saques de banda Over 14.5": [
+          1.38,
+          1.38
+        ],
+        "Local Saques de banda Over 15.5": [
+          1.57,
+          1.57
+        ],
+        "Local Saques de banda Over 16.5": [
+          1.85,
+          1.85
+        ],
+        "Local Saques de banda Over 17.5": [
+          2.22,
+          2.22
+        ],
+        "Local Saques de banda Over 18.5": [
+          2.75,
+          2.75
+        ],
+        "Local Saques de banda Over 19.5": [
+          3.45,
+          3.45
+        ],
+        "Local Saques de banda Under 13.5": [
+          3.8,
+          3.8
+        ],
+        "Local Saques de banda Under 14.5": [
+          2.92,
+          2.92
+        ],
+        "Local Saques de banda Under 15.5": [
+          2.3,
+          2.3
+        ],
+        "Local Saques de banda Under 16.5": [
+          1.9,
+          1.9
+        ],
+        "Local Saques de banda Under 17.5": [
+          1.62,
+          1.62
+        ],
+        "Local Saques de banda Under 18.5": [
+          1.42,
+          1.42
+        ],
+        "Local Saques de banda Under 19.5": [
+          1.28,
+          1.28
+        ],
+        "Local Saques de meta Over 10.5": [
+          3.9,
+          3.9
+        ],
+        "Local Saques de meta Over 11.5": [
+          5.5,
+          5.5
+        ],
+        "Local Saques de meta Over 5.5": [
+          1.17,
+          1.17
+        ],
+        "Local Saques de meta Over 6.5": [
+          1.35,
+          1.35
+        ],
+        "Local Saques de meta Over 7.5": [
+          1.62,
+          1.62
+        ],
+        "Local Saques de meta Over 8.5": [
+          2.07,
+          2.07
+        ],
+        "Local Saques de meta Over 9.5": [
+          2.8,
+          2.8
+        ],
+        "Local Saques de meta Under 10.5": [
+          1.23,
+          1.23
+        ],
+        "Local Saques de meta Under 11.5": [
+          1.13,
+          1.13
+        ],
+        "Local Saques de meta Under 5.5": [
+          4.6,
+          4.6
+        ],
+        "Local Saques de meta Under 6.5": [
+          3.05,
+          3.05
+        ],
+        "Local Saques de meta Under 7.5": [
+          2.2,
+          2.2
+        ],
+        "Local Saques de meta Under 8.5": [
+          1.7,
+          1.7
+        ],
+        "Local Saques de meta Under 9.5": [
+          1.4,
+          1.4
+        ],
+        "Local Tackles Over 12.5": [
+          1.6,
+          1.6
+        ],
+        "Local Tackles Over 13.5": [
+          1.93,
+          1.93
+        ],
+        "Local Tackles Over 14.5": [
+          2.4,
+          2.4
+        ],
+        "Local Tackles Under 12.5": [
+          2.25,
+          2.25
+        ],
+        "Local Tackles Under 13.5": [
+          1.8,
+          1.8
+        ],
+        "Local Tackles Under 14.5": [
+          1.53,
+          1.53
+        ],
+        "Manchester United Corners equipo Over 2.5": [
+          1.14,
+          1.14
+        ],
+        "Manchester United Corners equipo Over 3.5": [
+          1.35,
+          1.35
+        ],
+        "Manchester United Corners equipo Over 4.5": [
+          1.78,
+          1.78
+        ],
+        "Manchester United Corners equipo Over 5.5": [
+          2.5,
+          2.5
+        ],
+        "Manchester United Corners equipo Over 6.5": [
+          3.7,
+          3.75
+        ],
+        "Manchester United Corners equipo Over 7.5": [
+          5.8,
+          5.9
+        ],
+        "Manchester United Remates Over 11.5": [
+          1.19,
+          1.19
+        ],
+        "Manchester United Remates Over 12.5": [
+          1.32,
+          1.32
+        ],
+        "Manchester United Remates Over 13.5": [
+          1.5,
+          1.5
+        ],
+        "Manchester United Remates Over 14.5": [
+          1.75,
+          1.75
+        ],
+        "Manchester United Remates Over 15.5": [
+          2.12,
+          2.12
+        ],
+        "Manchester United Remates Over 16.5": [
+          2.65,
+          2.65
+        ],
+        "Manchester United Remates Over 17.5": [
+          3.4,
+          3.4
+        ],
+        "Manchester United Remates a puerta Over 3.5": [
+          1.33,
+          1.33
+        ],
+        "Manchester United Remates a puerta Over 4.5": [
+          1.72,
+          1.72
+        ],
+        "Manchester United Remates a puerta Over 5.5": [
+          2.42,
+          2.42
+        ],
+        "Manchester United Remates a puerta Over 6.5": [
+          3.65,
+          3.65
+        ],
+        "Newcastle United Corners equipo Over 2.5": [
+          1.08,
+          1.08
+        ],
+        "Newcastle United Corners equipo Over 3.5": [
+          1.22,
+          1.22
+        ],
+        "Newcastle United Corners equipo Over 4.5": [
+          1.5,
+          1.5
+        ],
+        "Newcastle United Corners equipo Over 5.5": [
+          2.0,
+          2.0
+        ],
+        "Newcastle United Corners equipo Over 6.5": [
+          2.85,
+          2.85
+        ],
+        "Newcastle United Corners equipo Over 7.5": [
+          4.2,
+          4.2
+        ],
+        "Newcastle United Remates Over 11.5": [
+          1.2,
+          1.2
+        ],
+        "Newcastle United Remates Over 12.5": [
+          1.32,
+          1.32
+        ],
+        "Newcastle United Remates Over 13.5": [
+          1.5,
+          1.5
+        ],
+        "Newcastle United Remates Over 14.5": [
+          1.78,
+          1.78
+        ],
+        "Newcastle United Remates Over 15.5": [
+          2.15,
+          2.15
+        ],
+        "Newcastle United Remates Over 16.5": [
+          2.67,
+          2.67
+        ],
+        "Newcastle United Remates Over 17.5": [
+          3.4,
+          3.4
+        ],
+        "Newcastle United Remates a puerta Over 2.5": [
+          1.12,
+          1.12
+        ],
+        "Newcastle United Remates a puerta Over 3.5": [
+          1.33,
+          1.33
+        ],
+        "Newcastle United Remates a puerta Over 4.5": [
+          1.72,
+          1.72
+        ],
+        "Newcastle United Remates a puerta Over 5.5": [
+          2.42,
+          2.42
+        ],
+        "Newcastle United Remates a puerta Over 6.5": [
+          3.65,
+          3.65
+        ],
+        "Over 0.5 Manchester United": [
+          1.23,
+          1.23
+        ],
+        "Over 0.5 Newcastle United": [
+          1.18,
+          1.2
+        ],
+        "Over 1.5": [
+          1.18,
+          1.19
+        ],
+        "Over 2.5": [
+          1.55,
+          1.57
+        ],
+        "Over 3.5": [
+          2.32,
+          2.37
+        ],
+        "Over 6.5 corners": [
+          1.1,
+          1.1
+        ],
+        "Over 7.5 corners": [
+          1.19,
+          1.19
+        ],
+        "Remates totales Over 25.5": [
+          1.23,
+          1.23
+        ],
+        "Remates totales Over 26.5": [
+          1.32,
+          1.32
+        ],
+        "Remates totales Over 27.5": [
+          1.44,
+          1.44
+        ],
+        "Remates totales Over 28.5": [
+          1.6,
+          1.6
+        ],
+        "Remates totales Over 29.5": [
+          1.8,
+          1.8
+        ],
+        "Remates totales Over 30.5": [
+          2.05,
+          2.05
+        ],
+        "Remates totales Over 31.5": [
+          2.4,
+          2.4
+        ],
+        "Remates totales Over 32.5": [
+          2.82,
+          2.82
+        ],
+        "Remates totales Under 25.5": [
+          3.9,
+          3.9
+        ],
+        "Remates totales Under 26.5": [
+          3.2,
+          3.2
+        ],
+        "Remates totales Under 27.5": [
+          2.67,
+          2.67
+        ],
+        "Remates totales Under 28.5": [
+          2.25,
+          2.25
+        ],
+        "Remates totales Under 29.5": [
+          1.95,
+          1.95
+        ],
+        "Remates totales Under 30.5": [
+          1.72,
+          1.72
+        ],
+        "Remates totales Under 31.5": [
+          1.53,
+          1.53
+        ],
+        "Remates totales Under 32.5": [
+          1.4,
+          1.4
+        ],
+        "Total Faltas Over 24.5": [
+          1.75,
+          1.75
+        ],
+        "Total Faltas Under 24.5": [
+          2.0,
+          2.0
+        ],
+        "Total Offsides Over 1.5": [
+          1.13,
+          1.13
+        ],
+        "Total Offsides Over 2.5": [
+          1.42,
+          1.42
+        ],
+        "Total Offsides Over 3.5": [
+          2.0,
+          2.0
+        ],
+        "Total Offsides Over 4.5": [
+          3.15,
+          3.15
+        ],
+        "Total Offsides Over 5.5": [
+          5.2,
+          5.2
+        ],
+        "Total Offsides Under 1.5": [
+          5.4,
+          5.4
+        ],
+        "Total Offsides Under 2.5": [
+          2.77,
+          2.77
+        ],
+        "Total Offsides Under 3.5": [
+          1.75,
+          1.75
+        ],
+        "Total Offsides Under 4.5": [
+          1.33,
+          1.33
+        ],
+        "Total Offsides Under 5.5": [
+          1.14,
+          1.14
+        ],
+        "Total Palo Over 0.5": [
+          1.8,
+          1.8
+        ],
+        "Total Palo Over 1.5": [
+          3.65,
+          3.65
+        ],
+        "Total Palo Under 0.5": [
+          1.95,
+          1.95
+        ],
+        "Total Palo Under 1.5": [
+          1.18,
+          1.18
+        ],
+        "Total Pases Over 945.5": [
+          1.87,
+          1.87
+        ],
+        "Total Saques de banda Over 25.5": [
+          1.07,
+          1.07
+        ],
+        "Total Saques de banda Over 27.5": [
+          1.15,
+          1.15
+        ],
+        "Total Saques de banda Over 29.5": [
+          1.29,
+          1.29
+        ],
+        "Total Saques de banda Over 31.5": [
+          1.52,
+          1.52
+        ],
+        "Total Saques de banda Over 33.5": [
+          1.91,
+          1.91
+        ],
+        "Total Saques de banda Over 35.5": [
+          2.55,
+          2.55
+        ],
+        "Total Saques de banda Over 37.5": [
+          3.5,
+          3.5
+        ],
+        "Total Saques de banda Over 39.5": [
+          5.0,
+          5.0
+        ],
+        "Total Saques de banda Over 41.5": [
+          7.1,
+          7.1
+        ],
+        "Total Saques de banda Under 25.5": [
+          7.5,
+          7.5
+        ],
+        "Total Saques de banda Under 27.5": [
+          5.0,
+          5.0
+        ],
+        "Total Saques de banda Under 29.5": [
+          3.4,
+          3.4
+        ],
+        "Total Saques de banda Under 31.5": [
+          2.42,
+          2.42
+        ],
+        "Total Saques de banda Under 33.5": [
+          1.83,
+          1.83
+        ],
+        "Total Saques de banda Under 35.5": [
+          1.47,
+          1.47
+        ],
+        "Total Saques de banda Under 37.5": [
+          1.27,
+          1.27
+        ],
+        "Total Saques de banda Under 39.5": [
+          1.15,
+          1.15
+        ],
+        "Total Saques de banda Under 41.5": [
+          1.08,
+          1.08
+        ],
+        "Total Saques de meta Over 13.5": [
+          1.22,
+          1.22
+        ],
+        "Total Saques de meta Over 14.5": [
+          1.34,
+          1.34
+        ],
+        "Total Saques de meta Over 15.5": [
+          1.52,
+          1.52
+        ],
+        "Total Saques de meta Over 16.5": [
+          1.78,
+          1.78
+        ],
+        "Total Saques de meta Over 17.5": [
+          2.12,
+          2.12
+        ],
+        "Total Saques de meta Over 18.5": [
+          2.57,
+          2.57
+        ],
+        "Total Saques de meta Over 19.5": [
+          3.25,
+          3.25
+        ],
+        "Total Saques de meta Over 20.5": [
+          4.15,
+          4.15
+        ],
+        "Total Saques de meta Over 21.5": [
+          5.3,
+          5.3
+        ],
+        "Total Saques de meta Under 13.5": [
+          4.05,
+          4.05
+        ],
+        "Total Saques de meta Under 14.5": [
+          3.1,
+          3.1
+        ],
+        "Total Saques de meta Under 15.5": [
+          2.42,
+          2.42
+        ],
+        "Total Saques de meta Under 16.5": [
+          1.98,
+          1.98
+        ],
+        "Total Saques de meta Under 17.5": [
+          1.67,
+          1.67
+        ],
+        "Total Saques de meta Under 18.5": [
+          1.47,
+          1.47
+        ],
+        "Total Saques de meta Under 19.5": [
+          1.31,
+          1.31
+        ],
+        "Total Saques de meta Under 20.5": [
+          1.21,
+          1.21
+        ],
+        "Total Saques de meta Under 21.5": [
+          1.13,
+          1.13
+        ],
+        "Total Tackles Over 28.5": [
+          1.44,
+          1.44
+        ],
+        "Total Tackles Over 29.5": [
+          1.6,
+          1.6
+        ],
+        "Total Tackles Over 30.5": [
+          1.8,
+          1.8
+        ],
+        "Total Tackles Over 31.5": [
+          2.05,
+          2.05
+        ],
+        "Total Tackles Over 32.5": [
+          2.37,
+          2.37
+        ],
+        "Total Tackles Under 28.5": [
+          2.65,
+          2.65
+        ],
+        "Total Tackles Under 29.5": [
+          2.25,
+          2.25
+        ],
+        "Total Tackles Under 30.5": [
+          1.95,
+          1.95
+        ],
+        "Total Tackles Under 31.5": [
+          1.72,
+          1.72
+        ],
+        "Total Tackles Under 32.5": [
+          1.55,
+          1.55
+        ],
+        "Under 2.5": [
+          2.47,
+          2.4
+        ],
+        "Under 3.5": [
+          1.62,
+          1.6
+        ],
+        "Under 4.5": [
+          1.26,
+          1.25
+        ],
+        "Victoria Manchester United": [
+          2.77,
+          2.82
+        ],
+        "Victoria Newcastle United": [
+          2.4,
+          2.37
+        ],
+        "Visita Faltas Over 11.5": [
+          1.72,
+          1.72
+        ],
+        "Visita Faltas Under 11.5": [
+          2.05,
+          2.05
+        ],
+        "Visita Offsides Over 0.5": [
+          1.16,
+          1.16
+        ],
+        "Visita Offsides Over 1.5": [
+          1.7,
+          1.7
+        ],
+        "Visita Offsides Over 2.5": [
+          3.05,
+          3.05
+        ],
+        "Visita Offsides Under 0.5": [
+          4.85,
+          4.85
+        ],
+        "Visita Offsides Under 1.5": [
+          2.07,
+          2.07
+        ],
+        "Visita Offsides Under 2.5": [
+          1.34,
+          1.34
+        ],
+        "Visita Pases Over 492.5": [
+          1.87,
+          1.87
+        ],
+        "Visita Saques de banda Over 13.5": [
+          1.24,
+          1.24
+        ],
+        "Visita Saques de banda Over 14.5": [
+          1.38,
+          1.38
+        ],
+        "Visita Saques de banda Over 15.5": [
+          1.57,
+          1.57
+        ],
+        "Visita Saques de banda Over 16.5": [
+          1.85,
+          1.85
+        ],
+        "Visita Saques de banda Over 17.5": [
+          2.22,
+          2.22
+        ],
+        "Visita Saques de banda Over 18.5": [
+          2.75,
+          2.75
+        ],
+        "Visita Saques de banda Over 19.5": [
+          3.45,
+          3.45
+        ],
+        "Visita Saques de banda Under 13.5": [
+          3.8,
+          3.8
+        ],
+        "Visita Saques de banda Under 14.5": [
+          2.92,
+          2.92
+        ],
+        "Visita Saques de banda Under 15.5": [
+          2.3,
+          2.3
+        ],
+        "Visita Saques de banda Under 16.5": [
+          1.9,
+          1.9
+        ],
+        "Visita Saques de banda Under 17.5": [
+          1.62,
+          1.62
+        ],
+        "Visita Saques de banda Under 18.5": [
+          1.42,
+          1.42
+        ],
+        "Visita Saques de banda Under 19.5": [
+          1.28,
+          1.28
+        ],
+        "Visita Saques de meta Over 10.5": [
+          3.25,
+          3.25
+        ],
+        "Visita Saques de meta Over 11.5": [
+          4.5,
+          4.5
+        ],
+        "Visita Saques de meta Over 5.5": [
+          1.13,
+          1.13
+        ],
+        "Visita Saques de meta Over 6.5": [
+          1.26,
+          1.26
+        ],
+        "Visita Saques de meta Over 7.5": [
+          1.47,
+          1.47
+        ],
+        "Visita Saques de meta Over 8.5": [
+          1.83,
+          1.83
+        ],
+        "Visita Saques de meta Over 9.5": [
+          2.4,
+          2.4
+        ],
+        "Visita Saques de meta Under 10.5": [
+          1.31,
+          1.31
+        ],
+        "Visita Saques de meta Under 11.5": [
+          1.18,
+          1.18
+        ],
+        "Visita Saques de meta Under 5.5": [
+          5.5,
+          5.5
+        ],
+        "Visita Saques de meta Under 6.5": [
+          3.65,
+          3.65
+        ],
+        "Visita Saques de meta Under 7.5": [
+          2.55,
+          2.55
+        ],
+        "Visita Saques de meta Under 8.5": [
+          1.91,
+          1.91
+        ],
+        "Visita Saques de meta Under 9.5": [
+          1.53,
+          1.53
+        ],
+        "Visita Tackles Over 16.5": [
+          1.62,
+          1.62
+        ],
+        "Visita Tackles Over 17.5": [
+          1.93,
+          1.93
+        ],
+        "Visita Tackles Over 18.5": [
+          2.32,
+          2.32
+        ],
+        "Visita Tackles Under 16.5": [
+          2.2,
+          2.2
+        ],
+        "Visita Tackles Under 17.5": [
+          1.82,
+          1.82
+        ],
+        "Visita Tackles Under 18.5": [
+          1.57,
+          1.57
+        ],
+        "btts+hcp2_visit": [
+          1.7,
+          1.7
+        ],
+        "btts+hcp3_visit": [
+          1.53,
+          1.53
+        ],
+        "btts+local_remates_puerta_over2.5": [
+          1.55,
+          1.55
+        ],
+        "btts+visit_remates_puerta_over2.5": [
+          1.55,
+          1.55
+        ],
+        "do1x+hcp3_visit": [
+          1.65,
+          1.62
+        ],
+        "do1x+local_remates_puerta_over2.5": [
+          1.57,
+          1.55
+        ],
+        "do1x+over05_local": [
+          1.55,
+          1.53
+        ],
+        "do1x+over15": [
+          1.75,
+          1.7
+        ],
+        "do1x+under45": [
+          1.82,
+          1.82
+        ],
+        "do1x+visit_remates_puerta_over2.5": [
+          1.72,
+          1.67
+        ],
+        "dox2+over05_visit": [
+          1.72,
+          1.72
+        ],
+        "hcp2_des": [
+          1.22,
+          1.22
+        ],
+        "hcp3_des": [
+          1.07,
+          1.07
+        ],
+        "local_corners_equipo_over2.5+local_remates_over11.5": [
+          1.25,
+          1.25
+        ],
+        "local_corners_equipo_over2.5+local_remates_over12.5": [
+          1.36,
+          1.37
+        ],
+        "local_corners_equipo_over3.5+local_remates_over11.5": [
+          1.39,
+          1.39
+        ],
+        "local_remates_over11.5+local_remates_puerta_over3.5": [
+          1.44,
+          1.44
+        ],
+        "local_remates_puerta_over2.5+over05_local": [
+          1.25,
+          1.27
+        ],
+        "local_remates_puerta_over3.5+over05_local": [
+          1.44,
+          1.47
+        ],
+        "local_remates_puerta_over3.5+over15": [
+          1.47,
+          1.47
+        ],
+        "over05_local+hcp2_visit": [
+          1.5,
+          1.53
+        ],
+        "over05_local+hcp3_visit": [
+          1.28,
+          1.3
+        ],
+        "over05_visit+hcp2_visit": [
+          1.39,
+          1.38
+        ],
+        "over05_visit+hcp3_visit": [
+          1.28,
+          1.27
+        ],
+        "over05_visit+local_remates_puerta_over2.5": [
+          1.36,
+          1.35
+        ],
+        "over05_visit+local_remates_puerta_over3.5": [
+          1.6,
+          1.6
+        ],
+        "over05_visit+visit_remates_puerta_over2.5": [
+          1.31,
+          1.3
+        ],
+        "over05_visit+visit_remates_puerta_over3.5": [
+          1.5,
+          1.5
+        ],
+        "over15+do1x": [
+          1.75,
+          1.7
+        ],
+        "over15+hcp2_local": [
+          1.42,
+          1.4
+        ],
+        "over15+hcp2_visit": [
+          1.52,
+          1.52
+        ],
+        "over15+hcp3_visit": [
+          1.29,
+          1.29
+        ],
+        "over15+local_remates_puerta_over2.5": [
+          1.28,
+          1.27
+        ],
+        "over15+over05_local": [
+          1.27,
+          1.29
+        ],
+        "over15+over05_visit": [
+          1.32,
+          1.32
+        ],
+        "over15+under45": [
+          1.6,
+          1.57
+        ],
+        "over15+visit_remates_puerta_over2.5": [
+          1.28,
+          1.28
+        ],
+        "over25+btts": [
+          1.72,
+          1.75
+        ],
+        "over25+hcp3_visit": [
+          1.72,
+          1.75
+        ],
+        "over25+local_remates_puerta_over2.5": [
+          1.6,
+          1.62
+        ],
+        "over25+over05_local": [
+          1.6,
+          1.62
+        ],
+        "over25+over05_visit": [
+          1.62,
+          1.65
+        ],
+        "over25+visit_remates_puerta_over2.5": [
+          1.62,
+          1.65
+        ],
+        "under35+hcp3_visit": [
+          1.7,
+          1.65
+        ],
+        "under45+do1x": [
+          1.82,
+          1.82
+        ],
+        "under45+hcp2_visit": [
+          1.52,
+          1.5
+        ],
+        "under45+hcp3_visit": [
+          1.33,
+          1.3
+        ],
+        "under45+over05_local": [
+          1.57,
+          1.6
+        ],
+        "under45+over05_visit": [
+          1.67,
+          1.62
+        ],
+        "visit_corners_equipo_over2.5+visit_remates_over11.5": [
+          1.31,
+          1.31
+        ],
+        "visit_corners_equipo_over2.5+visit_remates_over12.5": [
+          1.44,
+          1.44
+        ],
+        "visit_corners_equipo_over3.5+visit_remates_over11.5": [
+          1.53,
+          1.53
+        ],
+        "visit_corners_equipo_over3.5+visit_remates_over12.5": [
+          1.67,
+          1.67
+        ],
+        "visit_corners_equipo_over3.5+visit_remates_puerta_over3.5": [
+          1.75,
+          1.75
+        ],
+        "visit_remates_over11.5+visit_remates_puerta_over3.5": [
+          1.44,
+          1.44
+        ],
+        "visit_remates_over12.5+visit_remates_puerta_over3.5": [
+          1.55,
+          1.55
+        ],
+        "visit_remates_puerta_over2.5+over05_local": [
+          1.3,
+          1.32
+        ],
+        "visit_remates_puerta_over3.5+over05_local": [
+          1.53,
+          1.55
+        ],
+        "visit_remates_puerta_over3.5+over15": [
+          1.47,
+          1.47
+        ],
+        "visit_remates_puerta_over4.5+over15": [
+          1.85,
+          1.85
+        ]
+      },
+      "apuestas_alt": [
+        {
+          "tipo": "PICK",
+          "mercado": "do1x",
+          "linea": null,
+          "etiqueta": "DO Newcastle United o Empate",
+          "cuota": 1.45,
+          "prob": 67.8,
+          "ev_pct": -1.7,
+          "hipotesis": "H6"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "over15",
+          "linea": null,
+          "etiqueta": "Over 1.5",
+          "cuota": 1.19,
+          "prob": 84.4,
+          "ev_pct": 0.4,
+          "hipotesis": "H1"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "over25",
+          "linea": null,
+          "etiqueta": "Over 2.5",
+          "cuota": 1.57,
+          "prob": 63.7,
+          "ev_pct": 0.0,
+          "cuota_justa": 1.56,
+          "cuota_segura": 1.74,
+          "acierto_hist": 64.1,
+          "n_hist": 206,
+          "hipotesis": "H2"
+        },
+        {
+          "tipo": "COMBO",
+          "mercado": "over15+over05_local",
+          "etiqueta": "Over 1.5 + Over 0.5 L",
+          "cuota": 1.29,
+          "prob": 76.5,
+          "ev_pct": -1.3,
+          "patas": [
+            "over15",
+            "over05_local"
+          ],
+          "promovida_combinada": true,
+          "nivel_cruce": "justa",
+          "cuota_justa": 1.27,
+          "cuota_segura": 1.39,
+          "acierto_hist": 78.6,
+          "n_hist": 182
+        }
+      ],
+      "igual": true,
+      "cambios": [
+        "COMBO Over 1.5 + Over 0.5 L: cuota 1.27 -> 1.29",
+        "PICK DO Newcastle United o Empate: cuota 1.47 -> 1.45",
+        "PICK Over 1.5: cuota 1.18 -> 1.19",
+        "PICK Over 2.5: cuota 1.55 -> 1.57"
+      ]
+    }
   },
   {
     "id": "116",
@@ -295049,7 +298154,1159 @@ const TRACKER_DATA = [
       ]
     },
     "id_origen": "273",
-    "reglas_d2": "hipotesis-2026-11-02"
+    "reglas_d2": "hipotesis-2026-11-02",
+    "cierre": {
+      "capturado": "2026-12-02T14:42:35-05:00",
+      "minutos_antes": 32.4,
+      "fuente": "betano",
+      "n_ini": 271,
+      "n_fin": 295,
+      "n_comun": 271,
+      "mov": {
+        "Aston Villa Corners equipo Over 3.5": [
+          1.16,
+          1.16
+        ],
+        "Aston Villa Corners equipo Over 4.5": [
+          1.37,
+          1.37
+        ],
+        "Aston Villa Corners equipo Over 5.5": [
+          1.75,
+          1.72
+        ],
+        "Aston Villa Corners equipo Over 6.5": [
+          2.37,
+          2.35
+        ],
+        "Aston Villa Corners equipo Over 7.5": [
+          3.45,
+          3.4
+        ],
+        "Aston Villa Corners equipo Over 8.5": [
+          5.1,
+          5.1
+        ],
+        "Aston Villa Remates Over 13.5": [
+          1.22,
+          1.22
+        ],
+        "Aston Villa Remates Over 14.5": [
+          1.34,
+          1.34
+        ],
+        "Aston Villa Remates Over 15.5": [
+          1.52,
+          1.52
+        ],
+        "Aston Villa Remates Over 16.5": [
+          1.78,
+          1.78
+        ],
+        "Aston Villa Remates Over 17.5": [
+          2.12,
+          2.12
+        ],
+        "Aston Villa Remates Over 18.5": [
+          2.57,
+          2.57
+        ],
+        "Aston Villa Remates Over 19.5": [
+          3.25,
+          3.25
+        ],
+        "Aston Villa Remates a puerta Over 3.5": [
+          1.27,
+          1.27
+        ],
+        "Aston Villa Remates a puerta Over 4.5": [
+          1.6,
+          1.6
+        ],
+        "Aston Villa Remates a puerta Over 5.5": [
+          2.2,
+          2.2
+        ],
+        "Aston Villa Remates a puerta Over 6.5": [
+          3.2,
+          3.2
+        ],
+        "Aston Villa Remates a puerta Over 7.5": [
+          4.9,
+          4.9
+        ],
+        "BTTS": [
+          1.67,
+          1.72
+        ],
+        "DO Aston Villa o Empate": [
+          1.29,
+          1.28
+        ],
+        "DO Empate o Everton": [
+          1.88,
+          1.91
+        ],
+        "Empate": [
+          3.6,
+          3.7
+        ],
+        "Everton Corners equipo Over 2.5": [
+          1.24,
+          1.24
+        ],
+        "Everton Corners equipo Over 3.5": [
+          1.6,
+          1.6
+        ],
+        "Everton Corners equipo Over 4.5": [
+          2.25,
+          2.25
+        ],
+        "Everton Corners equipo Over 5.5": [
+          3.4,
+          3.45
+        ],
+        "Everton Corners equipo Over 6.5": [
+          5.4,
+          5.5
+        ],
+        "Everton Remates Over 10.5": [
+          1.47,
+          1.47
+        ],
+        "Everton Remates Over 11.5": [
+          1.75,
+          1.75
+        ],
+        "Everton Remates Over 12.5": [
+          2.15,
+          2.15
+        ],
+        "Everton Remates Over 13.5": [
+          2.8,
+          2.8
+        ],
+        "Everton Remates Over 14.5": [
+          3.65,
+          3.65
+        ],
+        "Everton Remates Over 15.5": [
+          4.9,
+          4.9
+        ],
+        "Everton Remates Over 9.5": [
+          1.28,
+          1.28
+        ],
+        "Everton Remates a puerta Over 2.5": [
+          1.32,
+          1.32
+        ],
+        "Everton Remates a puerta Over 3.5": [
+          1.78,
+          1.78
+        ],
+        "Everton Remates a puerta Over 4.5": [
+          2.67,
+          2.67
+        ],
+        "Everton Remates a puerta Over 5.5": [
+          4.3,
+          4.3
+        ],
+        "Everton Remates a puerta Over 6.5": [
+          6.9,
+          6.9
+        ],
+        "Local Faltas Over 11.5": [
+          1.8,
+          1.88
+        ],
+        "Local Faltas Under 11.5": [
+          1.95,
+          1.85
+        ],
+        "Local Offsides Over 0.5": [
+          1.45,
+          1.45
+        ],
+        "Local Offsides Over 1.5": [
+          3.0,
+          3.0
+        ],
+        "Local Offsides Over 2.5": [
+          6.8,
+          6.8
+        ],
+        "Local Offsides Under 0.5": [
+          2.62,
+          2.62
+        ],
+        "Local Offsides Under 1.5": [
+          1.36,
+          1.36
+        ],
+        "Local Offsides Under 2.5": [
+          1.08,
+          1.08
+        ],
+        "Local Pases Over 518.5": [
+          1.87,
+          1.87
+        ],
+        "Local Saques de banda Over 13.5": [
+          1.32,
+          1.32
+        ],
+        "Local Saques de banda Over 14.5": [
+          1.5,
+          1.5
+        ],
+        "Local Saques de banda Over 15.5": [
+          1.75,
+          1.75
+        ],
+        "Local Saques de banda Over 16.5": [
+          2.07,
+          2.07
+        ],
+        "Local Saques de banda Over 17.5": [
+          2.57,
+          2.57
+        ],
+        "Local Saques de banda Over 18.5": [
+          3.25,
+          3.25
+        ],
+        "Local Saques de banda Over 19.5": [
+          4.15,
+          4.15
+        ],
+        "Local Saques de banda Under 13.5": [
+          3.2,
+          3.2
+        ],
+        "Local Saques de banda Under 14.5": [
+          2.5,
+          2.5
+        ],
+        "Local Saques de banda Under 15.5": [
+          2.02,
+          2.02
+        ],
+        "Local Saques de banda Under 16.5": [
+          1.7,
+          1.7
+        ],
+        "Local Saques de banda Under 17.5": [
+          1.47,
+          1.47
+        ],
+        "Local Saques de banda Under 18.5": [
+          1.31,
+          1.31
+        ],
+        "Local Saques de banda Under 19.5": [
+          1.2,
+          1.2
+        ],
+        "Local Saques de meta Over 10.5": [
+          6.6,
+          6.6
+        ],
+        "Local Saques de meta Over 4.5": [
+          1.18,
+          1.18
+        ],
+        "Local Saques de meta Over 5.5": [
+          1.38,
+          1.38
+        ],
+        "Local Saques de meta Over 6.5": [
+          1.72,
+          1.72
+        ],
+        "Local Saques de meta Over 7.5": [
+          2.27,
+          2.27
+        ],
+        "Local Saques de meta Over 8.5": [
+          3.2,
+          3.2
+        ],
+        "Local Saques de meta Over 9.5": [
+          4.6,
+          4.6
+        ],
+        "Local Saques de meta Under 10.5": [
+          1.09,
+          1.09
+        ],
+        "Local Saques de meta Under 4.5": [
+          4.55,
+          4.55
+        ],
+        "Local Saques de meta Under 5.5": [
+          2.92,
+          2.92
+        ],
+        "Local Saques de meta Under 6.5": [
+          2.05,
+          2.05
+        ],
+        "Local Saques de meta Under 7.5": [
+          1.6,
+          1.6
+        ],
+        "Local Saques de meta Under 8.5": [
+          1.32,
+          1.32
+        ],
+        "Local Saques de meta Under 9.5": [
+          1.17,
+          1.17
+        ],
+        "Local Tackles Over 15.5": [
+          1.62,
+          1.62
+        ],
+        "Local Tackles Over 16.5": [
+          1.93,
+          1.93
+        ],
+        "Local Tackles Over 17.5": [
+          2.35,
+          2.35
+        ],
+        "Local Tackles Under 15.5": [
+          2.2,
+          2.2
+        ],
+        "Local Tackles Under 16.5": [
+          1.82,
+          1.82
+        ],
+        "Local Tackles Under 17.5": [
+          1.55,
+          1.55
+        ],
+        "Over 0.5 Aston Villa": [
+          1.19,
+          1.2
+        ],
+        "Over 0.5 Everton": [
+          1.4,
+          1.44
+        ],
+        "Over 1.5": [
+          1.27,
+          1.28
+        ],
+        "Over 2.5": [
+          1.82,
+          1.83
+        ],
+        "Over 3.5": [
+          2.95,
+          3.05
+        ],
+        "Over 6.5 corners": [
+          1.11,
+          1.11
+        ],
+        "Over 7.5 corners": [
+          1.22,
+          1.22
+        ],
+        "Remates totales Over 25.5": [
+          1.31,
+          1.31
+        ],
+        "Remates totales Over 26.5": [
+          1.44,
+          1.44
+        ],
+        "Remates totales Over 27.5": [
+          1.6,
+          1.6
+        ],
+        "Remates totales Over 28.5": [
+          1.78,
+          1.78
+        ],
+        "Remates totales Over 29.5": [
+          2.05,
+          2.05
+        ],
+        "Remates totales Over 30.5": [
+          2.4,
+          2.4
+        ],
+        "Remates totales Over 31.5": [
+          2.82,
+          2.82
+        ],
+        "Remates totales Over 32.5": [
+          3.4,
+          3.4
+        ],
+        "Remates totales Under 25.5": [
+          3.25,
+          3.25
+        ],
+        "Remates totales Under 26.5": [
+          2.67,
+          2.67
+        ],
+        "Remates totales Under 27.5": [
+          2.27,
+          2.27
+        ],
+        "Remates totales Under 28.5": [
+          1.95,
+          1.95
+        ],
+        "Remates totales Under 29.5": [
+          1.72,
+          1.72
+        ],
+        "Remates totales Under 30.5": [
+          1.53,
+          1.53
+        ],
+        "Remates totales Under 31.5": [
+          1.4,
+          1.4
+        ],
+        "Remates totales Under 32.5": [
+          1.29,
+          1.29
+        ],
+        "Total Faltas Over 23.5": [
+          1.8,
+          1.8
+        ],
+        "Total Faltas Under 23.5": [
+          1.95,
+          1.95
+        ],
+        "Total Offsides Over 2.5": [
+          1.24,
+          1.24
+        ],
+        "Total Offsides Over 3.5": [
+          1.6,
+          1.6
+        ],
+        "Total Offsides Over 4.5": [
+          2.3,
+          2.3
+        ],
+        "Total Offsides Over 5.5": [
+          3.55,
+          3.55
+        ],
+        "Total Offsides Over 6.5": [
+          5.6,
+          5.6
+        ],
+        "Total Offsides Under 2.5": [
+          3.8,
+          3.8
+        ],
+        "Total Offsides Under 3.5": [
+          2.25,
+          2.25
+        ],
+        "Total Offsides Under 4.5": [
+          1.57,
+          1.57
+        ],
+        "Total Offsides Under 5.5": [
+          1.27,
+          1.27
+        ],
+        "Total Offsides Under 6.5": [
+          1.12,
+          1.12
+        ],
+        "Total Palo Over 0.5": [
+          1.8,
+          1.8
+        ],
+        "Total Palo Over 1.5": [
+          3.65,
+          3.65
+        ],
+        "Total Palo Under 0.5": [
+          1.95,
+          1.95
+        ],
+        "Total Palo Under 1.5": [
+          1.18,
+          1.18
+        ],
+        "Total Pases Over 945.5": [
+          1.87,
+          1.87
+        ],
+        "Total Saques de banda Over 22.5": [
+          1.06,
+          1.06
+        ],
+        "Total Saques de banda Over 24.5": [
+          1.13,
+          1.13
+        ],
+        "Total Saques de banda Over 26.5": [
+          1.27,
+          1.27
+        ],
+        "Total Saques de banda Over 28.5": [
+          1.52,
+          1.52
+        ],
+        "Total Saques de banda Over 30.5": [
+          1.91,
+          1.91
+        ],
+        "Total Saques de banda Over 32.5": [
+          2.57,
+          2.57
+        ],
+        "Total Saques de banda Over 34.5": [
+          3.65,
+          3.65
+        ],
+        "Total Saques de banda Over 36.5": [
+          5.3,
+          5.3
+        ],
+        "Total Saques de banda Over 38.5": [
+          7.6,
+          7.6
+        ],
+        "Total Saques de banda Under 22.5": [
+          8.0,
+          8.0
+        ],
+        "Total Saques de banda Under 24.5": [
+          5.4,
+          5.4
+        ],
+        "Total Saques de banda Under 26.5": [
+          3.55,
+          3.55
+        ],
+        "Total Saques de banda Under 28.5": [
+          2.45,
+          2.45
+        ],
+        "Total Saques de banda Under 30.5": [
+          1.83,
+          1.83
+        ],
+        "Total Saques de banda Under 32.5": [
+          1.47,
+          1.47
+        ],
+        "Total Saques de banda Under 34.5": [
+          1.26,
+          1.26
+        ],
+        "Total Saques de banda Under 36.5": [
+          1.14,
+          1.14
+        ],
+        "Total Saques de banda Under 38.5": [
+          1.07,
+          1.07
+        ],
+        "Total Saques de meta Over 11.5": [
+          1.15,
+          1.15
+        ],
+        "Total Saques de meta Over 12.5": [
+          1.26,
+          1.26
+        ],
+        "Total Saques de meta Over 13.5": [
+          1.4,
+          1.4
+        ],
+        "Total Saques de meta Over 14.5": [
+          1.62,
+          1.62
+        ],
+        "Total Saques de meta Over 15.5": [
+          1.93,
+          1.93
+        ],
+        "Total Saques de meta Over 16.5": [
+          2.37,
+          2.37
+        ],
+        "Total Saques de meta Over 17.5": [
+          2.95,
+          2.95
+        ],
+        "Total Saques de meta Over 18.5": [
+          3.8,
+          3.8
+        ],
+        "Total Saques de meta Over 19.5": [
+          4.9,
+          4.9
+        ],
+        "Total Saques de meta Under 11.5": [
+          4.9,
+          4.9
+        ],
+        "Total Saques de meta Under 12.5": [
+          3.65,
+          3.65
+        ],
+        "Total Saques de meta Under 13.5": [
+          2.8,
+          2.8
+        ],
+        "Total Saques de meta Under 14.5": [
+          2.2,
+          2.2
+        ],
+        "Total Saques de meta Under 15.5": [
+          1.82,
+          1.82
+        ],
+        "Total Saques de meta Under 16.5": [
+          1.55,
+          1.55
+        ],
+        "Total Saques de meta Under 17.5": [
+          1.36,
+          1.36
+        ],
+        "Total Saques de meta Under 18.5": [
+          1.24,
+          1.24
+        ],
+        "Total Saques de meta Under 19.5": [
+          1.15,
+          1.15
+        ],
+        "Total Tackles Over 32.5": [
+          1.53,
+          1.53
+        ],
+        "Total Tackles Over 33.5": [
+          1.7,
+          1.7
+        ],
+        "Total Tackles Over 34.5": [
+          1.91,
+          1.91
+        ],
+        "Total Tackles Over 35.5": [
+          2.15,
+          2.15
+        ],
+        "Total Tackles Over 36.5": [
+          2.5,
+          2.5
+        ],
+        "Total Tackles Under 32.5": [
+          2.4,
+          2.4
+        ],
+        "Total Tackles Under 33.5": [
+          2.07,
+          2.07
+        ],
+        "Total Tackles Under 34.5": [
+          1.83,
+          1.83
+        ],
+        "Total Tackles Under 35.5": [
+          1.65,
+          1.65
+        ],
+        "Total Tackles Under 36.5": [
+          1.5,
+          1.5
+        ],
+        "Under 2.5": [
+          2.0,
+          1.98
+        ],
+        "Under 3.5": [
+          1.4,
+          1.39
+        ],
+        "Under 4.5": [
+          1.16,
+          1.15
+        ],
+        "Victoria Aston Villa": [
+          1.95,
+          1.91
+        ],
+        "Victoria Everton": [
+          3.8,
+          3.85
+        ],
+        "Visita Faltas Over 11.5": [
+          1.7,
+          1.62
+        ],
+        "Visita Faltas Under 11.5": [
+          2.07,
+          2.2
+        ],
+        "Visita Offsides Over 2.5": [
+          1.6,
+          1.6
+        ],
+        "Visita Offsides Over 3.5": [
+          2.45,
+          2.45
+        ],
+        "Visita Offsides Over 4.5": [
+          4.1,
+          4.1
+        ],
+        "Visita Offsides Under 2.5": [
+          2.25,
+          2.25
+        ],
+        "Visita Offsides Under 3.5": [
+          1.52,
+          1.52
+        ],
+        "Visita Offsides Under 4.5": [
+          1.21,
+          1.21
+        ],
+        "Visita Pases Over 417.5": [
+          1.87,
+          1.87
+        ],
+        "Visita Saques de banda Over 11.5": [
+          1.25,
+          1.25
+        ],
+        "Visita Saques de banda Over 12.5": [
+          1.4,
+          1.4
+        ],
+        "Visita Saques de banda Over 13.5": [
+          1.62,
+          1.62
+        ],
+        "Visita Saques de banda Over 14.5": [
+          1.95,
+          1.95
+        ],
+        "Visita Saques de banda Over 15.5": [
+          2.42,
+          2.42
+        ],
+        "Visita Saques de banda Over 16.5": [
+          3.1,
+          3.1
+        ],
+        "Visita Saques de banda Over 17.5": [
+          4.0,
+          4.0
+        ],
+        "Visita Saques de banda Under 11.5": [
+          3.7,
+          3.7
+        ],
+        "Visita Saques de banda Under 12.5": [
+          2.8,
+          2.8
+        ],
+        "Visita Saques de banda Under 13.5": [
+          2.2,
+          2.2
+        ],
+        "Visita Saques de banda Under 14.5": [
+          1.78,
+          1.78
+        ],
+        "Visita Saques de banda Under 15.5": [
+          1.52,
+          1.52
+        ],
+        "Visita Saques de banda Under 16.5": [
+          1.34,
+          1.34
+        ],
+        "Visita Saques de banda Under 17.5": [
+          1.22,
+          1.22
+        ],
+        "Visita Saques de meta Over 10.5": [
+          3.55,
+          3.55
+        ],
+        "Visita Saques de meta Over 11.5": [
+          5.0,
+          5.0
+        ],
+        "Visita Saques de meta Over 5.5": [
+          1.15,
+          1.15
+        ],
+        "Visita Saques de meta Over 6.5": [
+          1.3,
+          1.3
+        ],
+        "Visita Saques de meta Over 7.5": [
+          1.55,
+          1.55
+        ],
+        "Visita Saques de meta Over 8.5": [
+          1.95,
+          1.95
+        ],
+        "Visita Saques de meta Over 9.5": [
+          2.57,
+          2.57
+        ],
+        "Visita Saques de meta Under 10.5": [
+          1.27,
+          1.27
+        ],
+        "Visita Saques de meta Under 11.5": [
+          1.15,
+          1.15
+        ],
+        "Visita Saques de meta Under 5.5": [
+          5.0,
+          5.0
+        ],
+        "Visita Saques de meta Under 6.5": [
+          3.35,
+          3.35
+        ],
+        "Visita Saques de meta Under 7.5": [
+          2.35,
+          2.35
+        ],
+        "Visita Saques de meta Under 8.5": [
+          1.8,
+          1.8
+        ],
+        "Visita Saques de meta Under 9.5": [
+          1.47,
+          1.47
+        ],
+        "Visita Tackles Over 16.5": [
+          1.53,
+          1.53
+        ],
+        "Visita Tackles Over 17.5": [
+          1.78,
+          1.78
+        ],
+        "Visita Tackles Over 18.5": [
+          2.1,
+          2.1
+        ],
+        "Visita Tackles Under 16.5": [
+          2.42,
+          2.42
+        ],
+        "Visita Tackles Under 17.5": [
+          1.98,
+          1.98
+        ],
+        "Visita Tackles Under 18.5": [
+          1.67,
+          1.67
+        ],
+        "btts+hcp2_local": [
+          1.8,
+          1.8
+        ],
+        "btts+hcp3_visit": [
+          1.8,
+          1.83
+        ],
+        "btts+local_remates_puerta_over2.5": [
+          1.78,
+          1.78
+        ],
+        "btts+visit_remates_puerta_over2.5": [
+          1.95,
+          2.0
+        ],
+        "do1x+hcp3_visit": [
+          1.47,
+          1.47
+        ],
+        "do1x+local_remates_puerta_over2.5": [
+          1.39,
+          1.37
+        ],
+        "do1x+over05_local": [
+          1.4,
+          1.37
+        ],
+        "do1x+over15": [
+          1.62,
+          1.6
+        ],
+        "do1x+under45": [
+          1.5,
+          1.47
+        ],
+        "do1x+visit_remates_puerta_over2.5": [
+          1.8,
+          1.78
+        ],
+        "hcp2_des": [
+          1.31,
+          1.32
+        ],
+        "hcp2_local+local_remates_puerta_over3.5": [
+          1.35,
+          1.34
+        ],
+        "hcp3_des": [
+          1.1,
+          1.11
+        ],
+        "local_corners_equipo_over3.5+local_remates_over13.5": [
+          1.35,
+          1.35
+        ],
+        "local_corners_equipo_over3.5+local_remates_puerta_over3.5": [
+          1.45,
+          1.45
+        ],
+        "local_remates_puerta_over2.5+over05_local": [
+          1.26,
+          1.24
+        ],
+        "local_remates_puerta_over3.5+over05_local": [
+          1.42,
+          1.39
+        ],
+        "local_remates_puerta_over3.5+over15": [
+          1.52,
+          1.5
+        ],
+        "local_remates_puerta_over4.5+over15": [
+          1.83,
+          1.82
+        ],
+        "over05_local+hcp2_visit": [
+          1.67,
+          1.72
+        ],
+        "over05_local+hcp3_visit": [
+          1.35,
+          1.37
+        ],
+        "over05_visit+hcp2_visit": [
+          1.65,
+          1.67
+        ],
+        "over05_visit+hcp3_visit": [
+          1.47,
+          1.52
+        ],
+        "over05_visit+local_remates_puerta_over2.5": [
+          1.55,
+          1.57
+        ],
+        "over05_visit+local_remates_puerta_over3.5": [
+          1.78,
+          1.8
+        ],
+        "over05_visit+visit_remates_puerta_over2.5": [
+          1.65,
+          1.67
+        ],
+        "over05_visit+visit_remates_puerta_over3.5": [
+          2.1,
+          2.15
+        ],
+        "over15+do1x": [
+          1.62,
+          1.6
+        ],
+        "over15+hcp2_local": [
+          1.42,
+          1.4
+        ],
+        "over15+hcp2_visit": [
+          1.87,
+          1.88
+        ],
+        "over15+hcp3_visit": [
+          1.45,
+          1.45
+        ],
+        "over15+local_remates_puerta_over2.5": [
+          1.35,
+          1.34
+        ],
+        "over15+over05_local": [
+          1.36,
+          1.35
+        ],
+        "over15+over05_visit": [
+          1.57,
+          1.57
+        ],
+        "over15+under45": [
+          1.57,
+          1.53
+        ],
+        "over15+visit_remates_puerta_over2.5": [
+          1.57,
+          1.55
+        ],
+        "over25+local_remates_puerta_over2.5": [
+          1.87,
+          1.85
+        ],
+        "over25+over05_local": [
+          1.83,
+          1.85
+        ],
+        "over25+over05_visit": [
+          2.07,
+          2.07
+        ],
+        "under35+hcp2_visit": [
+          1.67,
+          1.7
+        ],
+        "under35+hcp3_visit": [
+          1.47,
+          1.47
+        ],
+        "under45+do1x": [
+          1.5,
+          1.47
+        ],
+        "under45+hcp2_visit": [
+          1.47,
+          1.47
+        ],
+        "under45+hcp3_visit": [
+          1.24,
+          1.24
+        ],
+        "under45+over05_local": [
+          1.45,
+          1.4
+        ],
+        "under45+over05_visit": [
+          1.78,
+          1.75
+        ],
+        "visit_corners_equipo_over2.5+visit_remates_over10.5": [
+          1.7,
+          1.7
+        ],
+        "visit_corners_equipo_over2.5+visit_remates_over9.5": [
+          1.5,
+          1.5
+        ],
+        "visit_remates_over10.5+visit_remates_puerta_over2.5": [
+          1.67,
+          1.7
+        ],
+        "visit_remates_over10.5+visit_remates_puerta_over3.5": [
+          2.1,
+          2.1
+        ],
+        "visit_remates_over9.5+visit_remates_puerta_over2.5": [
+          1.52,
+          1.52
+        ],
+        "visit_remates_over9.5+visit_remates_puerta_over3.5": [
+          1.93,
+          1.95
+        ],
+        "visit_remates_puerta_over2.5+over05_local": [
+          1.55,
+          1.52
+        ],
+        "visit_remates_puerta_over3.5+over05_local": [
+          2.07,
+          2.05
+        ],
+        "visit_remates_puerta_over3.5+over15": [
+          2.02,
+          2.05
+        ]
+      },
+      "apuestas_alt": [
+        {
+          "tipo": "PICK",
+          "mercado": "over15",
+          "linea": null,
+          "etiqueta": "Over 1.5",
+          "cuota": 1.28,
+          "prob": 81.5,
+          "ev_pct": 4.3,
+          "hipotesis": "H1"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "over25",
+          "linea": null,
+          "etiqueta": "Over 2.5",
+          "cuota": 1.83,
+          "prob": 58.8,
+          "ev_pct": 7.6,
+          "cuota_justa": 1.82,
+          "cuota_segura": 2.0,
+          "acierto_hist": 55.1,
+          "n_hist": 354,
+          "hipotesis": "H2"
+        },
+        {
+          "tipo": "REMATE",
+          "mercado": "visit_remates",
+          "linea": 11.5,
+          "etiqueta": "Everton Remates Over 11.5",
+          "lado": "visit",
+          "cuota": 1.75,
+          "prob": 58.7,
+          "ev_pct": 2.7,
+          "gap_media": -1.36,
+          "equipo_favorito": false,
+          "cruzaron_ambos": false,
+          "hipotesis": "R1"
+        },
+        {
+          "tipo": "PUERTA",
+          "mercado": "visit_remates_puerta",
+          "linea": 4.5,
+          "etiqueta": "Everton Remates a puerta Over 4.5",
+          "lado": "visit",
+          "cuota": 2.67,
+          "prob": 44.6,
+          "ev_pct": 19.1,
+          "gap_media": 0.09,
+          "equipo_favorito": false,
+          "hipotesis": "S1"
+        }
+      ],
+      "igual": true,
+      "cambios": [
+        "PICK Over 1.5: cuota 1.27 -> 1.28",
+        "PICK Over 2.5: cuota 1.82 -> 1.83"
+      ]
+    }
   },
   {
     "id": "117",
@@ -299710,6 +303967,1197 @@ const TRACKER_DATA = [
       ]
     },
     "id_origen": "274",
-    "reglas_d2": "hipotesis-2026-11-02"
+    "reglas_d2": "hipotesis-2026-11-02",
+    "cierre": {
+      "capturado": "2026-12-02T14:44:18-05:00",
+      "minutos_antes": 30.7,
+      "fuente": "betano",
+      "n_ini": 276,
+      "n_fin": 300,
+      "n_comun": 276,
+      "mov": {
+        "BTTS": [
+          1.62,
+          1.6
+        ],
+        "Bournemouth Corners equipo Over 3.5": [
+          1.28,
+          1.28
+        ],
+        "Bournemouth Corners equipo Over 4.5": [
+          1.62,
+          1.62
+        ],
+        "Bournemouth Corners equipo Over 5.5": [
+          2.25,
+          2.22
+        ],
+        "Bournemouth Corners equipo Over 6.5": [
+          3.25,
+          3.25
+        ],
+        "Bournemouth Corners equipo Over 7.5": [
+          4.9,
+          4.9
+        ],
+        "Bournemouth Remates Over 11.5": [
+          1.29,
+          1.26
+        ],
+        "Bournemouth Remates Over 12.5": [
+          1.47,
+          1.42
+        ],
+        "Bournemouth Remates Over 13.5": [
+          1.72,
+          1.65
+        ],
+        "Bournemouth Remates Over 14.5": [
+          2.1,
+          2.0
+        ],
+        "Bournemouth Remates Over 15.5": [
+          2.62,
+          2.47
+        ],
+        "Bournemouth Remates Over 16.5": [
+          3.4,
+          3.15
+        ],
+        "Bournemouth Remates Over 17.5": [
+          4.4,
+          4.1
+        ],
+        "Bournemouth Remates a puerta Over 2.5": [
+          1.12,
+          1.12
+        ],
+        "Bournemouth Remates a puerta Over 3.5": [
+          1.31,
+          1.31
+        ],
+        "Bournemouth Remates a puerta Over 4.5": [
+          1.7,
+          1.7
+        ],
+        "Bournemouth Remates a puerta Over 5.5": [
+          2.37,
+          2.37
+        ],
+        "Bournemouth Remates a puerta Over 6.5": [
+          3.55,
+          3.55
+        ],
+        "Brighton Corners equipo Over 2.5": [
+          1.18,
+          1.19
+        ],
+        "Brighton Corners equipo Over 3.5": [
+          1.47,
+          1.47
+        ],
+        "Brighton Corners equipo Over 4.5": [
+          2.0,
+          2.02
+        ],
+        "Brighton Corners equipo Over 5.5": [
+          2.92,
+          2.95
+        ],
+        "Brighton Corners equipo Over 6.5": [
+          4.55,
+          4.6
+        ],
+        "Brighton Remates Over 10.5": [
+          1.21,
+          1.23
+        ],
+        "Brighton Remates Over 11.5": [
+          1.34,
+          1.39
+        ],
+        "Brighton Remates Over 12.5": [
+          1.55,
+          1.62
+        ],
+        "Brighton Remates Over 13.5": [
+          1.85,
+          1.95
+        ],
+        "Brighton Remates Over 14.5": [
+          2.27,
+          2.42
+        ],
+        "Brighton Remates Over 15.5": [
+          2.87,
+          3.1
+        ],
+        "Brighton Remates Over 16.5": [
+          3.75,
+          4.05
+        ],
+        "Brighton Remates a puerta Over 2.5": [
+          1.27,
+          1.27
+        ],
+        "Brighton Remates a puerta Over 3.5": [
+          1.67,
+          1.67
+        ],
+        "Brighton Remates a puerta Over 4.5": [
+          2.45,
+          2.45
+        ],
+        "Brighton Remates a puerta Over 5.5": [
+          3.85,
+          3.85
+        ],
+        "Brighton Remates a puerta Over 6.5": [
+          6.2,
+          6.2
+        ],
+        "DO Bournemouth o Empate": [
+          1.36,
+          1.44
+        ],
+        "DO Empate o Brighton": [
+          1.75,
+          1.62
+        ],
+        "Empate": [
+          3.65,
+          3.6
+        ],
+        "Local Faltas Over 11.5": [
+          1.93,
+          1.83
+        ],
+        "Local Faltas Under 11.5": [
+          1.8,
+          1.9
+        ],
+        "Local Offsides Over 1.5": [
+          1.47,
+          1.47
+        ],
+        "Local Offsides Over 2.5": [
+          2.37,
+          2.37
+        ],
+        "Local Offsides Over 3.5": [
+          4.3,
+          4.3
+        ],
+        "Local Offsides Under 1.5": [
+          2.57,
+          2.57
+        ],
+        "Local Offsides Under 2.5": [
+          1.55,
+          1.55
+        ],
+        "Local Offsides Under 3.5": [
+          1.19,
+          1.19
+        ],
+        "Local Pases Over 408.5": [
+          1.88,
+          1.88
+        ],
+        "Local Saques de banda Over 16.5": [
+          1.33,
+          1.33
+        ],
+        "Local Saques de banda Over 17.5": [
+          1.5,
+          1.5
+        ],
+        "Local Saques de banda Over 18.5": [
+          1.7,
+          1.7
+        ],
+        "Local Saques de banda Over 19.5": [
+          2.0,
+          2.0
+        ],
+        "Local Saques de banda Over 20.5": [
+          2.42,
+          2.42
+        ],
+        "Local Saques de banda Over 21.5": [
+          2.95,
+          2.95
+        ],
+        "Local Saques de banda Over 22.5": [
+          3.7,
+          3.7
+        ],
+        "Local Saques de banda Under 16.5": [
+          3.15,
+          3.15
+        ],
+        "Local Saques de banda Under 17.5": [
+          2.5,
+          2.5
+        ],
+        "Local Saques de banda Under 18.5": [
+          2.07,
+          2.07
+        ],
+        "Local Saques de banda Under 19.5": [
+          1.75,
+          1.75
+        ],
+        "Local Saques de banda Under 20.5": [
+          1.52,
+          1.52
+        ],
+        "Local Saques de banda Under 21.5": [
+          1.36,
+          1.36
+        ],
+        "Local Saques de banda Under 22.5": [
+          1.25,
+          1.25
+        ],
+        "Local Saques de meta Over 10.5": [
+          4.8,
+          4.8
+        ],
+        "Local Saques de meta Over 4.5": [
+          1.11,
+          1.11
+        ],
+        "Local Saques de meta Over 5.5": [
+          1.24,
+          1.24
+        ],
+        "Local Saques de meta Over 6.5": [
+          1.47,
+          1.47
+        ],
+        "Local Saques de meta Over 7.5": [
+          1.83,
+          1.83
+        ],
+        "Local Saques de meta Over 8.5": [
+          2.42,
+          2.42
+        ],
+        "Local Saques de meta Over 9.5": [
+          3.35,
+          3.35
+        ],
+        "Local Saques de meta Under 10.5": [
+          1.16,
+          1.16
+        ],
+        "Local Saques de meta Under 4.5": [
+          6.0,
+          6.0
+        ],
+        "Local Saques de meta Under 5.5": [
+          3.85,
+          3.85
+        ],
+        "Local Saques de meta Under 6.5": [
+          2.57,
+          2.57
+        ],
+        "Local Saques de meta Under 7.5": [
+          1.91,
+          1.91
+        ],
+        "Local Saques de meta Under 8.5": [
+          1.52,
+          1.52
+        ],
+        "Local Saques de meta Under 9.5": [
+          1.29,
+          1.29
+        ],
+        "Local Tackles Over 13.5": [
+          1.5,
+          1.5
+        ],
+        "Local Tackles Over 14.5": [
+          1.75,
+          1.75
+        ],
+        "Local Tackles Over 15.5": [
+          2.1,
+          2.1
+        ],
+        "Local Tackles Under 13.5": [
+          2.5,
+          2.5
+        ],
+        "Local Tackles Under 14.5": [
+          2.02,
+          2.02
+        ],
+        "Local Tackles Under 15.5": [
+          1.67,
+          1.67
+        ],
+        "Over 0.5 Bournemouth": [
+          1.21,
+          1.23
+        ],
+        "Over 0.5 Brighton": [
+          1.34,
+          1.3
+        ],
+        "Over 1.5": [
+          1.26,
+          1.25
+        ],
+        "Over 2.5": [
+          1.75,
+          1.75
+        ],
+        "Over 3.5": [
+          2.85,
+          2.8
+        ],
+        "Over 6.5 corners": [
+          1.14,
+          1.14
+        ],
+        "Over 7.5 corners": [
+          1.28,
+          1.28
+        ],
+        "Remates totales Over 24.5": [
+          1.32,
+          1.32
+        ],
+        "Remates totales Over 25.5": [
+          1.45,
+          1.45
+        ],
+        "Remates totales Over 26.5": [
+          1.62,
+          1.62
+        ],
+        "Remates totales Over 27.5": [
+          1.83,
+          1.83
+        ],
+        "Remates totales Over 28.5": [
+          2.12,
+          2.12
+        ],
+        "Remates totales Over 29.5": [
+          2.47,
+          2.47
+        ],
+        "Remates totales Over 30.5": [
+          2.95,
+          2.95
+        ],
+        "Remates totales Over 31.5": [
+          3.55,
+          3.55
+        ],
+        "Remates totales Under 24.5": [
+          3.2,
+          3.2
+        ],
+        "Remates totales Under 25.5": [
+          2.62,
+          2.62
+        ],
+        "Remates totales Under 26.5": [
+          2.22,
+          2.22
+        ],
+        "Remates totales Under 27.5": [
+          1.91,
+          1.91
+        ],
+        "Remates totales Under 28.5": [
+          1.67,
+          1.67
+        ],
+        "Remates totales Under 29.5": [
+          1.5,
+          1.5
+        ],
+        "Remates totales Under 30.5": [
+          1.37,
+          1.37
+        ],
+        "Remates totales Under 31.5": [
+          1.27,
+          1.27
+        ],
+        "Total Faltas Over 23.5": [
+          1.8,
+          1.7
+        ],
+        "Total Faltas Under 23.5": [
+          1.95,
+          2.07
+        ],
+        "Total Offsides Over 1.5": [
+          1.1,
+          1.1
+        ],
+        "Total Offsides Over 2.5": [
+          1.33,
+          1.33
+        ],
+        "Total Offsides Over 3.5": [
+          1.82,
+          1.82
+        ],
+        "Total Offsides Over 4.5": [
+          2.75,
+          2.75
+        ],
+        "Total Offsides Over 5.5": [
+          4.45,
+          4.45
+        ],
+        "Total Offsides Under 1.5": [
+          6.1,
+          6.1
+        ],
+        "Total Offsides Under 2.5": [
+          3.1,
+          3.1
+        ],
+        "Total Offsides Under 3.5": [
+          1.93,
+          1.93
+        ],
+        "Total Offsides Under 4.5": [
+          1.42,
+          1.42
+        ],
+        "Total Offsides Under 5.5": [
+          1.18,
+          1.18
+        ],
+        "Total Palo Over 0.5": [
+          1.9,
+          1.9
+        ],
+        "Total Palo Over 1.5": [
+          4.0,
+          4.0
+        ],
+        "Total Palo Under 0.5": [
+          1.85,
+          1.85
+        ],
+        "Total Palo Under 1.5": [
+          1.15,
+          1.15
+        ],
+        "Total Pases Over 946.5": [
+          1.87,
+          1.87
+        ],
+        "Total Saques de banda Over 31.5": [
+          1.09,
+          1.09
+        ],
+        "Total Saques de banda Over 33.5": [
+          1.17,
+          1.17
+        ],
+        "Total Saques de banda Over 35.5": [
+          1.32,
+          1.32
+        ],
+        "Total Saques de banda Over 37.5": [
+          1.55,
+          1.55
+        ],
+        "Total Saques de banda Over 39.5": [
+          1.91,
+          1.91
+        ],
+        "Total Saques de banda Over 41.5": [
+          2.47,
+          2.47
+        ],
+        "Total Saques de banda Over 43.5": [
+          3.3,
+          3.3
+        ],
+        "Total Saques de banda Over 45.5": [
+          4.6,
+          4.6
+        ],
+        "Total Saques de banda Over 47.5": [
+          6.4,
+          6.4
+        ],
+        "Total Saques de banda Under 31.5": [
+          6.6,
+          6.6
+        ],
+        "Total Saques de banda Under 33.5": [
+          4.6,
+          4.6
+        ],
+        "Total Saques de banda Under 35.5": [
+          3.2,
+          3.2
+        ],
+        "Total Saques de banda Under 37.5": [
+          2.37,
+          2.37
+        ],
+        "Total Saques de banda Under 39.5": [
+          1.83,
+          1.83
+        ],
+        "Total Saques de banda Under 41.5": [
+          1.5,
+          1.5
+        ],
+        "Total Saques de banda Under 43.5": [
+          1.3,
+          1.3
+        ],
+        "Total Saques de banda Under 45.5": [
+          1.17,
+          1.17
+        ],
+        "Total Saques de banda Under 47.5": [
+          1.09,
+          1.09
+        ],
+        "Total Saques de meta Over 12.5": [
+          1.2,
+          1.2
+        ],
+        "Total Saques de meta Over 13.5": [
+          1.33,
+          1.33
+        ],
+        "Total Saques de meta Over 14.5": [
+          1.5,
+          1.5
+        ],
+        "Total Saques de meta Over 15.5": [
+          1.75,
+          1.75
+        ],
+        "Total Saques de meta Over 16.5": [
+          2.12,
+          2.12
+        ],
+        "Total Saques de meta Over 17.5": [
+          2.62,
+          2.62
+        ],
+        "Total Saques de meta Over 18.5": [
+          3.3,
+          3.3
+        ],
+        "Total Saques de meta Over 19.5": [
+          4.25,
+          4.25
+        ],
+        "Total Saques de meta Over 20.5": [
+          5.5,
+          5.5
+        ],
+        "Total Saques de meta Under 12.5": [
+          4.15,
+          4.15
+        ],
+        "Total Saques de meta Under 13.5": [
+          3.15,
+          3.15
+        ],
+        "Total Saques de meta Under 14.5": [
+          2.45,
+          2.45
+        ],
+        "Total Saques de meta Under 15.5": [
+          2.0,
+          2.0
+        ],
+        "Total Saques de meta Under 16.5": [
+          1.67,
+          1.67
+        ],
+        "Total Saques de meta Under 17.5": [
+          1.45,
+          1.45
+        ],
+        "Total Saques de meta Under 18.5": [
+          1.3,
+          1.3
+        ],
+        "Total Saques de meta Under 19.5": [
+          1.2,
+          1.2
+        ],
+        "Total Saques de meta Under 20.5": [
+          1.13,
+          1.13
+        ],
+        "Total Tackles Over 27.5": [
+          1.44,
+          1.44
+        ],
+        "Total Tackles Over 28.5": [
+          1.6,
+          1.6
+        ],
+        "Total Tackles Over 29.5": [
+          1.8,
+          1.8
+        ],
+        "Total Tackles Over 30.5": [
+          2.05,
+          2.05
+        ],
+        "Total Tackles Over 31.5": [
+          2.4,
+          2.4
+        ],
+        "Total Tackles Under 27.5": [
+          2.67,
+          2.67
+        ],
+        "Total Tackles Under 28.5": [
+          2.27,
+          2.27
+        ],
+        "Total Tackles Under 29.5": [
+          1.95,
+          1.95
+        ],
+        "Total Tackles Under 30.5": [
+          1.72,
+          1.72
+        ],
+        "Total Tackles Under 31.5": [
+          1.53,
+          1.53
+        ],
+        "Under 2.5": [
+          2.07,
+          2.1
+        ],
+        "Under 3.5": [
+          1.44,
+          1.44
+        ],
+        "Under 4.5": [
+          1.17,
+          1.18
+        ],
+        "Victoria Bournemouth": [
+          2.12,
+          2.35
+        ],
+        "Victoria Brighton": [
+          3.25,
+          2.9
+        ],
+        "Visita Faltas Over 12.5": [
+          1.93,
+          1.83
+        ],
+        "Visita Faltas Under 12.5": [
+          1.8,
+          1.9
+        ],
+        "Visita Offsides Over 0.5": [
+          1.24,
+          1.24
+        ],
+        "Visita Offsides Over 1.5": [
+          2.05,
+          2.05
+        ],
+        "Visita Offsides Over 2.5": [
+          4.1,
+          4.1
+        ],
+        "Visita Offsides Under 0.5": [
+          3.8,
+          3.8
+        ],
+        "Visita Offsides Under 1.5": [
+          1.72,
+          1.72
+        ],
+        "Visita Offsides Under 2.5": [
+          1.21,
+          1.21
+        ],
+        "Visita Pases Over 527.5": [
+          1.87,
+          1.87
+        ],
+        "Visita Saques de banda Over 17.5": [
+          1.34,
+          1.34
+        ],
+        "Visita Saques de banda Over 18.5": [
+          1.5,
+          1.5
+        ],
+        "Visita Saques de banda Over 19.5": [
+          1.7,
+          1.7
+        ],
+        "Visita Saques de banda Over 20.5": [
+          2.0,
+          2.0
+        ],
+        "Visita Saques de banda Over 21.5": [
+          2.4,
+          2.4
+        ],
+        "Visita Saques de banda Over 22.5": [
+          2.92,
+          2.92
+        ],
+        "Visita Saques de banda Over 23.5": [
+          3.65,
+          3.65
+        ],
+        "Visita Saques de banda Under 17.5": [
+          3.1,
+          3.1
+        ],
+        "Visita Saques de banda Under 18.5": [
+          2.5,
+          2.5
+        ],
+        "Visita Saques de banda Under 19.5": [
+          2.07,
+          2.07
+        ],
+        "Visita Saques de banda Under 20.5": [
+          1.75,
+          1.75
+        ],
+        "Visita Saques de banda Under 21.5": [
+          1.53,
+          1.53
+        ],
+        "Visita Saques de banda Under 22.5": [
+          1.37,
+          1.37
+        ],
+        "Visita Saques de banda Under 23.5": [
+          1.26,
+          1.26
+        ],
+        "Visita Saques de meta Over 10.5": [
+          3.9,
+          3.9
+        ],
+        "Visita Saques de meta Over 11.5": [
+          5.5,
+          5.5
+        ],
+        "Visita Saques de meta Over 5.5": [
+          1.17,
+          1.17
+        ],
+        "Visita Saques de meta Over 6.5": [
+          1.35,
+          1.35
+        ],
+        "Visita Saques de meta Over 7.5": [
+          1.62,
+          1.62
+        ],
+        "Visita Saques de meta Over 8.5": [
+          2.07,
+          2.07
+        ],
+        "Visita Saques de meta Over 9.5": [
+          2.8,
+          2.8
+        ],
+        "Visita Saques de meta Under 10.5": [
+          1.23,
+          1.23
+        ],
+        "Visita Saques de meta Under 11.5": [
+          1.13,
+          1.13
+        ],
+        "Visita Saques de meta Under 5.5": [
+          4.6,
+          4.6
+        ],
+        "Visita Saques de meta Under 6.5": [
+          3.05,
+          3.05
+        ],
+        "Visita Saques de meta Under 7.5": [
+          2.2,
+          2.2
+        ],
+        "Visita Saques de meta Under 8.5": [
+          1.7,
+          1.7
+        ],
+        "Visita Saques de meta Under 9.5": [
+          1.4,
+          1.4
+        ],
+        "Visita Tackles Over 13.5": [
+          1.5,
+          1.5
+        ],
+        "Visita Tackles Over 14.5": [
+          1.78,
+          1.78
+        ],
+        "Visita Tackles Over 15.5": [
+          2.15,
+          2.15
+        ],
+        "Visita Tackles Under 13.5": [
+          2.45,
+          2.45
+        ],
+        "Visita Tackles Under 14.5": [
+          1.98,
+          1.98
+        ],
+        "Visita Tackles Under 15.5": [
+          1.65,
+          1.65
+        ],
+        "btts+hcp2_visit": [
+          1.9,
+          1.78
+        ],
+        "btts+hcp3_visit": [
+          1.7,
+          1.62
+        ],
+        "btts+local_remates_puerta_over2.5": [
+          1.72,
+          1.65
+        ],
+        "btts+visit_remates_puerta_over2.5": [
+          1.83,
+          1.78
+        ],
+        "do1x+hcp3_visit": [
+          1.52,
+          1.53
+        ],
+        "do1x+local_remates_puerta_over2.5": [
+          1.47,
+          1.52
+        ],
+        "do1x+over05_local": [
+          1.47,
+          1.5
+        ],
+        "do1x+over15": [
+          1.7,
+          1.75
+        ],
+        "do1x+under45": [
+          1.6,
+          1.62
+        ],
+        "do1x+visit_remates_puerta_over2.5": [
+          1.83,
+          1.9
+        ],
+        "hcp2_des": [
+          1.26,
+          1.22
+        ],
+        "hcp3_des": [
+          1.08,
+          1.07
+        ],
+        "local_corners_equipo_over2.5+local_remates_over11.5": [
+          1.37,
+          1.34
+        ],
+        "local_corners_equipo_over2.5+local_remates_over12.5": [
+          1.55,
+          1.5
+        ],
+        "local_corners_equipo_over3.5+local_remates_over11.5": [
+          1.53,
+          1.52
+        ],
+        "local_corners_equipo_over3.5+local_remates_over12.5": [
+          1.72,
+          1.67
+        ],
+        "local_corners_equipo_over3.5+local_remates_puerta_over3.5": [
+          1.62,
+          1.65
+        ],
+        "local_corners_equipo_over4.5+local_remates_over11.5": [
+          1.9,
+          1.85
+        ],
+        "local_remates_over11.5+local_remates_puerta_over3.5": [
+          1.5,
+          1.47
+        ],
+        "local_remates_over12.5+local_remates_puerta_over3.5": [
+          1.67,
+          1.62
+        ],
+        "local_remates_puerta_over2.5+over05_local": [
+          1.28,
+          1.3
+        ],
+        "local_remates_puerta_over3.5+over05_local": [
+          1.45,
+          1.47
+        ],
+        "local_remates_puerta_over3.5+over15": [
+          1.52,
+          1.52
+        ],
+        "over05_local+hcp2_visit": [
+          1.62,
+          1.52
+        ],
+        "over05_local+hcp3_visit": [
+          1.33,
+          1.29
+        ],
+        "over05_visit+hcp2_visit": [
+          1.52,
+          1.44
+        ],
+        "over05_visit+hcp3_visit": [
+          1.39,
+          1.32
+        ],
+        "over05_visit+local_remates_puerta_over2.5": [
+          1.5,
+          1.42
+        ],
+        "over05_visit+local_remates_puerta_over3.5": [
+          1.72,
+          1.65
+        ],
+        "over05_visit+visit_remates_puerta_over2.5": [
+          1.53,
+          1.47
+        ],
+        "over05_visit+visit_remates_puerta_over3.5": [
+          1.91,
+          1.85
+        ],
+        "over15+do1x": [
+          1.7,
+          1.75
+        ],
+        "over15+hcp2_local": [
+          1.45,
+          1.45
+        ],
+        "over15+hcp2_visit": [
+          1.7,
+          1.6
+        ],
+        "over15+hcp3_visit": [
+          1.39,
+          1.35
+        ],
+        "over15+local_remates_puerta_over2.5": [
+          1.34,
+          1.34
+        ],
+        "over15+over05_local": [
+          1.35,
+          1.34
+        ],
+        "over15+over05_visit": [
+          1.47,
+          1.42
+        ],
+        "over15+under45": [
+          1.57,
+          1.57
+        ],
+        "over15+visit_remates_puerta_over2.5": [
+          1.5,
+          1.47
+        ],
+        "over25+btts": [
+          2.0,
+          1.98
+        ],
+        "over25+hcp3_visit": [
+          2.05,
+          1.95
+        ],
+        "over25+local_remates_puerta_over2.5": [
+          1.82,
+          1.8
+        ],
+        "over25+over05_local": [
+          1.8,
+          1.8
+        ],
+        "over25+over05_visit": [
+          1.91,
+          1.87
+        ],
+        "over25+visit_remates_puerta_over2.5": [
+          1.98,
+          1.98
+        ],
+        "under35+hcp2_visit": [
+          1.67,
+          1.65
+        ],
+        "under35+hcp3_visit": [
+          1.5,
+          1.5
+        ],
+        "under45+do1x": [
+          1.6,
+          1.62
+        ],
+        "under45+hcp2_visit": [
+          1.45,
+          1.4
+        ],
+        "under45+hcp3_visit": [
+          1.24,
+          1.23
+        ],
+        "under45+over05_local": [
+          1.5,
+          1.52
+        ],
+        "under45+over05_visit": [
+          1.7,
+          1.62
+        ],
+        "visit_corners_equipo_over2.5+visit_remates_over10.5": [
+          1.37,
+          1.4
+        ],
+        "visit_corners_equipo_over2.5+visit_remates_over11.5": [
+          1.5,
+          1.55
+        ],
+        "visit_remates_over10.5+visit_remates_puerta_over2.5": [
+          1.42,
+          1.44
+        ],
+        "visit_remates_over10.5+visit_remates_puerta_over3.5": [
+          1.78,
+          1.78
+        ],
+        "visit_remates_over11.5+visit_remates_puerta_over3.5": [
+          1.88,
+          1.93
+        ],
+        "visit_remates_puerta_over2.5+over05_local": [
+          1.5,
+          1.52
+        ],
+        "visit_remates_puerta_over3.5+over05_local": [
+          1.95,
+          1.98
+        ],
+        "visit_remates_puerta_over3.5+over15": [
+          1.88,
+          1.87
+        ]
+      },
+      "apuestas_alt": [
+        {
+          "tipo": "PICK",
+          "mercado": "do1x",
+          "linea": null,
+          "etiqueta": "DO Bournemouth o Empate",
+          "cuota": 1.44,
+          "prob": 71.5,
+          "ev_pct": 3.0,
+          "cuota_justa": 1.42,
+          "cuota_segura": 1.57,
+          "acierto_hist": 70.6,
+          "n_hist": 194,
+          "hipotesis": "H6"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "over15",
+          "linea": null,
+          "etiqueta": "Over 1.5",
+          "cuota": 1.25,
+          "prob": 83.1,
+          "ev_pct": 3.9,
+          "hipotesis": "H1"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "over25",
+          "linea": null,
+          "etiqueta": "Over 2.5",
+          "cuota": 1.75,
+          "prob": 61.5,
+          "ev_pct": 7.6,
+          "cuota_justa": 1.56,
+          "cuota_segura": 1.74,
+          "acierto_hist": 64.1,
+          "n_hist": 206,
+          "hipotesis": "H2"
+        },
+        {
+          "tipo": "COMBO",
+          "mercado": "over15+over05_local",
+          "etiqueta": "Over 1.5 + Over 0.5 L",
+          "cuota": 1.34,
+          "prob": 75.8,
+          "ev_pct": 1.5,
+          "patas": [
+            "over15",
+            "over05_local"
+          ],
+          "promovida_combinada": true,
+          "nivel_cruce": "justa",
+          "cuota_justa": 1.27,
+          "cuota_segura": 1.39,
+          "acierto_hist": 78.6,
+          "n_hist": 182
+        },
+        {
+          "tipo": "PUERTA",
+          "mercado": "visit_remates_puerta",
+          "linea": 4.5,
+          "etiqueta": "Brighton Remates a puerta Over 4.5",
+          "lado": "visit",
+          "cuota": 2.45,
+          "prob": 45.9,
+          "ev_pct": 12.5,
+          "gap_media": 0.02,
+          "equipo_favorito": false,
+          "hipotesis": "S1"
+        }
+      ],
+      "igual": false,
+      "cambios": [
+        "COMBO Over 1.5 + Over 0.5 L: cuota 1.35 -> 1.34",
+        "ENTRA PICK DO Bournemouth o Empate (cuota 1.44)",
+        "PICK Over 1.5: cuota 1.26 -> 1.25"
+      ]
+    }
   }
 ];
