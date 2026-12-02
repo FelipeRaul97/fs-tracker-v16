@@ -255155,7 +255155,7 @@ const TRACKER_DATA = [
       "local": 6,
       "visit": 3
     },
-    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'dox2', 1.15), ('PICK', 'over25', 1.31), ('PICK', 'btts', 1.44), ('REMATE', 'local_remates', 2.55), ('PUERTA', 'local_remates_puerta', 3.2)].",
+    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'dox2', 1.15), ('PICK', 'over25', 1.31), ('PICK', 'btts', 1.44), ('REMATE', 'local_remates', 2.55), ('PUERTA', 'local_remates_puerta', 3.2)]. | 2026-12-02: stats_extra completado antes del saque (+16 lineas que Betano publico despues de la carga).",
     "resultado_partido": null,
     "goles_esperados": "3.39",
     "apuestas": [
@@ -258505,6 +258505,166 @@ const TRACKER_DATA = [
           "prob": 85.0,
           "cuota_justa": 1.18,
           "ev_pct": 0.3
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 22.5,
+          "cuota": 1.55,
+          "prob": 46.2,
+          "cuota_justa": 2.16,
+          "ev_pct": -28.4
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 22.5,
+          "cuota": 2.37,
+          "prob": 53.8,
+          "cuota_justa": 1.86,
+          "ev_pct": 27.5
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 23.5,
+          "cuota": 1.72,
+          "prob": 38.3,
+          "cuota_justa": 2.61,
+          "ev_pct": -34.2
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 23.5,
+          "cuota": 2.05,
+          "prob": 61.7,
+          "cuota_justa": 1.62,
+          "ev_pct": 26.5
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 25.5,
+          "cuota": 2.3,
+          "prob": 24.3,
+          "cuota_justa": 4.11,
+          "ev_pct": -44.1
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 25.5,
+          "cuota": 1.57,
+          "prob": 75.7,
+          "cuota_justa": 1.32,
+          "ev_pct": 18.8
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 26.5,
+          "cuota": 2.7,
+          "prob": 18.6,
+          "cuota_justa": 5.36,
+          "ev_pct": -49.7
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 26.5,
+          "cuota": 1.42,
+          "prob": 81.4,
+          "cuota_justa": 1.23,
+          "ev_pct": 15.5
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 12.5,
+          "cuota": 1.57,
+          "prob": 59.3,
+          "cuota_justa": 1.69,
+          "ev_pct": -7.0
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 12.5,
+          "cuota": 2.32,
+          "prob": 40.7,
+          "cuota_justa": 2.45,
+          "ev_pct": -5.5
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 2.32,
+          "prob": 38.6,
+          "cuota_justa": 2.59,
+          "ev_pct": -10.6
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 1.57,
+          "prob": 61.4,
+          "cuota_justa": 1.63,
+          "ev_pct": -3.5
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 9.5,
+          "cuota": 1.53,
+          "prob": 36.8,
+          "cuota_justa": 2.71,
+          "ev_pct": -43.6
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 9.5,
+          "cuota": 2.4,
+          "prob": 63.2,
+          "cuota_justa": 1.58,
+          "ev_pct": 51.6
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 11.5,
+          "cuota": 2.4,
+          "prob": 16.9,
+          "cuota_justa": 5.9,
+          "ev_pct": -59.3
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 11.5,
+          "cuota": 1.53,
+          "prob": 83.1,
+          "cuota_justa": 1.2,
+          "ev_pct": 27.1
         }
       ]
     },
@@ -258534,7 +258694,7 @@ const TRACKER_DATA = [
       "local": 1,
       "visit": 2
     },
-    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'do1x', 1.14), ('PICK', 'over15', 1.11), ('PICK', 'over25', 1.35), ('PICK', 'over35', 1.85), ('PICK', 'btts', 1.5)].",
+    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'do1x', 1.14), ('PICK', 'over15', 1.11), ('PICK', 'over25', 1.35), ('PICK', 'over35', 1.85), ('PICK', 'btts', 1.5)]. | 2026-12-02: stats_extra completado antes del saque (+16 lineas que Betano publico despues de la carga).",
     "resultado_partido": null,
     "goles_esperados": "3.87",
     "apuestas": [
@@ -260871,6 +261031,166 @@ const TRACKER_DATA = [
           "prob": 85.0,
           "cuota_justa": 1.18,
           "ev_pct": 0.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 32.5,
+          "cuota": 1.55,
+          "prob": 55.4,
+          "cuota_justa": 1.81,
+          "ev_pct": -14.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 32.5,
+          "cuota": 2.35,
+          "prob": 44.6,
+          "cuota_justa": 2.24,
+          "ev_pct": 4.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 33.5,
+          "cuota": 1.72,
+          "prob": 49.7,
+          "cuota_justa": 2.01,
+          "ev_pct": -14.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 33.5,
+          "cuota": 2.05,
+          "prob": 50.3,
+          "cuota_justa": 1.99,
+          "ev_pct": 3.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 35.5,
+          "cuota": 2.25,
+          "prob": 38.8,
+          "cuota_justa": 2.58,
+          "ev_pct": -12.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 35.5,
+          "cuota": 1.6,
+          "prob": 61.2,
+          "cuota_justa": 1.63,
+          "ev_pct": -2.0
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 36.5,
+          "cuota": 2.57,
+          "prob": 33.6,
+          "cuota_justa": 2.97,
+          "ev_pct": -13.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 36.5,
+          "cuota": 1.47,
+          "prob": 66.4,
+          "cuota_justa": 1.51,
+          "ev_pct": -2.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.57,
+          "prob": 60.1,
+          "cuota_justa": 1.67,
+          "ev_pct": -5.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 2.32,
+          "prob": 39.9,
+          "cuota_justa": 2.5,
+          "ev_pct": -7.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 2.25,
+          "prob": 43.5,
+          "cuota_justa": 2.3,
+          "ev_pct": -2.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 1.6,
+          "prob": 56.5,
+          "cuota_justa": 1.77,
+          "ev_pct": -9.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 1.62,
+          "prob": 49.3,
+          "cuota_justa": 2.03,
+          "ev_pct": -20.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 2.2,
+          "prob": 50.7,
+          "cuota_justa": 1.97,
+          "ev_pct": 11.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 19.5,
+          "cuota": 2.3,
+          "prob": 34.7,
+          "cuota_justa": 2.88,
+          "ev_pct": -20.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 19.5,
+          "cuota": 1.57,
+          "prob": 65.3,
+          "cuota_justa": 1.53,
+          "ev_pct": 2.6
         }
       ]
     },
@@ -260900,7 +261220,7 @@ const TRACKER_DATA = [
       "local": 11,
       "visit": 20
     },
-    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'over25', 1.55), ('PICK', 'over15', 1.18), ('PICK', 'btts', 1.6)].",
+    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'over25', 1.55), ('PICK', 'over15', 1.18), ('PICK', 'btts', 1.6)]. | 2026-12-02: stats_extra completado antes del saque (+56 lineas que Betano publico despues de la carga).",
     "resultado_partido": null,
     "goles_esperados": "3.43",
     "apuestas": [
@@ -263908,6 +264228,566 @@ const TRACKER_DATA = [
           "prob": 85.5,
           "cuota_justa": 1.17,
           "ev_pct": 0.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 26.5,
+          "cuota": 1.07,
+          "prob": 87.7,
+          "cuota_justa": 1.14,
+          "ev_pct": -6.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 26.5,
+          "cuota": 7.2,
+          "prob": 12.3,
+          "cuota_justa": 8.13,
+          "ev_pct": -11.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 28.5,
+          "cuota": 1.16,
+          "prob": 80.1,
+          "cuota_justa": 1.25,
+          "ev_pct": -7.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 28.5,
+          "cuota": 4.85,
+          "prob": 19.9,
+          "cuota_justa": 5.01,
+          "ev_pct": -3.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 30.5,
+          "cuota": 1.3,
+          "prob": 70.4,
+          "cuota_justa": 1.42,
+          "ev_pct": -8.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 30.5,
+          "cuota": 3.3,
+          "prob": 29.6,
+          "cuota_justa": 3.38,
+          "ev_pct": -2.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 32.5,
+          "cuota": 1.55,
+          "prob": 59.3,
+          "cuota_justa": 1.68,
+          "ev_pct": -8.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 32.5,
+          "cuota": 2.37,
+          "prob": 40.7,
+          "cuota_justa": 2.46,
+          "ev_pct": -3.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 36.5,
+          "cuota": 2.55,
+          "prob": 36.7,
+          "cuota_justa": 2.72,
+          "ev_pct": -6.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 36.5,
+          "cuota": 1.47,
+          "prob": 63.3,
+          "cuota_justa": 1.58,
+          "ev_pct": -7.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 38.5,
+          "cuota": 3.55,
+          "prob": 26.8,
+          "cuota_justa": 3.73,
+          "ev_pct": -4.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 38.5,
+          "cuota": 1.27,
+          "prob": 73.2,
+          "cuota_justa": 1.37,
+          "ev_pct": -7.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 40.5,
+          "cuota": 5.0,
+          "prob": 18.7,
+          "cuota_justa": 5.35,
+          "ev_pct": -6.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 40.5,
+          "cuota": 1.15,
+          "prob": 81.3,
+          "cuota_justa": 1.23,
+          "ev_pct": -6.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 42.5,
+          "cuota": 7.1,
+          "prob": 12.4,
+          "cuota_justa": 8.06,
+          "ev_pct": -11.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 42.5,
+          "cuota": 1.08,
+          "prob": 87.6,
+          "cuota_justa": 1.14,
+          "ev_pct": -5.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.26,
+          "prob": 71.7,
+          "cuota_justa": 1.4,
+          "ev_pct": -9.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 3.65,
+          "prob": 28.3,
+          "cuota_justa": 3.53,
+          "ev_pct": 3.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 1.39,
+          "prob": 64.0,
+          "cuota_justa": 1.56,
+          "ev_pct": -11.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 2.85,
+          "prob": 36.0,
+          "cuota_justa": 2.78,
+          "ev_pct": 2.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 1.6,
+          "prob": 55.9,
+          "cuota_justa": 1.79,
+          "ev_pct": -10.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 2.27,
+          "prob": 44.1,
+          "cuota_justa": 2.27,
+          "ev_pct": 0.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 2.25,
+          "prob": 40.0,
+          "cuota_justa": 2.5,
+          "ev_pct": -10.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 1.6,
+          "prob": 60.0,
+          "cuota_justa": 1.67,
+          "ev_pct": -4.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 19.5,
+          "cuota": 2.75,
+          "prob": 32.7,
+          "cuota_justa": 3.06,
+          "ev_pct": -10.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 19.5,
+          "cuota": 1.42,
+          "prob": 67.3,
+          "cuota_justa": 1.49,
+          "ev_pct": -4.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 20.5,
+          "cuota": 3.45,
+          "prob": 26.2,
+          "cuota_justa": 3.82,
+          "ev_pct": -9.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 20.5,
+          "cuota": 1.28,
+          "prob": 73.8,
+          "cuota_justa": 1.35,
+          "ev_pct": -5.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 13.5,
+          "cuota": 1.25,
+          "prob": 74.8,
+          "cuota_justa": 1.34,
+          "ev_pct": -6.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 13.5,
+          "cuota": 3.75,
+          "prob": 25.2,
+          "cuota_justa": 3.97,
+          "ev_pct": -5.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.38,
+          "prob": 67.2,
+          "cuota_justa": 1.49,
+          "ev_pct": -7.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 2.87,
+          "prob": 32.8,
+          "cuota_justa": 3.05,
+          "ev_pct": -5.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 1.57,
+          "prob": 59.1,
+          "cuota_justa": 1.69,
+          "ev_pct": -7.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 2.3,
+          "prob": 40.9,
+          "cuota_justa": 2.44,
+          "ev_pct": -5.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 2.25,
+          "prob": 42.6,
+          "cuota_justa": 2.35,
+          "ev_pct": -4.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 1.6,
+          "prob": 57.4,
+          "cuota_justa": 1.74,
+          "ev_pct": -8.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 2.8,
+          "prob": 34.9,
+          "cuota_justa": 2.86,
+          "ev_pct": -2.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 1.4,
+          "prob": 65.1,
+          "cuota_justa": 1.54,
+          "ev_pct": -8.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 19.5,
+          "cuota": 3.5,
+          "prob": 28.0,
+          "cuota_justa": 3.57,
+          "ev_pct": -2.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 19.5,
+          "cuota": 1.27,
+          "prob": 72.0,
+          "cuota_justa": 1.39,
+          "ev_pct": -8.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 32.5,
+          "cuota": 1.57,
+          "prob": 53.7,
+          "cuota_justa": 1.86,
+          "ev_pct": -15.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 32.5,
+          "cuota": 2.32,
+          "prob": 46.3,
+          "cuota_justa": 2.16,
+          "ev_pct": 7.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 33.5,
+          "cuota": 1.75,
+          "prob": 48.1,
+          "cuota_justa": 2.08,
+          "ev_pct": -15.9
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 33.5,
+          "cuota": 2.02,
+          "prob": 51.9,
+          "cuota_justa": 1.93,
+          "ev_pct": 4.9
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 35.5,
+          "cuota": 2.25,
+          "prob": 37.2,
+          "cuota_justa": 2.69,
+          "ev_pct": -16.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 35.5,
+          "cuota": 1.6,
+          "prob": 62.8,
+          "cuota_justa": 1.59,
+          "ev_pct": 0.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 36.5,
+          "cuota": 2.62,
+          "prob": 32.1,
+          "cuota_justa": 3.11,
+          "ev_pct": -15.9
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 36.5,
+          "cuota": 1.45,
+          "prob": 67.9,
+          "cuota_justa": 1.47,
+          "ev_pct": -1.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.6,
+          "prob": 49.7,
+          "cuota_justa": 2.01,
+          "ev_pct": -20.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 2.27,
+          "prob": 50.3,
+          "cuota_justa": 1.99,
+          "ev_pct": 14.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 2.3,
+          "prob": 33.2,
+          "cuota_justa": 3.01,
+          "ev_pct": -23.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 1.57,
+          "prob": 66.8,
+          "cuota_justa": 1.5,
+          "ev_pct": 4.9
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 1.62,
+          "prob": 56.5,
+          "cuota_justa": 1.77,
+          "ev_pct": -8.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 2.22,
+          "prob": 43.5,
+          "cuota_justa": 2.3,
+          "ev_pct": -3.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 19.5,
+          "cuota": 2.25,
+          "prob": 41.7,
+          "cuota_justa": 2.4,
+          "ev_pct": -6.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 19.5,
+          "cuota": 1.6,
+          "prob": 58.3,
+          "cuota_justa": 1.72,
+          "ev_pct": -6.8
         }
       ]
     },
@@ -263937,7 +264817,7 @@ const TRACKER_DATA = [
       "local": 2,
       "visit": 7
     },
-    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'do1x', 1.21), ('PICK', 'over15', 1.22), ('PICK', 'over25', 1.65), ('PICK', 'btts', 1.65), ('PUERTA', 'visit_remates_puerta', 2.22)].",
+    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'do1x', 1.21), ('PICK', 'over15', 1.22), ('PICK', 'over25', 1.65), ('PICK', 'btts', 1.65), ('PUERTA', 'visit_remates_puerta', 2.22)]. | 2026-12-02: stats_extra completado antes del saque (+56 lineas que Betano publico despues de la carga).",
     "resultado_partido": null,
     "goles_esperados": "3.06",
     "apuestas": [
@@ -267310,6 +268190,566 @@ const TRACKER_DATA = [
           "prob": 85.5,
           "cuota_justa": 1.17,
           "ev_pct": 0.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 25.5,
+          "cuota": 1.07,
+          "prob": 90.2,
+          "cuota_justa": 1.11,
+          "ev_pct": -3.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 25.5,
+          "cuota": 7.5,
+          "prob": 9.8,
+          "cuota_justa": 10.24,
+          "ev_pct": -26.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 27.5,
+          "cuota": 1.15,
+          "prob": 83.5,
+          "cuota_justa": 1.2,
+          "ev_pct": -4.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 27.5,
+          "cuota": 5.0,
+          "prob": 16.5,
+          "cuota_justa": 6.05,
+          "ev_pct": -17.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 29.5,
+          "cuota": 1.29,
+          "prob": 74.6,
+          "cuota_justa": 1.34,
+          "ev_pct": -3.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 29.5,
+          "cuota": 3.4,
+          "prob": 25.4,
+          "cuota_justa": 3.93,
+          "ev_pct": -13.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 31.5,
+          "cuota": 1.52,
+          "prob": 64.0,
+          "cuota_justa": 1.56,
+          "ev_pct": -2.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 31.5,
+          "cuota": 2.42,
+          "prob": 36.0,
+          "cuota_justa": 2.77,
+          "ev_pct": -12.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 35.5,
+          "cuota": 2.55,
+          "prob": 41.1,
+          "cuota_justa": 2.44,
+          "ev_pct": 4.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 35.5,
+          "cuota": 1.47,
+          "prob": 58.9,
+          "cuota_justa": 1.7,
+          "ev_pct": -13.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 37.5,
+          "cuota": 3.5,
+          "prob": 30.6,
+          "cuota_justa": 3.27,
+          "ev_pct": 7.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 37.5,
+          "cuota": 1.27,
+          "prob": 69.4,
+          "cuota_justa": 1.44,
+          "ev_pct": -11.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 39.5,
+          "cuota": 5.0,
+          "prob": 21.7,
+          "cuota_justa": 4.61,
+          "ev_pct": 8.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 39.5,
+          "cuota": 1.15,
+          "prob": 78.3,
+          "cuota_justa": 1.28,
+          "ev_pct": -10.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 41.5,
+          "cuota": 7.1,
+          "prob": 14.7,
+          "cuota_justa": 6.82,
+          "ev_pct": 4.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 41.5,
+          "cuota": 1.08,
+          "prob": 85.3,
+          "cuota_justa": 1.17,
+          "ev_pct": -7.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 1.29,
+          "prob": 71.5,
+          "cuota_justa": 1.4,
+          "ev_pct": -7.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 3.4,
+          "prob": 28.5,
+          "cuota_justa": 3.51,
+          "ev_pct": -3.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 1.44,
+          "prob": 64.1,
+          "cuota_justa": 1.56,
+          "ev_pct": -7.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 2.67,
+          "prob": 35.9,
+          "cuota_justa": 2.79,
+          "ev_pct": -4.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 1.65,
+          "prob": 56.4,
+          "cuota_justa": 1.77,
+          "ev_pct": -7.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 2.15,
+          "prob": 43.6,
+          "cuota_justa": 2.29,
+          "ev_pct": -6.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 19.5,
+          "cuota": 2.32,
+          "prob": 41.0,
+          "cuota_justa": 2.44,
+          "ev_pct": -4.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 19.5,
+          "cuota": 1.57,
+          "prob": 59.0,
+          "cuota_justa": 1.69,
+          "ev_pct": -7.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 20.5,
+          "cuota": 2.85,
+          "prob": 33.9,
+          "cuota_justa": 2.95,
+          "ev_pct": -3.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 20.5,
+          "cuota": 1.39,
+          "prob": 66.1,
+          "cuota_justa": 1.51,
+          "ev_pct": -8.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 21.5,
+          "cuota": 3.55,
+          "prob": 27.4,
+          "cuota_justa": 3.64,
+          "ev_pct": -2.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 21.5,
+          "cuota": 1.27,
+          "prob": 72.6,
+          "cuota_justa": 1.38,
+          "ev_pct": -7.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 11.5,
+          "cuota": 1.19,
+          "prob": 81.1,
+          "cuota_justa": 1.23,
+          "ev_pct": -3.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 11.5,
+          "cuota": 4.3,
+          "prob": 18.9,
+          "cuota_justa": 5.29,
+          "ev_pct": -18.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 12.5,
+          "cuota": 1.32,
+          "prob": 73.9,
+          "cuota_justa": 1.35,
+          "ev_pct": -2.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 12.5,
+          "cuota": 3.2,
+          "prob": 26.1,
+          "cuota_justa": 3.83,
+          "ev_pct": -16.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 13.5,
+          "cuota": 1.5,
+          "prob": 65.8,
+          "cuota_justa": 1.52,
+          "ev_pct": -1.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 13.5,
+          "cuota": 2.47,
+          "prob": 34.2,
+          "cuota_justa": 2.92,
+          "ev_pct": -15.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 2.12,
+          "prob": 48.4,
+          "cuota_justa": 2.07,
+          "ev_pct": 2.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 1.67,
+          "prob": 51.6,
+          "cuota_justa": 1.94,
+          "ev_pct": -13.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 2.65,
+          "prob": 39.9,
+          "cuota_justa": 2.5,
+          "ev_pct": 5.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 1.44,
+          "prob": 60.1,
+          "cuota_justa": 1.66,
+          "ev_pct": -13.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 3.4,
+          "prob": 32.1,
+          "cuota_justa": 3.11,
+          "ev_pct": 9.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 1.29,
+          "prob": 67.9,
+          "cuota_justa": 1.47,
+          "ev_pct": -12.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 32.5,
+          "cuota": 1.53,
+          "prob": 52.4,
+          "cuota_justa": 1.91,
+          "ev_pct": -19.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 32.5,
+          "cuota": 2.4,
+          "prob": 47.6,
+          "cuota_justa": 2.1,
+          "ev_pct": 14.2
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 33.5,
+          "cuota": 1.7,
+          "prob": 46.7,
+          "cuota_justa": 2.14,
+          "ev_pct": -20.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 33.5,
+          "cuota": 2.07,
+          "prob": 53.3,
+          "cuota_justa": 1.88,
+          "ev_pct": 10.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 35.5,
+          "cuota": 2.15,
+          "prob": 35.9,
+          "cuota_justa": 2.79,
+          "ev_pct": -22.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 35.5,
+          "cuota": 1.65,
+          "prob": 64.1,
+          "cuota_justa": 1.56,
+          "ev_pct": 5.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 36.5,
+          "cuota": 2.5,
+          "prob": 30.9,
+          "cuota_justa": 3.23,
+          "ev_pct": -22.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 36.5,
+          "cuota": 1.5,
+          "prob": 69.1,
+          "cuota_justa": 1.45,
+          "ev_pct": 3.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 13.5,
+          "cuota": 1.55,
+          "prob": 52.1,
+          "cuota_justa": 1.92,
+          "ev_pct": -19.2
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 13.5,
+          "cuota": 2.35,
+          "prob": 47.9,
+          "cuota_justa": 2.09,
+          "ev_pct": 12.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 2.25,
+          "prob": 34.9,
+          "cuota_justa": 2.87,
+          "ev_pct": -21.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 1.6,
+          "prob": 65.1,
+          "cuota_justa": 1.54,
+          "ev_pct": 4.2
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 1.6,
+          "prob": 52.7,
+          "cuota_justa": 1.9,
+          "ev_pct": -15.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 2.27,
+          "prob": 47.3,
+          "cuota_justa": 2.11,
+          "ev_pct": 7.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 20.5,
+          "cuota": 2.2,
+          "prob": 38.4,
+          "cuota_justa": 2.61,
+          "ev_pct": -15.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 20.5,
+          "cuota": 1.62,
+          "prob": 61.6,
+          "cuota_justa": 1.62,
+          "ev_pct": -0.1
         }
       ]
     },
@@ -267339,7 +268779,7 @@ const TRACKER_DATA = [
       "local": 9,
       "visit": 15
     },
-    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'under35', 1.28), ('PICK', 'hcp2_des', 1.29), ('COMBO', 'over15+over05_visit', 1.44)].",
+    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'under35', 1.28), ('PICK', 'hcp2_des', 1.29), ('COMBO', 'over15+over05_visit', 1.44)]. | 2026-12-02: stats_extra completado antes del saque (+56 lineas que Betano publico despues de la carga).",
     "resultado_partido": null,
     "goles_esperados": "2.58",
     "apuestas": [
@@ -270808,6 +272248,566 @@ const TRACKER_DATA = [
           "prob": 85.5,
           "cuota_justa": 1.17,
           "ev_pct": -6.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 29.5,
+          "cuota": 1.07,
+          "prob": 82.7,
+          "cuota_justa": 1.21,
+          "ev_pct": -11.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 29.5,
+          "cuota": 7.5,
+          "prob": 17.3,
+          "cuota_justa": 5.78,
+          "ev_pct": 29.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 31.5,
+          "cuota": 1.14,
+          "prob": 74.0,
+          "cuota_justa": 1.35,
+          "ev_pct": -15.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 31.5,
+          "cuota": 5.1,
+          "prob": 26.0,
+          "cuota_justa": 3.84,
+          "ev_pct": 32.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 33.5,
+          "cuota": 1.27,
+          "prob": 63.7,
+          "cuota_justa": 1.57,
+          "ev_pct": -19.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 33.5,
+          "cuota": 3.55,
+          "prob": 36.3,
+          "cuota_justa": 2.76,
+          "ev_pct": 28.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 35.5,
+          "cuota": 1.47,
+          "prob": 52.6,
+          "cuota_justa": 1.9,
+          "ev_pct": -22.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 35.5,
+          "cuota": 2.55,
+          "prob": 47.4,
+          "cuota_justa": 2.11,
+          "ev_pct": 20.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 39.5,
+          "cuota": 2.32,
+          "prob": 31.5,
+          "cuota_justa": 3.18,
+          "ev_pct": -27.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 39.5,
+          "cuota": 1.57,
+          "prob": 68.5,
+          "cuota_justa": 1.46,
+          "ev_pct": 7.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 41.5,
+          "cuota": 3.1,
+          "prob": 22.7,
+          "cuota_justa": 4.4,
+          "ev_pct": -29.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 41.5,
+          "cuota": 1.34,
+          "prob": 77.3,
+          "cuota_justa": 1.29,
+          "ev_pct": 3.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 43.5,
+          "cuota": 4.3,
+          "prob": 15.7,
+          "cuota_justa": 6.37,
+          "ev_pct": -32.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 43.5,
+          "cuota": 1.19,
+          "prob": 84.3,
+          "cuota_justa": 1.19,
+          "ev_pct": 0.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 45.5,
+          "cuota": 6.0,
+          "prob": 10.4,
+          "cuota_justa": 9.66,
+          "ev_pct": -37.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 45.5,
+          "cuota": 1.11,
+          "prob": 89.6,
+          "cuota_justa": 1.12,
+          "ev_pct": -0.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 13.5,
+          "cuota": 1.22,
+          "prob": 70.8,
+          "cuota_justa": 1.41,
+          "ev_pct": -13.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 13.5,
+          "cuota": 4.05,
+          "prob": 29.2,
+          "cuota_justa": 3.42,
+          "ev_pct": 18.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.34,
+          "prob": 62.6,
+          "cuota_justa": 1.6,
+          "ev_pct": -16.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 3.1,
+          "prob": 37.4,
+          "cuota_justa": 2.67,
+          "ev_pct": 15.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 1.52,
+          "prob": 54.1,
+          "cuota_justa": 1.85,
+          "ev_pct": -17.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 2.42,
+          "prob": 45.9,
+          "cuota_justa": 2.18,
+          "ev_pct": 11.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 2.12,
+          "prob": 37.6,
+          "cuota_justa": 2.66,
+          "ev_pct": -20.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 1.67,
+          "prob": 62.4,
+          "cuota_justa": 1.6,
+          "ev_pct": 4.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 2.57,
+          "prob": 30.2,
+          "cuota_justa": 3.31,
+          "ev_pct": -22.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 1.47,
+          "prob": 69.8,
+          "cuota_justa": 1.43,
+          "ev_pct": 2.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 19.5,
+          "cuota": 3.25,
+          "prob": 23.7,
+          "cuota_justa": 4.22,
+          "ev_pct": -23.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 19.5,
+          "cuota": 1.31,
+          "prob": 76.3,
+          "cuota_justa": 1.31,
+          "ev_pct": -0.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 1.25,
+          "prob": 66.2,
+          "cuota_justa": 1.51,
+          "ev_pct": -17.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 3.65,
+          "prob": 33.8,
+          "cuota_justa": 2.96,
+          "ev_pct": 23.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 1.38,
+          "prob": 58.8,
+          "cuota_justa": 1.7,
+          "ev_pct": -18.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 2.9,
+          "prob": 41.2,
+          "cuota_justa": 2.43,
+          "ev_pct": 19.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 19.5,
+          "cuota": 1.55,
+          "prob": 51.4,
+          "cuota_justa": 1.95,
+          "ev_pct": -20.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 19.5,
+          "cuota": 2.37,
+          "prob": 48.6,
+          "cuota_justa": 2.06,
+          "ev_pct": 15.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 21.5,
+          "cuota": 2.07,
+          "prob": 37.0,
+          "cuota_justa": 2.7,
+          "ev_pct": -23.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 21.5,
+          "cuota": 1.7,
+          "prob": 63.0,
+          "cuota_justa": 1.59,
+          "ev_pct": 7.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 22.5,
+          "cuota": 2.5,
+          "prob": 30.6,
+          "cuota_justa": 3.27,
+          "ev_pct": -23.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 22.5,
+          "cuota": 1.5,
+          "prob": 69.4,
+          "cuota_justa": 1.44,
+          "ev_pct": 4.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 23.5,
+          "cuota": 3.05,
+          "prob": 24.8,
+          "cuota_justa": 4.04,
+          "ev_pct": -24.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 23.5,
+          "cuota": 1.35,
+          "prob": 75.2,
+          "cuota_justa": 1.33,
+          "ev_pct": 1.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 29.5,
+          "cuota": 1.45,
+          "prob": 61.2,
+          "cuota_justa": 1.63,
+          "ev_pct": -11.2
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 29.5,
+          "cuota": 2.65,
+          "prob": 38.8,
+          "cuota_justa": 2.58,
+          "ev_pct": 2.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 30.5,
+          "cuota": 1.6,
+          "prob": 55.4,
+          "cuota_justa": 1.81,
+          "ev_pct": -11.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 30.5,
+          "cuota": 2.25,
+          "prob": 44.6,
+          "cuota_justa": 2.24,
+          "ev_pct": 0.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 32.5,
+          "cuota": 2.05,
+          "prob": 43.7,
+          "cuota_justa": 2.29,
+          "ev_pct": -10.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 32.5,
+          "cuota": 1.72,
+          "prob": 56.3,
+          "cuota_justa": 1.78,
+          "ev_pct": -3.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 33.5,
+          "cuota": 2.35,
+          "prob": 38.1,
+          "cuota_justa": 2.63,
+          "ev_pct": -10.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 33.5,
+          "cuota": 1.55,
+          "prob": 61.9,
+          "cuota_justa": 1.61,
+          "ev_pct": -4.0
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 1.6,
+          "prob": 56.0,
+          "cuota_justa": 1.79,
+          "ev_pct": -10.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 2.25,
+          "prob": 44.0,
+          "cuota_justa": 2.27,
+          "ev_pct": -0.9
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 2.3,
+          "prob": 40.0,
+          "cuota_justa": 2.5,
+          "ev_pct": -8.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 1.57,
+          "prob": 60.0,
+          "cuota_justa": 1.67,
+          "ev_pct": -5.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.65,
+          "prob": 53.1,
+          "cuota_justa": 1.88,
+          "ev_pct": -12.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 2.15,
+          "prob": 46.9,
+          "cuota_justa": 2.13,
+          "ev_pct": 0.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 2.42,
+          "prob": 36.5,
+          "cuota_justa": 2.74,
+          "ev_pct": -11.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 1.52,
+          "prob": 63.5,
+          "cuota_justa": 1.58,
+          "ev_pct": -3.5
         }
       ]
     },
@@ -270837,7 +272837,7 @@ const TRACKER_DATA = [
       "local": 4,
       "visit": 18
     },
-    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'btts', 1.98), ('PICK', 'over15', 1.2), ('PICK', 'over25', 1.6), ('COMBO', 'under45+over05_local', 1.36), ('REMATE', 'visit_remates', 1.95)].",
+    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'btts', 1.98), ('PICK', 'over15', 1.2), ('PICK', 'over25', 1.6), ('COMBO', 'under45+over05_local', 1.36), ('REMATE', 'visit_remates', 1.95)]. | 2026-12-02: stats_extra completado antes del saque (+56 lineas que Betano publico despues de la carga).",
     "resultado_partido": null,
     "goles_esperados": "3.05",
     "apuestas": [
@@ -273783,6 +275783,566 @@ const TRACKER_DATA = [
           "prob": 85.5,
           "cuota_justa": 1.17,
           "ev_pct": 0.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 28.5,
+          "cuota": 1.07,
+          "prob": 91.0,
+          "cuota_justa": 1.1,
+          "ev_pct": -2.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 28.5,
+          "cuota": 7.3,
+          "prob": 9.0,
+          "cuota_justa": 11.17,
+          "ev_pct": -34.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 30.5,
+          "cuota": 1.15,
+          "prob": 85.1,
+          "cuota_justa": 1.17,
+          "ev_pct": -2.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 30.5,
+          "cuota": 5.0,
+          "prob": 14.9,
+          "cuota_justa": 6.73,
+          "ev_pct": -25.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 32.5,
+          "cuota": 1.28,
+          "prob": 77.3,
+          "cuota_justa": 1.29,
+          "ev_pct": -1.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 32.5,
+          "cuota": 3.45,
+          "prob": 22.7,
+          "cuota_justa": 4.41,
+          "ev_pct": -21.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 34.5,
+          "cuota": 1.5,
+          "prob": 67.9,
+          "cuota_justa": 1.47,
+          "ev_pct": 1.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 34.5,
+          "cuota": 2.47,
+          "prob": 32.1,
+          "cuota_justa": 3.12,
+          "ev_pct": -20.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 38.5,
+          "cuota": 2.4,
+          "prob": 46.6,
+          "cuota_justa": 2.15,
+          "ev_pct": 11.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 38.5,
+          "cuota": 1.53,
+          "prob": 53.4,
+          "cuota_justa": 1.87,
+          "ev_pct": -18.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 40.5,
+          "cuota": 3.25,
+          "prob": 36.3,
+          "cuota_justa": 2.76,
+          "ev_pct": 18.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 40.5,
+          "cuota": 1.31,
+          "prob": 63.7,
+          "cuota_justa": 1.57,
+          "ev_pct": -16.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 42.5,
+          "cuota": 4.6,
+          "prob": 27.1,
+          "cuota_justa": 3.69,
+          "ev_pct": 24.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 42.5,
+          "cuota": 1.17,
+          "prob": 72.9,
+          "cuota_justa": 1.37,
+          "ev_pct": -14.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 44.5,
+          "cuota": 6.4,
+          "prob": 19.4,
+          "cuota_justa": 5.17,
+          "ev_pct": 23.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 44.5,
+          "cuota": 1.09,
+          "prob": 80.6,
+          "cuota_justa": 1.24,
+          "ev_pct": -12.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 1.34,
+          "prob": 64.3,
+          "cuota_justa": 1.56,
+          "ev_pct": -13.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 3.1,
+          "prob": 35.7,
+          "cuota_justa": 2.8,
+          "ev_pct": 10.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 1.5,
+          "prob": 56.5,
+          "cuota_justa": 1.77,
+          "ev_pct": -15.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 2.47,
+          "prob": 43.5,
+          "cuota_justa": 2.3,
+          "ev_pct": 7.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 1.72,
+          "prob": 48.7,
+          "cuota_justa": 2.05,
+          "ev_pct": -16.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 2.05,
+          "prob": 51.3,
+          "cuota_justa": 1.95,
+          "ev_pct": 5.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 20.5,
+          "cuota": 2.45,
+          "prob": 34.0,
+          "cuota_justa": 2.94,
+          "ev_pct": -16.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 20.5,
+          "cuota": 1.5,
+          "prob": 66.0,
+          "cuota_justa": 1.52,
+          "ev_pct": -1.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 21.5,
+          "cuota": 3.0,
+          "prob": 27.6,
+          "cuota_justa": 3.63,
+          "ev_pct": -17.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 21.5,
+          "cuota": 1.35,
+          "prob": 72.4,
+          "cuota_justa": 1.38,
+          "ev_pct": -2.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 22.5,
+          "cuota": 3.8,
+          "prob": 21.9,
+          "cuota_justa": 4.56,
+          "ev_pct": -16.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 22.5,
+          "cuota": 1.24,
+          "prob": 78.1,
+          "cuota_justa": 1.28,
+          "ev_pct": -3.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.27,
+          "prob": 82.8,
+          "cuota_justa": 1.21,
+          "ev_pct": 5.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 3.55,
+          "prob": 17.2,
+          "cuota_justa": 5.81,
+          "ev_pct": -38.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 1.42,
+          "prob": 76.9,
+          "cuota_justa": 1.3,
+          "ev_pct": 9.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 2.75,
+          "prob": 23.1,
+          "cuota_justa": 4.33,
+          "ev_pct": -36.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 1.62,
+          "prob": 70.2,
+          "cuota_justa": 1.42,
+          "ev_pct": 13.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 2.22,
+          "prob": 29.8,
+          "cuota_justa": 3.36,
+          "ev_pct": -33.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 2.3,
+          "prob": 55.5,
+          "cuota_justa": 1.8,
+          "ev_pct": 27.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 1.57,
+          "prob": 44.5,
+          "cuota_justa": 2.25,
+          "ev_pct": -30.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 19.5,
+          "cuota": 2.82,
+          "prob": 47.9,
+          "cuota_justa": 2.09,
+          "ev_pct": 35.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 19.5,
+          "cuota": 1.4,
+          "prob": 52.1,
+          "cuota_justa": 1.92,
+          "ev_pct": -27.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 20.5,
+          "cuota": 3.55,
+          "prob": 40.6,
+          "cuota_justa": 2.46,
+          "ev_pct": 44.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 20.5,
+          "cuota": 1.27,
+          "prob": 59.4,
+          "cuota_justa": 1.68,
+          "ev_pct": -24.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 27.5,
+          "cuota": 1.47,
+          "prob": 64.9,
+          "cuota_justa": 1.54,
+          "ev_pct": -4.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 27.5,
+          "cuota": 2.55,
+          "prob": 35.1,
+          "cuota_justa": 2.85,
+          "ev_pct": -10.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 28.5,
+          "cuota": 1.65,
+          "prob": 58.9,
+          "cuota_justa": 1.7,
+          "ev_pct": -2.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 28.5,
+          "cuota": 2.15,
+          "prob": 41.1,
+          "cuota_justa": 2.44,
+          "ev_pct": -11.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 30.5,
+          "cuota": 2.15,
+          "prob": 46.8,
+          "cuota_justa": 2.14,
+          "ev_pct": 0.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 30.5,
+          "cuota": 1.65,
+          "prob": 53.2,
+          "cuota_justa": 1.88,
+          "ev_pct": -12.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 31.5,
+          "cuota": 2.5,
+          "prob": 40.9,
+          "cuota_justa": 2.44,
+          "ev_pct": 2.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 31.5,
+          "cuota": 1.5,
+          "prob": 59.1,
+          "cuota_justa": 1.69,
+          "ev_pct": -11.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 12.5,
+          "cuota": 1.65,
+          "prob": 60.9,
+          "cuota_justa": 1.64,
+          "ev_pct": 0.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 12.5,
+          "cuota": 2.15,
+          "prob": 39.1,
+          "cuota_justa": 2.56,
+          "ev_pct": -15.9
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 2.5,
+          "prob": 42.8,
+          "cuota_justa": 2.34,
+          "ev_pct": 7.0
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 1.5,
+          "prob": 57.2,
+          "cuota_justa": 1.75,
+          "ev_pct": -14.2
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 1.67,
+          "prob": 53.8,
+          "cuota_justa": 1.86,
+          "ev_pct": -10.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 2.12,
+          "prob": 46.2,
+          "cuota_justa": 2.17,
+          "ev_pct": -2.2
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 2.42,
+          "prob": 37.9,
+          "cuota_justa": 2.64,
+          "ev_pct": -8.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 1.52,
+          "prob": 62.1,
+          "cuota_justa": 1.61,
+          "ev_pct": -5.6
         }
       ]
     },
@@ -273812,7 +276372,7 @@ const TRACKER_DATA = [
       "local": 6,
       "visit": 1
     },
-    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'dox2', 1.29), ('PICK', 'under35', 1.4), ('PICK', 'hcp2_des', 1.3), ('PICK', 'hcp3_des', 1.1), ('REMATE', 'local_remates', 2.7), ('PUERTA', 'local_remates_puerta', 3.0)].",
+    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'dox2', 1.29), ('PICK', 'under35', 1.4), ('PICK', 'hcp2_des', 1.3), ('PICK', 'hcp3_des', 1.1), ('REMATE', 'local_remates', 2.7), ('PUERTA', 'local_remates_puerta', 3.0)]. | 2026-12-02: stats_extra completado antes del saque (+56 lineas que Betano publico despues de la carga).",
     "resultado_partido": null,
     "goles_esperados": "2.92",
     "apuestas": [
@@ -277713,6 +280273,566 @@ const TRACKER_DATA = [
           "prob": 85.5,
           "cuota_justa": 1.17,
           "ev_pct": -1.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 25.5,
+          "cuota": 1.07,
+          "prob": 86.5,
+          "cuota_justa": 1.16,
+          "ev_pct": -7.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 25.5,
+          "cuota": 7.5,
+          "prob": 13.5,
+          "cuota_justa": 7.38,
+          "ev_pct": 1.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 27.5,
+          "cuota": 1.15,
+          "prob": 78.1,
+          "cuota_justa": 1.28,
+          "ev_pct": -10.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 27.5,
+          "cuota": 5.0,
+          "prob": 21.9,
+          "cuota_justa": 4.57,
+          "ev_pct": 9.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 29.5,
+          "cuota": 1.29,
+          "prob": 67.7,
+          "cuota_justa": 1.48,
+          "ev_pct": -12.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 29.5,
+          "cuota": 3.4,
+          "prob": 32.3,
+          "cuota_justa": 3.1,
+          "ev_pct": 9.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 31.5,
+          "cuota": 1.52,
+          "prob": 56.1,
+          "cuota_justa": 1.78,
+          "ev_pct": -14.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 31.5,
+          "cuota": 2.42,
+          "prob": 43.9,
+          "cuota_justa": 2.28,
+          "ev_pct": 6.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 35.5,
+          "cuota": 2.55,
+          "prob": 33.2,
+          "cuota_justa": 3.01,
+          "ev_pct": -15.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 35.5,
+          "cuota": 1.47,
+          "prob": 66.8,
+          "cuota_justa": 1.5,
+          "ev_pct": -1.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 37.5,
+          "cuota": 3.5,
+          "prob": 23.6,
+          "cuota_justa": 4.24,
+          "ev_pct": -17.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 37.5,
+          "cuota": 1.27,
+          "prob": 76.4,
+          "cuota_justa": 1.31,
+          "ev_pct": -3.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 39.5,
+          "cuota": 5.0,
+          "prob": 15.9,
+          "cuota_justa": 6.27,
+          "ev_pct": -20.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 39.5,
+          "cuota": 1.15,
+          "prob": 84.1,
+          "cuota_justa": 1.19,
+          "ev_pct": -3.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 41.5,
+          "cuota": 7.1,
+          "prob": 10.2,
+          "cuota_justa": 9.76,
+          "ev_pct": -27.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 41.5,
+          "cuota": 1.08,
+          "prob": 89.8,
+          "cuota_justa": 1.11,
+          "ev_pct": -3.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 12.5,
+          "cuota": 1.23,
+          "prob": 75.6,
+          "cuota_justa": 1.32,
+          "ev_pct": -7.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 12.5,
+          "cuota": 3.9,
+          "prob": 24.4,
+          "cuota_justa": 4.09,
+          "ev_pct": -4.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 13.5,
+          "cuota": 1.37,
+          "prob": 67.7,
+          "cuota_justa": 1.48,
+          "ev_pct": -7.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 13.5,
+          "cuota": 2.95,
+          "prob": 32.3,
+          "cuota_justa": 3.1,
+          "ev_pct": -4.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.57,
+          "prob": 59.2,
+          "cuota_justa": 1.69,
+          "ev_pct": -7.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 2.32,
+          "prob": 40.8,
+          "cuota_justa": 2.45,
+          "ev_pct": -5.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 2.25,
+          "prob": 42.1,
+          "cuota_justa": 2.38,
+          "ev_pct": -5.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 1.6,
+          "prob": 57.9,
+          "cuota_justa": 1.73,
+          "ev_pct": -7.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 2.8,
+          "prob": 34.2,
+          "cuota_justa": 2.93,
+          "ev_pct": -4.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 1.4,
+          "prob": 65.8,
+          "cuota_justa": 1.52,
+          "ev_pct": -7.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 3.55,
+          "prob": 27.0,
+          "cuota_justa": 3.7,
+          "ev_pct": -4.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 1.27,
+          "prob": 73.0,
+          "cuota_justa": 1.37,
+          "ev_pct": -7.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.25,
+          "prob": 67.8,
+          "cuota_justa": 1.47,
+          "ev_pct": -15.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 3.7,
+          "prob": 32.2,
+          "cuota_justa": 3.11,
+          "ev_pct": 19.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 1.39,
+          "prob": 59.7,
+          "cuota_justa": 1.67,
+          "ev_pct": -17.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 2.87,
+          "prob": 40.3,
+          "cuota_justa": 2.48,
+          "ev_pct": 15.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 1.57,
+          "prob": 51.4,
+          "cuota_justa": 1.95,
+          "ev_pct": -19.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 2.3,
+          "prob": 48.6,
+          "cuota_justa": 2.06,
+          "ev_pct": 11.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 2.22,
+          "prob": 35.5,
+          "cuota_justa": 2.81,
+          "ev_pct": -21.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 1.62,
+          "prob": 64.5,
+          "cuota_justa": 1.55,
+          "ev_pct": 4.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 19.5,
+          "cuota": 2.72,
+          "prob": 28.6,
+          "cuota_justa": 3.5,
+          "ev_pct": -22.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 19.5,
+          "cuota": 1.42,
+          "prob": 71.4,
+          "cuota_justa": 1.4,
+          "ev_pct": 1.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 20.5,
+          "cuota": 3.4,
+          "prob": 22.4,
+          "cuota_justa": 4.46,
+          "ev_pct": -23.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 20.5,
+          "cuota": 1.29,
+          "prob": 77.6,
+          "cuota_justa": 1.29,
+          "ev_pct": 0.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 27.5,
+          "cuota": 1.44,
+          "prob": 62.8,
+          "cuota_justa": 1.59,
+          "ev_pct": -9.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 27.5,
+          "cuota": 2.67,
+          "prob": 37.2,
+          "cuota_justa": 2.69,
+          "ev_pct": -0.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 28.5,
+          "cuota": 1.6,
+          "prob": 56.7,
+          "cuota_justa": 1.76,
+          "ev_pct": -9.2
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 28.5,
+          "cuota": 2.27,
+          "prob": 43.3,
+          "cuota_justa": 2.31,
+          "ev_pct": -1.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 30.5,
+          "cuota": 2.05,
+          "prob": 44.5,
+          "cuota_justa": 2.24,
+          "ev_pct": -8.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 30.5,
+          "cuota": 1.72,
+          "prob": 55.5,
+          "cuota_justa": 1.8,
+          "ev_pct": -4.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 31.5,
+          "cuota": 2.4,
+          "prob": 38.7,
+          "cuota_justa": 2.58,
+          "ev_pct": -7.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 31.5,
+          "cuota": 1.53,
+          "prob": 61.3,
+          "cuota_justa": 1.63,
+          "ev_pct": -6.2
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.7,
+          "prob": 50.5,
+          "cuota_justa": 1.98,
+          "ev_pct": -14.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 2.07,
+          "prob": 49.5,
+          "cuota_justa": 2.02,
+          "ev_pct": 2.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 2.5,
+          "prob": 34.0,
+          "cuota_justa": 2.94,
+          "ev_pct": -14.9
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 1.5,
+          "prob": 66.0,
+          "cuota_justa": 1.52,
+          "ev_pct": -1.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 13.5,
+          "cuota": 1.55,
+          "prob": 60.6,
+          "cuota_justa": 1.65,
+          "ev_pct": -6.0
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 13.5,
+          "cuota": 2.35,
+          "prob": 39.4,
+          "cuota_justa": 2.54,
+          "ev_pct": -7.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 2.25,
+          "prob": 43.4,
+          "cuota_justa": 2.3,
+          "ev_pct": -2.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 1.6,
+          "prob": 56.6,
+          "cuota_justa": 1.77,
+          "ev_pct": -9.4
         }
       ]
     },
@@ -277742,7 +280862,7 @@ const TRACKER_DATA = [
       "local": 12,
       "visit": 19
     },
-    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'do1x', 1.47), ('PICK', 'over15', 1.18), ('PICK', 'over25', 1.55), ('COMBO', 'over15+over05_local', 1.27)].",
+    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'do1x', 1.47), ('PICK', 'over15', 1.18), ('PICK', 'over25', 1.55), ('COMBO', 'over15+over05_local', 1.27)]. | 2026-12-02: stats_extra completado antes del saque (+56 lineas que Betano publico despues de la carga).",
     "resultado_partido": null,
     "goles_esperados": "3.30",
     "apuestas": [
@@ -281645,6 +284765,566 @@ const TRACKER_DATA = [
           "prob": 85.5,
           "cuota_justa": 1.17,
           "ev_pct": 0.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 25.5,
+          "cuota": 1.07,
+          "prob": 90.2,
+          "cuota_justa": 1.11,
+          "ev_pct": -3.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 25.5,
+          "cuota": 7.5,
+          "prob": 9.8,
+          "cuota_justa": 10.23,
+          "ev_pct": -26.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 27.5,
+          "cuota": 1.15,
+          "prob": 83.5,
+          "cuota_justa": 1.2,
+          "ev_pct": -4.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 27.5,
+          "cuota": 5.0,
+          "prob": 16.5,
+          "cuota_justa": 6.04,
+          "ev_pct": -17.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 29.5,
+          "cuota": 1.29,
+          "prob": 74.5,
+          "cuota_justa": 1.34,
+          "ev_pct": -3.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 29.5,
+          "cuota": 3.4,
+          "prob": 25.5,
+          "cuota_justa": 3.93,
+          "ev_pct": -13.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 31.5,
+          "cuota": 1.52,
+          "prob": 63.9,
+          "cuota_justa": 1.56,
+          "ev_pct": -2.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 31.5,
+          "cuota": 2.42,
+          "prob": 36.1,
+          "cuota_justa": 2.77,
+          "ev_pct": -12.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 35.5,
+          "cuota": 2.55,
+          "prob": 41.0,
+          "cuota_justa": 2.44,
+          "ev_pct": 4.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 35.5,
+          "cuota": 1.47,
+          "prob": 59.0,
+          "cuota_justa": 1.69,
+          "ev_pct": -13.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 37.5,
+          "cuota": 3.5,
+          "prob": 30.5,
+          "cuota_justa": 3.28,
+          "ev_pct": 6.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 37.5,
+          "cuota": 1.27,
+          "prob": 69.5,
+          "cuota_justa": 1.44,
+          "ev_pct": -11.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 39.5,
+          "cuota": 5.0,
+          "prob": 21.6,
+          "cuota_justa": 4.62,
+          "ev_pct": 8.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 39.5,
+          "cuota": 1.15,
+          "prob": 78.4,
+          "cuota_justa": 1.28,
+          "ev_pct": -9.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 41.5,
+          "cuota": 7.1,
+          "prob": 14.6,
+          "cuota_justa": 6.85,
+          "ev_pct": 3.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 41.5,
+          "cuota": 1.08,
+          "prob": 85.4,
+          "cuota_justa": 1.17,
+          "ev_pct": -7.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 13.5,
+          "cuota": 1.24,
+          "prob": 72.8,
+          "cuota_justa": 1.37,
+          "ev_pct": -9.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 13.5,
+          "cuota": 3.8,
+          "prob": 27.2,
+          "cuota_justa": 3.67,
+          "ev_pct": 3.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.38,
+          "prob": 64.9,
+          "cuota_justa": 1.54,
+          "ev_pct": -10.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 2.92,
+          "prob": 35.1,
+          "cuota_justa": 2.85,
+          "ev_pct": 2.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 1.57,
+          "prob": 56.5,
+          "cuota_justa": 1.77,
+          "ev_pct": -11.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 2.3,
+          "prob": 43.5,
+          "cuota_justa": 2.3,
+          "ev_pct": 0.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 2.22,
+          "prob": 40.0,
+          "cuota_justa": 2.5,
+          "ev_pct": -11.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 1.62,
+          "prob": 60.0,
+          "cuota_justa": 1.67,
+          "ev_pct": -2.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 2.75,
+          "prob": 32.4,
+          "cuota_justa": 3.08,
+          "ev_pct": -10.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 1.42,
+          "prob": 67.6,
+          "cuota_justa": 1.48,
+          "ev_pct": -4.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 19.5,
+          "cuota": 3.45,
+          "prob": 25.7,
+          "cuota_justa": 3.89,
+          "ev_pct": -11.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 19.5,
+          "cuota": 1.28,
+          "prob": 74.3,
+          "cuota_justa": 1.35,
+          "ev_pct": -4.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 13.5,
+          "cuota": 1.24,
+          "prob": 79.3,
+          "cuota_justa": 1.26,
+          "ev_pct": -1.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 13.5,
+          "cuota": 3.8,
+          "prob": 20.7,
+          "cuota_justa": 4.83,
+          "ev_pct": -21.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.38,
+          "prob": 72.4,
+          "cuota_justa": 1.38,
+          "ev_pct": -0.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 2.92,
+          "prob": 27.6,
+          "cuota_justa": 3.63,
+          "ev_pct": -19.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 1.57,
+          "prob": 64.8,
+          "cuota_justa": 1.54,
+          "ev_pct": 1.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 2.3,
+          "prob": 35.2,
+          "cuota_justa": 2.84,
+          "ev_pct": -19.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 2.22,
+          "prob": 48.7,
+          "cuota_justa": 2.05,
+          "ev_pct": 8.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 1.62,
+          "prob": 51.3,
+          "cuota_justa": 1.95,
+          "ev_pct": -16.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 2.75,
+          "prob": 40.9,
+          "cuota_justa": 2.45,
+          "ev_pct": 12.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 1.42,
+          "prob": 59.1,
+          "cuota_justa": 1.69,
+          "ev_pct": -16.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 19.5,
+          "cuota": 3.45,
+          "prob": 33.6,
+          "cuota_justa": 2.98,
+          "ev_pct": 15.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 19.5,
+          "cuota": 1.28,
+          "prob": 66.4,
+          "cuota_justa": 1.5,
+          "ev_pct": -14.9
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 28.5,
+          "cuota": 1.44,
+          "prob": 61.7,
+          "cuota_justa": 1.62,
+          "ev_pct": -11.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 28.5,
+          "cuota": 2.65,
+          "prob": 38.3,
+          "cuota_justa": 2.61,
+          "ev_pct": 1.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 29.5,
+          "cuota": 1.6,
+          "prob": 55.8,
+          "cuota_justa": 1.79,
+          "ev_pct": -10.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 29.5,
+          "cuota": 2.25,
+          "prob": 44.2,
+          "cuota_justa": 2.26,
+          "ev_pct": -0.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 31.5,
+          "cuota": 2.05,
+          "prob": 43.8,
+          "cuota_justa": 2.28,
+          "ev_pct": -10.2
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 31.5,
+          "cuota": 1.72,
+          "prob": 56.2,
+          "cuota_justa": 1.78,
+          "ev_pct": -3.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 32.5,
+          "cuota": 2.37,
+          "prob": 38.1,
+          "cuota_justa": 2.62,
+          "ev_pct": -9.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 32.5,
+          "cuota": 1.55,
+          "prob": 61.9,
+          "cuota_justa": 1.62,
+          "ev_pct": -4.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 12.5,
+          "cuota": 1.6,
+          "prob": 63.8,
+          "cuota_justa": 1.57,
+          "ev_pct": 2.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 12.5,
+          "cuota": 2.25,
+          "prob": 36.2,
+          "cuota_justa": 2.76,
+          "ev_pct": -18.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 2.4,
+          "prob": 46.0,
+          "cuota_justa": 2.18,
+          "ev_pct": 10.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 1.53,
+          "prob": 54.0,
+          "cuota_justa": 1.85,
+          "ev_pct": -17.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 1.62,
+          "prob": 46.7,
+          "cuota_justa": 2.14,
+          "ev_pct": -24.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 2.2,
+          "prob": 53.3,
+          "cuota_justa": 1.88,
+          "ev_pct": 17.2
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 2.32,
+          "prob": 31.7,
+          "cuota_justa": 3.15,
+          "ev_pct": -26.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 1.57,
+          "prob": 68.3,
+          "cuota_justa": 1.46,
+          "ev_pct": 7.2
         }
       ]
     },
@@ -281674,7 +285354,7 @@ const TRACKER_DATA = [
       "local": 13,
       "visit": 10
     },
-    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'over15', 1.27), ('PICK', 'over25', 1.82), ('REMATE', 'visit_remates', 1.75), ('PUERTA', 'visit_remates_puerta', 2.67)].",
+    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'over15', 1.27), ('PICK', 'over25', 1.82), ('REMATE', 'visit_remates', 1.75), ('PUERTA', 'visit_remates_puerta', 2.67)]. | 2026-12-02: stats_extra completado antes del saque (+56 lineas que Betano publico despues de la carga).",
     "resultado_partido": null,
     "goles_esperados": "3.04",
     "apuestas": [
@@ -285654,6 +289334,566 @@ const TRACKER_DATA = [
           "prob": 85.5,
           "cuota_justa": 1.17,
           "ev_pct": 0.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 22.5,
+          "cuota": 1.06,
+          "prob": 92.8,
+          "cuota_justa": 1.08,
+          "ev_pct": -1.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 22.5,
+          "cuota": 8.0,
+          "prob": 7.2,
+          "cuota_justa": 13.9,
+          "ev_pct": -42.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 24.5,
+          "cuota": 1.13,
+          "prob": 86.8,
+          "cuota_justa": 1.15,
+          "ev_pct": -1.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 24.5,
+          "cuota": 5.4,
+          "prob": 13.2,
+          "cuota_justa": 7.59,
+          "ev_pct": -28.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 26.5,
+          "cuota": 1.27,
+          "prob": 78.4,
+          "cuota_justa": 1.28,
+          "ev_pct": -0.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 26.5,
+          "cuota": 3.55,
+          "prob": 21.6,
+          "cuota_justa": 4.63,
+          "ev_pct": -23.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 28.5,
+          "cuota": 1.52,
+          "prob": 67.9,
+          "cuota_justa": 1.47,
+          "ev_pct": 3.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 28.5,
+          "cuota": 2.45,
+          "prob": 32.1,
+          "cuota_justa": 3.11,
+          "ev_pct": -21.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 32.5,
+          "cuota": 2.57,
+          "prob": 43.9,
+          "cuota_justa": 2.28,
+          "ev_pct": 12.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 32.5,
+          "cuota": 1.47,
+          "prob": 56.1,
+          "cuota_justa": 1.78,
+          "ev_pct": -17.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 34.5,
+          "cuota": 3.65,
+          "prob": 32.6,
+          "cuota_justa": 3.06,
+          "ev_pct": 19.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 34.5,
+          "cuota": 1.26,
+          "prob": 67.4,
+          "cuota_justa": 1.48,
+          "ev_pct": -15.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 36.5,
+          "cuota": 5.3,
+          "prob": 23.0,
+          "cuota_justa": 4.35,
+          "ev_pct": 21.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 36.5,
+          "cuota": 1.14,
+          "prob": 77.0,
+          "cuota_justa": 1.3,
+          "ev_pct": -12.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 38.5,
+          "cuota": 7.6,
+          "prob": 15.3,
+          "cuota_justa": 6.52,
+          "ev_pct": 16.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 38.5,
+          "cuota": 1.07,
+          "prob": 84.7,
+          "cuota_justa": 1.18,
+          "ev_pct": -9.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 13.5,
+          "cuota": 1.32,
+          "prob": 72.1,
+          "cuota_justa": 1.39,
+          "ev_pct": -4.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 13.5,
+          "cuota": 3.2,
+          "prob": 27.9,
+          "cuota_justa": 3.58,
+          "ev_pct": -10.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.5,
+          "prob": 64.1,
+          "cuota_justa": 1.56,
+          "ev_pct": -3.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 2.5,
+          "prob": 35.9,
+          "cuota_justa": 2.78,
+          "ev_pct": -10.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 2.07,
+          "prob": 47.2,
+          "cuota_justa": 2.12,
+          "ev_pct": -2.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 1.7,
+          "prob": 52.8,
+          "cuota_justa": 1.9,
+          "ev_pct": -10.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 2.57,
+          "prob": 39.1,
+          "cuota_justa": 2.56,
+          "ev_pct": 0.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 1.47,
+          "prob": 60.9,
+          "cuota_justa": 1.64,
+          "ev_pct": -10.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 3.25,
+          "prob": 31.7,
+          "cuota_justa": 3.16,
+          "ev_pct": 2.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 1.31,
+          "prob": 68.3,
+          "cuota_justa": 1.46,
+          "ev_pct": -10.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 19.5,
+          "cuota": 4.15,
+          "prob": 25.0,
+          "cuota_justa": 4.0,
+          "ev_pct": 3.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 19.5,
+          "cuota": 1.2,
+          "prob": 75.0,
+          "cuota_justa": 1.33,
+          "ev_pct": -10.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 11.5,
+          "cuota": 1.25,
+          "prob": 79.4,
+          "cuota_justa": 1.26,
+          "ev_pct": -0.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 11.5,
+          "cuota": 3.7,
+          "prob": 20.6,
+          "cuota_justa": 4.86,
+          "ev_pct": -23.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 12.5,
+          "cuota": 1.4,
+          "prob": 71.9,
+          "cuota_justa": 1.39,
+          "ev_pct": 0.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 12.5,
+          "cuota": 2.8,
+          "prob": 28.1,
+          "cuota_justa": 3.55,
+          "ev_pct": -21.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 13.5,
+          "cuota": 1.62,
+          "prob": 63.5,
+          "cuota_justa": 1.58,
+          "ev_pct": 2.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 13.5,
+          "cuota": 2.2,
+          "prob": 36.5,
+          "cuota_justa": 2.74,
+          "ev_pct": -19.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 2.42,
+          "prob": 45.8,
+          "cuota_justa": 2.18,
+          "ev_pct": 10.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 1.52,
+          "prob": 54.2,
+          "cuota_justa": 1.85,
+          "ev_pct": -17.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 3.1,
+          "prob": 37.4,
+          "cuota_justa": 2.67,
+          "ev_pct": 16.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 1.34,
+          "prob": 62.6,
+          "cuota_justa": 1.6,
+          "ev_pct": -16.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 4.0,
+          "prob": 29.8,
+          "cuota_justa": 3.36,
+          "ev_pct": 19.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 1.22,
+          "prob": 70.2,
+          "cuota_justa": 1.42,
+          "ev_pct": -14.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 32.5,
+          "cuota": 1.53,
+          "prob": 54.5,
+          "cuota_justa": 1.84,
+          "ev_pct": -16.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 32.5,
+          "cuota": 2.4,
+          "prob": 45.5,
+          "cuota_justa": 2.2,
+          "ev_pct": 9.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 33.5,
+          "cuota": 1.7,
+          "prob": 48.8,
+          "cuota_justa": 2.05,
+          "ev_pct": -17.0
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 33.5,
+          "cuota": 2.07,
+          "prob": 51.2,
+          "cuota_justa": 1.95,
+          "ev_pct": 6.0
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 35.5,
+          "cuota": 2.15,
+          "prob": 37.9,
+          "cuota_justa": 2.64,
+          "ev_pct": -18.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 35.5,
+          "cuota": 1.65,
+          "prob": 62.1,
+          "cuota_justa": 1.61,
+          "ev_pct": 2.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 36.5,
+          "cuota": 2.5,
+          "prob": 32.8,
+          "cuota_justa": 3.05,
+          "ev_pct": -18.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 36.5,
+          "cuota": 1.5,
+          "prob": 67.2,
+          "cuota_justa": 1.49,
+          "ev_pct": 0.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 1.62,
+          "prob": 49.2,
+          "cuota_justa": 2.03,
+          "ev_pct": -20.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 2.2,
+          "prob": 50.8,
+          "cuota_justa": 1.97,
+          "ev_pct": 11.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 2.35,
+          "prob": 33.4,
+          "cuota_justa": 2.99,
+          "ev_pct": -21.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 1.55,
+          "prob": 66.6,
+          "cuota_justa": 1.5,
+          "ev_pct": 3.2
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 1.53,
+          "prob": 58.2,
+          "cuota_justa": 1.72,
+          "ev_pct": -11.0
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 2.42,
+          "prob": 41.8,
+          "cuota_justa": 2.39,
+          "ev_pct": 1.2
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 2.1,
+          "prob": 42.8,
+          "cuota_justa": 2.33,
+          "ev_pct": -10.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 1.67,
+          "prob": 57.2,
+          "cuota_justa": 1.75,
+          "ev_pct": -4.5
         }
       ]
     },
@@ -285683,7 +289923,7 @@ const TRACKER_DATA = [
       "local": 5,
       "visit": 3
     },
-    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'over15', 1.26), ('PICK', 'over25', 1.75), ('COMBO', 'over15+over05_local', 1.35), ('PUERTA', 'visit_remates_puerta', 2.45)].",
+    "notas": "2026-12-02: rejilla de lineas ampliada (remates a 27.5, a puerta 10.5, corners equipo 10.5); entrada reclasificada antes del saque. Apuestas antes: [('PICK', 'over15', 1.26), ('PICK', 'over25', 1.75), ('COMBO', 'over15+over05_local', 1.35), ('PUERTA', 'visit_remates_puerta', 2.45)]. | 2026-12-02: stats_extra completado antes del saque (+56 lineas que Betano publico despues de la carga).",
     "resultado_partido": null,
     "goles_esperados": "3.18",
     "apuestas": [
@@ -289755,6 +293995,566 @@ const TRACKER_DATA = [
           "prob": 85.5,
           "cuota_justa": 1.17,
           "ev_pct": -1.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 31.5,
+          "cuota": 1.09,
+          "prob": 80.7,
+          "cuota_justa": 1.24,
+          "ev_pct": -12.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 31.5,
+          "cuota": 6.6,
+          "prob": 19.3,
+          "cuota_justa": 5.18,
+          "ev_pct": 27.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 33.5,
+          "cuota": 1.17,
+          "prob": 71.8,
+          "cuota_justa": 1.39,
+          "ev_pct": -16.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 33.5,
+          "cuota": 4.6,
+          "prob": 28.2,
+          "cuota_justa": 3.55,
+          "ev_pct": 29.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 35.5,
+          "cuota": 1.32,
+          "prob": 61.6,
+          "cuota_justa": 1.62,
+          "ev_pct": -18.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 35.5,
+          "cuota": 3.2,
+          "prob": 38.4,
+          "cuota_justa": 2.61,
+          "ev_pct": 22.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 37.5,
+          "cuota": 1.55,
+          "prob": 50.8,
+          "cuota_justa": 1.97,
+          "ev_pct": -21.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 37.5,
+          "cuota": 2.37,
+          "prob": 49.2,
+          "cuota_justa": 2.03,
+          "ev_pct": 16.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 41.5,
+          "cuota": 2.47,
+          "prob": 30.5,
+          "cuota_justa": 3.28,
+          "ev_pct": -24.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 41.5,
+          "cuota": 1.5,
+          "prob": 69.5,
+          "cuota_justa": 1.44,
+          "ev_pct": 4.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 43.5,
+          "cuota": 3.3,
+          "prob": 22.1,
+          "cuota_justa": 4.53,
+          "ev_pct": -27.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 43.5,
+          "cuota": 1.3,
+          "prob": 77.9,
+          "cuota_justa": 1.28,
+          "ev_pct": 1.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 45.5,
+          "cuota": 4.6,
+          "prob": 15.4,
+          "cuota_justa": 6.51,
+          "ev_pct": -29.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 45.5,
+          "cuota": 1.17,
+          "prob": 84.6,
+          "cuota_justa": 1.18,
+          "ev_pct": -1.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 47.5,
+          "cuota": 6.4,
+          "prob": 10.2,
+          "cuota_justa": 9.78,
+          "ev_pct": -34.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 47.5,
+          "cuota": 1.09,
+          "prob": 89.8,
+          "cuota_justa": 1.11,
+          "ev_pct": -2.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 1.33,
+          "prob": 63.9,
+          "cuota_justa": 1.56,
+          "ev_pct": -15.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 3.15,
+          "prob": 36.1,
+          "cuota_justa": 2.77,
+          "ev_pct": 13.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 1.5,
+          "prob": 56.2,
+          "cuota_justa": 1.78,
+          "ev_pct": -15.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 2.5,
+          "prob": 43.8,
+          "cuota_justa": 2.28,
+          "ev_pct": 9.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 1.7,
+          "prob": 48.3,
+          "cuota_justa": 2.07,
+          "ev_pct": -17.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 2.07,
+          "prob": 51.7,
+          "cuota_justa": 1.94,
+          "ev_pct": 6.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 20.5,
+          "cuota": 2.42,
+          "prob": 33.7,
+          "cuota_justa": 2.97,
+          "ev_pct": -18.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 20.5,
+          "cuota": 1.52,
+          "prob": 66.3,
+          "cuota_justa": 1.51,
+          "ev_pct": 0.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 21.5,
+          "cuota": 2.95,
+          "prob": 27.3,
+          "cuota_justa": 3.67,
+          "ev_pct": -19.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 21.5,
+          "cuota": 1.36,
+          "prob": 72.7,
+          "cuota_justa": 1.37,
+          "ev_pct": -1.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 22.5,
+          "cuota": 3.7,
+          "prob": 21.6,
+          "cuota_justa": 4.62,
+          "ev_pct": -20.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 22.5,
+          "cuota": 1.25,
+          "prob": 78.4,
+          "cuota_justa": 1.28,
+          "ev_pct": -2.0
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 1.34,
+          "prob": 61.8,
+          "cuota_justa": 1.62,
+          "ev_pct": -17.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 3.1,
+          "prob": 38.2,
+          "cuota_justa": 2.62,
+          "ev_pct": 18.4
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 1.5,
+          "prob": 54.2,
+          "cuota_justa": 1.84,
+          "ev_pct": -18.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 2.5,
+          "prob": 45.8,
+          "cuota_justa": 2.18,
+          "ev_pct": 14.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 19.5,
+          "cuota": 1.7,
+          "prob": 46.6,
+          "cuota_justa": 2.14,
+          "ev_pct": -20.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 19.5,
+          "cuota": 2.07,
+          "prob": 53.4,
+          "cuota_justa": 1.87,
+          "ev_pct": 10.5
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 21.5,
+          "cuota": 2.4,
+          "prob": 32.5,
+          "cuota_justa": 3.07,
+          "ev_pct": -21.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 21.5,
+          "cuota": 1.53,
+          "prob": 67.5,
+          "cuota_justa": 1.48,
+          "ev_pct": 3.2
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 22.5,
+          "cuota": 2.92,
+          "prob": 26.4,
+          "cuota_justa": 3.79,
+          "ev_pct": -22.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 22.5,
+          "cuota": 1.37,
+          "prob": 73.6,
+          "cuota_justa": 1.36,
+          "ev_pct": 0.8
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 23.5,
+          "cuota": 3.65,
+          "prob": 21.0,
+          "cuota_justa": 4.76,
+          "ev_pct": -23.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 23.5,
+          "cuota": 1.26,
+          "prob": 79.0,
+          "cuota_justa": 1.27,
+          "ev_pct": -0.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 27.5,
+          "cuota": 1.44,
+          "prob": 64.4,
+          "cuota_justa": 1.55,
+          "ev_pct": -7.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 27.5,
+          "cuota": 2.67,
+          "prob": 35.6,
+          "cuota_justa": 2.81,
+          "ev_pct": -4.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 28.5,
+          "cuota": 1.6,
+          "prob": 58.4,
+          "cuota_justa": 1.71,
+          "ev_pct": -6.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 28.5,
+          "cuota": 2.27,
+          "prob": 41.6,
+          "cuota_justa": 2.4,
+          "ev_pct": -5.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 30.5,
+          "cuota": 2.05,
+          "prob": 46.2,
+          "cuota_justa": 2.16,
+          "ev_pct": -5.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 30.5,
+          "cuota": 1.72,
+          "prob": 53.8,
+          "cuota_justa": 1.86,
+          "ev_pct": -7.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 31.5,
+          "cuota": 2.4,
+          "prob": 40.3,
+          "cuota_justa": 2.48,
+          "ev_pct": -3.2
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 31.5,
+          "cuota": 1.53,
+          "prob": 59.7,
+          "cuota_justa": 1.68,
+          "ev_pct": -8.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 13.5,
+          "cuota": 1.5,
+          "prob": 63.2,
+          "cuota_justa": 1.58,
+          "ev_pct": -5.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 13.5,
+          "cuota": 2.5,
+          "prob": 36.8,
+          "cuota_justa": 2.71,
+          "ev_pct": -7.9
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 2.1,
+          "prob": 46.1,
+          "cuota_justa": 2.17,
+          "ev_pct": -3.2
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 1.67,
+          "prob": 53.9,
+          "cuota_justa": 1.85,
+          "ev_pct": -9.9
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 13.5,
+          "cuota": 1.5,
+          "prob": 59.0,
+          "cuota_justa": 1.7,
+          "ev_pct": -11.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 13.5,
+          "cuota": 2.45,
+          "prob": 41.0,
+          "cuota_justa": 2.44,
+          "ev_pct": 0.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 2.15,
+          "prob": 41.7,
+          "cuota_justa": 2.4,
+          "ev_pct": -10.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 1.65,
+          "prob": 58.3,
+          "cuota_justa": 1.71,
+          "ev_pct": -3.7
         }
       ]
     },
