@@ -258669,7 +258669,833 @@ const TRACKER_DATA = [
       ]
     },
     "id_origen": "265",
-    "reglas_d2": "hipotesis-2026-11-02"
+    "reglas_d2": "hipotesis-2026-11-02",
+    "cierre": {
+      "capturado": "2026-12-02T12:22:28-05:00",
+      "minutos_antes": 37.5,
+      "fuente": "betano",
+      "n_ini": 189,
+      "n_fin": 184,
+      "n_comun": 184,
+      "mov": {
+        "BTTS": [
+          1.44,
+          1.45
+        ],
+        "DO Empate o Real Madrid": [
+          1.15,
+          1.14
+        ],
+        "DO Real Sociedad o Empate": [
+          2.85,
+          3.0
+        ],
+        "Empate": [
+          5.2,
+          5.3
+        ],
+        "Local Faltas Over 12.5": [
+          1.57,
+          1.57
+        ],
+        "Local Faltas Over 13.5": [
+          1.88,
+          1.88
+        ],
+        "Local Faltas Over 14.5": [
+          2.32,
+          2.32
+        ],
+        "Local Faltas Under 12.5": [
+          2.32,
+          2.32
+        ],
+        "Local Faltas Under 13.5": [
+          1.87,
+          1.87
+        ],
+        "Local Faltas Under 14.5": [
+          1.57,
+          1.57
+        ],
+        "Local Offsides Over 0.5": [
+          1.23,
+          1.23
+        ],
+        "Local Offsides Over 1.5": [
+          2.0,
+          2.0
+        ],
+        "Local Offsides Over 2.5": [
+          3.95,
+          3.95
+        ],
+        "Local Offsides Under 0.5": [
+          3.95,
+          3.95
+        ],
+        "Local Offsides Under 1.5": [
+          1.75,
+          1.75
+        ],
+        "Local Offsides Under 2.5": [
+          1.23,
+          1.23
+        ],
+        "Local Tackles Over 17.5": [
+          1.67,
+          1.67
+        ],
+        "Local Tackles Over 18.5": [
+          1.95,
+          1.95
+        ],
+        "Local Tackles Over 19.5": [
+          2.35,
+          2.35
+        ],
+        "Local Tackles Under 17.5": [
+          2.12,
+          2.12
+        ],
+        "Local Tackles Under 18.5": [
+          1.78,
+          1.78
+        ],
+        "Local Tackles Under 19.5": [
+          1.55,
+          1.55
+        ],
+        "Over 0.5 Real Madrid": [
+          1.05,
+          1.05
+        ],
+        "Over 0.5 Real Sociedad": [
+          1.35,
+          1.38
+        ],
+        "Over 1.5": [
+          1.09,
+          1.1
+        ],
+        "Over 2.5": [
+          1.31,
+          1.31
+        ],
+        "Over 3.5": [
+          1.75,
+          1.75
+        ],
+        "Over 6.5 corners": [
+          1.08,
+          1.07
+        ],
+        "Over 7.5 corners": [
+          1.17,
+          1.15
+        ],
+        "Real Madrid Corners equipo Over 3.5": [
+          1.13,
+          1.12
+        ],
+        "Real Madrid Corners equipo Over 4.5": [
+          1.3,
+          1.28
+        ],
+        "Real Madrid Corners equipo Over 5.5": [
+          1.6,
+          1.57
+        ],
+        "Real Madrid Corners equipo Over 6.5": [
+          2.1,
+          2.05
+        ],
+        "Real Madrid Corners equipo Over 7.5": [
+          2.95,
+          2.87
+        ],
+        "Real Madrid Remates Over 15.5": [
+          1.42,
+          1.25
+        ],
+        "Real Madrid Remates Over 16.5": [
+          1.62,
+          1.38
+        ],
+        "Real Madrid Remates Over 17.5": [
+          1.9,
+          1.57
+        ],
+        "Real Madrid Remates Over 18.5": [
+          2.3,
+          1.82
+        ],
+        "Real Madrid Remates Over 19.5": [
+          2.82,
+          2.15
+        ],
+        "Real Madrid Remates a puerta Over 4.5": [
+          1.17,
+          1.17
+        ],
+        "Real Madrid Remates a puerta Over 5.5": [
+          1.36,
+          1.36
+        ],
+        "Real Madrid Remates a puerta Over 6.5": [
+          1.7,
+          1.7
+        ],
+        "Real Madrid Remates a puerta Over 7.5": [
+          2.25,
+          2.25
+        ],
+        "Real Madrid Remates a puerta Over 8.5": [
+          3.1,
+          3.1
+        ],
+        "Real Sociedad Corners equipo Over 2.5": [
+          1.2,
+          1.19
+        ],
+        "Real Sociedad Corners equipo Over 3.5": [
+          1.5,
+          1.5
+        ],
+        "Real Sociedad Corners equipo Over 4.5": [
+          2.07,
+          2.05
+        ],
+        "Real Sociedad Corners equipo Over 5.5": [
+          3.15,
+          3.05
+        ],
+        "Real Sociedad Corners equipo Over 6.5": [
+          4.85,
+          4.7
+        ],
+        "Real Sociedad Corners equipo Over 7.5": [
+          7.4,
+          7.2
+        ],
+        "Real Sociedad Remates Over 10.5": [
+          1.26,
+          1.23
+        ],
+        "Real Sociedad Remates Over 11.5": [
+          1.42,
+          1.38
+        ],
+        "Real Sociedad Remates Over 12.5": [
+          1.67,
+          1.6
+        ],
+        "Real Sociedad Remates Over 13.5": [
+          2.02,
+          1.93
+        ],
+        "Real Sociedad Remates Over 14.5": [
+          2.55,
+          2.4
+        ],
+        "Real Sociedad Remates Over 15.5": [
+          3.3,
+          3.1
+        ],
+        "Real Sociedad Remates Over 16.5": [
+          4.3,
+          4.0
+        ],
+        "Real Sociedad Remates a puerta Over 3.5": [
+          1.52,
+          1.52
+        ],
+        "Real Sociedad Remates a puerta Over 4.5": [
+          2.1,
+          2.1
+        ],
+        "Real Sociedad Remates a puerta Over 5.5": [
+          3.2,
+          3.2
+        ],
+        "Real Sociedad Remates a puerta Over 6.5": [
+          5.0,
+          5.0
+        ],
+        "Real Sociedad Remates a puerta Over 7.5": [
+          7.7,
+          7.7
+        ],
+        "Remates totales Over 28.5": [
+          1.47,
+          1.3
+        ],
+        "Remates totales Over 29.5": [
+          1.62,
+          1.4
+        ],
+        "Remates totales Over 30.5": [
+          1.83,
+          1.55
+        ],
+        "Remates totales Over 31.5": [
+          2.07,
+          1.72
+        ],
+        "Remates totales Over 32.5": [
+          2.42,
+          1.95
+        ],
+        "Remates totales Over 33.5": [
+          2.85,
+          2.25
+        ],
+        "Remates totales Over 34.5": [
+          3.4,
+          2.62
+        ],
+        "Remates totales Under 28.5": [
+          2.57,
+          3.35
+        ],
+        "Remates totales Under 29.5": [
+          2.2,
+          2.8
+        ],
+        "Remates totales Under 30.5": [
+          1.91,
+          2.37
+        ],
+        "Remates totales Under 31.5": [
+          1.7,
+          2.05
+        ],
+        "Remates totales Under 32.5": [
+          1.52,
+          1.8
+        ],
+        "Remates totales Under 33.5": [
+          1.39,
+          1.6
+        ],
+        "Remates totales Under 34.5": [
+          1.29,
+          1.45
+        ],
+        "Total Faltas Over 22.5": [
+          1.55,
+          1.55
+        ],
+        "Total Faltas Over 23.5": [
+          1.72,
+          1.72
+        ],
+        "Total Faltas Over 24.5": [
+          1.98,
+          1.98
+        ],
+        "Total Faltas Over 25.5": [
+          2.3,
+          2.3
+        ],
+        "Total Faltas Over 26.5": [
+          2.7,
+          2.7
+        ],
+        "Total Faltas Under 22.5": [
+          2.37,
+          2.37
+        ],
+        "Total Faltas Under 23.5": [
+          2.05,
+          2.05
+        ],
+        "Total Faltas Under 24.5": [
+          1.78,
+          1.78
+        ],
+        "Total Faltas Under 25.5": [
+          1.57,
+          1.57
+        ],
+        "Total Faltas Under 26.5": [
+          1.42,
+          1.42
+        ],
+        "Total Offsides Over 1.5": [
+          1.14,
+          1.14
+        ],
+        "Total Offsides Over 2.5": [
+          1.45,
+          1.45
+        ],
+        "Total Offsides Over 3.5": [
+          2.07,
+          2.07
+        ],
+        "Total Offsides Over 4.5": [
+          3.3,
+          3.3
+        ],
+        "Total Offsides Over 5.5": [
+          5.5,
+          5.5
+        ],
+        "Total Offsides Under 1.5": [
+          5.1,
+          5.1
+        ],
+        "Total Offsides Under 2.5": [
+          2.65,
+          2.65
+        ],
+        "Total Offsides Under 3.5": [
+          1.7,
+          1.7
+        ],
+        "Total Offsides Under 4.5": [
+          1.3,
+          1.3
+        ],
+        "Total Offsides Under 5.5": [
+          1.13,
+          1.13
+        ],
+        "Total Palo Over 0.5": [
+          1.8,
+          1.8
+        ],
+        "Total Palo Over 1.5": [
+          3.65,
+          3.65
+        ],
+        "Total Palo Under 0.5": [
+          1.95,
+          1.95
+        ],
+        "Total Palo Under 1.5": [
+          1.18,
+          1.18
+        ],
+        "Total Tackles Over 32.5": [
+          1.52,
+          1.52
+        ],
+        "Total Tackles Over 33.5": [
+          1.67,
+          1.67
+        ],
+        "Total Tackles Over 34.5": [
+          1.88,
+          1.88
+        ],
+        "Total Tackles Over 35.5": [
+          2.15,
+          2.15
+        ],
+        "Total Tackles Over 36.5": [
+          2.47,
+          2.47
+        ],
+        "Total Tackles Under 32.5": [
+          2.45,
+          2.45
+        ],
+        "Total Tackles Under 33.5": [
+          2.12,
+          2.12
+        ],
+        "Total Tackles Under 34.5": [
+          1.85,
+          1.85
+        ],
+        "Total Tackles Under 35.5": [
+          1.65,
+          1.65
+        ],
+        "Total Tackles Under 36.5": [
+          1.5,
+          1.5
+        ],
+        "Under 2.5": [
+          3.5,
+          3.5
+        ],
+        "Under 3.5": [
+          2.1,
+          2.07
+        ],
+        "Under 4.5": [
+          1.5,
+          1.47
+        ],
+        "Victoria Real Madrid": [
+          1.45,
+          1.42
+        ],
+        "Victoria Real Sociedad": [
+          5.9,
+          6.5
+        ],
+        "Visita Faltas Over 10.5": [
+          1.88,
+          1.88
+        ],
+        "Visita Faltas Over 11.5": [
+          2.4,
+          2.4
+        ],
+        "Visita Faltas Over 9.5": [
+          1.53,
+          1.53
+        ],
+        "Visita Faltas Under 10.5": [
+          1.87,
+          1.87
+        ],
+        "Visita Faltas Under 11.5": [
+          1.53,
+          1.53
+        ],
+        "Visita Faltas Under 9.5": [
+          2.4,
+          2.4
+        ],
+        "Visita Offsides Over 0.5": [
+          1.16,
+          1.16
+        ],
+        "Visita Offsides Over 1.5": [
+          1.72,
+          1.72
+        ],
+        "Visita Offsides Over 2.5": [
+          3.1,
+          3.1
+        ],
+        "Visita Offsides Under 0.5": [
+          4.85,
+          4.85
+        ],
+        "Visita Offsides Under 1.5": [
+          2.05,
+          2.05
+        ],
+        "Visita Offsides Under 2.5": [
+          1.34,
+          1.34
+        ],
+        "Visita Tackles Over 15.5": [
+          1.7,
+          1.7
+        ],
+        "Visita Tackles Over 16.5": [
+          2.05,
+          2.05
+        ],
+        "Visita Tackles Over 17.5": [
+          2.5,
+          2.5
+        ],
+        "Visita Tackles Under 15.5": [
+          2.07,
+          2.07
+        ],
+        "Visita Tackles Under 16.5": [
+          1.72,
+          1.72
+        ],
+        "Visita Tackles Under 17.5": [
+          1.5,
+          1.5
+        ],
+        "btts+hcp3_local": [
+          1.75,
+          1.8
+        ],
+        "btts+local_remates_puerta_over2.5": [
+          1.6,
+          1.57
+        ],
+        "dox2+hcp3_local": [
+          1.6,
+          1.65
+        ],
+        "dox2+over05_visit": [
+          1.17,
+          1.15
+        ],
+        "dox2+under45": [
+          1.75,
+          1.7
+        ],
+        "hcp2_des": [
+          1.78,
+          1.83
+        ],
+        "hcp2_local+local_remates_puerta_over3.5": [
+          2.45,
+          2.55
+        ],
+        "hcp3_des": [
+          1.33,
+          1.36
+        ],
+        "local_corners_equipo_over2.5+local_remates_over10.5": [
+          1.44,
+          1.38
+        ],
+        "local_corners_equipo_over2.5+local_remates_over11.5": [
+          1.6,
+          1.53
+        ],
+        "local_corners_equipo_over2.5+local_remates_over12.5": [
+          1.85,
+          1.75
+        ],
+        "local_corners_equipo_over3.5+local_remates_over10.5": [
+          1.72,
+          1.65
+        ],
+        "local_corners_equipo_over3.5+local_remates_over11.5": [
+          1.91,
+          1.8
+        ],
+        "local_corners_equipo_over3.5+local_remates_over12.5": [
+          2.18,
+          2.05
+        ],
+        "local_corners_equipo_over3.5+local_remates_over13.5": [
+          2.55,
+          2.4
+        ],
+        "local_corners_equipo_over3.5+local_remates_puerta_over3.5": [
+          2.15,
+          2.1
+        ],
+        "local_corners_equipo_over4.5+local_remates_over10.5": [
+          2.3,
+          2.15
+        ],
+        "local_corners_equipo_over4.5+local_remates_over11.5": [
+          2.52,
+          2.32
+        ],
+        "local_remates_over10.5+local_remates_puerta_over2.5": [
+          1.39,
+          1.36
+        ],
+        "local_remates_over10.5+local_remates_puerta_over3.5": [
+          1.67,
+          1.65
+        ],
+        "local_remates_over10.5+local_remates_puerta_over4.5": [
+          2.2,
+          2.18
+        ],
+        "local_remates_over11.5+local_remates_puerta_over3.5": [
+          1.83,
+          1.78
+        ],
+        "local_remates_over12.5+local_remates_puerta_over3.5": [
+          2.07,
+          2.02
+        ],
+        "local_remates_puerta_over2.5+over05_local": [
+          1.5,
+          1.5
+        ],
+        "local_remates_puerta_over3.5+over05_local": [
+          1.8,
+          1.83
+        ],
+        "local_remates_puerta_over3.5+over15": [
+          1.6,
+          1.6
+        ],
+        "local_remates_puerta_over4.5+over15": [
+          2.15,
+          2.18
+        ],
+        "over05_local+hcp2_local": [
+          1.98,
+          2.1
+        ],
+        "over05_local+hcp3_local": [
+          1.6,
+          1.67
+        ],
+        "over05_visit+hcp2_local": [
+          1.95,
+          2.02
+        ],
+        "over05_visit+hcp3_local": [
+          1.42,
+          1.47
+        ],
+        "over05_visit+local_remates_puerta_over2.5": [
+          1.25,
+          1.25
+        ],
+        "over05_visit+local_remates_puerta_over3.5": [
+          1.57,
+          1.57
+        ],
+        "over15+dox2": [
+          1.25,
+          1.24
+        ],
+        "over15+hcp2_local": [
+          2.1,
+          2.2
+        ],
+        "over15+hcp3_local": [
+          1.5,
+          1.55
+        ],
+        "over15+local_remates_puerta_over2.5": [
+          1.28,
+          1.28
+        ],
+        "over15+over05_local": [
+          1.38,
+          1.4
+        ],
+        "over15+over05_visit": [
+          1.11,
+          1.11
+        ],
+        "over15+under45": [
+          1.75,
+          1.7
+        ],
+        "over25+btts": [
+          1.6,
+          1.6
+        ],
+        "over25+hcp3_local": [
+          1.95,
+          2.05
+        ],
+        "over25+local_remates_puerta_over2.5": [
+          1.5,
+          1.5
+        ],
+        "over25+over05_local": [
+          1.57,
+          1.6
+        ],
+        "over25+over05_visit": [
+          1.31,
+          1.31
+        ],
+        "under35+hcp3_local": [
+          2.4,
+          2.37
+        ],
+        "under45+dox2": [
+          1.75,
+          1.7
+        ],
+        "under45+hcp2_local": [
+          2.35,
+          2.35
+        ],
+        "under45+hcp3_local": [
+          1.75,
+          1.75
+        ],
+        "under45+over05_visit": [
+          1.65,
+          1.6
+        ],
+        "visit_remates_puerta_over4.5+over15": [
+          1.22,
+          1.23
+        ]
+      },
+      "apuestas_alt": [
+        {
+          "tipo": "PICK",
+          "mercado": "dox2",
+          "linea": null,
+          "etiqueta": "DO Empate o Real Madrid",
+          "cuota": 1.14,
+          "prob": 75.1,
+          "ev_pct": -14.4,
+          "hipotesis": "H6"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "over15",
+          "linea": null,
+          "etiqueta": "Over 1.5",
+          "cuota": 1.1,
+          "prob": 85.2,
+          "ev_pct": -6.3,
+          "hipotesis": "H1"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "over25",
+          "linea": null,
+          "etiqueta": "Over 2.5",
+          "cuota": 1.31,
+          "prob": 65.2,
+          "ev_pct": -14.6,
+          "hipotesis": "H2"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "btts",
+          "linea": null,
+          "etiqueta": "BTTS",
+          "cuota": 1.45,
+          "prob": 63.2,
+          "ev_pct": -8.4,
+          "cuota_justa": 1.6,
+          "cuota_segura": 1.76,
+          "acierto_hist": 62.7,
+          "n_hist": 260,
+          "hipotesis": "H4"
+        },
+        {
+          "tipo": "REMATE",
+          "mercado": "local_remates",
+          "linea": 14.5,
+          "etiqueta": "Real Sociedad Remates Over 14.5",
+          "lado": "local",
+          "cuota": 2.4,
+          "prob": 56.5,
+          "ev_pct": 35.6,
+          "gap_media": -1.28,
+          "equipo_favorito": false,
+          "cruzaron_ambos": false,
+          "hipotesis": "R1"
+        },
+        {
+          "tipo": "PUERTA",
+          "mercado": "local_remates_puerta",
+          "linea": 5.5,
+          "etiqueta": "Real Sociedad Remates a puerta Over 5.5",
+          "lado": "local",
+          "cuota": 3.2,
+          "prob": 44.9,
+          "ev_pct": 43.7,
+          "gap_media": 0.1,
+          "equipo_favorito": false,
+          "hipotesis": "S1"
+        }
+      ],
+      "igual": false,
+      "cambios": [
+        "PICK BTTS: cuota 1.44 -> 1.45",
+        "PICK DO Empate o Real Madrid: cuota 1.15 -> 1.14",
+        "ENTRA PICK Over 1.5 (cuota 1.1)",
+        "REMATE Real Sociedad Remates Over 14.5: cuota 2.55 -> 2.4"
+      ]
+    }
   },
   {
     "id": "109",
