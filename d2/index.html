@@ -476,6 +476,13 @@
       <div class="card-title">Remates totales del partido — ¿está calibrado y rinde frente a la cuota?</div>
       <div id="rem-total"></div>
     </div>
+    <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Remates a puerta totales del partido — Más / Menos</div>
+    <p style="font-size:12px;color:var(--text3);margin:0 0 10px">Los remates a puerta de los dos equipos sumados (mercado «Tiros al Arco» total de Betano). Solo observación (desde 2026-12-03): no es PICK ni A PUERTA;
+      se registran todas las líneas que calcula el engine, con cuota las que Betano publica. Lo que Betano no publica no se consulta. Los partidos anteriores a esa fecha no lo tienen.</p>
+    <div class="card card-full" style="margin-bottom:16px">
+      <div class="card-title">Remates a puerta totales del partido — ¿está calibrado y rinde frente a la cuota?</div>
+      <div id="rem-ptotal"></div>
+    </div>
     </details>
     <details class="rem-grupo" id="rem-g4" data-ind="4 · Herramientas">
       <summary style="font-size:15px;font-weight:700;cursor:pointer;margin:26px 0 6px;padding:9px 12px;background:var(--surface2);border-radius:8px;color:var(--text)">4 · Herramientas de exploración <span style="font-weight:400;font-size:12px;color:var(--text3)">· simulador y selección con retroalimentación (sobreajustan fácil)</span></summary>
@@ -6811,30 +6818,31 @@ function renderM2(){
 // Cada entrada nueva trae `remates_total` {mu_total, items:[{lado,linea,prob,cuota|null,ev_pct,acerto}]}: TODAS las líneas que calculó el engine
 // (con o sin cuota) y su acierto al cerrar (local_S + visit_S frente a la línea). La calibración usa todas las líneas; el ROI, solo las cotizadas.
 // No hay regla de selección: primero hay que ver si el modelo le gana a la cuota en algún lado o tramo.
-function _remTotLineas(){
+function _remTotLineas(key){
   const L=[];
-  _DATA.filter(p=>p.resultado_partido&&p.remates_total&&p.remates_total.items).forEach(p=>{
-    const mu=+p.remates_total.mu_total;
-    p.remates_total.items.forEach(i=>{
+  _DATA.filter(p=>p.resultado_partido&&p[key]&&p[key].items).forEach(p=>{
+    const mu=+p[key].mu_total;
+    p[key].items.forEach(i=>{
       if(i.acerto==null) return;
       L.push({id:+p.id,lado:i.lado,linea:+i.linea,prob:+i.prob,pm:(+i.prob)/100,win:!!i.acerto,cuota:i.cuota!=null?+i.cuota:null,ev:i.ev_pct!=null?+i.ev_pct:null,
-              mu,k:+i.linea-(Math.floor(mu)-0.5),real:p.remates_total.real});
+              mu,k:+i.linea-(Math.floor(mu)-0.5),real:p[key].real});
     });
   });
   return L;
 }
-function _remRenderTotal(){
-  const el=document.getElementById('rem-total'); if(!el) return;
-  const A=_remTotLineas();
+function _remRenderTotal(key,id,nom,desde,ref){
+  key=key||'remates_total'; id=id||'rem-total'; nom=nom||'remates'; desde=desde||'2026-11-29';
+  const el=document.getElementById(id); if(!el) return;
+  const A=_remTotLineas(key);
   const nPart=new Set(A.map(x=>x.id)).size;
-  if(!A.length){ el.innerHTML='<p class="empty">Sin partidos cerrados con remates totales todavía. Se llena solo al cerrar los partidos cargados desde 2026-11-29.</p>'; return; }
+  if(!A.length){ el.innerHTML='<p class="empty">Sin partidos cerrados con '+nom+' totales todavía. Se llena solo al cerrar los partidos cargados desde '+desde+'.</p>'; return; }
   const C=A.filter(x=>x.cuota!=null);
   const tt=(t,x)=>'<div style="font-size:12px;color:var(--text3);margin:16px 0 6px;font-weight:600">'+t+'</div>'+x;
   // media esperada vs real (un dato por partido)
-  const part=new Map(); _DATA.filter(p=>p.resultado_partido&&p.remates_total&&p.remates_total.real!=null).forEach(p=>part.set(p.id,[+p.remates_total.mu_total,+p.remates_total.real]));
+  const part=new Map(); _DATA.filter(p=>p.resultado_partido&&p[key]&&p[key].real!=null).forEach(p=>part.set(p.id,[+p[key].mu_total,+p[key].real]));
   const np=part.size, mE=np?[...part.values()].reduce((t,v)=>t+v[0],0)/np:null, mR=np?[...part.values()].reduce((t,v)=>t+v[1],0)/np:null;
   const resumen='<p style="font-size:12px;margin:0 0 4px"><b>'+nPart+'</b> partido'+(nPart===1?'':'s')+' cerrado'+(nPart===1?'':'s')+' · <b>'+A.length+'</b> líneas Más/Menos registradas · <b>'+C.length+'</b> con cuota'
-    +(np?' · media esperada <b>'+mE.toFixed(1)+'</b> remates frente a <b>'+mR.toFixed(1)+'</b> reales ('+(mE-mR>=0?'+':'')+(mE-mR).toFixed(1)+')':'')+'</p>';
+    +(np?' · media esperada <b>'+mE.toFixed(1)+'</b> '+nom+' frente a <b>'+mR.toFixed(1)+'</b> reales ('+(mE-mR>=0?'+':'')+(mE-mR).toFixed(1)+')':'')+'</p>';
   // ① calibración: Over de todas las líneas por tramo de probabilidad (Under es el complemento exacto)
   const O=A.filter(x=>x.lado==='over');
   const tr=[[0.25,0.35],[0.35,0.45],[0.45,0.55],[0.55,0.65],[0.65,0.751]];
@@ -6862,12 +6870,12 @@ function _remRenderTotal(){
     +tt('① ¿Cumple lo que promete? Acierto real del «Más» por tramo de probabilidad (todas las líneas, con o sin cuota; el «Menos» es el complemento). Filas con menos de 15 líneas, atenuadas',cal)
     +tt('② ¿Rinde frente a la cuota? ROI de las líneas con cuota de Betano, por lado y EV que veía el modelo',roi)
     +tt('③ ROI por posición de la línea frente a la media que esperaba el modelo (X = media redondeada hacia abajo)',pos)
-    +'<p style="font-size:12px;color:var(--text3);margin:8px 0 0">Referencia previa (5.061 partidos, sin cuotas): con la dispersión propia del total, el modelo mejora entre +2,5 % y +3,0 % de log-loss sobre la tasa base. '
-    +'Si en ① «Dif.» se aleja de ±5 en varios tramos con 15+ líneas, hay que recalibrar. Sobre el ROI no se concluye hasta acumular ~40 partidos con cuotas: las líneas de un mismo partido se parecen entre sí.</p>';
+    +'<p style="font-size:12px;color:var(--text3);margin:8px 0 0">'+(ref||'Referencia previa (5.061 partidos, sin cuotas): con la dispersión propia del total, el modelo mejora entre +2,5 % y +3,0 % de log-loss sobre la tasa base. ')+'Si en ① «Dif.» se aleja de ±5 en varios tramos con 15+ líneas, hay que recalibrar. Sobre el ROI no se concluye hasta acumular ~40 partidos con cuotas: las líneas de un mismo partido se parecen entre sí.</p>';
 }
 function renderRemates(){
   renderRemateMercados();      // REMATE y A PUERTA por cuota y por línea
   _remRenderTotal();           // remates totales del partido, Más / Menos (observación)
+  _remRenderTotal('puerta_total','rem-ptotal','remates a puerta','2026-12-03','Referencia previa (5.086 partidos, sin cuotas): con la dispersión propia del total, el modelo mejora entre +0,9 % y +3,5 % de log-loss sobre la tasa base en 2025-26; en 2026-27 sobreestima la media ~3 %. ')   // remates A PUERTA totales (observación, desde 2026-12-03)
   _remRenderDiag(); _remRenderCand(); _remRenderM2C(); _remRenderResumen(); _remRenderLF(); _remRenderLP(); _remRenderRA(); _remRenderK1(); _remSimRender('r'); _remSimRender('s'); _remFbRender('r'); _remFbRender('s'); _remValRender();
   renderMejoras();             // reglas de elección de línea y mercados por equipo (viven en este tab desde 2026-11-08)
   if(ES_D2) renderHipotesis(); // R1 y S1 (en el d2)
