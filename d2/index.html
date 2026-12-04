@@ -1741,6 +1741,22 @@ function renderMetrics(){
 // Media esperada de remates / remates a puerta / córners de cada equipo (mu_equipo, la guarda add_bet.py --nuevo;
 // en las entradas viejas se recuperó del snapshot) junto a lo que pasó de verdad (stats_reales) cuando el partido cerró.
 // Formato local–visita.
+// Cuota de CIERRE (T-40) de una apuesta, si el partido tiene bloque `cierre` (cuotas_cierre.py). No cambia la cuota apostada:
+// solo se muestra al lado. Simples por etiqueta; combinadas por su clave canonica (mercado) o con las patas al reves.
+function _cierreCuota(p,a){
+  const c=p&&p.cierre; if(!c) return null;
+  const m=c.mov||{}; let v=m[a.etiqueta]||m[a.mercado];
+  if(!v&&a.patas&&a.patas.length===2) v=m[a.patas.slice().reverse().join('+')];
+  if(v&&v[1]!=null) return +v[1];
+  const alt=(c.apuestas_alt||[]).find(x=>x.mercado===a.mercado&&x.etiqueta===a.etiqueta);
+  return alt&&alt.cuota!=null?+alt.cuota:null;
+}
+function _cierreHtml(p,a){
+  const cc=_cierreCuota(p,a); if(cc==null||a.cuota==null) return '';
+  const d=cc-a.cuota, tit='Cuota de cierre (T-40) capturada '+(p.cierre.minutos_antes!=null?p.cierre.minutos_antes+' min antes del saque':'antes del saque')+'; la cuota apostada no cambia';
+  if(Math.abs(d)<0.005) return '<div style="font-size:10px;color:var(--text3)" title="'+tit+'">cierre '+cc.toFixed(2)+' =</div>';
+  return '<div style="font-size:10px;font-weight:600;color:var(--'+(d>0?'green-mid,#2f855a':'red-mid,#c53030')+')" title="'+tit+'">cierre '+cc.toFixed(2)+(d>0?' ▲':' ▼')+'</div>';
+}
 function _muTexto(p){
   const mu=p.mu_equipo; if(!mu||!mu.local||!mu.visit) return '';
   const sr=p.stats_reales||null, f=v=>v!=null?Number(v).toFixed(1):'—';
@@ -1828,7 +1844,7 @@ function renderBets(){
         <td colspan="2" style="padding-left:22px">${a.etiqueta||a.mercado}${a.hipotesis?' <span class="wl-tag" title="Hipótesis del dashboard 2 que eligió esta apuesta">'+a.hipotesis+'</span>':''}</td>
         <td></td>
         <td>${tipoBadge(a.tipo)}</td>
-        <td class="num">${fmt(a.cuota)}</td>
+        <td class="num">${fmt(a.cuota)}${_cierreHtml(p,a)}</td>
         <td class="num">${fmtP(a.prob)}</td>
         <td class="num ${evC}">${a.ev_pct!=null?(a.ev_pct>=0?'+':'')+fmt(a.ev_pct,1)+'%':'—'}</td>
         <td>${confBadge(p.confianza)}</td>
