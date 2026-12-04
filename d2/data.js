@@ -316717,7 +316717,590 @@ const TRACKER_DATA = [
       ]
     },
     "id_origen": "276",
-    "reglas_d2": "hipotesis-2026-11-02"
+    "reglas_d2": "hipotesis-2026-11-02",
+    "cierre": {
+      "capturado": "2026-12-04T14:25:40-05:00",
+      "minutos_antes": 4.3,
+      "fuente": "betano",
+      "n_ini": 120,
+      "n_fin": 152,
+      "n_comun": 118,
+      "mov": {
+        "BTTS": [
+          1.67,
+          1.53
+        ],
+        "Bayern Munich Corners equipo Over 10.5": [
+          3.8,
+          4.85
+        ],
+        "Bayern Munich Corners equipo Over 5.5": [
+          1.17,
+          1.25
+        ],
+        "Bayern Munich Corners equipo Over 6.5": [
+          1.34,
+          1.5
+        ],
+        "Bayern Munich Corners equipo Over 7.5": [
+          1.62,
+          1.87
+        ],
+        "Bayern Munich Corners equipo Over 8.5": [
+          2.05,
+          2.5
+        ],
+        "Bayern Munich Corners equipo Over 9.5": [
+          2.75,
+          3.5
+        ],
+        "Bayern Munich Remates Over 20.5": [
+          1.35,
+          1.35
+        ],
+        "Bayern Munich Remates Over 21.5": [
+          1.5,
+          1.5
+        ],
+        "Bayern Munich Remates Over 22.5": [
+          1.7,
+          1.7
+        ],
+        "Bayern Munich Remates Over 23.5": [
+          1.98,
+          1.98
+        ],
+        "Bayern Munich Remates Over 24.5": [
+          2.35,
+          2.35
+        ],
+        "Bayern Munich Remates Over 25.5": [
+          2.8,
+          2.8
+        ],
+        "Bayern Munich Remates Over 26.5": [
+          3.45,
+          3.45
+        ],
+        "Bayern Munich Remates a puerta Over 10.5": [
+          3.2,
+          3.2
+        ],
+        "Bayern Munich Remates a puerta Over 6.5": [
+          1.26,
+          1.26
+        ],
+        "Bayern Munich Remates a puerta Over 7.5": [
+          1.47,
+          1.47
+        ],
+        "Bayern Munich Remates a puerta Over 8.5": [
+          1.82,
+          1.82
+        ],
+        "Bayern Munich Remates a puerta Over 9.5": [
+          2.37,
+          2.37
+        ],
+        "DO Bayern Munich o Empate": [
+          1.04,
+          1.05
+        ],
+        "DO Empate o Paderborn": [
+          5.7,
+          4.85
+        ],
+        "Empate": [
+          8.25,
+          7.3
+        ],
+        "Local Faltas Over 9.5": [
+          1.7,
+          2.15
+        ],
+        "Local Faltas Under 9.5": [
+          2.07,
+          1.65
+        ],
+        "Local Offsides Over 1.5": [
+          1.78,
+          1.45
+        ],
+        "Local Offsides Over 2.5": [
+          3.25,
+          2.32
+        ],
+        "Local Offsides Under 1.5": [
+          1.98,
+          2.62
+        ],
+        "Local Offsides Under 2.5": [
+          1.31,
+          1.57
+        ],
+        "Local Tackles Over 15.5": [
+          1.75,
+          1.75
+        ],
+        "Local Tackles Under 15.5": [
+          2.0,
+          2.0
+        ],
+        "Over 0.5 Bayern Munich": [
+          1.02,
+          1.02
+        ],
+        "Over 0.5 Paderborn": [
+          1.62,
+          1.5
+        ],
+        "Over 1.5": [
+          1.06,
+          1.06
+        ],
+        "Over 2.5": [
+          1.22,
+          1.2
+        ],
+        "Over 3.5": [
+          1.55,
+          1.52
+        ],
+        "Over 6.5 corners": [
+          1.07,
+          1.09
+        ],
+        "Over 7.5 corners": [
+          1.14,
+          1.18
+        ],
+        "Paderborn Corners equipo Over 2.5": [
+          1.88,
+          1.75
+        ],
+        "Paderborn Corners equipo Over 3.5": [
+          3.1,
+          2.75
+        ],
+        "Paderborn Corners equipo Over 4.5": [
+          5.4,
+          4.7
+        ],
+        "Paderborn Remates Over 10.5": [
+          2.55,
+          2.55
+        ],
+        "Paderborn Remates Over 11.5": [
+          3.4,
+          3.4
+        ],
+        "Paderborn Remates Over 12.5": [
+          4.7,
+          4.7
+        ],
+        "Paderborn Remates Over 7.5": [
+          1.32,
+          1.32
+        ],
+        "Paderborn Remates Over 8.5": [
+          1.57,
+          1.57
+        ],
+        "Paderborn Remates Over 9.5": [
+          1.95,
+          1.95
+        ],
+        "Paderborn Remates a puerta Over 1.5": [
+          1.22,
+          1.22
+        ],
+        "Paderborn Remates a puerta Over 2.5": [
+          1.65,
+          1.65
+        ],
+        "Paderborn Remates a puerta Over 3.5": [
+          2.57,
+          2.57
+        ],
+        "Paderborn Remates a puerta Over 4.5": [
+          4.4,
+          4.4
+        ],
+        "Remates a puerta totales Over 11.5": [
+          1.83,
+          1.83
+        ],
+        "Remates a puerta totales Over 12.5": [
+          2.3,
+          2.3
+        ],
+        "Remates a puerta totales Over 13.5": [
+          3.0,
+          3.0
+        ],
+        "Remates a puerta totales Over 14.5": [
+          3.95,
+          3.95
+        ],
+        "Remates a puerta totales Over 15.5": [
+          5.3,
+          5.3
+        ],
+        "Remates a puerta totales Under 11.5": [
+          1.9,
+          1.9
+        ],
+        "Remates a puerta totales Under 12.5": [
+          1.57,
+          1.57
+        ],
+        "Remates a puerta totales Under 13.5": [
+          1.36,
+          1.36
+        ],
+        "Remates a puerta totales Under 14.5": [
+          1.22,
+          1.22
+        ],
+        "Remates a puerta totales Under 15.5": [
+          1.13,
+          1.13
+        ],
+        "Remates totales Over 31.5": [
+          1.65,
+          1.65
+        ],
+        "Remates totales Over 32.5": [
+          1.83,
+          1.83
+        ],
+        "Remates totales Over 33.5": [
+          2.07,
+          2.07
+        ],
+        "Remates totales Over 34.5": [
+          2.42,
+          2.42
+        ],
+        "Remates totales Over 35.5": [
+          2.85,
+          2.85
+        ],
+        "Remates totales Over 36.5": [
+          3.35,
+          3.35
+        ],
+        "Remates totales Under 31.5": [
+          2.15,
+          2.15
+        ],
+        "Remates totales Under 32.5": [
+          1.9,
+          1.9
+        ],
+        "Remates totales Under 33.5": [
+          1.7,
+          1.7
+        ],
+        "Remates totales Under 34.5": [
+          1.52,
+          1.52
+        ],
+        "Remates totales Under 35.5": [
+          1.39,
+          1.39
+        ],
+        "Remates totales Under 36.5": [
+          1.29,
+          1.29
+        ],
+        "Total Faltas Over 19.5": [
+          2.02,
+          2.45
+        ],
+        "Total Faltas Under 19.5": [
+          1.75,
+          1.52
+        ],
+        "Total Offsides Over 1.5": [
+          1.18,
+          1.1
+        ],
+        "Total Offsides Over 2.5": [
+          1.53,
+          1.33
+        ],
+        "Total Offsides Over 3.5": [
+          2.3,
+          1.82
+        ],
+        "Total Offsides Over 4.5": [
+          3.75,
+          2.75
+        ],
+        "Total Offsides Over 5.5": [
+          6.4,
+          4.45
+        ],
+        "Total Offsides Under 1.5": [
+          4.55,
+          6.1
+        ],
+        "Total Offsides Under 2.5": [
+          2.4,
+          3.1
+        ],
+        "Total Offsides Under 3.5": [
+          1.57,
+          1.93
+        ],
+        "Total Offsides Under 4.5": [
+          1.24,
+          1.42
+        ],
+        "Total Offsides Under 5.5": [
+          1.1,
+          1.18
+        ],
+        "Total Palo Over 0.5": [
+          1.8,
+          1.8
+        ],
+        "Total Palo Over 1.5": [
+          3.65,
+          3.65
+        ],
+        "Total Palo Under 0.5": [
+          1.95,
+          1.95
+        ],
+        "Total Palo Under 1.5": [
+          1.18,
+          1.18
+        ],
+        "Total Tackles Over 36.5": [
+          1.91,
+          1.91
+        ],
+        "Total Tackles Under 36.5": [
+          1.83,
+          1.83
+        ],
+        "Under 2.5": [
+          4.3,
+          4.55
+        ],
+        "Under 3.5": [
+          2.47,
+          2.57
+        ],
+        "Under 4.5": [
+          1.67,
+          1.72
+        ],
+        "Victoria Bayern Munich": [
+          1.16,
+          1.2
+        ],
+        "Victoria Paderborn": [
+          15.5,
+          13.0
+        ],
+        "Visita Faltas Over 8.5": [
+          1.67,
+          1.7
+        ],
+        "Visita Faltas Under 8.5": [
+          2.1,
+          2.07
+        ],
+        "Visita Offsides Over 0.5": [
+          1.27,
+          1.25
+        ],
+        "Visita Offsides Over 1.5": [
+          2.2,
+          2.07
+        ],
+        "Visita Offsides Over 2.5": [
+          4.55,
+          4.2
+        ],
+        "Visita Offsides Under 0.5": [
+          3.5,
+          3.7
+        ],
+        "Visita Offsides Under 1.5": [
+          1.62,
+          1.7
+        ],
+        "Visita Offsides Under 2.5": [
+          1.18,
+          1.2
+        ],
+        "Visita Tackles Over 20.5": [
+          1.93,
+          1.93
+        ],
+        "Visita Tackles Under 20.5": [
+          1.82,
+          1.82
+        ],
+        "do1x+under45": [
+          1.78,
+          1.85
+        ],
+        "do1x+visit_remates_puerta_over2.5": [
+          1.75,
+          1.75
+        ],
+        "hcp2_des": [
+          2.95,
+          2.6
+        ],
+        "hcp3_des": [
+          1.87,
+          1.72
+        ],
+        "over15+over05_visit": [
+          1.62,
+          1.53
+        ],
+        "over15+visit_remates_puerta_over2.5": [
+          1.7,
+          1.67
+        ],
+        "over25+do1x": [
+          1.25,
+          1.25
+        ],
+        "over25+over05_local": [
+          1.22,
+          1.2
+        ],
+        "over25+visit_remates_puerta_over2.5": [
+          1.88,
+          1.82
+        ],
+        "under45+do1x": [
+          1.78,
+          1.85
+        ],
+        "under45+over05_local": [
+          1.75,
+          1.82
+        ],
+        "visit_remates_over7.5+visit_remates_puerta_over2.5": [
+          1.85,
+          1.82
+        ],
+        "visit_remates_puerta_over2.5+over05_local": [
+          1.67,
+          1.65
+        ]
+      },
+      "apuestas_alt": [
+        {
+          "tipo": "PICK",
+          "mercado": "over25",
+          "linea": null,
+          "etiqueta": "Over 2.5",
+          "cuota": 1.2,
+          "prob": 79.0,
+          "ev_pct": -5.2,
+          "hipotesis": "H2"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "over35",
+          "linea": null,
+          "etiqueta": "Over 3.5",
+          "cuota": 1.52,
+          "prob": 63.4,
+          "ev_pct": -3.6,
+          "hipotesis": "H3"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "btts",
+          "linea": null,
+          "etiqueta": "BTTS",
+          "cuota": 1.53,
+          "prob": 55.6,
+          "ev_pct": -14.9,
+          "cuota_justa": 1.7,
+          "cuota_segura": 1.83,
+          "acierto_hist": 58.7,
+          "n_hist": 606,
+          "hipotesis": "H4"
+        },
+        {
+          "tipo": "COMBO",
+          "mercado": "over15+visit_remates_puerta_over2.5",
+          "etiqueta": "Over 1.5 + V Remates a puerta Over 2.5",
+          "cuota": 1.67,
+          "prob": 60.5,
+          "ev_pct": 1.0,
+          "patas": [
+            "over15",
+            "visit_remates_puerta_over2.5"
+          ],
+          "promovida_combinada": true,
+          "nivel_cruce": "justa",
+          "cuota_justa": 1.65,
+          "cuota_segura": 1.81,
+          "acierto_hist": 60.4,
+          "n_hist": 364
+        },
+        {
+          "tipo": "REMATE",
+          "mercado": "local_remates",
+          "linea": 25.5,
+          "etiqueta": "Bayern Munich Remates Over 25.5",
+          "lado": "local",
+          "cuota": 2.8,
+          "prob": 50.6,
+          "ev_pct": 41.7,
+          "gap_media": -0.71,
+          "equipo_favorito": true,
+          "cruzaron_ambos": false,
+          "hipotesis": "R1"
+        },
+        {
+          "tipo": "PUERTA",
+          "mercado": "local_remates_puerta",
+          "linea": 10.5,
+          "etiqueta": "Bayern Munich Remates a puerta Over 10.5",
+          "lado": "local",
+          "cuota": 3.2,
+          "prob": 42.9,
+          "ev_pct": 37.3,
+          "gap_media": 0.39,
+          "equipo_favorito": true,
+          "hipotesis": "S1"
+        },
+        {
+          "tipo": "PUERTA",
+          "mercado": "visit_remates_puerta",
+          "linea": 3.5,
+          "etiqueta": "Paderborn Remates a puerta Over 3.5",
+          "lado": "visit",
+          "cuota": 2.57,
+          "prob": 40.7,
+          "ev_pct": 4.6,
+          "gap_media": 0.25,
+          "equipo_favorito": false,
+          "hipotesis": "S1"
+        }
+      ],
+      "igual": true,
+      "cambios": [
+        "COMBO Over 1.5 + V Remates a puerta Over 2.5: cuota 1.7 -> 1.67",
+        "PICK BTTS: cuota 1.67 -> 1.53",
+        "PICK Over 2.5: cuota 1.22 -> 1.2",
+        "PICK Over 3.5: cuota 1.55 -> 1.52"
+      ]
+    }
   },
   {
     "id": "120",
@@ -320285,7 +320868,802 @@ const TRACKER_DATA = [
       ]
     },
     "id_origen": "277",
-    "reglas_d2": "hipotesis-2026-11-02"
+    "reglas_d2": "hipotesis-2026-11-02",
+    "cierre": {
+      "capturado": "2026-12-04T14:25:56-05:00",
+      "minutos_antes": 19.1,
+      "fuente": "betano",
+      "n_ini": 179,
+      "n_fin": 210,
+      "n_comun": 174,
+      "mov": {
+        "BTTS": [
+          1.65,
+          1.7
+        ],
+        "Bologna Corners equipo Over 2.5": [
+          1.23,
+          1.23
+        ],
+        "Bologna Corners equipo Over 3.5": [
+          1.57,
+          1.57
+        ],
+        "Bologna Corners equipo Over 4.5": [
+          2.2,
+          2.2
+        ],
+        "Bologna Corners equipo Over 5.5": [
+          3.4,
+          3.4
+        ],
+        "Bologna Corners equipo Over 6.5": [
+          5.2,
+          5.2
+        ],
+        "Bologna Remates Over 10.5": [
+          1.34,
+          1.52
+        ],
+        "Bologna Remates Over 11.5": [
+          1.55,
+          1.82
+        ],
+        "Bologna Remates Over 12.5": [
+          1.85,
+          2.27
+        ],
+        "Bologna Remates Over 13.5": [
+          2.32,
+          2.95
+        ],
+        "Bologna Remates Over 14.5": [
+          2.95,
+          3.9
+        ],
+        "Bologna Remates Over 9.5": [
+          1.2,
+          1.31
+        ],
+        "Bologna Remates a puerta Over 2.5": [
+          1.33,
+          1.33
+        ],
+        "Bologna Remates a puerta Over 3.5": [
+          1.82,
+          1.82
+        ],
+        "Bologna Remates a puerta Over 4.5": [
+          2.75,
+          2.75
+        ],
+        "Bologna Remates a puerta Over 5.5": [
+          4.45,
+          4.45
+        ],
+        "Bologna Remates a puerta Over 6.5": [
+          7.1,
+          7.1
+        ],
+        "DO Bologna o Empate": [
+          2.12,
+          1.91
+        ],
+        "DO Empate o Roma": [
+          1.22,
+          1.26
+        ],
+        "Empate": [
+          3.9,
+          3.5
+        ],
+        "Local Faltas Over 11.5": [
+          1.83,
+          1.83
+        ],
+        "Local Faltas Under 11.5": [
+          1.9,
+          1.9
+        ],
+        "Local Offsides Over 0.5": [
+          1.19,
+          1.19
+        ],
+        "Local Offsides Over 1.5": [
+          1.85,
+          1.85
+        ],
+        "Local Offsides Over 2.5": [
+          3.5,
+          3.5
+        ],
+        "Local Offsides Under 0.5": [
+          4.35,
+          4.35
+        ],
+        "Local Offsides Under 1.5": [
+          1.9,
+          1.9
+        ],
+        "Local Offsides Under 2.5": [
+          1.28,
+          1.28
+        ],
+        "Local Tackles Over 16.5": [
+          2.02,
+          2.02
+        ],
+        "Local Tackles Under 16.5": [
+          1.75,
+          1.75
+        ],
+        "Over 0.5 Bologna": [
+          1.44,
+          1.42
+        ],
+        "Over 0.5 Roma": [
+          1.14,
+          1.19
+        ],
+        "Over 1.5": [
+          1.23,
+          1.29
+        ],
+        "Over 2.5": [
+          1.7,
+          1.85
+        ],
+        "Over 3.5": [
+          2.62,
+          3.0
+        ],
+        "Over 6.5 corners": [
+          1.17,
+          1.17
+        ],
+        "Over 7.5 corners": [
+          1.33,
+          1.33
+        ],
+        "Remates a puerta totales Over 10.5": [
+          2.75,
+          2.75
+        ],
+        "Remates a puerta totales Over 11.5": [
+          3.75,
+          3.75
+        ],
+        "Remates a puerta totales Over 12.5": [
+          5.2,
+          5.2
+        ],
+        "Remates a puerta totales Over 8.5": [
+          1.65,
+          1.65
+        ],
+        "Remates a puerta totales Over 9.5": [
+          2.07,
+          2.07
+        ],
+        "Remates a puerta totales Under 10.5": [
+          1.42,
+          1.42
+        ],
+        "Remates a puerta totales Under 11.5": [
+          1.25,
+          1.25
+        ],
+        "Remates a puerta totales Under 12.5": [
+          1.14,
+          1.14
+        ],
+        "Remates a puerta totales Under 8.5": [
+          2.15,
+          2.15
+        ],
+        "Remates a puerta totales Under 9.5": [
+          1.7,
+          1.7
+        ],
+        "Remates totales Over 24.5": [
+          1.27,
+          1.44
+        ],
+        "Remates totales Over 25.5": [
+          1.38,
+          1.6
+        ],
+        "Remates totales Over 26.5": [
+          1.52,
+          1.82
+        ],
+        "Remates totales Over 27.5": [
+          1.7,
+          2.07
+        ],
+        "Remates totales Over 28.5": [
+          1.93,
+          2.45
+        ],
+        "Remates totales Over 29.5": [
+          2.25,
+          2.92
+        ],
+        "Remates totales Over 30.5": [
+          2.65,
+          3.55
+        ],
+        "Remates totales Under 24.5": [
+          3.55,
+          2.67
+        ],
+        "Remates totales Under 25.5": [
+          2.92,
+          2.25
+        ],
+        "Remates totales Under 26.5": [
+          2.45,
+          1.93
+        ],
+        "Remates totales Under 27.5": [
+          2.07,
+          1.7
+        ],
+        "Remates totales Under 28.5": [
+          1.8,
+          1.5
+        ],
+        "Remates totales Under 29.5": [
+          1.6,
+          1.37
+        ],
+        "Remates totales Under 30.5": [
+          1.44,
+          1.27
+        ],
+        "Roma Corners equipo Over 3.5": [
+          1.28,
+          1.29
+        ],
+        "Roma Corners equipo Over 4.5": [
+          1.62,
+          1.65
+        ],
+        "Roma Corners equipo Over 5.5": [
+          2.22,
+          2.25
+        ],
+        "Roma Corners equipo Over 6.5": [
+          3.25,
+          3.3
+        ],
+        "Roma Corners equipo Over 7.5": [
+          4.85,
+          5.0
+        ],
+        "Roma Corners equipo Over 8.5": [
+          7.3,
+          7.4
+        ],
+        "Roma Remates Over 12.5": [
+          1.23,
+          1.3
+        ],
+        "Roma Remates Over 13.5": [
+          1.37,
+          1.47
+        ],
+        "Roma Remates Over 14.5": [
+          1.57,
+          1.72
+        ],
+        "Roma Remates Over 15.5": [
+          1.85,
+          2.07
+        ],
+        "Roma Remates Over 16.5": [
+          2.25,
+          2.57
+        ],
+        "Roma Remates Over 17.5": [
+          2.82,
+          3.3
+        ],
+        "Roma Remates Over 18.5": [
+          3.6,
+          4.25
+        ],
+        "Roma Remates a puerta Over 3.5": [
+          1.22,
+          1.22
+        ],
+        "Roma Remates a puerta Over 4.5": [
+          1.5,
+          1.5
+        ],
+        "Roma Remates a puerta Over 5.5": [
+          1.98,
+          1.98
+        ],
+        "Roma Remates a puerta Over 6.5": [
+          2.82,
+          2.82
+        ],
+        "Roma Remates a puerta Over 7.5": [
+          4.2,
+          4.2
+        ],
+        "Total Faltas Over 23.5": [
+          1.93,
+          1.87
+        ],
+        "Total Faltas Under 23.5": [
+          1.82,
+          1.87
+        ],
+        "Total Offsides Over 1.5": [
+          1.13,
+          1.13
+        ],
+        "Total Offsides Over 2.5": [
+          1.42,
+          1.42
+        ],
+        "Total Offsides Over 3.5": [
+          2.0,
+          2.0
+        ],
+        "Total Offsides Over 4.5": [
+          3.15,
+          3.15
+        ],
+        "Total Offsides Over 5.5": [
+          5.2,
+          5.2
+        ],
+        "Total Offsides Under 1.5": [
+          5.4,
+          5.4
+        ],
+        "Total Offsides Under 2.5": [
+          2.77,
+          2.77
+        ],
+        "Total Offsides Under 3.5": [
+          1.75,
+          1.75
+        ],
+        "Total Offsides Under 4.5": [
+          1.33,
+          1.33
+        ],
+        "Total Offsides Under 5.5": [
+          1.14,
+          1.14
+        ],
+        "Total Palo Over 0.5": [
+          1.9,
+          1.9
+        ],
+        "Total Palo Over 1.5": [
+          4.0,
+          4.0
+        ],
+        "Total Palo Under 0.5": [
+          1.85,
+          1.85
+        ],
+        "Total Palo Under 1.5": [
+          1.15,
+          1.15
+        ],
+        "Total Tackles Over 31.5": [
+          1.98,
+          1.98
+        ],
+        "Total Tackles Under 31.5": [
+          1.78,
+          1.78
+        ],
+        "Under 2.5": [
+          2.18,
+          1.98
+        ],
+        "Under 3.5": [
+          1.5,
+          1.39
+        ],
+        "Under 4.5": [
+          1.2,
+          1.15
+        ],
+        "Victoria Bologna": [
+          4.55,
+          4.1
+        ],
+        "Victoria Roma": [
+          1.75,
+          1.91
+        ],
+        "Visita Faltas Over 11.5": [
+          1.83,
+          1.78
+        ],
+        "Visita Faltas Under 11.5": [
+          1.9,
+          1.98
+        ],
+        "Visita Offsides Over 0.5": [
+          1.17,
+          1.17
+        ],
+        "Visita Offsides Over 1.5": [
+          1.75,
+          1.75
+        ],
+        "Visita Offsides Over 2.5": [
+          3.2,
+          3.2
+        ],
+        "Visita Offsides Under 0.5": [
+          4.7,
+          4.7
+        ],
+        "Visita Offsides Under 1.5": [
+          2.0,
+          2.0
+        ],
+        "Visita Offsides Under 2.5": [
+          1.32,
+          1.32
+        ],
+        "Visita Tackles Over 14.5": [
+          1.75,
+          1.75
+        ],
+        "Visita Tackles Under 14.5": [
+          2.0,
+          2.0
+        ],
+        "btts+hcp2_visit": [
+          1.7,
+          1.75
+        ],
+        "btts+hcp3_local": [
+          1.78,
+          1.78
+        ],
+        "btts+local_remates_puerta_over2.5": [
+          1.87,
+          1.95
+        ],
+        "btts+visit_remates_puerta_over2.5": [
+          1.67,
+          1.75
+        ],
+        "dox2+hcp3_local": [
+          1.47,
+          1.45
+        ],
+        "dox2+over05_visit": [
+          1.3,
+          1.36
+        ],
+        "dox2+under45": [
+          1.5,
+          1.47
+        ],
+        "hcp2_des": [
+          1.42,
+          1.32
+        ],
+        "hcp2_local+local_remates_puerta_over3.5": [
+          2.35,
+          2.22
+        ],
+        "hcp2_local+visit_remates_puerta_over3.5": [
+          1.83,
+          1.7
+        ],
+        "hcp3_des": [
+          1.15,
+          1.1
+        ],
+        "local_corners_equipo_over2.5+local_remates_over10.5": [
+          1.55,
+          1.72
+        ],
+        "local_corners_equipo_over2.5+local_remates_over11.5": [
+          1.78,
+          2.02
+        ],
+        "local_corners_equipo_over2.5+local_remates_over9.5": [
+          1.4,
+          1.52
+        ],
+        "local_corners_equipo_over3.5+local_remates_over9.5": [
+          1.75,
+          1.85
+        ],
+        "local_remates_over10.5+local_remates_puerta_over2.5": [
+          1.57,
+          1.75
+        ],
+        "local_remates_over10.5+local_remates_puerta_over3.5": [
+          2.02,
+          2.2
+        ],
+        "local_remates_over11.5+local_remates_puerta_over3.5": [
+          2.25,
+          2.47
+        ],
+        "local_remates_over9.5+local_remates_puerta_over2.5": [
+          1.45,
+          1.55
+        ],
+        "local_remates_over9.5+local_remates_puerta_over3.5": [
+          1.9,
+          1.98
+        ],
+        "local_remates_puerta_over2.5+over05_local": [
+          1.65,
+          1.65
+        ],
+        "local_remates_puerta_over3.5+over05_local": [
+          2.15,
+          2.12
+        ],
+        "local_remates_puerta_over3.5+over15": [
+          2.02,
+          2.07
+        ],
+        "over05_local+hcp2_local": [
+          1.75,
+          1.67
+        ],
+        "over05_local+hcp3_local": [
+          1.53,
+          1.47
+        ],
+        "over05_visit+hcp2_local": [
+          1.72,
+          1.7
+        ],
+        "over05_visit+hcp2_visit": [
+          1.17,
+          1.22
+        ],
+        "over05_visit+hcp3_local": [
+          1.34,
+          1.34
+        ],
+        "over05_visit+local_remates_puerta_over2.5": [
+          1.47,
+          1.55
+        ],
+        "over05_visit+local_remates_puerta_over3.5": [
+          2.02,
+          2.1
+        ],
+        "over05_visit+visit_remates_puerta_over2.5": [
+          1.19,
+          1.23
+        ],
+        "over05_visit+visit_remates_puerta_over3.5": [
+          1.3,
+          1.35
+        ],
+        "over15+dox2": [
+          1.47,
+          1.57
+        ],
+        "over15+hcp2_local": [
+          1.93,
+          1.87
+        ],
+        "over15+hcp3_local": [
+          1.47,
+          1.45
+        ],
+        "over15+local_remates_puerta_over2.5": [
+          1.53,
+          1.57
+        ],
+        "over15+over05_local": [
+          1.53,
+          1.55
+        ],
+        "over15+over05_visit": [
+          1.27,
+          1.34
+        ],
+        "over15+under45": [
+          1.57,
+          1.53
+        ],
+        "over15+visit_remates_puerta_over2.5": [
+          1.27,
+          1.32
+        ],
+        "over25+local_remates_puerta_over2.5": [
+          2.0,
+          2.15
+        ],
+        "over25+over05_local": [
+          1.95,
+          2.07
+        ],
+        "over25+over05_visit": [
+          1.7,
+          1.85
+        ],
+        "over25+visit_remates_puerta_over2.5": [
+          1.72,
+          1.85
+        ],
+        "under35+hcp2_local": [
+          1.88,
+          1.67
+        ],
+        "under35+hcp2_visit": [
+          1.57,
+          1.47
+        ],
+        "under35+hcp3_local": [
+          1.62,
+          1.47
+        ],
+        "under45+dox2": [
+          1.5,
+          1.47
+        ],
+        "under45+hcp2_local": [
+          1.62,
+          1.47
+        ],
+        "under45+hcp2_visit": [
+          1.28,
+          1.23
+        ],
+        "under45+hcp3_local": [
+          1.32,
+          1.23
+        ],
+        "under45+over05_local": [
+          1.88,
+          1.72
+        ],
+        "under45+over05_visit": [
+          1.44,
+          1.42
+        ],
+        "visit_corners_equipo_over2.5+visit_remates_over12.5": [
+          1.32,
+          1.39
+        ],
+        "visit_corners_equipo_over3.5+visit_remates_over12.5": [
+          1.5,
+          1.57
+        ],
+        "visit_corners_equipo_over3.5+visit_remates_over13.5": [
+          1.65,
+          1.78
+        ],
+        "visit_corners_equipo_over3.5+visit_remates_puerta_over3.5": [
+          1.53,
+          1.55
+        ],
+        "visit_remates_over12.5+visit_remates_puerta_over3.5": [
+          1.37,
+          1.42
+        ],
+        "visit_remates_puerta_over2.5+over05_local": [
+          1.52,
+          1.5
+        ],
+        "visit_remates_puerta_over3.5+over05_local": [
+          1.67,
+          1.67
+        ],
+        "visit_remates_puerta_over3.5+over15": [
+          1.39,
+          1.44
+        ],
+        "visit_remates_puerta_over4.5+over15": [
+          1.67,
+          1.72
+        ]
+      },
+      "apuestas_alt": [
+        {
+          "tipo": "PICK",
+          "mercado": "btts",
+          "linea": null,
+          "etiqueta": "BTTS",
+          "cuota": 1.7,
+          "prob": 60.7,
+          "ev_pct": 3.2,
+          "cuota_justa": 1.6,
+          "cuota_segura": 1.76,
+          "acierto_hist": 62.7,
+          "n_hist": 260,
+          "hipotesis": "H4"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "dox2",
+          "linea": null,
+          "etiqueta": "DO Empate o Roma",
+          "cuota": 1.26,
+          "prob": 71.6,
+          "ev_pct": -9.8,
+          "hipotesis": "H6"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "over15",
+          "linea": null,
+          "etiqueta": "Over 1.5",
+          "cuota": 1.29,
+          "prob": 81.8,
+          "ev_pct": 5.5,
+          "hipotesis": "H1"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "over25",
+          "linea": null,
+          "etiqueta": "Over 2.5",
+          "cuota": 1.85,
+          "prob": 59.2,
+          "ev_pct": 9.5,
+          "cuota_justa": 1.82,
+          "cuota_segura": 2.0,
+          "acierto_hist": 55.1,
+          "n_hist": 354,
+          "hipotesis": "H2"
+        },
+        {
+          "tipo": "REMATE",
+          "mercado": "local_remates",
+          "linea": 12.5,
+          "etiqueta": "Bologna Remates Over 12.5",
+          "lado": "local",
+          "cuota": 2.27,
+          "prob": 57.7,
+          "ev_pct": 31.0,
+          "gap_media": -1.31,
+          "equipo_favorito": false,
+          "cruzaron_ambos": false,
+          "hipotesis": "R1"
+        },
+        {
+          "tipo": "PUERTA",
+          "mercado": "local_remates_puerta",
+          "linea": 4.5,
+          "etiqueta": "Bologna Remates a puerta Over 4.5",
+          "lado": "local",
+          "cuota": 2.75,
+          "prob": 52.3,
+          "ev_pct": 43.8,
+          "gap_media": -0.35,
+          "equipo_favorito": false,
+          "hipotesis": "S1",
+          "cuota_justa": 1.93,
+          "cuota_segura": 2.24,
+          "acierto_hist": 51.9,
+          "n_hist": 183
+        }
+      ],
+      "igual": true,
+      "cambios": [
+        "PICK BTTS: cuota 1.65 -> 1.7",
+        "PICK DO Empate o Roma: cuota 1.22 -> 1.26",
+        "PICK Over 1.5: cuota 1.23 -> 1.29",
+        "PICK Over 2.5: cuota 1.7 -> 1.85",
+        "REMATE Bologna Remates Over 12.5: cuota 1.85 -> 2.27"
+      ]
+    }
   },
   {
     "id": "121",
@@ -323224,7 +324602,738 @@ const TRACKER_DATA = [
       ]
     },
     "id_origen": "278",
-    "reglas_d2": "hipotesis-2026-11-02"
+    "reglas_d2": "hipotesis-2026-11-02",
+    "cierre": {
+      "capturado": "2026-12-04T14:27:35-05:00",
+      "minutos_antes": 17.4,
+      "fuente": "betano",
+      "n_ini": 159,
+      "n_fin": 186,
+      "n_comun": 154,
+      "mov": {
+        "BTTS": [
+          1.6,
+          1.47
+        ],
+        "DO Empate o Paris Saint Germain": [
+          1.15,
+          1.13
+        ],
+        "DO Toulouse o Empate": [
+          2.82,
+          3.0
+        ],
+        "Empate": [
+          5.1,
+          5.2
+        ],
+        "Local Faltas Over 12.5": [
+          1.75,
+          1.75
+        ],
+        "Local Faltas Under 12.5": [
+          2.0,
+          2.0
+        ],
+        "Local Offsides Over 1.5": [
+          1.52,
+          1.5
+        ],
+        "Local Offsides Over 2.5": [
+          2.5,
+          2.42
+        ],
+        "Local Offsides Over 3.5": [
+          4.65,
+          4.45
+        ],
+        "Local Offsides Under 1.5": [
+          2.42,
+          2.5
+        ],
+        "Local Offsides Under 2.5": [
+          1.5,
+          1.52
+        ],
+        "Local Offsides Under 3.5": [
+          1.17,
+          1.18
+        ],
+        "Local Tackles Over 17.5": [
+          1.75,
+          1.75
+        ],
+        "Local Tackles Under 17.5": [
+          2.0,
+          2.0
+        ],
+        "Over 0.5 Paris Saint Germain": [
+          1.08,
+          1.05
+        ],
+        "Over 0.5 Toulouse": [
+          1.45,
+          1.4
+        ],
+        "Over 1.5": [
+          1.14,
+          1.1
+        ],
+        "Over 2.5": [
+          1.44,
+          1.33
+        ],
+        "Over 3.5": [
+          2.05,
+          1.8
+        ],
+        "Over 6.5 corners": [
+          1.22,
+          1.24
+        ],
+        "Over 7.5 corners": [
+          1.42,
+          1.45
+        ],
+        "Paris Saint Germain Corners equipo Over 3.5": [
+          1.21,
+          1.19
+        ],
+        "Paris Saint Germain Corners equipo Over 4.5": [
+          1.47,
+          1.44
+        ],
+        "Paris Saint Germain Corners equipo Over 5.5": [
+          1.93,
+          1.85
+        ],
+        "Paris Saint Germain Corners equipo Over 6.5": [
+          2.72,
+          2.6
+        ],
+        "Paris Saint Germain Corners equipo Over 7.5": [
+          4.05,
+          3.85
+        ],
+        "Paris Saint Germain Remates Over 14.5": [
+          1.33,
+          1.29
+        ],
+        "Paris Saint Germain Remates Over 15.5": [
+          1.5,
+          1.45
+        ],
+        "Paris Saint Germain Remates Over 16.5": [
+          1.75,
+          1.67
+        ],
+        "Paris Saint Germain Remates Over 17.5": [
+          2.07,
+          1.98
+        ],
+        "Paris Saint Germain Remates Over 18.5": [
+          2.55,
+          2.4
+        ],
+        "Paris Saint Germain Remates Over 19.5": [
+          3.2,
+          3.0
+        ],
+        "Paris Saint Germain Remates Over 20.5": [
+          4.05,
+          3.75
+        ],
+        "Paris Saint Germain Remates a puerta Over 4.5": [
+          1.25,
+          1.17
+        ],
+        "Paris Saint Germain Remates a puerta Over 5.5": [
+          1.52,
+          1.35
+        ],
+        "Paris Saint Germain Remates a puerta Over 6.5": [
+          1.95,
+          1.67
+        ],
+        "Paris Saint Germain Remates a puerta Over 7.5": [
+          2.72,
+          2.2
+        ],
+        "Paris Saint Germain Remates a puerta Over 8.5": [
+          3.95,
+          3.05
+        ],
+        "Paris Saint Germain Remates a puerta Over 9.5": [
+          5.8,
+          4.4
+        ],
+        "Remates a puerta totales Over 10.5": [
+          2.15,
+          1.67
+        ],
+        "Remates a puerta totales Over 11.5": [
+          2.8,
+          2.05
+        ],
+        "Remates a puerta totales Over 12.5": [
+          3.8,
+          2.62
+        ],
+        "Remates a puerta totales Over 9.5": [
+          1.7,
+          1.4
+        ],
+        "Remates a puerta totales Under 10.5": [
+          1.65,
+          2.12
+        ],
+        "Remates a puerta totales Under 11.5": [
+          1.4,
+          1.72
+        ],
+        "Remates a puerta totales Under 12.5": [
+          1.24,
+          1.45
+        ],
+        "Remates a puerta totales Under 9.5": [
+          2.07,
+          2.82
+        ],
+        "Remates totales Over 24.5": [
+          1.37,
+          1.31
+        ],
+        "Remates totales Over 25.5": [
+          1.52,
+          1.44
+        ],
+        "Remates totales Over 26.5": [
+          1.7,
+          1.6
+        ],
+        "Remates totales Over 27.5": [
+          1.95,
+          1.82
+        ],
+        "Remates totales Over 28.5": [
+          2.25,
+          2.07
+        ],
+        "Remates totales Over 29.5": [
+          2.67,
+          2.45
+        ],
+        "Remates totales Over 30.5": [
+          3.2,
+          2.9
+        ],
+        "Remates totales Over 31.5": [
+          3.85,
+          3.5
+        ],
+        "Remates totales Under 24.5": [
+          2.95,
+          3.25
+        ],
+        "Remates totales Under 25.5": [
+          2.45,
+          2.67
+        ],
+        "Remates totales Under 26.5": [
+          2.07,
+          2.25
+        ],
+        "Remates totales Under 27.5": [
+          1.8,
+          1.93
+        ],
+        "Remates totales Under 28.5": [
+          1.6,
+          1.7
+        ],
+        "Remates totales Under 29.5": [
+          1.44,
+          1.52
+        ],
+        "Remates totales Under 30.5": [
+          1.32,
+          1.38
+        ],
+        "Remates totales Under 31.5": [
+          1.23,
+          1.28
+        ],
+        "Total Faltas Over 22.5": [
+          1.93,
+          1.93
+        ],
+        "Total Faltas Under 22.5": [
+          1.82,
+          1.82
+        ],
+        "Total Offsides Over 1.5": [
+          1.14,
+          1.14
+        ],
+        "Total Offsides Over 2.5": [
+          1.45,
+          1.45
+        ],
+        "Total Offsides Over 3.5": [
+          2.07,
+          2.07
+        ],
+        "Total Offsides Over 4.5": [
+          3.3,
+          3.3
+        ],
+        "Total Offsides Over 5.5": [
+          5.5,
+          5.5
+        ],
+        "Total Offsides Under 1.5": [
+          5.1,
+          5.1
+        ],
+        "Total Offsides Under 2.5": [
+          2.65,
+          2.65
+        ],
+        "Total Offsides Under 3.5": [
+          1.7,
+          1.7
+        ],
+        "Total Offsides Under 4.5": [
+          1.3,
+          1.3
+        ],
+        "Total Offsides Under 5.5": [
+          1.12,
+          1.12
+        ],
+        "Total Palo Over 0.5": [
+          1.8,
+          1.8
+        ],
+        "Total Palo Over 1.5": [
+          3.65,
+          3.65
+        ],
+        "Total Palo Under 0.5": [
+          1.95,
+          1.95
+        ],
+        "Total Palo Under 1.5": [
+          1.18,
+          1.18
+        ],
+        "Total Tackles Over 34.5": [
+          1.98,
+          1.98
+        ],
+        "Total Tackles Under 34.5": [
+          1.78,
+          1.78
+        ],
+        "Toulouse Corners equipo Over 2.5": [
+          1.47,
+          1.55
+        ],
+        "Toulouse Corners equipo Over 3.5": [
+          2.07,
+          2.3
+        ],
+        "Toulouse Corners equipo Over 4.5": [
+          3.35,
+          3.85
+        ],
+        "Toulouse Corners equipo Over 5.5": [
+          5.5,
+          6.4
+        ],
+        "Toulouse Remates Over 10.5": [
+          2.05,
+          1.91
+        ],
+        "Toulouse Remates Over 11.5": [
+          2.65,
+          2.45
+        ],
+        "Toulouse Remates Over 12.5": [
+          3.55,
+          3.25
+        ],
+        "Toulouse Remates Over 13.5": [
+          4.85,
+          4.4
+        ],
+        "Toulouse Remates Over 8.5": [
+          1.37,
+          1.33
+        ],
+        "Toulouse Remates Over 9.5": [
+          1.65,
+          1.57
+        ],
+        "Toulouse Remates a puerta Over 2.5": [
+          1.38,
+          1.24
+        ],
+        "Toulouse Remates a puerta Over 3.5": [
+          1.93,
+          1.6
+        ],
+        "Toulouse Remates a puerta Over 4.5": [
+          3.0,
+          2.27
+        ],
+        "Toulouse Remates a puerta Over 5.5": [
+          4.9,
+          3.5
+        ],
+        "Toulouse Remates a puerta Over 6.5": [
+          7.8,
+          5.6
+        ],
+        "Under 2.5": [
+          2.85,
+          3.35
+        ],
+        "Under 3.5": [
+          1.78,
+          2.02
+        ],
+        "Under 4.5": [
+          1.34,
+          1.45
+        ],
+        "Victoria Paris Saint Germain": [
+          1.45,
+          1.42
+        ],
+        "Victoria Toulouse": [
+          6.1,
+          6.7
+        ],
+        "Visita Faltas Over 9.5": [
+          1.95,
+          1.95
+        ],
+        "Visita Faltas Under 9.5": [
+          1.8,
+          1.8
+        ],
+        "Visita Offsides Over 0.5": [
+          1.34,
+          1.36
+        ],
+        "Visita Offsides Over 1.5": [
+          2.47,
+          2.57
+        ],
+        "Visita Offsides Over 2.5": [
+          5.3,
+          5.6
+        ],
+        "Visita Offsides Under 0.5": [
+          3.1,
+          3.0
+        ],
+        "Visita Offsides Under 1.5": [
+          1.5,
+          1.47
+        ],
+        "Visita Offsides Under 2.5": [
+          1.13,
+          1.12
+        ],
+        "Visita Tackles Over 15.5": [
+          1.72,
+          1.72
+        ],
+        "Visita Tackles Under 15.5": [
+          2.05,
+          2.05
+        ],
+        "btts+hcp3_local": [
+          1.9,
+          1.78
+        ],
+        "btts+local_remates_puerta_over2.5": [
+          1.91,
+          1.62
+        ],
+        "dox2+hcp3_local": [
+          1.6,
+          1.62
+        ],
+        "dox2+over05_visit": [
+          1.19,
+          1.15
+        ],
+        "dox2+under45": [
+          1.57,
+          1.65
+        ],
+        "hcp2_des": [
+          1.75,
+          1.82
+        ],
+        "hcp3_des": [
+          1.3,
+          1.35
+        ],
+        "local_corners_equipo_over2.5+local_remates_over7.5": [
+          1.67,
+          1.72
+        ],
+        "local_corners_equipo_over2.5+local_remates_over8.5": [
+          1.83,
+          1.88
+        ],
+        "local_corners_equipo_over2.5+local_remates_over9.5": [
+          2.15,
+          2.15
+        ],
+        "local_corners_equipo_over3.5+local_remates_over7.5": [
+          2.25,
+          2.45
+        ],
+        "local_remates_over10.5+local_remates_puerta_over2.5": [
+          2.32,
+          2.02
+        ],
+        "local_remates_over7.5+local_remates_puerta_over2.5": [
+          1.5,
+          1.34
+        ],
+        "local_remates_over7.5+local_remates_puerta_over3.5": [
+          2.02,
+          1.67
+        ],
+        "local_remates_over8.5+local_remates_puerta_over2.5": [
+          1.65,
+          1.47
+        ],
+        "local_remates_over8.5+local_remates_puerta_over3.5": [
+          2.15,
+          1.78
+        ],
+        "local_remates_over9.5+local_remates_puerta_over2.5": [
+          1.91,
+          1.7
+        ],
+        "local_remates_over9.5+local_remates_puerta_over3.5": [
+          2.42,
+          1.98
+        ],
+        "local_remates_puerta_over2.5+over05_local": [
+          1.75,
+          1.55
+        ],
+        "local_remates_puerta_over3.5+over05_local": [
+          2.3,
+          1.9
+        ],
+        "local_remates_puerta_over3.5+over15": [
+          2.05,
+          1.67
+        ],
+        "over05_local+hcp2_local": [
+          2.05,
+          2.05
+        ],
+        "over05_local+hcp3_local": [
+          1.67,
+          1.67
+        ],
+        "over05_visit+hcp2_local": [
+          2.02,
+          1.98
+        ],
+        "over05_visit+hcp3_local": [
+          1.45,
+          1.45
+        ],
+        "over05_visit+local_remates_puerta_over2.5": [
+          1.47,
+          1.28
+        ],
+        "over05_visit+local_remates_puerta_over3.5": [
+          2.05,
+          1.65
+        ],
+        "over15+dox2": [
+          1.3,
+          1.23
+        ],
+        "over15+hcp3_local": [
+          1.55,
+          1.55
+        ],
+        "over15+local_remates_puerta_over2.5": [
+          1.5,
+          1.31
+        ],
+        "over15+over05_local": [
+          1.52,
+          1.42
+        ],
+        "over15+over05_visit": [
+          1.17,
+          1.11
+        ],
+        "over15+under45": [
+          1.62,
+          1.67
+        ],
+        "over25+local_remates_puerta_over2.5": [
+          1.83,
+          1.55
+        ],
+        "over25+over05_local": [
+          1.8,
+          1.62
+        ],
+        "over25+over05_visit": [
+          1.45,
+          1.33
+        ],
+        "under35+hcp3_local": [
+          2.0,
+          2.32
+        ],
+        "under45+dox2": [
+          1.57,
+          1.65
+        ],
+        "under45+hcp2_local": [
+          2.1,
+          2.3
+        ],
+        "under45+hcp3_local": [
+          1.57,
+          1.72
+        ],
+        "under45+over05_local": [
+          2.18,
+          2.27
+        ],
+        "under45+over05_visit": [
+          1.5,
+          1.57
+        ],
+        "visit_remates_puerta_over4.5+over15": [
+          1.34,
+          1.23
+        ]
+      },
+      "apuestas_alt": [
+        {
+          "tipo": "PICK",
+          "mercado": "dox2",
+          "linea": null,
+          "etiqueta": "DO Empate o Paris Saint Germain",
+          "cuota": 1.13,
+          "prob": 76.8,
+          "ev_pct": -13.2,
+          "hipotesis": "H6"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "over15",
+          "linea": null,
+          "etiqueta": "Over 1.5",
+          "cuota": 1.1,
+          "prob": 82.4,
+          "ev_pct": -9.4,
+          "hipotesis": "H1"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "over25",
+          "linea": null,
+          "etiqueta": "Over 2.5",
+          "cuota": 1.33,
+          "prob": 60.3,
+          "ev_pct": -19.8,
+          "cuota_justa": 1.56,
+          "cuota_segura": 1.74,
+          "acierto_hist": 64.1,
+          "n_hist": 206,
+          "hipotesis": "H2"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "btts",
+          "linea": null,
+          "etiqueta": "BTTS",
+          "cuota": 1.47,
+          "prob": 60.2,
+          "ev_pct": -11.5,
+          "cuota_justa": 1.6,
+          "cuota_segura": 1.76,
+          "acierto_hist": 62.7,
+          "n_hist": 260,
+          "hipotesis": "H4"
+        },
+        {
+          "tipo": "COMBO",
+          "mercado": "under45+over05_visit",
+          "etiqueta": "Under 4.5 + Over 0.5 V",
+          "cuota": 1.57,
+          "prob": 65.1,
+          "ev_pct": 2.3,
+          "patas": [
+            "under45",
+            "over05_visit"
+          ],
+          "promovida_combinada": true,
+          "nivel_cruce": "segura",
+          "cuota_justa": 1.47,
+          "cuota_segura": 1.57,
+          "acierto_hist": 68.3,
+          "n_hist": 576
+        },
+        {
+          "tipo": "REMATE",
+          "mercado": "local_remates",
+          "linea": 11.5,
+          "etiqueta": "Toulouse Remates Over 11.5",
+          "lado": "local",
+          "cuota": 2.45,
+          "prob": 51.7,
+          "ev_pct": 26.7,
+          "gap_media": -0.56,
+          "equipo_favorito": false,
+          "cruzaron_ambos": false,
+          "hipotesis": "R1"
+        },
+        {
+          "tipo": "PUERTA",
+          "mercado": "local_remates_puerta",
+          "linea": 4.5,
+          "etiqueta": "Toulouse Remates a puerta Over 4.5",
+          "lado": "local",
+          "cuota": 2.27,
+          "prob": 44.8,
+          "ev_pct": 1.7,
+          "gap_media": 0.08,
+          "equipo_favorito": false,
+          "hipotesis": "S1"
+        }
+      ],
+      "igual": true,
+      "cambios": [
+        "COMBO Under 4.5 + Over 0.5 V: cuota 1.5 -> 1.57",
+        "PICK BTTS: cuota 1.6 -> 1.47",
+        "PICK DO Empate o Paris Saint Germain: cuota 1.15 -> 1.13",
+        "PICK Over 1.5: cuota 1.14 -> 1.1",
+        "PICK Over 2.5: cuota 1.44 -> 1.33",
+        "PUERTA Toulouse Remates a puerta Over 4.5: cuota 3.0 -> 2.27",
+        "REMATE Toulouse Remates Over 11.5: cuota 2.65 -> 2.45"
+      ]
+    }
   },
   {
     "id": "122",
@@ -326064,6 +328173,705 @@ const TRACKER_DATA = [
       ]
     },
     "id_origen": "279",
-    "reglas_d2": "hipotesis-2026-11-02"
+    "reglas_d2": "hipotesis-2026-11-02",
+    "cierre": {
+      "capturado": "2026-12-04T14:28:54-05:00",
+      "minutos_antes": 31.1,
+      "fuente": "betano",
+      "n_ini": 149,
+      "n_fin": 167,
+      "n_comun": 149,
+      "mov": {
+        "Alaves Corners equipo Over 2.5": [
+          1.07,
+          1.07
+        ],
+        "Alaves Corners equipo Over 3.5": [
+          1.19,
+          1.19
+        ],
+        "Alaves Corners equipo Over 4.5": [
+          1.42,
+          1.44
+        ],
+        "Alaves Corners equipo Over 5.5": [
+          1.87,
+          1.87
+        ],
+        "Alaves Corners equipo Over 6.5": [
+          2.57,
+          2.6
+        ],
+        "Alaves Corners equipo Over 7.5": [
+          3.85,
+          3.85
+        ],
+        "Alaves Remates Over 12.5": [
+          1.25,
+          1.39
+        ],
+        "Alaves Remates Over 13.5": [
+          1.4,
+          1.6
+        ],
+        "Alaves Remates Over 14.5": [
+          1.62,
+          1.93
+        ],
+        "Alaves Remates Over 15.5": [
+          1.91,
+          2.37
+        ],
+        "Alaves Remates Over 16.5": [
+          2.35,
+          3.0
+        ],
+        "Alaves Remates Over 17.5": [
+          2.95,
+          3.85
+        ],
+        "Alaves Remates a puerta Over 2.5": [
+          1.15,
+          1.15
+        ],
+        "Alaves Remates a puerta Over 3.5": [
+          1.39,
+          1.39
+        ],
+        "Alaves Remates a puerta Over 4.5": [
+          1.85,
+          1.85
+        ],
+        "Alaves Remates a puerta Over 5.5": [
+          2.67,
+          2.67
+        ],
+        "Alaves Remates a puerta Over 6.5": [
+          4.15,
+          4.15
+        ],
+        "BTTS": [
+          1.85,
+          1.95
+        ],
+        "DO Alaves o Empate": [
+          1.27,
+          1.23
+        ],
+        "DO Empate o Espanyol": [
+          1.87,
+          2.02
+        ],
+        "Empate": [
+          3.45,
+          3.6
+        ],
+        "Espanyol Corners equipo Over 2.5": [
+          1.26,
+          1.26
+        ],
+        "Espanyol Corners equipo Over 3.5": [
+          1.65,
+          1.65
+        ],
+        "Espanyol Corners equipo Over 4.5": [
+          2.32,
+          2.35
+        ],
+        "Espanyol Corners equipo Over 5.5": [
+          3.65,
+          3.6
+        ],
+        "Espanyol Corners equipo Over 6.5": [
+          5.8,
+          5.8
+        ],
+        "Espanyol Remates Over 10.5": [
+          2.15,
+          2.15
+        ],
+        "Espanyol Remates Over 11.5": [
+          2.82,
+          2.82
+        ],
+        "Espanyol Remates Over 12.5": [
+          3.85,
+          3.85
+        ],
+        "Espanyol Remates Over 13.5": [
+          5.2,
+          5.2
+        ],
+        "Espanyol Remates Over 7.5": [
+          1.23,
+          1.23
+        ],
+        "Espanyol Remates Over 8.5": [
+          1.42,
+          1.42
+        ],
+        "Espanyol Remates Over 9.5": [
+          1.72,
+          1.72
+        ],
+        "Espanyol Remates a puerta Over 2.5": [
+          1.5,
+          1.5
+        ],
+        "Espanyol Remates a puerta Over 3.5": [
+          2.2,
+          2.2
+        ],
+        "Espanyol Remates a puerta Over 4.5": [
+          3.55,
+          3.55
+        ],
+        "Espanyol Remates a puerta Over 5.5": [
+          5.9,
+          5.9
+        ],
+        "Local Faltas Over 12.5": [
+          1.91,
+          1.67
+        ],
+        "Local Faltas Under 12.5": [
+          1.83,
+          2.12
+        ],
+        "Local Offsides Over 0.5": [
+          1.14,
+          1.14
+        ],
+        "Local Offsides Over 1.5": [
+          1.62,
+          1.62
+        ],
+        "Local Offsides Over 2.5": [
+          2.82,
+          2.82
+        ],
+        "Local Offsides Under 0.5": [
+          5.2,
+          5.2
+        ],
+        "Local Offsides Under 1.5": [
+          2.2,
+          2.2
+        ],
+        "Local Offsides Under 2.5": [
+          1.4,
+          1.4
+        ],
+        "Over 0.5 Alaves": [
+          1.23,
+          1.22
+        ],
+        "Over 0.5 Espanyol": [
+          1.52,
+          1.6
+        ],
+        "Over 1.5": [
+          1.36,
+          1.37
+        ],
+        "Over 2.5": [
+          2.05,
+          2.1
+        ],
+        "Over 3.5": [
+          3.6,
+          3.7
+        ],
+        "Over 6.5 corners": [
+          1.14,
+          1.14
+        ],
+        "Over 7.5 corners": [
+          1.27,
+          1.27
+        ],
+        "Remates a puerta totales Over 6.5": [
+          1.4,
+          1.4
+        ],
+        "Remates a puerta totales Over 7.5": [
+          1.72,
+          1.72
+        ],
+        "Remates a puerta totales Over 8.5": [
+          2.25,
+          2.25
+        ],
+        "Remates a puerta totales Over 9.5": [
+          3.05,
+          3.05
+        ],
+        "Remates a puerta totales Under 6.5": [
+          2.82,
+          2.82
+        ],
+        "Remates a puerta totales Under 7.5": [
+          2.05,
+          2.05
+        ],
+        "Remates a puerta totales Under 8.5": [
+          1.6,
+          1.6
+        ],
+        "Remates a puerta totales Under 9.5": [
+          1.34,
+          1.34
+        ],
+        "Remates totales Over 21.5": [
+          1.23,
+          1.33
+        ],
+        "Remates totales Over 22.5": [
+          1.33,
+          1.47
+        ],
+        "Remates totales Over 23.5": [
+          1.47,
+          1.65
+        ],
+        "Remates totales Over 24.5": [
+          1.65,
+          1.88
+        ],
+        "Remates totales Over 25.5": [
+          1.88,
+          2.2
+        ],
+        "Remates totales Over 26.5": [
+          2.2,
+          2.62
+        ],
+        "Remates totales Over 27.5": [
+          2.6,
+          3.15
+        ],
+        "Remates totales Under 21.5": [
+          3.9,
+          3.15
+        ],
+        "Remates totales Under 22.5": [
+          3.1,
+          2.57
+        ],
+        "Remates totales Under 23.5": [
+          2.57,
+          2.15
+        ],
+        "Remates totales Under 24.5": [
+          2.15,
+          1.85
+        ],
+        "Remates totales Under 25.5": [
+          1.85,
+          1.62
+        ],
+        "Remates totales Under 26.5": [
+          1.62,
+          1.45
+        ],
+        "Remates totales Under 27.5": [
+          1.45,
+          1.33
+        ],
+        "Total Faltas Over 27.5": [
+          1.98,
+          1.62
+        ],
+        "Total Faltas Under 27.5": [
+          1.78,
+          2.22
+        ],
+        "Total Offsides Over 1.5": [
+          1.09,
+          1.09
+        ],
+        "Total Offsides Over 2.5": [
+          1.3,
+          1.3
+        ],
+        "Total Offsides Over 3.5": [
+          1.75,
+          1.75
+        ],
+        "Total Offsides Over 4.5": [
+          2.57,
+          2.57
+        ],
+        "Total Offsides Over 5.5": [
+          4.15,
+          4.15
+        ],
+        "Total Offsides Under 1.5": [
+          6.5,
+          6.5
+        ],
+        "Total Offsides Under 2.5": [
+          3.3,
+          3.3
+        ],
+        "Total Offsides Under 3.5": [
+          2.02,
+          2.02
+        ],
+        "Total Offsides Under 4.5": [
+          1.47,
+          1.47
+        ],
+        "Total Offsides Under 5.5": [
+          1.21,
+          1.21
+        ],
+        "Total Palo Over 0.5": [
+          2.1,
+          2.1
+        ],
+        "Total Palo Over 1.5": [
+          4.75,
+          4.75
+        ],
+        "Total Palo Under 0.5": [
+          1.7,
+          1.7
+        ],
+        "Total Palo Under 1.5": [
+          1.1,
+          1.1
+        ],
+        "Under 2.5": [
+          1.78,
+          1.75
+        ],
+        "Under 3.5": [
+          1.3,
+          1.28
+        ],
+        "Under 4.5": [
+          1.11,
+          1.1
+        ],
+        "Victoria Alaves": [
+          1.95,
+          1.82
+        ],
+        "Victoria Espanyol": [
+          4.0,
+          4.5
+        ],
+        "Visita Faltas Over 14.5": [
+          1.85,
+          1.57
+        ],
+        "Visita Faltas Under 14.5": [
+          1.9,
+          2.32
+        ],
+        "Visita Offsides Over 0.5": [
+          1.15,
+          1.15
+        ],
+        "Visita Offsides Over 1.5": [
+          1.67,
+          1.67
+        ],
+        "Visita Offsides Over 2.5": [
+          2.92,
+          2.92
+        ],
+        "Visita Offsides Under 0.5": [
+          5.1,
+          5.1
+        ],
+        "Visita Offsides Under 1.5": [
+          2.12,
+          2.12
+        ],
+        "Visita Offsides Under 2.5": [
+          1.37,
+          1.37
+        ],
+        "do1x+hcp2_visit": [
+          1.82,
+          1.8
+        ],
+        "do1x+hcp3_visit": [
+          1.42,
+          1.4
+        ],
+        "do1x+local_remates_puerta_over2.5": [
+          1.4,
+          1.36
+        ],
+        "do1x+over05_local": [
+          1.4,
+          1.34
+        ],
+        "do1x+over15": [
+          1.7,
+          1.62
+        ],
+        "do1x+under35": [
+          1.67,
+          1.6
+        ],
+        "do1x+under45": [
+          1.4,
+          1.35
+        ],
+        "do1x+visit_remates_puerta_over2.5": [
+          2.05,
+          1.95
+        ],
+        "hcp2_des": [
+          1.29,
+          1.34
+        ],
+        "hcp2_local+local_remates_puerta_over3.5": [
+          1.45,
+          1.44
+        ],
+        "hcp3_des": [
+          1.09,
+          1.11
+        ],
+        "local_remates_puerta_over2.5+over05_local": [
+          1.32,
+          1.31
+        ],
+        "local_remates_puerta_over3.5+over05_local": [
+          1.53,
+          1.55
+        ],
+        "over05_local+hcp2_visit": [
+          1.72,
+          1.78
+        ],
+        "over05_local+hcp3_visit": [
+          1.37,
+          1.39
+        ],
+        "over05_visit+hcp2_visit": [
+          1.75,
+          1.85
+        ],
+        "over05_visit+hcp3_visit": [
+          1.57,
+          1.67
+        ],
+        "over05_visit+local_remates_puerta_over2.5": [
+          1.7,
+          1.8
+        ],
+        "over05_visit+visit_remates_puerta_over2.5": [
+          1.91,
+          2.02
+        ],
+        "over15+do1x": [
+          1.7,
+          1.62
+        ],
+        "over15+hcp3_visit": [
+          1.53,
+          1.6
+        ],
+        "over15+local_remates_puerta_over2.5": [
+          1.45,
+          1.45
+        ],
+        "over15+over05_local": [
+          1.44,
+          1.44
+        ],
+        "over15+over05_visit": [
+          1.7,
+          1.8
+        ],
+        "over15+under45": [
+          1.57,
+          1.57
+        ],
+        "over15+visit_remates_puerta_over2.5": [
+          1.83,
+          1.85
+        ],
+        "under25+hcp2_local": [
+          1.9,
+          1.83
+        ],
+        "under35+do1x": [
+          1.67,
+          1.6
+        ],
+        "under35+hcp2_local": [
+          1.38,
+          1.33
+        ],
+        "under35+hcp2_visit": [
+          1.6,
+          1.57
+        ],
+        "under35+hcp3_visit": [
+          1.38,
+          1.36
+        ],
+        "under35+over05_local": [
+          1.75,
+          1.67
+        ],
+        "under45+do1x": [
+          1.4,
+          1.35
+        ],
+        "under45+hcp2_visit": [
+          1.42,
+          1.44
+        ],
+        "under45+over05_local": [
+          1.4,
+          1.37
+        ],
+        "under45+over05_visit": [
+          1.8,
+          1.87
+        ],
+        "visit_corners_equipo_over2.5+visit_remates_over7.5": [
+          1.47,
+          1.47
+        ],
+        "visit_corners_equipo_over2.5+visit_remates_over8.5": [
+          1.65,
+          1.67
+        ],
+        "visit_corners_equipo_over2.5+visit_remates_over9.5": [
+          1.95,
+          1.98
+        ],
+        "visit_corners_equipo_over3.5+visit_remates_over7.5": [
+          1.85,
+          1.85
+        ],
+        "visit_remates_over7.5+visit_remates_puerta_over2.5": [
+          1.62,
+          1.62
+        ],
+        "visit_remates_over7.5+visit_remates_puerta_over3.5": [
+          2.27,
+          2.3
+        ],
+        "visit_remates_over8.5+visit_remates_puerta_over2.5": [
+          1.82,
+          1.8
+        ],
+        "visit_remates_over8.5+visit_remates_puerta_over3.5": [
+          2.45,
+          2.47
+        ],
+        "visit_remates_over9.5+visit_remates_puerta_over2.5": [
+          2.1,
+          2.1
+        ],
+        "visit_remates_puerta_over2.5+over05_local": [
+          1.8,
+          1.78
+        ]
+      },
+      "apuestas_alt": [
+        {
+          "tipo": "PICK",
+          "mercado": "under35",
+          "linea": null,
+          "etiqueta": "Under 3.5",
+          "cuota": 1.28,
+          "prob": 79.4,
+          "ev_pct": 1.6,
+          "cuota_justa": 1.28,
+          "cuota_segura": 1.37,
+          "acierto_hist": 77.9,
+          "n_hist": 308,
+          "hipotesis": "H5a"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "hcp2_des",
+          "linea": null,
+          "etiqueta": "HCP +2 Espanyol",
+          "cuota": 1.34,
+          "prob": 76.4,
+          "ev_pct": 2.4,
+          "cuota_justa": 1.26,
+          "cuota_segura": 1.36,
+          "acierto_hist": 79.3,
+          "n_hist": 237,
+          "hipotesis": "H7"
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "hcp3_des",
+          "linea": null,
+          "etiqueta": "HCP +3 Espanyol",
+          "cuota": 1.11,
+          "prob": 91.0,
+          "ev_pct": 1.0,
+          "hipotesis": "H7"
+        },
+        {
+          "tipo": "COMBO",
+          "mercado": "under45+hcp2_visit",
+          "etiqueta": "Under 4.5 + HCP +2 V",
+          "cuota": 1.44,
+          "prob": 71.3,
+          "ev_pct": 2.7,
+          "patas": [
+            "under45",
+            "hcp2_visit"
+          ],
+          "promovida_combinada": true,
+          "nivel_cruce": "justa",
+          "cuota_justa": 1.35,
+          "cuota_segura": 1.46,
+          "acierto_hist": 73.8,
+          "n_hist": 298
+        },
+        {
+          "tipo": "REMATE",
+          "mercado": "visit_remates",
+          "linea": 10.5,
+          "etiqueta": "Espanyol Remates Over 10.5",
+          "lado": "visit",
+          "cuota": 2.15,
+          "prob": 55.5,
+          "ev_pct": 19.3,
+          "gap_media": -0.93,
+          "equipo_favorito": false,
+          "cruzaron_ambos": false,
+          "hipotesis": "R1"
+        },
+        {
+          "tipo": "PUERTA",
+          "mercado": "visit_remates_puerta",
+          "linea": 3.5,
+          "etiqueta": "Espanyol Remates a puerta Over 3.5",
+          "lado": "visit",
+          "cuota": 2.2,
+          "prob": 49.3,
+          "ev_pct": 8.5,
+          "gap_media": -0.17,
+          "equipo_favorito": false,
+          "hipotesis": "S1"
+        }
+      ],
+      "igual": false,
+      "cambios": [
+        "SALE COMBO Under 3.5 + HCP +2 L (cuota 1.38)",
+        "ENTRA COMBO Under 4.5 + HCP +2 V (cuota 1.44)",
+        "PICK HCP +2 Espanyol: cuota 1.29 -> 1.34",
+        "ENTRA PICK HCP +3 Espanyol (cuota 1.11)",
+        "PICK Under 3.5: cuota 1.3 -> 1.28"
+      ]
+    }
   }
 ];
