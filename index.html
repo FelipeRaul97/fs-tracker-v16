@@ -6848,15 +6848,70 @@ function renderStatsExtra(){
     +'<div style="font-size:12px;font-weight:600;margin:16px 0 4px">Muestra en la que se pensó (#107–#'+STX_ESC_CORTE_ID+', optimista: la regla se fijó mirando estos partidos)</div>'+escTabla(poolP,'Total · por posición de la escalera')
     +'<div style="height:8px"></div>'+escEst(poolP,'Por estadística (Total)')+'<div style="height:8px"></div>'+escCtl(poolP,'Controles (no son apuestas)')
     +'<div style="font-size:12px;font-weight:600;margin:16px 0 4px">Sesgo de la línea central de la casa (todos los partidos; «Más real» = veces que lo real superó la línea)</div>'+escSesgo(ESC);
+  const grp=t=>'<div style="font-size:13px;font-weight:700;margin:26px 0 2px;padding-top:10px;border-top:2px solid var(--border)">'+t+'</div>';
   el.innerHTML=resumen
+    +grp('A · Propuestas a promocionar — reglas fijadas de antemano, se prueban con partidos nuevos')
+    +tt('⑧ Candidatas de línea: qué regla elige mejor la línea de Tackles «Más», Faltas «Menos» y Saques de banda «Más» (una línea por partido, solo observación)',_stxCandHtml())
+    +tt('③ ¿Rinde frente a la cuota? ROI de las líneas cotizadas por estadística y lado',t3)
+    +grp('B · Diagnóstico — ¿predice la media el modelo y está calibrado frente a la casa?')
     +tt('① ¿Predice la media? Esperado del modelo frente a lo real (un dato por partido; por equipo, los dos equipos juntos)',t1)
     +tt('② ¿Está calibrado? P(Más) del modelo frente a lo que pasó (el «Menos» es el complemento exacto). Filas con menos de 15 líneas, atenuadas',t2a+'<div style="height:10px"></div>'+t2b)
-    +tt('③ ¿Rinde frente a la cuota? ROI de las líneas cotizadas por estadística y lado',t3)
     +tt('④ ¿Dónde discrepan el modelo y la casa? ROI según P del modelo menos P implícita de la cuota (margen supuesto 6 %; pases solo publica «Más»)',t4)
-    +tt('⑤ ¿Importa dónde queda la línea? Posición frente a la media esperada (en % de la media, para juntar estadísticas)',t5)
     +tt('⑥ Todas las líneas cotizadas de un partido',t6)
+    +'<details style="margin-top:26px"><summary style="cursor:pointer;font-size:13px;font-weight:700">C · Archivo — superadas por ⑧ (solo consulta)</summary>'
+    +tt('⑤ ¿Importa dónde queda la línea? Posición frente a la media esperada (en % de la media, para juntar estadísticas)',t5)
     +tt('⑦ Escalera de líneas: línea central y 3 posiciones a cada lado (Más y Menos, solo observación)',t7)
-    +'<p style="font-size:12px;color:var(--text3);margin:12px 0 0">Los datos reales son de SofaScore y Betano liquida con otro proveedor: pases, tackles y offsides pueden diferir en definición. Con los primeros cierres hay que comparar la línea de Betano con la media real antes de fiarse de un ROI.</p>';
+    +'</details>'
+    +'<p style="font-size:12px;color:var(--text3);margin:12px 0 0">Los datos reales son de SofaScore. Comparados el 2026-12-05 con FotMob (Opta) en 32 partidos: faltas idénticas, saques de banda idénticos salvo 1, tackles distintos en 13 partidos por 1–3 unidades. Betano liquida con otro proveedor, que no se pudo comprobar. En #107–#140 los tackles por partido subieron de ~33 a ~37 en todas las ligas: léase el ROI de Tackles «Más» junto al control «Menos».</p>';
+}
+// ⑧ Candidatas de LINEA (2026-12-05, a pedido): para cada estadistica con ROI alto en el piloto se elige UNA linea por partido (ambito Total) con una de 5 reglas
+// rivales y se mide hacia adelante cual rinde mejor. Reglas fijadas el 2026-12-05 con los partidos #107-#140; la prueba real son los id > 140. Solo medicion.
+const STX_CAND_CORTE_ID=140;
+const STX_CAND=[['tackles','over','Tackles · Más'],['faltas','under','Faltas · Menos'],['saques_banda','over','Saques de banda · Más']];
+const STX_CAND_CTL=[['tackles','under','Tackles · Menos'],['faltas','over','Faltas · Más'],['saques_banda','under','Saques de banda · Menos']];
+const STX_CAND_PASO={tackles:1,faltas:1,saques_banda:2}; // unidad de cada estadistica: salto entre lineas consecutivas que publica Betano
+const STX_CAND_REG=[['p0','la línea publicada más cercana a la media del modelo (ancla)',0],['m1','1 paso más segura que el ancla',-1],['m2','2 pasos más segura',-2],
+  ['p1','1 paso más dura que el ancla',1],['p2','2 pasos más dura',2]];
+// «Dureza» = lineas mas altas en un «Mas» y mas bajas en un «Menos». No usa ninguna cuota: solo la media del modelo y la escalera que publique Betano; si la linea pedida no existe ese dia, no hay apuesta con esa regla.
+function _stxCandElige(its,reg,mu,est,lado){
+  if(!its.length||mu==null) return null;
+  const r=STX_CAND_REG.find(x=>x[0]===reg), paso=STX_CAND_PASO[est];
+  let anc=its[0]; its.forEach(i=>{ if(Math.abs(+i.linea-mu)<Math.abs(+anc.linea-mu)-1e-9) anc=i; });
+  const obj=+anc.linea+(lado==='over'?1:-1)*r[2]*paso;
+  return its.find(i=>Math.abs(+i.linea-obj)<1e-6)||null;
+}
+function _stxCandLista(est,lado,reg){
+  const L=[];
+  _DATA.forEach(p=>{ const sx=p.stats_extra; if(!sx||!sx.items) return;
+    const its=sx.items.filter(i=>i.estadistica===est&&i.ambito==='total'&&i.lado===lado);
+    const mu=sx.mu&&sx.mu[est]&&sx.mu[est].total?+sx.mu[est].total.mu:null;
+    const c=_stxCandElige(its,reg,mu,est,lado); if(!c) return;
+    L.push({id:+p.id,cuota:+c.cuota,win:c.acerto==null?null:!!c.acerto,linea:+c.linea}); });
+  return L;
+}
+function _stxCandChip(lst){
+  const s=_mejSt(lst);
+  if(!s||s.partidos<STX_N) return ' <span style="font-size:11px;color:var(--text3)">· '+(s?s.partidos:0)+'/'+STX_N+' partidos</span>';
+  if(s.roi-s.moe>0&&s.pu-s.pmoe>0) return ' <b class="pl-pos" style="font-size:11px">· SE SOSTIENE</b>';
+  if(s.roi+s.moe<0) return ' <b class="pl-neg" style="font-size:11px">· DESCARTADA</b>';
+  return ' <span style="font-size:11px;color:var(--text3)">· sin concluir</span>';
+}
+function _stxCandHtml(){
+  const tabla=(real)=>{
+    const f=l=>l.filter(x=>real?x.id>STX_CAND_CORTE_ID:x.id<=STX_CAND_CORTE_ID);
+    let h='';
+    STX_CAND.forEach(([est,lado,nom])=>STX_CAND_REG.forEach(([reg,txt],k)=>{ const l=f(_stxCandLista(est,lado,reg));
+      h+=_hipFila(nom+' — '+txt+(real?_stxCandChip(l):''),l,k===0?{b:1}:{sub:1}); }));
+    STX_CAND_CTL.forEach(([est,lado,nom])=>{ const l=f(_stxCandLista(est,lado,'p0')); h+=_hipFila('Control: '+nom+' — línea ancla (debería perder)',l,{sub:1}); });
+    return _hipTabla('Estadística — regla que elige la línea',h);
+  };
+  const nReal=new Set(_stxCandLista('tackles','over','p0').filter(x=>x.win!=null&&x.id>STX_CAND_CORTE_ID).map(x=>x.id)).size;
+  return '<p style="font-size:12px;color:var(--text3);margin:0 0 8px">Para cada una de las tres estadísticas con mejor ROI en el piloto (Tackles «Más», Faltas «Menos», Saques de banda «Más»; ámbito Total) se elige <b>una sola línea por partido</b> con una regla estándar que <b>no depende de ninguna cuota</b>: el <b>ancla</b> es la línea publicada más cercana a la media del modelo y las demás reglas se desplazan 1 o 2 pasos hacia líneas más seguras o más duras (paso = 1 en tackles y faltas, 2 en saques de banda). Si Betano no publica esa línea ese día no hay apuesta con esa regla (en faltas casi siempre hay una sola línea y solo existe el ancla). Cada regla es una apuesta de 1u. Gana la que, con los partidos nuevos, tenga ROI y u/partido positivos y mejor que las demás; no se elige después de ver los datos. '
+    +'<b>Reglas fijadas el 2026-12-05 con los partidos #107–#'+STX_CAND_CORTE_ID+'</b> (optimista); la prueba real son los de id &gt; '+STX_CAND_CORTE_ID+', meta '+STX_N+' partidos. «SE SOSTIENE» = ROI − ±90% &gt; 0 y u/partido − ±90% &gt; 0; «DESCARTADA» = ROI + ±90% &lt; 0. El lado contrario con la misma regla va de control. '
+    +'<b>Ojo:</b> en #107–#'+STX_CAND_CORTE_ID+' los tackles por partido subieron de ~33 a ~37 en todas las ligas y las líneas seguían el historial; si ese cambio se mantiene o se revierte, el ROI de Tackles «Más» lo refleja, así que compárese siempre con el control «Menos». Solo medición: nunca PICK, REMATE ni COMBO.</p>'
+    +'<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 8px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+Math.min(100,nReal/STX_N*100)+'%;height:100%;background:var(--accent,#378add)"></div></div><span><b>'+nReal+'</b> de '+STX_N+' partidos cerrados posteriores al #'+STX_CAND_CORTE_ID+'</span></div>'
+    +'<div style="font-size:12px;font-weight:600;margin:10px 0 4px">PRUEBA REAL (partidos con id &gt; '+STX_CAND_CORTE_ID+')</div>'+tabla(true)
+    +'<div style="font-size:12px;font-weight:600;margin:16px 0 4px">Muestra en la que se pensó (#107–#'+STX_CAND_CORTE_ID+', optimista)</div>'+tabla(false);
 }
 function renderAll(){
   _d2OcultarReglasD1();
