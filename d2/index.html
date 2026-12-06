@@ -404,7 +404,7 @@
     </div>
     </details>
     <details class="rem-grupo" id="rem-g2" data-ind="2 · Candidatas" open>
-      <summary style="font-size:15px;font-weight:700;cursor:pointer;margin:26px 0 6px;padding:9px 12px;background:var(--surface2);border-radius:8px;color:var(--text)">2 · Candidatas fijadas — se miden solo con partidos nuevos <span style="font-weight:400;font-size:12px;color:var(--text3)">· R-alta, K1-visita, L-fav, M2 · M3 y A puerta local; ninguna se apuesta</span></summary>
+      <summary style="font-size:15px;font-weight:700;cursor:pointer;margin:26px 0 6px;padding:9px 12px;background:var(--surface2);border-radius:8px;color:var(--text)">2 · Candidatas fijadas — se miden solo con partidos nuevos <span style="font-weight:400;font-size:12px;color:var(--text3)">· R-alta, K1-visita, L-fav, M2 · M3, R1-M2 −10 y A puerta local; ninguna se apuesta</span></summary>
     <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Candidata R-alta — remates totales con la línea al menos 2 sobre la media (fijada el 2026-11-28)</div>
     <div class="grid2" style="margin-bottom:16px">
       <div class="card card-full">
@@ -435,6 +435,14 @@
         <div class="card-title">REMATES totales (T1, T2) y A PUERTA (P1, P2): ¿elegir con M2 y M3 en vez de con el engine?</div>
         <p style="font-size:12px;color:var(--text3);margin:0 0 10px">Cada regla elige <b>una línea por equipo y partido</b> y se compara con lo que realmente registra la regla vigente (R1 / S1) y con apostar a todas las líneas. Se escribieron <b>antes</b> de ver partidos nuevos: no se cambian umbrales ni coeficientes. La fila «muestra en la que se pensó» (#001–#073) sale optimista —T1 además usa coeficientes ajustados con esas mismas líneas—; la única prueba es la fila <b>PRUEBA REAL</b>. «Línea central» = cuota 1.40–3.00. «Cuota sin margen» = (1/cuota) dividido por 1.045 (margen medio de la casa en el d2). T1: EV de la mezcla cuota + M2 + M3 + engine &gt; +6 %. T2 y P2: (M2+M3)/2 − cuota sin margen ≥ 0.06. P1: M2 y M3 con EV &gt; +5 % a la vez.</p>
         <div id="m2c-out"></div>
+      </div>
+    </div>
+    <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Candidata R1-M2 −10 — R1 con la probabilidad de M2 y piso de EV −10 % (fijada el 2026-12-06)</div>
+    <div class="grid2" style="margin-bottom:16px">
+      <div class="card card-full">
+        <div class="card-title">REMATES totales: la regla R1 elegida con M2, aceptando líneas con EV de M2 hasta −10 %</div>
+        <p style="font-size:12px;color:var(--text3);margin:0 0 10px">Solo medición: no se apuesta nada. Misma regla que R1 (línea − media ≥ −4, línea en la promedio o por debajo, <b>una línea por equipo y partido</b>, mayor EV×P) con la probabilidad y la media de M2, y el piso de EV bajado de 0 a −10 %. En #001–#160 dio +12.9 % ±13.6 (80 apuestas, +10.3u) frente a +32 % ±42 (15 apuestas, +4.8u) con EV &gt; 0; con M3 el mismo piso no mejoró. Se eligió mirando esos datos: la única prueba es la fila <b>PRUEBA REAL</b>.</p>
+        <div id="r2m-out"></div>
       </div>
     </div>
     <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Candidata A puerta local — línea +1 sobre la casa y S1 solo local (fijada el 2026-11-26)</div>
@@ -6012,6 +6020,44 @@ function _remRenderM2C(){
     +tt('REMATES TOTALES · candidatas T1 y T2 frente a la vigente R1',bloque('remates totales',R,B.rem,'R1 vigente (lo realmente registrado)',rT))
     +tt('REMATES A PUERTA · candidatas P1 y P2 frente a la vigente S1',bloque('a puerta',S,B.puerta,'S1 vigente (lo realmente registrado)',rP));
 }
+// ── Candidata R1-M2 −10: R1 con la probabilidad de M2 y piso de EV −10 % (solo d2, 2026-12-06, a pedido) ─────────────────────
+// Misma regla que R1 (línea − media M2 ≥ −4, línea ≤ línea promedio de M2, una línea por equipo y partido, mayor EV×P) pero con la probabilidad
+// y el EV de M2 y el piso de EV bajado de 0 a −10 %. Salió de mirar los partidos #001–#160 del d2 (muestra en la que se pensó: +12.9 % ±13.6, 80 apuestas,
+// +10.3u frente a +4.8u de M2 con EV > 0; el tramo −10 < EV ≤ 0 por sí solo +9.0 % ±14, 73 apuestas; M3 con el mismo piso no lo acompaña). Optimista: se eligió
+// mirando esos datos entre ~60 celdas. La prueba real son los partidos con id > R2M_CORTE_ID. No cambiar el umbral tras ver partidos nuevos.
+const R2M_FECHA='2026-12-06', R2M_CORTE_ID=160, R2M_N=100, R2M_EV=-10;
+function _r2mElegir(L,s,lo,hi){      // s: 'e' engine, 'm' M2, '3' M3; EV en % del propio modelo, lo < EV ≤ hi
+  const by={};
+  L.filter(x=>x.merc==='remates').forEach(x=>{
+    const p=x['p'+s], ev=x['ev'+s], mu=x['mu'+s];
+    if(!(ev>lo&&ev<=(hi==null?Infinity:hi))) return;
+    if(!((x.linea-mu>=-4)&&(x.linea-(Math.floor(mu)-0.5)<=0))) return;
+    const k=x.id+'|'+x.lado, sc=[ev*p,p], cur=by[k];
+    if(!cur||sc[0]>cur.sc[0]||(sc[0]===cur.sc[0]&&sc[1]>cur.sc[1])) by[k]={x,sc};
+  });
+  return Object.values(by).map(o=>o.x);
+}
+function _remRenderR2M(){
+  const el=document.getElementById('r2m-out'); if(!el) return;
+  const Lm=_m2Lineas(_m2Entradas()).filter(x=>_remLadoOk(x.lado,'r')), B=_hipBets(), rem=B.rem.filter(x=>_remLadoOk(x.lado||((x.a&&x.a.mercado||'').startsWith('local')?'local':'visit'),'r'));
+  const cn=String(R2M_CORTE_ID).padStart(3,'0'), cn1=String(R2M_CORTE_ID+1).padStart(3,'0');
+  const pre=l=>l.filter(x=>x.id<=R2M_CORTE_ID), nue=l=>l.filter(x=>x.id>R2M_CORTE_ID);
+  const par=(n,l,principal)=>_hipFila(n+' <span style="color:var(--text3);font-size:11px">· muestra en la que se pensó (#001–#'+cn+')</span>',pre(l),{sub:1})
+    +_hipFila((principal?'<b>'+n+'</b>':n)+' <span style="color:var(--text3);font-size:11px">· PRUEBA REAL (#'+cn1+' en adelante)</span>',nue(l),principal?{b:1}:{sub:1});
+  const cand=_r2mElegir(Lm,'m',R2M_EV);
+  const f=par('R1-M2 −10 · R1 con la probabilidad de M2 y EV &gt; −10 %',cand,true)
+    +par('Variante · solo lo que agrega el piso (M2, −10 &lt; EV ≤ 0)',_r2mElegir(Lm,'m',R2M_EV,0))
+    +par('Referencia · R1 con la probabilidad de M2 y EV &gt; 0',_r2mElegir(Lm,'m',0))
+    +par('Control · R1 con la probabilidad de M3 y EV &gt; −10 %',_r2mElegir(Lm,'3',R2M_EV))
+    +par('Control · R1 con la probabilidad del engine y EV &gt; −10 %',_r2mElegir(Lm,'e',R2M_EV))
+    +par('Referencia · REMATE R1 vigente (lo realmente apostado)',rem);
+  const nuevos=_DATA.filter(p=>p.resultado_partido&&+p.id>R2M_CORTE_ID).length, pct=Math.min(100,nuevos/R2M_N*100), ap=nue(cand).length;
+  el.innerHTML='<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 10px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+pct+'%;height:100%;background:var(--accent,#378add)"></div></div>'
+    +'<span><b>'+nuevos+'</b> de '+R2M_N+' partidos cerrados desde la fijación ('+R2M_FECHA+', partido #'+cn1+' en adelante); '+ap+' apuestas de la candidata</span></div>'
+    +'<p style="font-size:12px;margin:0 0 10px">'+(nuevos<R2M_N?'Faltan <b>'+(R2M_N-nuevos)+'</b> partidos cerrados para decidir. ':'')
+    +'Se sostiene si en su fila PRUEBA REAL ROI − ±90% &gt; 0 <b>y</b> u/partido − ±90% &gt; 0, y además rinde más que «R1 con M2 y EV &gt; 0» en los mismos partidos; se descarta si ROI + ±90% &lt; 0. Los controles (M3 y engine con el mismo piso) dicen si el efecto es de M2 o del piso. La muestra en la que se pensó sale optimista y no cuenta.</p>'
+    +_hipTabla('Regla (una línea de remates totales por equipo y partido)',f);
+}
 // ── Candidata L-fav: remates del LOCAL FAVORITO, una línea bajo la que fija la casa (solo d2, 2026-11-26, a pedido) ──────────
 // Regla escrita ANTES de ver partidos nuevos: no se cambian umbrales. Salió de mirar los partidos #001–#074 del d2 (la muestra en la que se
 // pensó: optimista); la prueba real son los partidos con id > LF_CORTE_ID. Sin el filtro «local favorito» el efecto desaparece (local en general ≈ 0%).
@@ -6164,6 +6210,7 @@ function _remRenderResumen(){
     ['L-fav · local favorito, línea 1 a 3 bajo la casa (cuota ≈ 1.45)','fijada 26-nov',f(lf),LF_CORTE_ID],
     ['T1 · mezcla cuota + M2 + M3 + engine, EV &gt; +6 %','fijada 23-nov',f(_m2cUna(Rm,x=>cen(x)&&evm(x)>0.06,evm)),M2C_CORTE_ID],
     ['T2 · (M2+M3)/2 − cuota sin margen ≥ 0.06','fijada 23-nov',f(_m2cUna(Rm,x=>cen(x)&&dif(x)>=0.06,dif)),M2C_CORTE_ID],
+    ['R1-M2 −10 · R1 con la probabilidad de M2 y EV &gt; −10 %','fijada 6-dic',f(_r2mElegir(Lm,'m',R2M_EV)),R2M_CORTE_ID],
     ['R1 con la probabilidad de M2 (misma regla)','sombra M2',f(_m2Elegir(Lm,'remates','m','pos')),null],
     ['R1 con la probabilidad de M3 (misma regla)','sombra M3',f(_m2Elegir(Lm,'remates','3','pos')),null],
     ['Mayor probabilidad entre las líneas con EV &gt; 0','explorada 8-nov',f(_remUna(P,x=>true,x=>x.prob)),REM_CAND_CORTE_ID],
@@ -6883,7 +6930,7 @@ function renderRemates(){
   renderRemateMercados();      // REMATE y A PUERTA por cuota y por línea
   _remRenderTotal();           // remates totales del partido, Más / Menos (observación)
   _remRenderTotal('puerta_total','rem-ptotal','remates a puerta','2026-12-03','Referencia previa (5.086 partidos, sin cuotas): con la dispersión propia del total, el modelo mejora entre +0,9 % y +3,5 % de log-loss sobre la tasa base en 2025-26; en 2026-27 sobreestima la media ~3 %. ')   // remates A PUERTA totales (observación, desde 2026-12-03)
-  _remRenderDiag(); _remRenderCand(); _remRenderM2C(); _remRenderResumen(); _remRenderLF(); _remRenderLP(); _remRenderRA(); _remRenderK1(); _remSimRender('r'); _remSimRender('s'); _remFbRender('r'); _remFbRender('s'); _remValRender();
+  _remRenderDiag(); _remRenderCand(); _remRenderM2C(); _remRenderR2M(); _remRenderResumen(); _remRenderLF(); _remRenderLP(); _remRenderRA(); _remRenderK1(); _remSimRender('r'); _remSimRender('s'); _remFbRender('r'); _remFbRender('s'); _remValRender();
   renderMejoras();             // reglas de elección de línea y mercados por equipo (viven en este tab desde 2026-11-08)
   if(ES_D2) renderHipotesis(); // R1 y S1 (en el d2)
 }
