@@ -282,6 +282,7 @@
     <div class="tab" data-tab="remates">Remates</div>
     <div class="tab" data-tab="m2">M2 · M3</div>
     <div class="tab" data-tab="stx">Estadísticas Betano</div>
+    <div class="tab" data-tab="exp">Exploración</div>
     <span class="tab-grp">Diagnóstico</span>
     <div class="tab" data-tab="calibracion">Calibración</div>
     <div class="tab" data-tab="diagnostico">Diagnóstico</div>
@@ -1296,6 +1297,14 @@
       </div>
     </div>
   </div>
+  <div class="tab-panel" id="tab-exp">
+    <div class="grid2" style="margin-bottom:16px">
+      <div class="card card-full">
+        <div class="card-title">Exploración a fondo — reglas de selección de todos los mercados con ROI y P&amp;L positivos, a prueba con partidos nuevos (solo medición)</div>
+        <div id="exp-out"></div>
+      </div>
+    </div>
+  </div>
   <div class="tab-panel" id="tab-diagnostico">
     <div class="grid2" style="margin-bottom:16px">
       <div class="card card-full">
@@ -1515,6 +1524,8 @@
 <div class="toast" id="toast"></div>
 
 <script src="data.js"></script>
+<script src="exp_lineas.js"></script>
+<script src="exp_candidatas.js"></script>
 <script>
 // ── Config ────────────────────────────────────────────────
 const REPO   = 'FelipeRaul97/fs-tracker-v16';
@@ -7219,6 +7230,7 @@ function renderAll(){
   if(active==='m2'){renderM2();}
   if(active==='pat'){renderPatrones();}
   if(active==='stx'){renderStatsExtra();}
+  if(active==='exp'&&typeof renderExploracion==='function'){renderExploracion();}
   if(active==='ligas'){renderLigaTipo();renderLigaRollingROI();renderMercadoLigaHeatmap();renderLigaCards();}
   if(active==='watchlist'){renderWatchlist(); _hipRenderRazon();}
   if(active==='hipotesis'){renderHipotesis();}
