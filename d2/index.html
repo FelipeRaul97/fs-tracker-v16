@@ -5589,12 +5589,50 @@ function renderMejoras(){
 const HIP_MERCADOS=['victoria_local','empate','victoria_visit','corners65','corners75','over15','over25','over35','under25','under35','under45','btts','do1x','dox2','hcp2_des','hcp3_des','over05_local','over05_visit'];
 const HIP_LBL={H1:'Over 1.5 · λ total ≥ 3.0',H2:'Over 2.5 · λ total ≥ 3.0',H3:'Over 3.5 · λ total ≥ 3.4',H4:'BTTS · λ total ≥ 3.0 y diferencia ≥ 0.4',
   H5a:'Under 3.5 · sin barrera de λ',H5b:'Under 2.5 · no se apuesta (watchlist)',H6:'Doble oportunidad del favorito',H7:'Hándicap +2 (λ < 3.0, dif. < 1.2) / +3 (λ < 3.0)'};
+// ── Desglose «qué líneas elige» de las candidatas del tab Remates (2026-12-06, a pedido; solo descriptivo) ──
+// Mientras _DES es un array, _hipFila guarda cada lista que pinta; _desFin las junta por regla (ANTES + PRUEBA REAL) y deja un desplegable.
+// Patrón = favorito o no (mayor λ final; empate: local) · lado · pos = línea − línea promedio (media del engine redondeada hacia abajo − 0.5).
+let _DES=null; const _DES_STORE={};
+function _desIni(){ _DES=[]; }
+function _desFin(key,corte){ const D=_DES||[]; _DES=null; const m=new Map();
+  D.forEach(([lbl,lst])=>{ const n=lbl.replace(/<span[^>]*>\s*·[^<]*<\/span>/g,'').replace(/<[^>]+>/g,'').replace(/\s*\(#\d+[–-]#\d+\)/g,'').replace(/\s*—\s*PRUEBA REAL/,'').trim();
+    if(/todas las líneas/.test(n)) return; m.set(n,(m.get(n)||[]).concat(lst)); });
+  return _desHtml(key,corte,[...m.entries()].map(([n,l])=>[n,[...new Set(l)]])); }
+function _desHtml(key,corte,reglas){
+  _DES_STORE[key]={corte,reglas};
+  return '<details style="margin:6px 0 14px" ontoggle="if(this.open)_desPintar(\''+key+'\',0)"><summary style="cursor:pointer;font-size:12px;color:var(--accent,#378add)">Qué líneas elige cada regla (favorito o no, lado y posición de la línea)</summary><div id="des-'+key+'"></div></details>'; }
+function _desPat(x,idx){
+  const a=x.a||null, mk=(a&&a.mercado)||'';
+  const lado=x.lado||(mk?(mk.startsWith('local')?'local':'visit'):null), mc=x.merc||(mk?mk.replace(/^(local|visit)_/,''):null);
+  const lin=x.linea!=null?+x.linea:(a&&a.linea!=null?+a.linea:null), p=idx.get(x.id);
+  if(!p||!lado||lin==null||!mc) return 'sin dato de línea';
+  const ll=+p.lambda_final_l, lv=+p.lambda_final_v, fav=lado==='local'?ll>=lv:lv>ll, mu=((p.mu_equipo||{})[lado]||{})[mc];
+  const pos=mu==null?null:Math.round(lin-(Math.floor(mu)-0.5));
+  return (fav?'fav':'desfav')+' ('+(lado==='local'?'local':'visita')+') · pos '+(pos==null?'?':(pos>0?'+':'')+pos);
+}
+function _desPintar(key,i){
+  const S=_DES_STORE[key], box=document.getElementById('des-'+key); if(!S||!box) return; i=+i||0;
+  const idx=new Map(_DATA.map(p=>[+p.id,p])), R=S.reglas[i]; if(!R){ box.innerHTML='<p style="font-size:12px;color:var(--text3)">Sin líneas cerradas.</p>'; return; }
+  const st=l=>{ if(!l.length) return '<td class="num" style="color:var(--text3)">—</td><td></td><td></td><td></td>';
+    const pl=l.reduce((t,x)=>t+(x.win?x.cuota-1:-1),0), w=l.filter(x=>x.win).length, np=new Set(l.map(x=>x.id)).size, cm=l.reduce((t,x)=>t+x.cuota,0)/l.length;
+    return '<td class="num">'+l.length+' <span style="color:var(--text3)">('+np+' p)</span></td><td class="num">'+Math.round(100*w/l.length)+'%</td><td class="num">'+cm.toFixed(2)+'</td><td class="num '+(pl>=0?'pl-pos':'pl-neg')+'">'+(pl>=0?'+':'')+pl.toFixed(2)+' <span style="color:var(--text3)">('+(pl>=0?'+':'')+Math.round(100*pl/l.length)+'%)</span></td>'; };
+  const m=new Map(); R[1].forEach(x=>{ const k=_desPat(x,idx), o=m.get(k)||{a:[],b:[]}; (x.id<=S.corte?o.a:o.b).push(x); m.set(k,o); });
+  const L=[...m.entries()].sort((x,y)=>(y[1].a.length+y[1].b.length)-(x[1].a.length+x[1].b.length));
+  const cn=String(S.corte).padStart(3,'0');
+  let h='<div style="display:flex;gap:8px;align-items:center;font-size:12px;margin:6px 0"><b>Regla</b> <select onchange="_desPintar(\''+key+'\',this.value)" style="font-size:12px;max-width:720px">'+S.reglas.map((r,j)=>'<option value="'+j+'"'+(j===i?' selected':'')+'>'+r[0]+'</option>').join('')+'</select></div>'
+    +'<p style="font-size:11px;color:var(--text3);margin:0 0 6px">fav / desfav = equipo de mayor / menor λ final. <b>pos</b> = línea − línea promedio (media del engine redondeada hacia abajo − 0.5: media 12.3 → Over 11.5 es pos 0; −1 = una línea más baja, más fácil; +1 = una más alta). Solo describe lo que la regla ya elige: no cambia la regla.</p>'
+    +'<div class="table-wrap table-wrap-scroll"><table class="hm-table" style="font-size:12px"><thead><tr><th style="text-align:left">Selección</th><th colspan="4">ANTES (#001–#'+cn+')</th><th colspan="4">PRUEBA REAL (#'+String(S.corte+1).padStart(3,'0')+' en adelante)</th></tr>'
+    +'<tr><th></th><th class="num">Líneas</th><th class="num">Acierto</th><th class="num">Cuota</th><th class="num">P&amp;L (ROI)</th><th class="num">Líneas</th><th class="num">Acierto</th><th class="num">Cuota</th><th class="num">P&amp;L (ROI)</th></tr></thead><tbody>';
+  L.forEach(([k,o])=>{ h+='<tr><td style="text-align:left">'+k+'</td>'+st(o.a)+st(o.b)+'</tr>'; });
+  h+='<tr style="background:var(--surface2);font-weight:600"><td style="text-align:left">Total de la regla</td>'+st(R[1].filter(x=>x.id<=S.corte))+st(R[1].filter(x=>x.id>S.corte))+'</tr>';
+  box.innerHTML=h+'</tbody></table></div>';
+}
 function _hipCel(s){
   return s?'<td class="num" style="'+(s.n<10?'opacity:.55':'')+'">'+s.n+'</td><td class="num">'+Math.round(s.ac)+'%</td><td class="num">'+s.cuota.toFixed(2)+'</td><td class="num">'+_mejRoi(s)+' '+_mejMoe(s)+'</td><td class="num">'+_mejU(s.u)+'</td><td class="num">'+_mejPP(s)+'</td>'
     :'<td class="num" style="color:var(--text3)">0</td><td colspan="5" style="color:var(--text3);text-align:center">sin cerrados</td>';
 }
 function _hipFila(lbl,lst,o){
-  o=o||{};
+  o=o||{}; if(_DES&&lst&&lst.length) _DES.push([lbl,lst]);
   return '<tr style="'+(o.b?'background:var(--surface2);font-weight:600;':'')+(o.sub?'opacity:.9;':'')+'"><td style="text-align:left;'+(o.sub?'padding-left:22px;font-size:12px':'')+'">'+lbl+'</td>'+_hipCel(_mejSt(lst))+'</tr>';
 }
 function _hipTabla(col1,filas){
@@ -5851,7 +5889,7 @@ function _remLineas(sufijo){
     (p.watchlist||[]).forEach(w=>{
       if(w.tipo!=='POR_EQUIPO'||!(w.mercado==='local_'+sufijo||w.mercado==='visit_'+sufijo)||w.acerto==null||!w.cuota||w.linea==null) return;
       const lado=w.mercado.startsWith('local')?'local':'visit', mu=((p.mu_equipo[lado])||{})[sufijo]; if(mu==null) return;
-      L.push({id:+p.id,cuota:+w.cuota,win:!!w.acerto,ev:+w.ev_pct||0,prob:+w.prob||0,mu,k:w.linea-(Math.floor(mu)-0.5),own:lado==='local'?ll:lv,fav:lado==='local'?ll>lv:lv>ll,lado,eq:lado+'|'+p.id,pm:(+w.prob||0)/100,pk:Math.min(0.99,(1/+w.cuota)/1.06),linea:+w.linea,et:w.etiqueta,nom:p.partido,riv:lado==='local'?lv:ll,home:lado==='local'?1:0,d:w.linea-mu});
+      L.push({id:+p.id,merc:sufijo,cuota:+w.cuota,win:!!w.acerto,ev:+w.ev_pct||0,prob:+w.prob||0,mu,k:w.linea-(Math.floor(mu)-0.5),own:lado==='local'?ll:lv,fav:lado==='local'?ll>lv:lv>ll,lado,eq:lado+'|'+p.id,pm:(+w.prob||0)/100,pk:Math.min(0.99,(1/+w.cuota)/1.06),linea:+w.linea,et:w.etiqueta,nom:p.partido,riv:lado==='local'?lv:ll,home:lado==='local'?1:0,d:w.linea-mu});
     });
   });
   return L;
@@ -5965,9 +6003,9 @@ function _remRenderCand(){
   el.innerHTML=(REM_FIJACION?prog:'')
     +tt('① ¿Dónde le gana el modelo al mercado? REMATES totales, todas las líneas cotizadas, por posición frente a la línea promedio',_remCalibTabla(R))
     +tt('② ¿Dónde le gana el modelo al mercado? REMATES A PUERTA, todas las líneas cotizadas',_remCalibTabla(S))
-    +tt('③ Candidatas de REMATES totales: una línea por equipo y partido, comparadas por partido con la vigente',_remCandTabla(cr,false,'r'))
+    +tt('③ Candidatas de REMATES totales: una línea por equipo y partido, comparadas por partido con la vigente',_remCandTabla(cr,false,'r'))+_desHtml('cand_r',REM_CAND_CORTE_ID,cr.map(c=>[c.n,c.l]))
     +(REM_FIJACION?tt('④ Candidatas de REMATES totales — solo partidos posteriores a la fijación (la prueba real)',_remCandTabla(cr,true,'r')):'')
-    +tt((REM_FIJACION?'⑤':'④')+' Candidatas de A PUERTA: una línea por equipo y partido, comparadas por partido con la vigente',_remCandTabla(cp,false,'s'))
+    +tt((REM_FIJACION?'⑤':'④')+' Candidatas de A PUERTA: una línea por equipo y partido, comparadas por partido con la vigente',_remCandTabla(cp,false,'s'))+_desHtml('cand_s',REM_CAND_CORTE_ID,cp.map(c=>[c.n,c.l]))
     +(REM_FIJACION?tt('⑥ Candidatas de A PUERTA — solo partidos posteriores a la fijación (la prueba real)',_remCandTabla(cp,true,'s')):'');
 }
 // ── Candidatas M2 · M3 fijadas el 2026-11-23 (solo d2, a pedido) ───────────────────────────────────────────────────────
@@ -5987,7 +6025,7 @@ function _m2cLineas(sufijo){
   _DATA.filter(p=>p.resultado_partido).forEach(p=>(p.watchlist||[]).forEach(w=>{
     if(w.tipo!=='POR_EQUIPO'||!(w.mercado==='local_'+sufijo||w.mercado==='visit_'+sufijo)||w.acerto==null||!w.cuota||w.prob==null||w.prob_ml==null||w.prob_m3==null) return;
     const lado=w.mercado.startsWith('local')?'local':'visit';
-    L.push({id:+p.id,cuota:+w.cuota,win:!!w.acerto,p:w.prob/100,p2:w.prob_ml/100,p3:w.prob_m3/100,q:1/+w.cuota,eq:lado+'|'+p.id,nom:p.partido,lado});
+    L.push({id:+p.id,cuota:+w.cuota,win:!!w.acerto,p:w.prob/100,p2:w.prob_ml/100,p3:w.prob_m3/100,q:1/+w.cuota,eq:lado+'|'+p.id,nom:p.partido,lado,merc:sufijo,linea:+w.linea});
   }));
   return L;
 }
@@ -6012,6 +6050,7 @@ function _remRenderM2C(){
             ['P2 · línea central con (M2+M3)/2 − cuota sin margen ≥ 0.06',_m2cUna(S,x=>cen(x)&&dif(x)>=0.06,dif)]];
   const pre=l=>l.filter(x=>x.id<=M2C_CORTE_ID), nue=l=>l.filter(x=>x.id>M2C_CORTE_ID);
   const bloque=(nombre,todas,vig,vigLbl,cands)=>{
+    _desIni();
     let f=_hipFila('Referencia · todas las líneas cotizadas ('+nombre+')',pre(todas),{sub:1}).replace('Referencia · ','Referencia (#001–#'+String(M2C_CORTE_ID).padStart(3,'0')+') · ')
       +_hipFila('Referencia · '+vigLbl+' (#001–#'+String(M2C_CORTE_ID).padStart(3,'0')+')',pre(vig),{sub:1});
     cands.forEach(([n,l])=>{
@@ -6019,7 +6058,7 @@ function _remRenderM2C(){
         +_hipFila('<b>'+n+'</b> <span style="color:var(--text3);font-size:11px">· PRUEBA REAL (#'+String(M2C_CORTE_ID+1).padStart(3,'0')+' en adelante)</span>',nue(l),{b:1});
     });
     f+=_hipFila('Referencia · todas las líneas cotizadas — PRUEBA REAL',nue(todas),{sub:1})+_hipFila('Referencia · '+vigLbl+' — PRUEBA REAL',nue(vig),{sub:1});
-    return _hipTabla('Regla (una línea por equipo y partido)',f);
+    return _hipTabla('Regla (una línea por equipo y partido)',f)+_desFin('m2c_'+(nombre==='a puerta'?'s':'r'),M2C_CORTE_ID);
   };
   const nuevos=_DATA.filter(p=>p.resultado_partido&&+p.id>M2C_CORTE_ID).length, pct=Math.min(100,nuevos/M2C_N*100);
   const prog='<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 10px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+pct+'%;height:100%;background:var(--accent,#378add)"></div></div>'
@@ -6056,6 +6095,7 @@ function _remRenderR2M(){
   const par=(n,l,principal)=>_hipFila(n+' <span style="color:var(--text3);font-size:11px">· muestra en la que se pensó (#001–#'+cn+')</span>',pre(l),{sub:1})
     +_hipFila((principal?'<b>'+n+'</b>':n)+' <span style="color:var(--text3);font-size:11px">· PRUEBA REAL (#'+cn1+' en adelante)</span>',nue(l),principal?{b:1}:{sub:1});
   const cand=_r2mElegir(Lm,'m',R2M_EV);
+  _desIni();
   const f=par('R1-M2 −10 · R1 con la probabilidad de M2 y EV &gt; −10 %',cand,true)
     +par('Variante · solo lo que agrega el piso (M2, −10 &lt; EV ≤ 0)',_r2mElegir(Lm,'m',R2M_EV,0))
     +par('Referencia · R1 con la probabilidad de M2 y EV &gt; 0',_r2mElegir(Lm,'m',0))
@@ -6067,7 +6107,7 @@ function _remRenderR2M(){
     +'<span><b>'+nuevos+'</b> de '+R2M_N+' partidos cerrados desde la fijación ('+R2M_FECHA+', partido #'+cn1+' en adelante); '+ap+' apuestas de la candidata</span></div>'
     +'<p style="font-size:12px;margin:0 0 10px">'+(nuevos<R2M_N?'Faltan <b>'+(R2M_N-nuevos)+'</b> partidos cerrados para decidir. ':'')
     +'Se sostiene si en su fila PRUEBA REAL ROI − ±90% &gt; 0 <b>y</b> u/partido − ±90% &gt; 0, y además rinde más que «R1 con M2 y EV &gt; 0» en los mismos partidos; se descarta si ROI + ±90% &lt; 0. Los controles (M3 y engine con el mismo piso) dicen si el efecto es de M2 o del piso. La muestra en la que se pensó sale optimista y no cuenta.</p>'
-    +_hipTabla('Regla (una línea de remates totales por equipo y partido)',f);
+    +_hipTabla('Regla (una línea de remates totales por equipo y partido)',f)+_desFin('r2m',R2M_CORTE_ID);
 }
 // ── Candidata L-fav: remates del LOCAL FAVORITO, una línea bajo la que fija la casa (solo d2, 2026-11-26, a pedido) ──────────
 // Regla escrita ANTES de ver partidos nuevos: no se cambian umbrales. Salió de mirar los partidos #001–#074 del d2 (la muestra en la que se
@@ -6092,13 +6132,13 @@ function _lfEscaleras(suf){
       if(lad.size<4) return;
       const ls=[...lad.keys()].sort((a,b)=>a-b); let ref=ls[0], best=9;
       ls.forEach(l=>{ const d=Math.abs(1/lad.get(l).cuota/LF_MARGEN-0.5); if(d<best){ best=d; ref=l; } });
-      out.push({id:+p.id,lado,fav:lado==='local'?ll>=lv:lv>ll,lad,ref});
+      out.push({id:+p.id,lado,fav:lado==='local'?ll>=lv:lv>ll,lad,ref,suf});
     });
   });
   return out;
 }
 function _lfElige(e,key){
-  const g=off=>e.lad.get(e.ref+off), mk=x=>x?{id:e.id,cuota:x.cuota,win:x.win,lado:e.lado}:null;
+  const g=off=>{ const l=e.ref+off, v=e.lad.get(l); return v?Object.assign({l},v):null; }, mk=x=>x?{id:e.id,cuota:x.cuota,win:x.win,lado:e.lado,linea:x.l,merc:e.suf}:null;
   const OFF={f3:-3,f2:-2,f1:-1,f0:0,p1:1,p2:2};
   if(key in OFF) return mk(g(OFF[key]));
   const c={c130:1.30,c145:1.45,c160:1.60}[key]; let b=null;
@@ -6113,7 +6153,7 @@ function _remRenderLF(){
   const LFav=e=>e.lado==='local'&&e.fav;
   const par2=(n,l,b)=>_hipFila(n+' <span style="color:var(--text3);font-size:11px">· muestra en la que se pensó (#001–#'+cn+')</span>',pre(l),{sub:1})
     +_hipFila((b?'<b>':'')+n+(b?'</b>':'')+' <span style="color:var(--text3);font-size:11px">· PRUEBA REAL (#'+cn1+' en adelante)</span>',nue(l),b?{b:1}:{sub:1});
-  let f1='';
+  _desIni(); let f1='';
   LF_REGLAS.forEach(([k,n],i)=>{ f1+=par2('Local favorito · '+n,sel(LFav,k),i===0); });
   const ctrl=[['Control · local NO favorito (regla principal)',e=>e.lado==='local'&&!e.fav],['Control · visita favorita (regla principal)',e=>e.lado==='visit'&&e.fav],['Control · visita NO favorita (regla principal)',e=>e.lado==='visit'&&!e.fav]];
   let f2=''; ctrl.forEach(([n,f])=>{ f2+=par2(n,sel(f,'c145'),false); });
@@ -6124,7 +6164,7 @@ function _remRenderLF(){
     +'Decide <b>solo la regla principal</b>: se sostiene si en su fila PRUEBA REAL ROI − ±90% &gt; 0 y u/partido − ±90% &gt; 0, <b>y</b> los tres controles no ganan. Las variantes se muestran para ver si el resultado depende de la regla; no se elige la mejor después. La muestra en la que se pensó sale optimista (el grupo se aisló mirando esos partidos).</p>'
     +_hipTabla('Local favorito: una línea por partido',f1)
     +'<div style="font-size:12px;color:var(--text3);margin:16px 0 6px;font-weight:600">Controles: la misma regla en los otros tres grupos</div>'
-    +_hipTabla('Grupo de control (una línea por equipo y partido)',f2);
+    +_hipTabla('Grupo de control (una línea por equipo y partido)',f2)+_desFin('lf',LF_CORTE_ID);
 }
 // ── Candidata A puerta LOCAL: línea +1 sobre la casa y S1 solo local (solo d2, 2026-11-26, a pedido) ─────────────────────────
 // Regla escrita ANTES de ver partidos nuevos: no se cambian umbrales. Salió de mirar #001–#074 (muestra en la que se pensó: optimista); la prueba
@@ -6142,10 +6182,11 @@ function _remRenderLP(){
   const s1=lado=>{ const L=[]; _DATA.forEach(p=>(p.apuestas||[]).forEach(a=>{
     if(a.tipo!=='PUERTA'||(a.estado!=='GANADA'&&a.estado!=='PERDIDA')) return;
     if(lado&&(a.mercado.startsWith('local')?'local':'visit')!==lado) return;
-    L.push({id:+p.id,cuota:+a.cuota,win:a.estado==='GANADA'}); })); return L; };
+    L.push({id:+p.id,cuota:+a.cuota,win:a.estado==='GANADA',a}); })); return L; };
   const pre=l=>l.filter(x=>x.id<=LP_CORTE_ID), nue=l=>l.filter(x=>x.id>LP_CORTE_ID);
   const par2=(n,l,b)=>_hipFila(n+' <span style="color:var(--text3);font-size:11px">· muestra en la que se pensó (#001–#'+cn+')</span>',pre(l),{sub:1})
     +_hipFila((b?'<b>':'')+n+(b?'</b>':'')+' <span style="color:var(--text3);font-size:11px">· PRUEBA REAL (#'+cn1+' en adelante)</span>',nue(l),b?{b:1}:{sub:1});
+  _desIni();
   const f1=par2('A · local, línea 1 por encima de la casa (principal)',sel('local','p1'),true)
     +par2('Referencia · local, línea 2 por encima',sel('local','p2'),false)
     +par2('Referencia · local, la línea de la casa (0)',sel('local','f0'),false)
@@ -6159,7 +6200,7 @@ function _remRenderLP(){
     +'Deciden <b>A y B</b>: cada una se sostiene si en su fila PRUEBA REAL ROI − ±90% &gt; 0 y u/partido − ±90% &gt; 0, <b>y</b> los controles de visita no ganan. Las referencias muestran si el resultado depende de la línea; no se elige otra después. La muestra en la que se pensó sale optimista y A y B comparten en parte las mismas líneas: no son dos pruebas independientes.</p>'
     +_hipTabla('Local: una línea por partido',f1)
     +'<div style="font-size:12px;color:var(--text3);margin:16px 0 6px;font-weight:600">Controles: la visita con las mismas reglas</div>'
-    +_hipTabla('Grupo de control',f2);
+    +_hipTabla('Grupo de control',f2)+_desFin('lp',LP_CORTE_ID);
 }
 // ── Candidata R-alta: remates totales con la línea al menos 2 sobre la media esperada (solo d2, 2026-11-28, a pedido) ────────────
 // Regla escrita ANTES de ver partidos nuevos: no se cambian umbrales ni criterio. Salió de mirar #001–#079 (muestra en la que se pensó: optimista); la
@@ -6179,10 +6220,11 @@ function _remRenderRA(){
   const A=una(x=>true,ev), Ap=una(x=>true,x=>x.prob), Ac=una(x=>true,x=>x.cuota), Ae=una(x=>x.ev>0,ev);
   const g1=new Map(); A.forEach(x=>{ const a=g1.get(x.id); if(!a||x.prob>a.prob) g1.set(x.id,x); }); const Ap1=[...g1.values()];   // una por PARTIDO: la de mayor probabilidad entre las dos de A
   const C3=_m2cUna(L0,x=>x.cuota>=3,ev), C3c=_m2cUna(L0,x=>x.cuota>=3&&x.d<RA_D,ev);                                      // cuota ≥ 3 con y sin la distancia a la media
-  const R1=B.rem.map(x=>({id:x.id,cuota:x.cuota,win:x.win}));
+  const R1=B.rem.map(x=>({id:x.id,cuota:x.cuota,win:x.win,a:x.a}));
   const pre=l=>l.filter(x=>x.id<=RA_CORTE_ID), nue=l=>l.filter(x=>x.id>RA_CORTE_ID);
   const par2=(n,l,b)=>_hipFila(n+' <span style="color:var(--text3);font-size:11px">· muestra en la que se pensó (#001–#'+cn+')</span>',pre(l),{sub:1})
     +_hipFila((b?'<b>':'')+n+(b?'</b>':'')+' <span style="color:var(--text3);font-size:11px">· PRUEBA REAL (#'+cn1+' en adelante)</span>',nue(l),b?{b:1}:{sub:1});
+  _desIni();
   const f1=par2('A · línea ≥ +'+RA_D+' sobre la media, una por equipo y partido, mayor EV×P (principal)',A,true)
     +par2('Referencia · la de mayor probabilidad',Ap,false)+par2('Referencia · la de mayor cuota',Ac,false)
     +par2('Referencia · solo con EV &gt; 0 (lo que exigiría R1)',Ae,false)
@@ -6196,7 +6238,7 @@ function _remRenderRA(){
     +'<span><b>'+elegibles+'</b> de '+RA_N+' partidos con línea elegible desde la fijación ('+RA_FECHA+', partido #'+cn1+' en adelante); '+nuevos+' partidos cerrados en total</span></div>'
     +'<p style="font-size:12px;margin:0 0 10px">'+(elegibles<RA_N?'Faltan <b>'+(RA_N-elegibles)+'</b> partidos para decidir. ':'')
     +'<b>A</b> se sostiene si en su fila PRUEBA REAL ROI − ±90% &gt; 0 y u/partido − ±90% &gt; 0; se descarta si ROI + ±90% &lt; 0. Con cuota media ≈ 4 y 30 % de acierto el ±90% es muy ancho (≈ ±35 % con 100 líneas): solo un efecto grande se confirma. Las referencias muestran si depende del criterio de elección; no se elige otra después. La muestra en la que se pensó sale optimista y no cuenta.</p>'
-    +_hipTabla('Línea ≥ +'+RA_D+' sobre la media esperada (remates totales)',f1);
+    +_hipTabla('Línea ≥ +'+RA_D+' sobre la media esperada (remates totales)',f1)+_desFin('ra',RA_CORTE_ID);
 }
 // ── Resumen de decisión del tab Remates (solo d2, 2026-11-28, a pedido) ─────────────────────────────────────────────────────
 // Todas las reglas que eligen una línea de remates (R1, S1 y sus candidatas), lado a lado y con la misma medida (una línea por equipo y partido, 1u por
@@ -6284,6 +6326,7 @@ function _remRenderK1(){
   const pre=l=>l.filter(x=>x.id<=K1_CORTE_ID), nue=l=>l.filter(x=>x.id>K1_CORTE_ID);
   const par2=(n,l,b)=>_hipFila(n+' <span style="color:var(--text3);font-size:11px">· muestra en la que se pensó (#001–#'+cn+')</span>',pre(l),{sub:1})
     +_hipFila((b?'<b>':'')+n+(b?'</b>':'')+' <span style="color:var(--text3);font-size:11px">· PRUEBA REAL (#'+cn1+' en adelante)</span>',nue(l),b?{b:1}:{sub:1});
+  _desIni();
   const f1=par2('A · K1 solo VISITANTE, probabilidad del engine (principal)',A,true)
     +par2('Referencia · A con la probabilidad de M2',mm('visit','m'),false)+par2('Referencia · A con la probabilidad de M3',mm('visit','3'),false)
     +par2('Referencia · A con cuota ≤ 2.50',_remUna(Kq.filter(x=>x.lado==='visit'&&x.cuota<=2.5),x=>true,ev),false)
@@ -6296,7 +6339,7 @@ function _remRenderK1(){
     +'<b>A</b> se sostiene si en su fila PRUEBA REAL ROI − ±90% &gt; 0 y u/partido − ±90% &gt; 0, <b>y</b> los controles de local no ganan; se descarta si ROI + ±90% &lt; 0. Las referencias muestran si depende del modelo o de la cuota; no se elige otra después. La muestra en la que se pensó sale optimista (el lado se eligió mirando esos mismos datos).</p>'
     +_hipTabla('Visitante: una línea por equipo y partido',f1)
     +'<div style="font-size:12px;color:var(--text3);margin:16px 0 6px;font-weight:600">Controles: el local con las mismas reglas</div>'
-    +_hipTabla('Grupo de control',f2);
+    +_hipTabla('Grupo de control',f2)+_desFin('k1',K1_CORTE_ID);
 }
 // ── Candidata U-λ: Under cuando las λ están parejas (solo d2, 2026-11-26, a pedido) ────────────────────────────────────────
 // Regla escrita ANTES de ver partidos nuevos: no se cambian umbrales. Salió de mirar los partidos #001–#074 del d2 (la muestra en la que se
