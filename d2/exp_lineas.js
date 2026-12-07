@@ -234,6 +234,24 @@ function expDetalle(el,cid){
 }
 G.expDetalle=expDetalle;
 
+// Orden por clic en el encabezado (2026-12-07, a pedido): 1er clic mayor→menor (texto: A→Z), 2º al revés, 3º vuelve al orden normal.
+let _expSort={k:null,d:0};
+const EXP_SORT_TXT={id:1,niv:1,merc:1,cond:1,est:1};
+const EXP_SORT={id:x=>parseInt(String(x.c.id).replace(/\D/g,''),10),niv:x=>x.c.nivel,merc:x=>grupoTxt(x.c.grupo),cond:x=>condTxt(x.c).replace(/<[^>]*>/g,''),
+  lin:x=>x.c.tot.n,plb:x=>x.c.bus.pl,roib:x=>x.c.bus.roi,plc:x=>x.c.comp.pl,roic:x=>x.c.comp.roi,plt:x=>x.c.tot.pl,roit:x=>x.c.tot.roi,
+  p:x=>x.s.p,n:x=>x.s.n,ac:x=>x.s.n?x.s.w/x.s.n:null,cm:x=>x.s.cm||null,pl:x=>x.s.n?x.s.pl:null,roi:x=>x.s.roi,upp:x=>x.s.upp,est:x=>x.est};
+function expOrden(k){ const d0=EXP_SORT_TXT[k]?1:-1;
+  if(_expSort.k!==k) _expSort={k,d:d0}; else if(_expSort.d===d0) _expSort.d=-d0; else _expSort={k:null,d:0};
+  renderExploracion(); }
+function _expOrdenar(lista){ const k=_expSort.k; if(!k||!EXP_SORT[k]) return; const f=EXP_SORT[k], d=_expSort.d;
+  const nul=v=>v==null||(typeof v==='number'&&!isFinite(v));
+  lista.sort((a,b)=>{ const va=f(a), vb=f(b), na=nul(va), nb=nul(vb);
+    if(na||nb) return na===nb?0:(na?1:-1);   // sin dato siempre al final
+    const c=(typeof va==='number'&&typeof vb==='number')?va-vb:String(va).localeCompare(String(vb),'es',{numeric:true});
+    return d*c; }); }
+function _expTh(lbl,k,st,at){ const on=_expSort.k===k;
+  return '<th'+(at||'')+' style="cursor:pointer;user-select:none;'+(st||'')+'" onclick="expOrden(&quot;'+k+'&quot;)" title="Clic: ordenar (mayor a menor → menor a mayor → orden normal)">'+lbl
+    +' <span style="font-size:10px;'+(on?'color:var(--accent,#378add)':'color:var(--text3);opacity:.6')+'">'+(on?(_expSort.d<0?'▼':'▲'):'↕')+'</span></th>'; }
 function renderExploracion(){
   const out=document.getElementById('exp-out'); if(!out)return;
   if(!G.EXP_CAND||!G.EXP_META){out.innerHTML='<p>No se cargó exp_candidatas.js.</p>';return;}
@@ -256,6 +274,7 @@ function renderExploracion(){
   let lista=res.filter(x=>(fFam==='todas'||x.c.grupo.split(':')[0]===fFam)&&(fNiv==='todos'||x.c.nivel===fNiv)&&(!fCon||x.s.p>0));
   const key={tcomp:x=>-x.c.tcomp,upp:x=>-(x.s.upp==null?-99:x.s.upp),p:x=>-x.s.p,id:x=>x.c.id}[fOrd];
   lista.sort((a,b)=>{const ka=key(a),kb=key(b);return ka<kb?-1:ka>kb?1:0;});
+  _expOrdenar(lista);
   const filaJ=(nom,s)=>'<tr><td>'+nom+'</td><td>'+s.p+'</td><td>'+s.n+'</td><td>'+(s.n?(100*s.w/s.n).toFixed(0)+' %':'—')+'</td><td>'+(s.cm?s.cm.toFixed(2):'—')+'</td><td style="'+col(s.pl)+'">'+sg(s.n?s.pl:null)+'</td><td style="'+col(s.roi)+'">'+pc(s.roi,s.roiE)+'</td><td style="'+col(s.upp)+'">'+(s.upp==null?'—':sg(s.upp)+(s.uppE!=null?' <span style="color:var(--text3)">±'+s.uppE.toFixed(2)+'</span>':''))+'</td></tr>';
   let h='';
   h+='<p style="font-size:12px;color:var(--text3);margin:0 0 8px">Todas las líneas que se cotizaron en el d2 (goles, por equipo, totales, combinadas validadas y extra, estadísticas de Betano; '+rows.filter(r=>r.id<=M.corte_id&&r.win!=null).length.toLocaleString('es-ES')+' líneas resueltas de los partidos #001–#'+M.corte_id+') se cruzaron con '
@@ -273,15 +292,15 @@ function renderExploracion(){
   h+='<table class="hm-table" style="font-size:12px"><tr><th></th><th>partidos</th><th>líneas</th><th>acierto</th><th>cuota media</th><th>P&L</th><th>ROI ±90 %</th><th>u/partido ±90 %</th></tr>'+filaJ('Todas',jT)+filaJ('Nivel A',jA)+filaJ('Nivel B',jB)+filaJ('Nivel C',jC)+'</table>';
   h+='<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:12px;margin:14px 0 6px"><label><b>Familia</b> <select id="exp-fam" onchange="renderExploracion()" style="font-size:12px"><option value="todas">Todas</option>'+Object.entries(FAM).map(([k,v])=>'<option value="'+k+'"'+(k===fFam?' selected':'')+'>'+v+'</option>').join('')+'</select></label>'
     +'<label><b>Nivel</b> <select id="exp-niv" onchange="renderExploracion()" style="font-size:12px">'+[['todos','A, B y C'],['A','A'],['B','B'],['C','C']].map(([k,v])=>'<option value="'+k+'"'+(k===fNiv?' selected':'')+'>'+v+'</option>').join('')+'</select></label>'
-    +'<label><b>Orden</b> <select id="exp-ord" onchange="renderExploracion()" style="font-size:12px">'+[['tcomp','fuerza en la comprobación'],['upp','PRUEBA REAL: u/partido'],['p','PRUEBA REAL: partidos'],['id','id']].map(([k,v])=>'<option value="'+k+'"'+(k===fOrd?' selected':'')+'>'+v+'</option>').join('')+'</select></label>'
+    +'<label><b>Orden</b> <select id="exp-ord" onchange="_expResetOrden();renderExploracion()" style="font-size:12px">'+[['tcomp','fuerza en la comprobación'],['upp','PRUEBA REAL: u/partido'],['p','PRUEBA REAL: partidos'],['id','id']].map(([k,v])=>'<option value="'+k+'"'+(k===fOrd?' selected':'')+'>'+v+'</option>').join('')+'</select></label>'
     +'<label><input type="checkbox" id="exp-con" onchange="renderExploracion()"'+(fCon?' checked':'')+'> solo con partidos en PRUEBA REAL</label><span style="color:var(--text3)">'+lista.length+' de '+C.length+' candidatas</span></div>';
   // ANTES (gris) y PRUEBA REAL (azul) separados por color de fondo y un borde grueso al empezar cada bloque
   const SA='background:rgba(127,127,127,.13);', SP='background:rgba(55,138,221,.16);', BL='border-left:3px solid var(--text2,#666);';
   const plc=(v,ex)=>'<td style="'+ex+col(v)+'">'+sg(v)+'</td>';
-  h+='<div style="overflow-x:auto"><table class="hm-table" style="font-size:11.5px;white-space:nowrap"><tr><th rowspan="2">id</th><th rowspan="2">niv.</th><th rowspan="2">mercado</th><th rowspan="2" style="white-space:normal;min-width:240px">condiciones</th>'
-    +'<th colspan="7" style="text-align:center;'+SA+BL+'">ANTES · partidos #001–#'+M.corte_id+' (donde se encontró la regla)</th><th colspan="7" style="text-align:center;'+SP+BL+'">PRUEBA REAL · partidos con id &gt; '+M.corte_id+'</th><th rowspan="2" style="'+BL+'">estado</th></tr>'
-    +'<tr><th style="'+SA+BL+'">líneas / part.</th><th style="'+SA+'">P&L búsq.</th><th style="'+SA+'">ROI búsq.</th><th style="'+SA+'">P&L comprob.</th><th style="'+SA+'">ROI comprob.</th><th style="'+SA+'">P&L total</th><th style="'+SA+'">ROI total</th>'
-    +'<th style="'+SP+BL+'">part.</th><th style="'+SP+'">líneas</th><th style="'+SP+'">acierto</th><th style="'+SP+'">cuota</th><th style="'+SP+'">P&L</th><th style="'+SP+'">ROI ±90 %</th><th style="'+SP+'">u/part. ±90 %</th></tr>';
+  h+='<div style="overflow-x:auto"><table class="hm-table" style="font-size:11.5px;white-space:nowrap"><tr>'+_expTh('id','id','',' rowspan="2"')+_expTh('niv.','niv','',' rowspan="2"')+_expTh('mercado','merc','',' rowspan="2"')+_expTh('condiciones','cond','white-space:normal;min-width:240px',' rowspan="2"')
+    +'<th colspan="7" style="text-align:center;'+SA+BL+'">ANTES · partidos #001–#'+M.corte_id+' (donde se encontró la regla)</th><th colspan="7" style="text-align:center;'+SP+BL+'">PRUEBA REAL · partidos con id &gt; '+M.corte_id+'</th>'+_expTh('estado','est',BL,' rowspan="2"')+'</tr>'
+    +'<tr>'+_expTh('líneas / part.','lin',SA+BL)+_expTh('P&L búsq.','plb',SA)+_expTh('ROI búsq.','roib',SA)+_expTh('P&L comprob.','plc',SA)+_expTh('ROI comprob.','roic',SA)+_expTh('P&L total','plt',SA)+_expTh('ROI total','roit',SA)
+    +_expTh('part.','p',SP+BL)+_expTh('líneas','n',SP)+_expTh('acierto','ac',SP)+_expTh('cuota','cm',SP)+_expTh('P&L','pl',SP)+_expTh('ROI ±90 %','roi',SP)+_expTh('u/part. ±90 %','upp',SP)+'</tr>';
   for(const x of lista){ const c=x.c,s=x.s;
     h+='<tr><td>'+c.id+'</td><td>'+c.nivel+'</td><td>'+grupoTxt(c.grupo)+'</td><td style="white-space:normal">'+condTxt(c)+'<details ontoggle="expDetalle(this,&quot;'+c.id+'&quot;)"><summary style="cursor:pointer;font-size:11px;color:var(--accent,#378add)">qué líneas elige</summary><div></div></details></td>'
       +'<td style="'+SA+BL+'">'+c.tot.n+' / '+c.tot.p+'</td>'
@@ -409,5 +428,5 @@ function _tkRender(){
   h+=_smDesglose('tkn',TK_CORTE_ID,reglas,Lc,'con nivel de la liga');
   return h;
 }
-G.renderExploracion=renderExploracion;
+G.renderExploracion=renderExploracion; G.expOrden=expOrden; G._expResetOrden=()=>{_expSort={k:null,d:0};};
 })(typeof window!=='undefined'?window:globalThis);
