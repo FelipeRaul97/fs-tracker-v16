@@ -318,12 +318,27 @@ function renderExploracion(){
 
 // ── Candidata SM-E: saques de meta con la media ajustada por estilo (2026-12-06, a pedido; reglas FIJADAS antes de ver su resultado) ──
 const SM_CORTE_ID=163, SM_DESC=70, SM_N=100;
+const num=x=>(x===null||x===undefined||x===''||isNaN(+x))?null:+x;
 function _smLineas(est){
   const L=[];
   for(const e of _DATA){ const sx=e.stats_extra; if(!sx||!sx.items)continue; const id=parseInt(e.id,10);
     for(const it of sx.items){ if(it.estadistica!==(est||'saques_meta')||it.prob_estilo==null||!it.cuota)continue;
-      L.push({id,key:it.ambito+'|'+it.lado+'|'+it.linea,amb:it.ambito,lado:it.lado,linea:it.linea,cuota:+it.cuota,p:it.prob/100,pe:it.prob_estilo/100,ev:it.ev_pct,eve:it.ev_estilo,win:it.acerto==null?null:!!it.acerto}); } }
+      const E_=est||'saques_meta', mu=num((((sx.mu||{})[E_]||{})[it.ambito]||{}).mu), mue=num(((((sx.estilo||{})[E_])||{})[it.ambito]||{}).mu);
+      L.push({id,key:it.ambito+'|'+it.lado+'|'+it.linea,amb:it.ambito,lado:it.lado,linea:it.linea,cuota:+it.cuota,p:it.prob/100,pe:it.prob_estilo/100,ev:it.ev_pct,eve:it.ev_estilo,win:it.acerto==null?null:!!it.acerto,mu,mue}); } }
   return L;
+}
+// Desglose «qué líneas elige» (2026-12-06, a pedido): ámbito (Total, o equipo favorito / desfavorecido por λ final), lado y
+// línea − media del modelo vigente (redondeada a la unidad). Solo descriptivo.
+function _smPat(x,idx){
+  const e=idx.get(x.id); let amb='Total';
+  if(x.amb!=='total'&&e){ const ll=+e.lambda_final_l, lv=+e.lambda_final_v, fav=x.amb==='local'?ll>=lv:lv>ll; amb=(fav?'fav':'desfav')+' ('+(x.amb==='local'?'local':'visita')+')'; }
+  const r=v=>{ const d=Math.round(+x.linea-v); return (d>0?'+':'')+d; };
+  return amb+' · '+(x.lado==='over'?'Más':'Menos')+' · línea − media '+(x.mu==null?'?':r(x.mu));
+}
+function _smDesglose(key,corte,reglas,Lc,tit){
+  if(typeof _desHtml!=='function')return '';
+  return _desHtml(key,corte,reglas.map(([n,f])=>[n.replace(/&gt;/g,'>'),f(Lc)]),{pat:_smPat,titulo:'Qué líneas elige cada regla (ámbito, lado y distancia de la línea a la media)',
+    nota:'<b>Total</b> = línea del partido; en las de equipo, fav / desfav = equipo de mayor / menor λ final. <b>línea − media</b> = línea elegida menos la media del modelo vigente para ese ámbito, redondeada a la unidad (la media '+tit+' queda casi siempre a 0–1 unidad de la vigente; se agrupa por la vigente para no partir los grupos). En un «Más», negativo = más fácil; en un «Menos», positivo = más fácil.'});
 }
 // una línea por partido y ámbito (total, local, visita): la de mayor EV×P entre las que cumplen
 function _smElegir(L,cond,ev,p){ const m=new Map(); for(const x of L){ if(!cond(x))continue; const k=x.id+'|'+x.amb, sc=x[ev]*x[p], o=m.get(k); if(!o||sc>o.sc||(sc===o.sc&&x[p]>o.x[p]))m.set(k,{x,sc}); } return [...m.values()].map(o=>o.x); }
@@ -356,6 +371,7 @@ function _smRender(M){
   h+='<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 8px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+Math.min(100,nReal/SM_N*100)+'%;height:100%;background:var(--accent,#378add)"></div></div><span><b>'+nReal+'</b> de '+SM_N+' partidos con saques de meta cerrados posteriores al #'+SM_CORTE_ID+'</span></div>';
   h+='<div style="font-size:12px;font-weight:600;margin:8px 0 4px">PRUEBA REAL (id &gt; '+SM_CORTE_ID+')</div>'+tabla(true)+cal(true);
   h+='<div style="font-size:12px;font-weight:600;margin:12px 0 4px">Partidos #001–#'+SM_CORTE_ID+' (optimista)</div>'+tabla(false)+cal(false);
+  h+=_smDesglose('sme',SM_CORTE_ID,reglas,Lc,'con estilo');
   return h;
 }
 // ── Candidata TK-N: tackles con la media corregida por el NIVEL reciente de la liga (2026-12-06, a pedido; reglas FIJADAS) ──
@@ -390,6 +406,7 @@ function _tkRender(){
   h+='<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 8px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+Math.min(100,nReal/TK_N*100)+'%;height:100%;background:var(--accent,#378add)"></div></div><span><b>'+nReal+'</b> de '+TK_N+' partidos con tackles cerrados posteriores al #'+TK_CORTE_ID+'</span></div>';
   h+='<div style="font-size:12px;font-weight:600;margin:8px 0 4px">PRUEBA REAL (id &gt; '+TK_CORTE_ID+')</div>'+tabla(true)+cal(true);
   h+='<div style="font-size:12px;font-weight:600;margin:12px 0 4px">Partidos #001–#'+TK_CORTE_ID+' (optimista)</div>'+tabla(false)+cal(false);
+  h+=_smDesglose('tkn',TK_CORTE_ID,reglas,Lc,'con nivel de la liga');
   return h;
 }
 G.renderExploracion=renderExploracion;
