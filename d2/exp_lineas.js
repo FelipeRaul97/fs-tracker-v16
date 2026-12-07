@@ -254,6 +254,7 @@ function renderExploracion(){
       h+='<div style="font-size:11.5px;color:var(--text2);line-height:1.6">'+([...m.values()].sort((a,b)=>b.ids.length-a.ids.length).map(o=>o.r.etiqueta+' @'+o.r.cuota+' <span style="color:var(--text3)">('+o.ids.join(', ')+')</span>').join(' · ')||'ninguna')+'</div>'; }
     h+='</details>';
   }
+  h+=_smRender(M);
   // estilo y estadísticas
   const E=G.EXP_ESTILO||{};
   const VE={pos:'posesión propia',posR:'posesión del rival',rem:'remates propios',remR:'remates que concede el rival',xg:'xG propio',xgR:'xG que concede el rival',loc:'local'};
@@ -264,6 +265,49 @@ function renderExploracion(){
     h+='<tr><td>'+(EST[k]||k)+'</td><td>'+o.n+' ('+o.prueba+')</td><td style="'+col(o.mejora_estilo)+';font-weight:600">'+(o.mejora_estilo>=0?'+':'')+o.mejora_estilo.toFixed(2)+' %</td><td>'+ef+'</td></tr>'; }
   h+='</table>';
   out.innerHTML=h;
+}
+
+// ── Candidata SM-E: saques de meta con la media ajustada por estilo (2026-12-06, a pedido; reglas FIJADAS antes de ver su resultado) ──
+const SM_CORTE_ID=163, SM_N=30;
+function _smLineas(){
+  const L=[];
+  for(const e of _DATA){ const sx=e.stats_extra; if(!sx||!sx.items)continue; const id=parseInt(e.id,10);
+    for(const it of sx.items){ if(it.estadistica!=='saques_meta'||it.prob_estilo==null||!it.cuota)continue;
+      L.push({id,key:it.ambito+'|'+it.lado+'|'+it.linea,amb:it.ambito,lado:it.lado,linea:it.linea,cuota:+it.cuota,p:it.prob/100,pe:it.prob_estilo/100,ev:it.ev_pct,eve:it.ev_estilo,win:it.acerto==null?null:!!it.acerto}); } }
+  return L;
+}
+// una línea por partido y ámbito (total, local, visita): la de mayor EV×P entre las que cumplen
+function _smElegir(L,cond,ev,p){ const m=new Map(); for(const x of L){ if(!cond(x))continue; const k=x.id+'|'+x.amb, sc=x[ev]*x[p], o=m.get(k); if(!o||sc>o.sc||(sc===o.sc&&x[p]>o.x[p]))m.set(k,{x,sc}); } return [...m.values()].map(o=>o.x); }
+function _smRender(M){
+  const L=_smLineas(), Lc=L.filter(x=>x.win!=null);
+  const reglas=[
+    ['SM-E1 · principal: EV con estilo &gt; 0 (una línea por partido y ámbito, mayor EV×P con estilo)',L=>_smElegir(L,x=>x.eve>0,'eve','pe')],
+    ['SM-E2 · solo lo que agrega el estilo: EV con estilo &gt; 0 y EV vigente ≤ 0',L=>_smElegir(L,x=>x.eve>0&&x.ev<=0,'eve','pe')],
+    ['referencia · modelo vigente: EV &gt; 0 (misma forma de elegir)',L=>_smElegir(L,x=>x.ev>0,'ev','p')],
+    ['control · todas las líneas «Más»',L=>L.filter(x=>x.lado==='over')],
+    ['control · todas las líneas «Menos»',L=>L.filter(x=>x.lado==='under')]];
+  const fila=(nom,s)=>'<tr><td style="white-space:normal">'+nom+'</td><td>'+s.p+'</td><td>'+s.n+'</td><td>'+(s.n?(100*s.w/s.n).toFixed(0)+' %':'—')+'</td><td>'+(s.cm?s.cm.toFixed(2):'—')+'</td><td style="'+col(s.n?s.pl:null)+'">'+sg(s.n?s.pl:null)+'</td><td style="'+col(s.roi)+'">'+pc(s.roi,s.roiE)+'</td><td style="'+col(s.upp)+'">'+(s.upp==null?'—':sg(s.upp)+(s.uppE!=null?' <span style="color:var(--text3)">±'+s.uppE.toFixed(2)+'</span>':''))+'</td></tr>';
+  const cab='<tr><th>regla</th><th>partidos</th><th>líneas</th><th>acierto</th><th>cuota</th><th>P&L</th><th>ROI ±90 %</th><th>u/partido ±90 %</th></tr>';
+  const tabla=real=>{ const sub=Lc.filter(x=>real?x.id>SM_CORTE_ID:x.id<=SM_CORTE_ID); return '<table class="hm-table" style="font-size:12px">'+cab+reglas.map(([n,f])=>fila(n,expStats(f(sub)))).join('')+'</table>'; };
+  // calibración: solo el lado «Más» (el «Menos» es su complemento)
+  const cal=real=>{ const O=Lc.filter(x=>x.lado==='over'&&(real?x.id>SM_CORTE_ID:x.id<=SM_CORTE_ID)); if(!O.length)return '<p style="font-size:12px;color:var(--text3)">Sin líneas cerradas todavía.</p>';
+    const y=x=>x.win?1:0, cl=q=>Math.min(0.999,Math.max(0.001,q));
+    const fuentes=[['modelo vigente',x=>x.p],['con estilo',x=>x.pe],['cuota (1/cuota ÷ 1.06)',x=>1/x.cuota/1.06]];
+    return '<table class="hm-table" style="font-size:12px"><tr><th>probabilidad de «Más»</th><th>líneas</th><th>P media</th><th>acierto real</th><th>Brier ×100</th><th>log-loss</th></tr>'
+      +fuentes.map(([n,f])=>{ const N=O.length, pm=O.reduce((a,x)=>a+f(x),0)/N, ac=O.reduce((a,x)=>a+y(x),0)/N, br=O.reduce((a,x)=>a+Math.pow(f(x)-y(x),2),0)/N, ll=-O.reduce((a,x)=>a+(y(x)?Math.log(cl(f(x))):Math.log(1-cl(f(x)))),0)/N;
+        return '<tr><td>'+n+'</td><td>'+N+'</td><td>'+(100*pm).toFixed(1)+' %</td><td>'+(100*ac).toFixed(1)+' %</td><td>'+(100*br).toFixed(2)+'</td><td>'+ll.toFixed(4)+'</td></tr>'; }).join('')+'</table>'; };
+  const nReal=new Set(Lc.filter(x=>x.id>SM_CORTE_ID).map(x=>x.id)).size;
+  const E=(G.EXP_ESTILO||{}).saques_meta;
+  let h='<div style="font-size:13px;font-weight:700;margin:22px 0 4px">Candidata SM-E — saques de meta con la media ajustada por estilo</div>';
+  h+='<p style="font-size:12px;color:var(--text3);margin:0 0 6px">El modelo vigente de saques de meta solo mira cuántos saques hace el equipo y cuántos provoca el rival en sus últimos 12 partidos; no sabe quién es local ni quién domina. '
+    +'La versión con estilo multiplica esa media por un factor fijo según la posesión, los remates y el xG previos de los dos equipos y según quién es local (coeficientes ajustados el 2026-12-06 con 806 equipo-partido de SofaScore; fuera de muestra bajó el error '+(E?E.mejora_estilo.toFixed(1):'~8')+' % y mejoró en 4 de 5 bloques de tiempo y en 4 de 5 ligas). '
+    +'Regla de lectura del factor: el local y el equipo con más xG hacen menos saques de meta (el rival remata menos). La media con estilo se guarda aparte (<code>stats_extra.estilo</code>, <code>prob_estilo</code> / <code>ev_estilo</code> en cada línea): <b>no cambia ninguna probabilidad ni apuesta</b>. '
+    +'Los partidos #001–#'+SM_CORTE_ID+' se rellenaron con datos anteriores a cada partido (la media vigente recalculada coincide con la guardada en los 60), pero los coeficientes se ajustaron con datos que incluyen esos partidos: esa fila es optimista. '
+    +'<b>Reglas fijadas antes de ver su resultado con cuotas</b>; prueba real = id &gt; '+SM_CORTE_ID+', meta '+SM_N+' partidos con líneas de saques de meta (Betano no siempre las publica). Se sostiene si SM-E1 cumple ROI − ±90 % &gt; 0 y u/partido − ±90 % &gt; 0 y le gana a la referencia vigente.</p>';
+  h+='<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 8px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+Math.min(100,nReal/SM_N*100)+'%;height:100%;background:var(--accent,#378add)"></div></div><span><b>'+nReal+'</b> de '+SM_N+' partidos con saques de meta cerrados posteriores al #'+SM_CORTE_ID+'</span></div>';
+  h+='<div style="font-size:12px;font-weight:600;margin:8px 0 4px">PRUEBA REAL (id &gt; '+SM_CORTE_ID+')</div>'+tabla(true)+cal(true);
+  h+='<div style="font-size:12px;font-weight:600;margin:12px 0 4px">Partidos #001–#'+SM_CORTE_ID+' (optimista)</div>'+tabla(false)+cal(false);
+  return h;
 }
 G.renderExploracion=renderExploracion;
 })(typeof window!=='undefined'?window:globalThis);

@@ -252578,7 +252578,9 @@ const TRACKER_DATA = [
           "prob": 76.6,
           "cuota_justa": 1.3,
           "ev_pct": -11.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 81.5,
+          "ev_estilo": -6.2
         },
         {
           "estadistica": "saques_meta",
@@ -252589,7 +252591,9 @@ const TRACKER_DATA = [
           "prob": 23.4,
           "cuota_justa": 4.28,
           "ev_pct": 14.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 18.5,
+          "ev_estilo": -9.5
         },
         {
           "estadistica": "saques_meta",
@@ -252600,7 +252604,9 @@ const TRACKER_DATA = [
           "prob": 68.6,
           "cuota_justa": 1.46,
           "ev_pct": -13.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 74.3,
+          "ev_estilo": -6.4
         },
         {
           "estadistica": "saques_meta",
@@ -252611,7 +252617,9 @@ const TRACKER_DATA = [
           "prob": 31.4,
           "cuota_justa": 3.19,
           "ev_pct": 14.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 25.7,
+          "ev_estilo": -6.2
         },
         {
           "estadistica": "saques_meta",
@@ -252622,7 +252630,9 @@ const TRACKER_DATA = [
           "prob": 59.9,
           "cuota_justa": 1.67,
           "ev_pct": -16.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 66.1,
+          "ev_estilo": -7.4
         },
         {
           "estadistica": "saques_meta",
@@ -252633,7 +252643,9 @@ const TRACKER_DATA = [
           "prob": 40.1,
           "cuota_justa": 2.49,
           "ev_pct": 12.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 33.9,
+          "ev_estilo": -5.2
         },
         {
           "estadistica": "saques_meta",
@@ -252644,7 +252656,9 @@ const TRACKER_DATA = [
           "prob": 50.9,
           "cuota_justa": 1.97,
           "ev_pct": -17.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 57.4,
+          "ev_estilo": -7.0
         },
         {
           "estadistica": "saques_meta",
@@ -252655,7 +252669,9 @@ const TRACKER_DATA = [
           "prob": 49.1,
           "cuota_justa": 2.04,
           "ev_pct": 8.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 42.6,
+          "ev_estilo": -6.2
         },
         {
           "estadistica": "saques_meta",
@@ -252666,7 +252682,9 @@ const TRACKER_DATA = [
           "prob": 42.1,
           "cuota_justa": 2.37,
           "ev_pct": -18.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 48.5,
+          "ev_estilo": -6.4
         },
         {
           "estadistica": "saques_meta",
@@ -252677,7 +252695,9 @@ const TRACKER_DATA = [
           "prob": 57.9,
           "cuota_justa": 1.73,
           "ev_pct": 5.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 51.5,
+          "ev_estilo": -6.3
         },
         {
           "estadistica": "saques_meta",
@@ -252688,7 +252708,9 @@ const TRACKER_DATA = [
           "prob": 33.9,
           "cuota_justa": 2.95,
           "ev_pct": -19.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 39.9,
+          "ev_estilo": -5.4
         },
         {
           "estadistica": "saques_meta",
@@ -252699,7 +252721,9 @@ const TRACKER_DATA = [
           "prob": 66.1,
           "cuota_justa": 1.51,
           "ev_pct": 2.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 60.1,
+          "ev_estilo": -6.9
         },
         {
           "estadistica": "saques_meta",
@@ -252710,7 +252734,9 @@ const TRACKER_DATA = [
           "prob": 26.6,
           "cuota_justa": 3.76,
           "ev_pct": -21.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 32.0,
+          "ev_estilo": -5.6
         },
         {
           "estadistica": "saques_meta",
@@ -252721,7 +252747,9 @@ const TRACKER_DATA = [
           "prob": 73.4,
           "cuota_justa": 1.36,
           "ev_pct": -0.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 68.0,
+          "ev_estilo": -7.5
         },
         {
           "estadistica": "saques_meta",
@@ -252732,7 +252760,9 @@ const TRACKER_DATA = [
           "prob": 20.4,
           "cuota_justa": 4.91,
           "ev_pct": -22.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 25.0,
+          "ev_estilo": -5.0
         },
         {
           "estadistica": "saques_meta",
@@ -252743,7 +252773,9 @@ const TRACKER_DATA = [
           "prob": 79.6,
           "cuota_justa": 1.26,
           "ev_pct": -1.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 75.0,
+          "ev_estilo": -7.0
         },
         {
           "estadistica": "saques_meta",
@@ -252754,7 +252786,9 @@ const TRACKER_DATA = [
           "prob": 15.2,
           "cuota_justa": 6.59,
           "ev_pct": -25.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 19.0,
+          "ev_estilo": -6.8
         },
         {
           "estadistica": "saques_meta",
@@ -252765,7 +252799,9 @@ const TRACKER_DATA = [
           "prob": 84.8,
           "cuota_justa": 1.18,
           "ev_pct": -2.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 81.0,
+          "ev_estilo": -6.9
         },
         {
           "estadistica": "saques_meta",
@@ -252776,7 +252812,9 @@ const TRACKER_DATA = [
           "prob": 84.1,
           "cuota_justa": 1.19,
           "ev_pct": -4.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 84.9,
+          "ev_estilo": -4.1
         },
         {
           "estadistica": "saques_meta",
@@ -252787,7 +252825,9 @@ const TRACKER_DATA = [
           "prob": 15.9,
           "cuota_justa": 6.3,
           "ev_pct": -12.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 15.1,
+          "ev_estilo": -17.0
         },
         {
           "estadistica": "saques_meta",
@@ -252798,7 +252838,9 @@ const TRACKER_DATA = [
           "prob": 73.7,
           "cuota_justa": 1.36,
           "ev_pct": -5.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 74.6,
+          "ev_estilo": -4.5
         },
         {
           "estadistica": "saques_meta",
@@ -252809,7 +252851,9 @@ const TRACKER_DATA = [
           "prob": 26.3,
           "cuota_justa": 3.8,
           "ev_pct": -8.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 25.4,
+          "ev_estilo": -11.1
         },
         {
           "estadistica": "saques_meta",
@@ -252820,7 +252864,9 @@ const TRACKER_DATA = [
           "prob": 61.6,
           "cuota_justa": 1.62,
           "ev_pct": -5.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 62.4,
+          "ev_estilo": -4.5
         },
         {
           "estadistica": "saques_meta",
@@ -252831,7 +252877,9 @@ const TRACKER_DATA = [
           "prob": 38.4,
           "cuota_justa": 2.6,
           "ev_pct": -7.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 37.6,
+          "ev_estilo": -9.8
         },
         {
           "estadistica": "saques_meta",
@@ -252842,7 +252890,9 @@ const TRACKER_DATA = [
           "prob": 49.0,
           "cuota_justa": 2.04,
           "ev_pct": -4.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 49.6,
+          "ev_estilo": -3.2
         },
         {
           "estadistica": "saques_meta",
@@ -252853,7 +252903,9 @@ const TRACKER_DATA = [
           "prob": 51.0,
           "cuota_justa": 1.96,
           "ev_pct": -9.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 50.4,
+          "ev_estilo": -10.4
         },
         {
           "estadistica": "saques_meta",
@@ -252864,7 +252916,9 @@ const TRACKER_DATA = [
           "prob": 37.2,
           "cuota_justa": 2.69,
           "ev_pct": -1.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 37.6,
+          "ev_estilo": -0.4
         },
         {
           "estadistica": "saques_meta",
@@ -252875,7 +252929,9 @@ const TRACKER_DATA = [
           "prob": 62.8,
           "cuota_justa": 1.59,
           "ev_pct": -9.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 62.4,
+          "ev_estilo": -9.5
         },
         {
           "estadistica": "saques_meta",
@@ -252886,7 +252942,9 @@ const TRACKER_DATA = [
           "prob": 27.0,
           "cuota_justa": 3.71,
           "ev_pct": -0.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 27.1,
+          "ev_estilo": 0.3
         },
         {
           "estadistica": "saques_meta",
@@ -252897,7 +252955,9 @@ const TRACKER_DATA = [
           "prob": 73.0,
           "cuota_justa": 1.37,
           "ev_pct": -8.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 72.9,
+          "ev_estilo": -8.9
         },
         {
           "estadistica": "saques_meta",
@@ -252908,7 +252968,9 @@ const TRACKER_DATA = [
           "prob": 18.7,
           "cuota_justa": 5.33,
           "ev_pct": -0.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 18.7,
+          "ev_estilo": -0.9
         },
         {
           "estadistica": "saques_meta",
@@ -252919,7 +252981,9 @@ const TRACKER_DATA = [
           "prob": 81.3,
           "cuota_justa": 1.23,
           "ev_pct": -8.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 81.3,
+          "ev_estilo": -8.1
         },
         {
           "estadistica": "saques_meta",
@@ -252930,7 +252994,9 @@ const TRACKER_DATA = [
           "prob": 68.2,
           "cuota_justa": 1.47,
           "ev_pct": -18.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 75.6,
+          "ev_estilo": -9.3
         },
         {
           "estadistica": "saques_meta",
@@ -252941,7 +253007,9 @@ const TRACKER_DATA = [
           "prob": 31.8,
           "cuota_justa": 3.14,
           "ev_pct": 33.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 24.4,
+          "ev_estilo": 2.4
         },
         {
           "estadistica": "saques_meta",
@@ -252952,7 +253020,9 @@ const TRACKER_DATA = [
           "prob": 55.1,
           "cuota_justa": 1.81,
           "ev_pct": -22.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 63.7,
+          "ev_estilo": -10.9
         },
         {
           "estadistica": "saques_meta",
@@ -252963,7 +253033,9 @@ const TRACKER_DATA = [
           "prob": 44.9,
           "cuota_justa": 2.23,
           "ev_pct": 26.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 36.3,
+          "ev_estilo": 2.5
         },
         {
           "estadistica": "saques_meta",
@@ -252974,7 +253046,9 @@ const TRACKER_DATA = [
           "prob": 42.2,
           "cuota_justa": 2.37,
           "ev_pct": -27.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 51.0,
+          "ev_estilo": -12.2
         },
         {
           "estadistica": "saques_meta",
@@ -252985,7 +253059,9 @@ const TRACKER_DATA = [
           "prob": 57.8,
           "cuota_justa": 1.73,
           "ev_pct": 18.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 49.0,
+          "ev_estilo": 0.4
         },
         {
           "estadistica": "saques_meta",
@@ -252996,7 +253072,9 @@ const TRACKER_DATA = [
           "prob": 30.8,
           "cuota_justa": 3.25,
           "ev_pct": -30.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 38.9,
+          "ev_estilo": -12.4
         },
         {
           "estadistica": "saques_meta",
@@ -253007,7 +253085,9 @@ const TRACKER_DATA = [
           "prob": 69.2,
           "cuota_justa": 1.44,
           "ev_pct": 10.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 61.1,
+          "ev_estilo": -2.3
         },
         {
           "estadistica": "saques_meta",
@@ -253018,7 +253098,9 @@ const TRACKER_DATA = [
           "prob": 21.4,
           "cuota_justa": 4.68,
           "ev_pct": -34.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 28.3,
+          "ev_estilo": -13.6
         },
         {
           "estadistica": "saques_meta",
@@ -253029,7 +253111,9 @@ const TRACKER_DATA = [
           "prob": 78.6,
           "cuota_justa": 1.27,
           "ev_pct": 5.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 71.7,
+          "ev_estilo": -4.0
         },
         {
           "estadistica": "saques_meta",
@@ -253040,7 +253124,9 @@ const TRACKER_DATA = [
           "prob": 14.2,
           "cuota_justa": 7.04,
           "ev_pct": -38.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 19.7,
+          "ev_estilo": -15.3
         },
         {
           "estadistica": "saques_meta",
@@ -253051,7 +253137,9 @@ const TRACKER_DATA = [
           "prob": 85.8,
           "cuota_justa": 1.17,
           "ev_pct": 2.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 80.3,
+          "ev_estilo": -4.4
         },
         {
           "estadistica": "saques_meta",
@@ -253062,7 +253150,9 @@ const TRACKER_DATA = [
           "prob": 9.0,
           "cuota_justa": 11.06,
           "ev_pct": -44.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 13.1,
+          "ev_estilo": -19.9
         },
         {
           "estadistica": "saques_meta",
@@ -253073,7 +253163,9 @@ const TRACKER_DATA = [
           "prob": 91.0,
           "cuota_justa": 1.1,
           "ev_pct": 0.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 86.9,
+          "ev_estilo": -4.4
         },
         {
           "estadistica": "saques_banda",
@@ -253930,7 +254022,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.747,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 7.858,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.605,
+            "k": 0.02052
+          },
+          "factor": {
+            "local": 1.0045,
+            "visit": 1.0956
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "264",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -258976,7 +259089,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.123,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 6.75,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 13.873,
+            "k": 0.02053
+          },
+          "factor": {
+            "local": 0.8598,
+            "visit": 0.9476
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "265",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -262674,7 +262808,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 1.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 4.0,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 9.425,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 13.425,
+            "k": 0.02387
+          },
+          "factor": {
+            "local": 0.6852,
+            "visit": 1.0424
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "266",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -266094,7 +266249,9 @@ const TRACKER_DATA = [
           "prob": 78.6,
           "cuota_justa": 1.27,
           "ev_pct": -9.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 82.3,
+          "ev_estilo": -5.4
         },
         {
           "estadistica": "saques_meta",
@@ -266105,7 +266262,9 @@ const TRACKER_DATA = [
           "prob": 21.4,
           "cuota_justa": 4.68,
           "ev_pct": 4.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 17.7,
+          "ev_estilo": -13.2
         },
         {
           "estadistica": "saques_meta",
@@ -266116,7 +266275,9 @@ const TRACKER_DATA = [
           "prob": 71.0,
           "cuota_justa": 1.41,
           "ev_pct": -10.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 75.3,
+          "ev_estilo": -5.2
         },
         {
           "estadistica": "saques_meta",
@@ -266127,7 +266288,9 @@ const TRACKER_DATA = [
           "prob": 29.0,
           "cuota_justa": 3.44,
           "ev_pct": 6.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 24.7,
+          "ev_estilo": -9.7
         },
         {
           "estadistica": "saques_meta",
@@ -266138,7 +266301,9 @@ const TRACKER_DATA = [
           "prob": 62.5,
           "cuota_justa": 1.6,
           "ev_pct": -12.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 67.3,
+          "ev_estilo": -5.8
         },
         {
           "estadistica": "saques_meta",
@@ -266149,7 +266314,9 @@ const TRACKER_DATA = [
           "prob": 37.5,
           "cuota_justa": 2.67,
           "ev_pct": 5.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 32.7,
+          "ev_estilo": -8.4
         },
         {
           "estadistica": "saques_meta",
@@ -266160,7 +266327,9 @@ const TRACKER_DATA = [
           "prob": 53.7,
           "cuota_justa": 1.86,
           "ev_pct": -13.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 58.7,
+          "ev_estilo": -4.9
         },
         {
           "estadistica": "saques_meta",
@@ -266171,7 +266340,9 @@ const TRACKER_DATA = [
           "prob": 46.3,
           "cuota_justa": 2.16,
           "ev_pct": 1.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 41.3,
+          "ev_estilo": -9.1
         },
         {
           "estadistica": "saques_meta",
@@ -266182,7 +266353,9 @@ const TRACKER_DATA = [
           "prob": 44.9,
           "cuota_justa": 2.23,
           "ev_pct": -13.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 49.9,
+          "ev_estilo": -3.7
         },
         {
           "estadistica": "saques_meta",
@@ -266193,7 +266366,9 @@ const TRACKER_DATA = [
           "prob": 55.1,
           "cuota_justa": 1.82,
           "ev_pct": 0.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 50.1,
+          "ev_estilo": -8.8
         },
         {
           "estadistica": "saques_meta",
@@ -266204,7 +266379,9 @@ const TRACKER_DATA = [
           "prob": 36.6,
           "cuota_justa": 2.73,
           "ev_pct": -13.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 41.3,
+          "ev_estilo": -2.0
         },
         {
           "estadistica": "saques_meta",
@@ -266215,7 +266392,9 @@ const TRACKER_DATA = [
           "prob": 63.4,
           "cuota_justa": 1.58,
           "ev_pct": -1.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 58.7,
+          "ev_estilo": -9.1
         },
         {
           "estadistica": "saques_meta",
@@ -266226,7 +266405,9 @@ const TRACKER_DATA = [
           "prob": 29.1,
           "cuota_justa": 3.44,
           "ev_pct": -14.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 33.4,
+          "ev_estilo": -1.6
         },
         {
           "estadistica": "saques_meta",
@@ -266237,7 +266418,9 @@ const TRACKER_DATA = [
           "prob": 70.9,
           "cuota_justa": 1.41,
           "ev_pct": -3.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 66.6,
+          "ev_estilo": -9.4
         },
         {
           "estadistica": "saques_meta",
@@ -266248,7 +266431,9 @@ const TRACKER_DATA = [
           "prob": 22.5,
           "cuota_justa": 4.44,
           "ev_pct": -14.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 26.3,
+          "ev_estilo": -0.2
         },
         {
           "estadistica": "saques_meta",
@@ -266259,7 +266444,9 @@ const TRACKER_DATA = [
           "prob": 77.5,
           "cuota_justa": 1.29,
           "ev_pct": -3.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 73.7,
+          "ev_estilo": -8.6
         },
         {
           "estadistica": "saques_meta",
@@ -266270,7 +266457,9 @@ const TRACKER_DATA = [
           "prob": 17.0,
           "cuota_justa": 5.87,
           "ev_pct": -16.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 20.1,
+          "ev_estilo": -1.3
         },
         {
           "estadistica": "saques_meta",
@@ -266281,7 +266470,9 @@ const TRACKER_DATA = [
           "prob": 83.0,
           "cuota_justa": 1.21,
           "ev_pct": -4.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 79.9,
+          "ev_estilo": -8.2
         },
         {
           "estadistica": "saques_meta",
@@ -266292,7 +266483,9 @@ const TRACKER_DATA = [
           "prob": 87.3,
           "cuota_justa": 1.15,
           "ev_pct": -1.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 84.6,
+          "ev_estilo": -4.4
         },
         {
           "estadistica": "saques_meta",
@@ -266303,7 +266496,9 @@ const TRACKER_DATA = [
           "prob": 12.7,
           "cuota_justa": 7.88,
           "ev_pct": -31.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 15.4,
+          "ev_estilo": -17.1
         },
         {
           "estadistica": "saques_meta",
@@ -266314,7 +266509,9 @@ const TRACKER_DATA = [
           "prob": 76.8,
           "cuota_justa": 1.3,
           "ev_pct": 0.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 72.6,
+          "ev_estilo": -4.9
         },
         {
           "estadistica": "saques_meta",
@@ -266325,7 +266522,9 @@ const TRACKER_DATA = [
           "prob": 23.2,
           "cuota_justa": 4.31,
           "ev_pct": -24.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 27.4,
+          "ev_estilo": -11.0
         },
         {
           "estadistica": "saques_meta",
@@ -266336,7 +266535,9 @@ const TRACKER_DATA = [
           "prob": 64.0,
           "cuota_justa": 1.56,
           "ev_pct": 3.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 58.5,
+          "ev_estilo": -5.2
         },
         {
           "estadistica": "saques_meta",
@@ -266347,7 +266548,9 @@ const TRACKER_DATA = [
           "prob": 36.0,
           "cuota_justa": 2.77,
           "ev_pct": -20.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 41.5,
+          "ev_estilo": -8.7
         },
         {
           "estadistica": "saques_meta",
@@ -266358,7 +266561,9 @@ const TRACKER_DATA = [
           "prob": 50.3,
           "cuota_justa": 1.99,
           "ev_pct": 8.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 44.2,
+          "ev_estilo": -4.9
         },
         {
           "estadistica": "saques_meta",
@@ -266369,7 +266574,9 @@ const TRACKER_DATA = [
           "prob": 49.7,
           "cuota_justa": 2.01,
           "ev_pct": -18.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 55.8,
+          "ev_estilo": -8.0
         },
         {
           "estadistica": "saques_meta",
@@ -266380,7 +266587,9 @@ const TRACKER_DATA = [
           "prob": 37.5,
           "cuota_justa": 2.67,
           "ev_pct": 16.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 31.4,
+          "ev_estilo": -2.5
         },
         {
           "estadistica": "saques_meta",
@@ -266391,7 +266600,9 @@ const TRACKER_DATA = [
           "prob": 62.5,
           "cuota_justa": 1.6,
           "ev_pct": -16.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 68.6,
+          "ev_estilo": -8.1
         },
         {
           "estadistica": "saques_meta",
@@ -266402,7 +266613,9 @@ const TRACKER_DATA = [
           "prob": 26.5,
           "cuota_justa": 3.78,
           "ev_pct": 20.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 21.1,
+          "ev_estilo": -4.1
         },
         {
           "estadistica": "saques_meta",
@@ -266413,7 +266626,9 @@ const TRACKER_DATA = [
           "prob": 73.5,
           "cuota_justa": 1.36,
           "ev_pct": -13.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 78.9,
+          "ev_estilo": -6.9
         },
         {
           "estadistica": "saques_meta",
@@ -266424,7 +266639,9 @@ const TRACKER_DATA = [
           "prob": 17.8,
           "cuota_justa": 5.62,
           "ev_pct": 19.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 13.4,
+          "ev_estilo": -10.4
         },
         {
           "estadistica": "saques_meta",
@@ -266435,7 +266652,9 @@ const TRACKER_DATA = [
           "prob": 82.2,
           "cuota_justa": 1.22,
           "ev_pct": -10.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 86.6,
+          "ev_estilo": -5.6
         },
         {
           "estadistica": "saques_meta",
@@ -266446,7 +266665,9 @@ const TRACKER_DATA = [
           "prob": 68.9,
           "cuota_justa": 1.45,
           "ev_pct": -18.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 78.4,
+          "ev_estilo": -6.8
         },
         {
           "estadistica": "saques_meta",
@@ -266457,7 +266678,9 @@ const TRACKER_DATA = [
           "prob": 31.1,
           "cuota_justa": 3.21,
           "ev_pct": 37.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 21.6,
+          "ev_estilo": -4.8
         },
         {
           "estadistica": "saques_meta",
@@ -266468,7 +266691,9 @@ const TRACKER_DATA = [
           "prob": 57.1,
           "cuota_justa": 1.75,
           "ev_pct": -22.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 68.2,
+          "ev_estilo": -8.0
         },
         {
           "estadistica": "saques_meta",
@@ -266479,7 +266704,9 @@ const TRACKER_DATA = [
           "prob": 42.9,
           "cuota_justa": 2.33,
           "ev_pct": 30.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 31.8,
+          "ev_estilo": -2.9
         },
         {
           "estadistica": "saques_meta",
@@ -266490,7 +266717,9 @@ const TRACKER_DATA = [
           "prob": 45.3,
           "cuota_justa": 2.21,
           "ev_pct": -26.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 57.0,
+          "ev_estilo": -7.6
         },
         {
           "estadistica": "saques_meta",
@@ -266501,7 +266730,9 @@ const TRACKER_DATA = [
           "prob": 54.7,
           "cuota_justa": 1.83,
           "ev_pct": 21.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 43.0,
+          "ev_estilo": -4.6
         },
         {
           "estadistica": "saques_meta",
@@ -266512,7 +266743,9 @@ const TRACKER_DATA = [
           "prob": 34.5,
           "cuota_justa": 2.9,
           "ev_pct": -29.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 45.9,
+          "ev_estilo": -6.0
         },
         {
           "estadistica": "saques_meta",
@@ -266523,7 +266756,9 @@ const TRACKER_DATA = [
           "prob": 65.5,
           "cuota_justa": 1.53,
           "ev_pct": 12.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 54.1,
+          "ev_estilo": -6.9
         },
         {
           "estadistica": "saques_meta",
@@ -266534,7 +266769,9 @@ const TRACKER_DATA = [
           "prob": 25.2,
           "cuota_justa": 3.97,
           "ev_pct": -32.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 35.5,
+          "ev_estilo": -5.3
         },
         {
           "estadistica": "saques_meta",
@@ -266545,7 +266782,9 @@ const TRACKER_DATA = [
           "prob": 74.8,
           "cuota_justa": 1.34,
           "ev_pct": 7.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 64.5,
+          "ev_estilo": -7.1
         },
         {
           "estadistica": "saques_meta",
@@ -266556,7 +266795,9 @@ const TRACKER_DATA = [
           "prob": 17.7,
           "cuota_justa": 5.64,
           "ev_pct": -35.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 26.4,
+          "ev_estilo": -3.6
         },
         {
           "estadistica": "saques_meta",
@@ -266567,7 +266808,9 @@ const TRACKER_DATA = [
           "prob": 82.3,
           "cuota_justa": 1.22,
           "ev_pct": 3.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 73.6,
+          "ev_estilo": -7.3
         },
         {
           "estadistica": "saques_meta",
@@ -266578,7 +266821,9 @@ const TRACKER_DATA = [
           "prob": 12.0,
           "cuota_justa": 8.32,
           "ev_pct": -39.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 19.0,
+          "ev_estilo": -5.2
         },
         {
           "estadistica": "saques_meta",
@@ -266589,7 +266834,9 @@ const TRACKER_DATA = [
           "prob": 88.0,
           "cuota_justa": 1.14,
           "ev_pct": 1.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 81.0,
+          "ev_estilo": -6.8
         },
         {
           "estadistica": "saques_banda",
@@ -267446,7 +267693,28 @@ const TRACKER_DATA = [
           "local": 1.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.345,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 9.422,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.767,
+            "k": 0.0213
+          },
+          "factor": {
+            "local": 0.9325,
+            "visit": 1.1215
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "267",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -271612,7 +271880,9 @@ const TRACKER_DATA = [
           "prob": 70.1,
           "cuota_justa": 1.43,
           "ev_pct": -16.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 65.9,
+          "ev_estilo": -21.6
         },
         {
           "estadistica": "saques_meta",
@@ -271623,7 +271893,9 @@ const TRACKER_DATA = [
           "prob": 29.9,
           "cuota_justa": 3.34,
           "ev_pct": 28.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 34.1,
+          "ev_estilo": 46.8
         },
         {
           "estadistica": "saques_meta",
@@ -271634,7 +271906,9 @@ const TRACKER_DATA = [
           "prob": 61.0,
           "cuota_justa": 1.64,
           "ev_pct": -19.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 56.3,
+          "ev_estilo": -25.7
         },
         {
           "estadistica": "saques_meta",
@@ -271645,7 +271919,9 @@ const TRACKER_DATA = [
           "prob": 39.0,
           "cuota_justa": 2.57,
           "ev_pct": 24.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 43.7,
+          "ev_estilo": 40.0
         },
         {
           "estadistica": "saques_meta",
@@ -271656,7 +271932,9 @@ const TRACKER_DATA = [
           "prob": 51.7,
           "cuota_justa": 1.93,
           "ev_pct": -22.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 46.6,
+          "ev_estilo": -30.1
         },
         {
           "estadistica": "saques_meta",
@@ -271667,7 +271945,9 @@ const TRACKER_DATA = [
           "prob": 48.3,
           "cuota_justa": 2.07,
           "ev_pct": 19.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 53.4,
+          "ev_estilo": 32.0
         },
         {
           "estadistica": "saques_meta",
@@ -271678,7 +271958,9 @@ const TRACKER_DATA = [
           "prob": 42.5,
           "cuota_justa": 2.35,
           "ev_pct": -25.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 37.4,
+          "ev_estilo": -34.6
         },
         {
           "estadistica": "saques_meta",
@@ -271689,7 +271971,9 @@ const TRACKER_DATA = [
           "prob": 57.5,
           "cuota_justa": 1.74,
           "ev_pct": 15.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 62.6,
+          "ev_estilo": 25.3
         },
         {
           "estadistica": "saques_meta",
@@ -271700,7 +271984,9 @@ const TRACKER_DATA = [
           "prob": 34.0,
           "cuota_justa": 2.94,
           "ev_pct": -28.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 29.0,
+          "ev_estilo": -38.4
         },
         {
           "estadistica": "saques_meta",
@@ -271711,7 +271997,9 @@ const TRACKER_DATA = [
           "prob": 66.0,
           "cuota_justa": 1.51,
           "ev_pct": 10.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 71.0,
+          "ev_estilo": 18.5
         },
         {
           "estadistica": "saques_meta",
@@ -271722,7 +272010,9 @@ const TRACKER_DATA = [
           "prob": 26.4,
           "cuota_justa": 3.79,
           "ev_pct": -30.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 21.9,
+          "ev_estilo": -42.0
         },
         {
           "estadistica": "saques_meta",
@@ -271733,7 +272023,9 @@ const TRACKER_DATA = [
           "prob": 73.6,
           "cuota_justa": 1.36,
           "ev_pct": 6.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 78.1,
+          "ev_estilo": 12.5
         },
         {
           "estadistica": "saques_meta",
@@ -271744,7 +272036,9 @@ const TRACKER_DATA = [
           "prob": 19.9,
           "cuota_justa": 5.02,
           "ev_pct": -32.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 16.0,
+          "ev_estilo": -45.5
         },
         {
           "estadistica": "saques_meta",
@@ -271755,7 +272049,9 @@ const TRACKER_DATA = [
           "prob": 80.1,
           "cuota_justa": 1.25,
           "ev_pct": 3.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 84.0,
+          "ev_estilo": 8.3
         },
         {
           "estadistica": "saques_meta",
@@ -271766,7 +272062,9 @@ const TRACKER_DATA = [
           "prob": 14.7,
           "cuota_justa": 6.82,
           "ev_pct": -35.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 11.4,
+          "ev_estilo": -49.9
         },
         {
           "estadistica": "saques_meta",
@@ -271777,7 +272075,9 @@ const TRACKER_DATA = [
           "prob": 85.3,
           "cuota_justa": 1.17,
           "ev_pct": 1.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 88.6,
+          "ev_estilo": 5.5
         },
         {
           "estadistica": "saques_meta",
@@ -271788,7 +272088,9 @@ const TRACKER_DATA = [
           "prob": 10.5,
           "cuota_justa": 9.53,
           "ev_pct": -40.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 7.9,
+          "ev_estilo": -55.2
         },
         {
           "estadistica": "saques_meta",
@@ -271799,7 +272101,9 @@ const TRACKER_DATA = [
           "prob": 89.5,
           "cuota_justa": 1.12,
           "ev_pct": 0.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 92.1,
+          "ev_estilo": 3.2
         },
         {
           "estadistica": "saques_meta",
@@ -271810,7 +272114,9 @@ const TRACKER_DATA = [
           "prob": 88.2,
           "cuota_justa": 1.13,
           "ev_pct": -1.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 76.9,
+          "ev_estilo": -13.9
         },
         {
           "estadistica": "saques_meta",
@@ -271821,7 +272127,9 @@ const TRACKER_DATA = [
           "prob": 11.8,
           "cuota_justa": 8.47,
           "ev_pct": -35.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 23.1,
+          "ev_estilo": 27.2
         },
         {
           "estadistica": "saques_meta",
@@ -271832,7 +272140,9 @@ const TRACKER_DATA = [
           "prob": 78.2,
           "cuota_justa": 1.28,
           "ev_pct": 0.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 61.9,
+          "ev_estilo": -20.2
         },
         {
           "estadistica": "saques_meta",
@@ -271843,7 +272153,9 @@ const TRACKER_DATA = [
           "prob": 21.8,
           "cuota_justa": 4.58,
           "ev_pct": -26.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 38.1,
+          "ev_estilo": 27.8
         },
         {
           "estadistica": "saques_meta",
@@ -271854,7 +272166,9 @@ const TRACKER_DATA = [
           "prob": 65.7,
           "cuota_justa": 1.52,
           "ev_pct": 5.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 46.2,
+          "ev_estilo": -26.1
         },
         {
           "estadistica": "saques_meta",
@@ -271865,7 +272179,9 @@ const TRACKER_DATA = [
           "prob": 34.3,
           "cuota_justa": 2.92,
           "ev_pct": -22.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 53.8,
+          "ev_estilo": 21.1
         },
         {
           "estadistica": "saques_meta",
@@ -271876,7 +272192,9 @@ const TRACKER_DATA = [
           "prob": 52.3,
           "cuota_justa": 1.91,
           "ev_pct": 10.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 32.1,
+          "ev_estilo": -32.0
         },
         {
           "estadistica": "saques_meta",
@@ -271887,7 +272205,9 @@ const TRACKER_DATA = [
           "prob": 47.7,
           "cuota_justa": 2.1,
           "ev_pct": -20.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 67.9,
+          "ev_estilo": 13.4
         },
         {
           "estadistica": "saques_meta",
@@ -271898,7 +272218,9 @@ const TRACKER_DATA = [
           "prob": 39.4,
           "cuota_justa": 2.54,
           "ev_pct": 18.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 20.8,
+          "ev_estilo": -37.6
         },
         {
           "estadistica": "saques_meta",
@@ -271909,7 +272231,9 @@ const TRACKER_DATA = [
           "prob": 60.6,
           "cuota_justa": 1.65,
           "ev_pct": -17.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 79.2,
+          "ev_estilo": 7.7
         },
         {
           "estadistica": "saques_meta",
@@ -271920,7 +272244,9 @@ const TRACKER_DATA = [
           "prob": 28.2,
           "cuota_justa": 3.55,
           "ev_pct": 24.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 12.7,
+          "ev_estilo": -44.3
         },
         {
           "estadistica": "saques_meta",
@@ -271931,7 +272257,9 @@ const TRACKER_DATA = [
           "prob": 71.8,
           "cuota_justa": 1.39,
           "ev_pct": -14.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 87.3,
+          "ev_estilo": 3.9
         },
         {
           "estadistica": "saques_meta",
@@ -271942,7 +272270,9 @@ const TRACKER_DATA = [
           "prob": 19.2,
           "cuota_justa": 5.21,
           "ev_pct": 24.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 7.3,
+          "ev_estilo": -52.8
         },
         {
           "estadistica": "saques_meta",
@@ -271953,7 +272283,9 @@ const TRACKER_DATA = [
           "prob": 80.8,
           "cuota_justa": 1.24,
           "ev_pct": -11.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 92.7,
+          "ev_estilo": 1.1
         },
         {
           "estadistica": "saques_meta",
@@ -271964,7 +272296,9 @@ const TRACKER_DATA = [
           "prob": 66.4,
           "cuota_justa": 1.51,
           "ev_pct": -25.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 76.1,
+          "ev_estilo": -14.1
         },
         {
           "estadistica": "saques_meta",
@@ -271975,7 +272309,9 @@ const TRACKER_DATA = [
           "prob": 33.6,
           "cuota_justa": 2.97,
           "ev_pct": 85.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 23.9,
+          "ev_estilo": 31.7
         },
         {
           "estadistica": "saques_meta",
@@ -271986,7 +272322,9 @@ const TRACKER_DATA = [
           "prob": 53.0,
           "cuota_justa": 1.89,
           "ev_pct": -33.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 64.2,
+          "ev_estilo": -19.1
         },
         {
           "estadistica": "saques_meta",
@@ -271997,7 +272335,9 @@ const TRACKER_DATA = [
           "prob": 47.0,
           "cuota_justa": 2.13,
           "ev_pct": 71.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 35.8,
+          "ev_estilo": 30.6
         },
         {
           "estadistica": "saques_meta",
@@ -272008,7 +272348,9 @@ const TRACKER_DATA = [
           "prob": 40.1,
           "cuota_justa": 2.49,
           "ev_pct": -41.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 51.6,
+          "ev_estilo": -24.1
         },
         {
           "estadistica": "saques_meta",
@@ -272019,7 +272361,9 @@ const TRACKER_DATA = [
           "prob": 59.9,
           "cuota_justa": 1.67,
           "ev_pct": 52.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 48.4,
+          "ev_estilo": 23.4
         },
         {
           "estadistica": "saques_meta",
@@ -272030,7 +272374,9 @@ const TRACKER_DATA = [
           "prob": 28.8,
           "cuota_justa": 3.47,
           "ev_pct": -47.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 39.5,
+          "ev_estilo": -27.7
         },
         {
           "estadistica": "saques_meta",
@@ -272041,7 +272387,9 @@ const TRACKER_DATA = [
           "prob": 71.2,
           "cuota_justa": 1.41,
           "ev_pct": 35.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 60.5,
+          "ev_estilo": 15.5
         },
         {
           "estadistica": "saques_meta",
@@ -272052,7 +272400,9 @@ const TRACKER_DATA = [
           "prob": 19.8,
           "cuota_justa": 5.06,
           "ev_pct": -52.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 28.9,
+          "ev_estilo": -30.7
         },
         {
           "estadistica": "saques_meta",
@@ -272063,7 +272413,9 @@ const TRACKER_DATA = [
           "prob": 80.2,
           "cuota_justa": 1.25,
           "ev_pct": 22.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 71.1,
+          "ev_estilo": 8.8
         },
         {
           "estadistica": "saques_meta",
@@ -272074,7 +272426,9 @@ const TRACKER_DATA = [
           "prob": 12.9,
           "cuota_justa": 7.74,
           "ev_pct": -58.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 20.2,
+          "ev_estilo": -34.5
         },
         {
           "estadistica": "saques_meta",
@@ -272085,7 +272439,9 @@ const TRACKER_DATA = [
           "prob": 87.1,
           "cuota_justa": 1.15,
           "ev_pct": 14.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 79.8,
+          "ev_estilo": 4.6
         },
         {
           "estadistica": "saques_meta",
@@ -272096,7 +272452,9 @@ const TRACKER_DATA = [
           "prob": 8.1,
           "cuota_justa": 12.34,
           "ev_pct": -63.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 13.5,
+          "ev_estilo": -39.3
         },
         {
           "estadistica": "saques_meta",
@@ -272107,7 +272465,9 @@ const TRACKER_DATA = [
           "prob": 91.9,
           "cuota_justa": 1.09,
           "ev_pct": 8.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 86.5,
+          "ev_estilo": 2.1
         },
         {
           "estadistica": "saques_banda",
@@ -272964,7 +273324,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 5.498,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 7.907,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 13.406,
+            "k": 0.02118
+          },
+          "factor": {
+            "local": 0.7909,
+            "visit": 1.1283
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "268",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -277250,7 +277631,9 @@ const TRACKER_DATA = [
           "prob": 75.0,
           "cuota_justa": 1.33,
           "ev_pct": -10.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 72.7,
+          "ev_estilo": -12.7
         },
         {
           "estadistica": "saques_meta",
@@ -277261,7 +277644,9 @@ const TRACKER_DATA = [
           "prob": 25.0,
           "cuota_justa": 4.0,
           "ev_pct": 3.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 27.3,
+          "ev_estilo": 13.1
         },
         {
           "estadistica": "saques_meta",
@@ -277272,7 +277657,9 @@ const TRACKER_DATA = [
           "prob": 67.1,
           "cuota_justa": 1.49,
           "ev_pct": -10.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 64.4,
+          "ev_estilo": -14.4
         },
         {
           "estadistica": "saques_meta",
@@ -277283,7 +277670,9 @@ const TRACKER_DATA = [
           "prob": 32.9,
           "cuota_justa": 3.04,
           "ev_pct": 3.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 35.6,
+          "ev_estilo": 12.3
         },
         {
           "estadistica": "saques_meta",
@@ -277294,7 +277683,9 @@ const TRACKER_DATA = [
           "prob": 58.7,
           "cuota_justa": 1.7,
           "ev_pct": -12.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 55.5,
+          "ev_estilo": -16.8
         },
         {
           "estadistica": "saques_meta",
@@ -277305,7 +277696,9 @@ const TRACKER_DATA = [
           "prob": 41.3,
           "cuota_justa": 2.42,
           "ev_pct": 1.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 44.5,
+          "ev_estilo": 9.0
         },
         {
           "estadistica": "saques_meta",
@@ -277316,7 +277709,9 @@ const TRACKER_DATA = [
           "prob": 50.1,
           "cuota_justa": 2.0,
           "ev_pct": -12.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 46.6,
+          "ev_estilo": -18.4
         },
         {
           "estadistica": "saques_meta",
@@ -277327,7 +277722,9 @@ const TRACKER_DATA = [
           "prob": 49.9,
           "cuota_justa": 2.0,
           "ev_pct": -0.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 53.4,
+          "ev_estilo": 6.8
         },
         {
           "estadistica": "saques_meta",
@@ -277338,7 +277735,9 @@ const TRACKER_DATA = [
           "prob": 41.7,
           "cuota_justa": 2.4,
           "ev_pct": -11.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 38.1,
+          "ev_estilo": -19.2
         },
         {
           "estadistica": "saques_meta",
@@ -277349,7 +277748,9 @@ const TRACKER_DATA = [
           "prob": 58.3,
           "cuota_justa": 1.71,
           "ev_pct": -2.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 61.9,
+          "ev_estilo": 3.4
         },
         {
           "estadistica": "saques_meta",
@@ -277360,7 +277761,9 @@ const TRACKER_DATA = [
           "prob": 33.8,
           "cuota_justa": 2.96,
           "ev_pct": -11.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 30.3,
+          "ev_estilo": -20.5
         },
         {
           "estadistica": "saques_meta",
@@ -277371,7 +277774,9 @@ const TRACKER_DATA = [
           "prob": 66.2,
           "cuota_justa": 1.51,
           "ev_pct": -4.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 69.7,
+          "ev_estilo": 1.0
         },
         {
           "estadistica": "saques_meta",
@@ -277382,7 +277787,9 @@ const TRACKER_DATA = [
           "prob": 26.8,
           "cuota_justa": 3.73,
           "ev_pct": -11.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 23.5,
+          "ev_estilo": -22.4
         },
         {
           "estadistica": "saques_meta",
@@ -277393,7 +277800,9 @@ const TRACKER_DATA = [
           "prob": 73.2,
           "cuota_justa": 1.37,
           "ev_pct": -4.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 76.5,
+          "ev_estilo": -0.6
         },
         {
           "estadistica": "saques_meta",
@@ -277404,7 +277813,9 @@ const TRACKER_DATA = [
           "prob": 20.7,
           "cuota_justa": 4.82,
           "ev_pct": -11.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 17.8,
+          "ev_estilo": -24.5
         },
         {
           "estadistica": "saques_meta",
@@ -277415,7 +277826,9 @@ const TRACKER_DATA = [
           "prob": 79.3,
           "cuota_justa": 1.26,
           "ev_pct": -4.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 82.2,
+          "ev_estilo": -1.3
         },
         {
           "estadistica": "saques_meta",
@@ -277426,7 +277839,9 @@ const TRACKER_DATA = [
           "prob": 15.7,
           "cuota_justa": 6.38,
           "ev_pct": -13.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 13.1,
+          "ev_estilo": -28.1
         },
         {
           "estadistica": "saques_meta",
@@ -277437,7 +277852,9 @@ const TRACKER_DATA = [
           "prob": 84.3,
           "cuota_justa": 1.19,
           "ev_pct": -4.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 86.9,
+          "ev_estilo": -1.8
         },
         {
           "estadistica": "saques_meta",
@@ -277448,7 +277865,9 @@ const TRACKER_DATA = [
           "prob": 75.3,
           "cuota_justa": 1.33,
           "ev_pct": -8.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 73.9,
+          "ev_estilo": -9.9
         },
         {
           "estadistica": "saques_meta",
@@ -277459,7 +277878,9 @@ const TRACKER_DATA = [
           "prob": 24.7,
           "cuota_justa": 4.04,
           "ev_pct": -2.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 26.1,
+          "ev_estilo": 3.2
         },
         {
           "estadistica": "saques_meta",
@@ -277470,7 +277891,9 @@ const TRACKER_DATA = [
           "prob": 64.6,
           "cuota_justa": 1.55,
           "ev_pct": -8.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 62.7,
+          "ev_estilo": -11.0
         },
         {
           "estadistica": "saques_meta",
@@ -277481,7 +277904,9 @@ const TRACKER_DATA = [
           "prob": 35.4,
           "cuota_justa": 2.83,
           "ev_pct": -2.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 37.3,
+          "ev_estilo": 2.6
         },
         {
           "estadistica": "saques_meta",
@@ -277492,7 +277917,9 @@ const TRACKER_DATA = [
           "prob": 53.3,
           "cuota_justa": 1.88,
           "ev_pct": -8.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 51.0,
+          "ev_estilo": -12.3
         },
         {
           "estadistica": "saques_meta",
@@ -277503,7 +277930,9 @@ const TRACKER_DATA = [
           "prob": 46.7,
           "cuota_justa": 2.14,
           "ev_pct": -4.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 49.0,
+          "ev_estilo": 0.5
         },
         {
           "estadistica": "saques_meta",
@@ -277514,7 +277943,9 @@ const TRACKER_DATA = [
           "prob": 42.3,
           "cuota_justa": 2.36,
           "ev_pct": -6.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 39.7,
+          "ev_estilo": -11.8
         },
         {
           "estadistica": "saques_meta",
@@ -277525,7 +277956,9 @@ const TRACKER_DATA = [
           "prob": 57.7,
           "cuota_justa": 1.73,
           "ev_pct": -6.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 60.3,
+          "ev_estilo": -2.4
         },
         {
           "estadistica": "saques_meta",
@@ -277536,7 +277969,9 @@ const TRACKER_DATA = [
           "prob": 32.4,
           "cuota_justa": 3.09,
           "ev_pct": -4.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 29.7,
+          "ev_estilo": -12.3
         },
         {
           "estadistica": "saques_meta",
@@ -277547,7 +277982,9 @@ const TRACKER_DATA = [
           "prob": 67.6,
           "cuota_justa": 1.48,
           "ev_pct": -8.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 70.3,
+          "ev_estilo": -4.4
         },
         {
           "estadistica": "saques_meta",
@@ -277558,7 +277995,9 @@ const TRACKER_DATA = [
           "prob": 23.8,
           "cuota_justa": 4.19,
           "ev_pct": -2.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 21.4,
+          "ev_estilo": -12.4
         },
         {
           "estadistica": "saques_meta",
@@ -277569,7 +278008,9 @@ const TRACKER_DATA = [
           "prob": 76.2,
           "cuota_justa": 1.31,
           "ev_pct": -7.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 78.6,
+          "ev_estilo": -4.9
         },
         {
           "estadistica": "saques_meta",
@@ -277580,7 +278021,9 @@ const TRACKER_DATA = [
           "prob": 17.0,
           "cuota_justa": 5.89,
           "ev_pct": -3.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 14.8,
+          "ev_estilo": -15.7
         },
         {
           "estadistica": "saques_meta",
@@ -277591,7 +278034,9 @@ const TRACKER_DATA = [
           "prob": 83.0,
           "cuota_justa": 1.2,
           "ev_pct": -7.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 85.2,
+          "ev_estilo": -4.6
         },
         {
           "estadistica": "saques_meta",
@@ -277602,7 +278047,9 @@ const TRACKER_DATA = [
           "prob": 75.7,
           "cuota_justa": 1.32,
           "ev_pct": -10.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 74.5,
+          "ev_estilo": -12.1
         },
         {
           "estadistica": "saques_meta",
@@ -277613,7 +278060,9 @@ const TRACKER_DATA = [
           "prob": 24.3,
           "cuota_justa": 4.12,
           "ev_pct": 10.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 25.5,
+          "ev_estilo": 16.2
         },
         {
           "estadistica": "saques_meta",
@@ -277624,7 +278073,9 @@ const TRACKER_DATA = [
           "prob": 62.6,
           "cuota_justa": 1.6,
           "ev_pct": -13.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 60.8,
+          "ev_estilo": -16.1
         },
         {
           "estadistica": "saques_meta",
@@ -277635,7 +278086,9 @@ const TRACKER_DATA = [
           "prob": 37.4,
           "cuota_justa": 2.67,
           "ev_pct": 9.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 39.2,
+          "ev_estilo": 14.5
         },
         {
           "estadistica": "saques_meta",
@@ -277646,7 +278099,9 @@ const TRACKER_DATA = [
           "prob": 48.9,
           "cuota_justa": 2.05,
           "ev_pct": -16.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 46.6,
+          "ev_estilo": -19.8
         },
         {
           "estadistica": "saques_meta",
@@ -277657,7 +278112,9 @@ const TRACKER_DATA = [
           "prob": 51.1,
           "cuota_justa": 1.96,
           "ev_pct": 4.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 53.4,
+          "ev_estilo": 9.4
         },
         {
           "estadistica": "saques_meta",
@@ -277668,7 +278125,9 @@ const TRACKER_DATA = [
           "prob": 36.0,
           "cuota_justa": 2.77,
           "ev_pct": -18.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 33.7,
+          "ev_estilo": -23.5
         },
         {
           "estadistica": "saques_meta",
@@ -277679,7 +278138,9 @@ const TRACKER_DATA = [
           "prob": 64.0,
           "cuota_justa": 1.56,
           "ev_pct": 2.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 66.3,
+          "ev_estilo": 6.1
         },
         {
           "estadistica": "saques_meta",
@@ -277690,7 +278151,9 @@ const TRACKER_DATA = [
           "prob": 25.2,
           "cuota_justa": 3.97,
           "ev_pct": -19.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 23.0,
+          "ev_estilo": -26.5
         },
         {
           "estadistica": "saques_meta",
@@ -277701,7 +278164,9 @@ const TRACKER_DATA = [
           "prob": 74.8,
           "cuota_justa": 1.34,
           "ev_pct": -1.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 77.0,
+          "ev_estilo": 1.7
         },
         {
           "estadistica": "saques_meta",
@@ -277712,7 +278177,9 @@ const TRACKER_DATA = [
           "prob": 16.8,
           "cuota_justa": 5.96,
           "ev_pct": -22.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 14.9,
+          "ev_estilo": -31.7
         },
         {
           "estadistica": "saques_meta",
@@ -277723,7 +278190,9 @@ const TRACKER_DATA = [
           "prob": 83.2,
           "cuota_justa": 1.2,
           "ev_pct": -2.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 85.1,
+          "ev_estilo": -0.4
         },
         {
           "estadistica": "saques_meta",
@@ -277734,7 +278203,9 @@ const TRACKER_DATA = [
           "prob": 10.6,
           "cuota_justa": 9.39,
           "ev_pct": -29.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 9.1,
+          "ev_estilo": -39.7
         },
         {
           "estadistica": "saques_meta",
@@ -277745,7 +278216,9 @@ const TRACKER_DATA = [
           "prob": 89.4,
           "cuota_justa": 1.12,
           "ev_pct": -2.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 90.9,
+          "ev_estilo": -1.0
         },
         {
           "estadistica": "saques_banda",
@@ -278602,7 +279075,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 8.874,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 6.517,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.391,
+            "k": 0.021
+          },
+          "factor": {
+            "local": 0.974,
+            "visit": 0.9738
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "269",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -282298,7 +282792,9 @@ const TRACKER_DATA = [
           "prob": 75.9,
           "cuota_justa": 1.32,
           "ev_pct": -12.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 75.2,
+          "ev_estilo": -13.5
         },
         {
           "estadistica": "saques_meta",
@@ -282309,7 +282805,9 @@ const TRACKER_DATA = [
           "prob": 24.1,
           "cuota_justa": 4.16,
           "ev_pct": 17.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 24.8,
+          "ev_estilo": 21.3
         },
         {
           "estadistica": "saques_meta",
@@ -282320,7 +282818,9 @@ const TRACKER_DATA = [
           "prob": 67.8,
           "cuota_justa": 1.48,
           "ev_pct": -14.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 66.9,
+          "ev_estilo": -15.8
         },
         {
           "estadistica": "saques_meta",
@@ -282331,7 +282831,9 @@ const TRACKER_DATA = [
           "prob": 32.2,
           "cuota_justa": 3.1,
           "ev_pct": 17.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 33.1,
+          "ev_estilo": 21.0
         },
         {
           "estadistica": "saques_meta",
@@ -282342,7 +282844,9 @@ const TRACKER_DATA = [
           "prob": 59.0,
           "cuota_justa": 1.7,
           "ev_pct": -17.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 57.8,
+          "ev_estilo": -19.0
         },
         {
           "estadistica": "saques_meta",
@@ -282353,7 +282857,9 @@ const TRACKER_DATA = [
           "prob": 41.0,
           "cuota_justa": 2.44,
           "ev_pct": 14.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 42.2,
+          "ev_estilo": 18.1
         },
         {
           "estadistica": "saques_meta",
@@ -282364,7 +282870,9 @@ const TRACKER_DATA = [
           "prob": 50.0,
           "cuota_justa": 2.0,
           "ev_pct": -19.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 48.6,
+          "ev_estilo": -21.2
         },
         {
           "estadistica": "saques_meta",
@@ -282375,7 +282883,9 @@ const TRACKER_DATA = [
           "prob": 50.0,
           "cuota_justa": 2.0,
           "ev_pct": 10.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 51.4,
+          "ev_estilo": 13.0
         },
         {
           "estadistica": "saques_meta",
@@ -282386,7 +282896,9 @@ const TRACKER_DATA = [
           "prob": 41.2,
           "cuota_justa": 2.43,
           "ev_pct": -20.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 39.8,
+          "ev_estilo": -23.2
         },
         {
           "estadistica": "saques_meta",
@@ -282397,7 +282909,9 @@ const TRACKER_DATA = [
           "prob": 58.8,
           "cuota_justa": 1.7,
           "ev_pct": 7.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 60.2,
+          "ev_estilo": 9.6
         },
         {
           "estadistica": "saques_meta",
@@ -282408,7 +282922,9 @@ const TRACKER_DATA = [
           "prob": 33.1,
           "cuota_justa": 3.02,
           "ev_pct": -21.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 31.6,
+          "ev_estilo": -25.0
         },
         {
           "estadistica": "saques_meta",
@@ -282419,7 +282935,9 @@ const TRACKER_DATA = [
           "prob": 66.9,
           "cuota_justa": 1.49,
           "ev_pct": 3.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 68.4,
+          "ev_estilo": 5.9
         },
         {
           "estadistica": "saques_meta",
@@ -282430,7 +282948,9 @@ const TRACKER_DATA = [
           "prob": 25.9,
           "cuota_justa": 3.87,
           "ev_pct": -23.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 24.5,
+          "ev_estilo": -27.8
         },
         {
           "estadistica": "saques_meta",
@@ -282441,7 +282961,9 @@ const TRACKER_DATA = [
           "prob": 74.1,
           "cuota_justa": 1.35,
           "ev_pct": 0.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 75.5,
+          "ev_estilo": 2.7
         },
         {
           "estadistica": "saques_meta",
@@ -282452,7 +282974,9 @@ const TRACKER_DATA = [
           "prob": 19.7,
           "cuota_justa": 5.08,
           "ev_pct": -25.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 18.4,
+          "ev_estilo": -30.0
         },
         {
           "estadistica": "saques_meta",
@@ -282463,7 +282987,9 @@ const TRACKER_DATA = [
           "prob": 80.3,
           "cuota_justa": 1.25,
           "ev_pct": -0.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 81.6,
+          "ev_estilo": 1.1
         },
         {
           "estadistica": "saques_meta",
@@ -282474,7 +283000,9 @@ const TRACKER_DATA = [
           "prob": 14.6,
           "cuota_justa": 6.84,
           "ev_pct": -28.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 13.5,
+          "ev_estilo": -33.8
         },
         {
           "estadistica": "saques_meta",
@@ -282485,7 +283013,9 @@ const TRACKER_DATA = [
           "prob": 85.4,
           "cuota_justa": 1.17,
           "ev_pct": -1.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 86.5,
+          "ev_estilo": -0.5
         },
         {
           "estadistica": "saques_meta",
@@ -282496,7 +283026,9 @@ const TRACKER_DATA = [
           "prob": 94.2,
           "cuota_justa": 1.06,
           "ev_pct": 1.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 88.6,
+          "ev_estilo": -4.3
         },
         {
           "estadistica": "saques_meta",
@@ -282507,7 +283039,9 @@ const TRACKER_DATA = [
           "prob": 5.8,
           "cuota_justa": 17.35,
           "ev_pct": -59.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 11.4,
+          "ev_estilo": -19.2
         },
         {
           "estadistica": "saques_meta",
@@ -282518,7 +283052,9 @@ const TRACKER_DATA = [
           "prob": 86.8,
           "cuota_justa": 1.15,
           "ev_pct": 5.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 76.6,
+          "ev_estilo": -6.6
         },
         {
           "estadistica": "saques_meta",
@@ -282529,7 +283065,9 @@ const TRACKER_DATA = [
           "prob": 13.2,
           "cuota_justa": 7.6,
           "ev_pct": -46.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 23.4,
+          "ev_estilo": -5.2
         },
         {
           "estadistica": "saques_meta",
@@ -282540,7 +283078,9 @@ const TRACKER_DATA = [
           "prob": 76.1,
           "cuota_justa": 1.31,
           "ev_pct": 14.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 61.5,
+          "ev_estilo": -7.7
         },
         {
           "estadistica": "saques_meta",
@@ -282551,7 +283091,9 @@ const TRACKER_DATA = [
           "prob": 23.9,
           "cuota_justa": 4.18,
           "ev_pct": -40.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 38.5,
+          "ev_estilo": -3.8
         },
         {
           "estadistica": "saques_meta",
@@ -282562,7 +283104,9 @@ const TRACKER_DATA = [
           "prob": 63.1,
           "cuota_justa": 1.59,
           "ev_pct": 24.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 45.8,
+          "ev_estilo": -9.3
         },
         {
           "estadistica": "saques_meta",
@@ -282573,7 +283117,9 @@ const TRACKER_DATA = [
           "prob": 36.9,
           "cuota_justa": 2.71,
           "ev_pct": -34.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 54.2,
+          "ev_estilo": -3.5
         },
         {
           "estadistica": "saques_meta",
@@ -282584,7 +283130,9 @@ const TRACKER_DATA = [
           "prob": 49.3,
           "cuota_justa": 2.03,
           "ev_pct": 39.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 31.7,
+          "ev_estilo": -10.6
         },
         {
           "estadistica": "saques_meta",
@@ -282595,7 +283143,9 @@ const TRACKER_DATA = [
           "prob": 50.7,
           "cuota_justa": 1.97,
           "ev_pct": -29.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 68.3,
+          "ev_estilo": -4.4
         },
         {
           "estadistica": "saques_meta",
@@ -282606,7 +283156,9 @@ const TRACKER_DATA = [
           "prob": 36.5,
           "cuota_justa": 2.74,
           "ev_pct": 53.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 20.5,
+          "ev_estilo": -13.9
         },
         {
           "estadistica": "saques_meta",
@@ -282617,7 +283169,9 @@ const TRACKER_DATA = [
           "prob": 63.5,
           "cuota_justa": 1.58,
           "ev_pct": -23.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 79.5,
+          "ev_estilo": -4.6
         },
         {
           "estadistica": "saques_meta",
@@ -282628,7 +283182,9 @@ const TRACKER_DATA = [
           "prob": 25.6,
           "cuota_justa": 3.9,
           "ev_pct": 61.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 12.4,
+          "ev_estilo": -21.7
         },
         {
           "estadistica": "saques_meta",
@@ -282639,7 +283195,9 @@ const TRACKER_DATA = [
           "prob": 74.4,
           "cuota_justa": 1.34,
           "ev_pct": -18.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 87.6,
+          "ev_estilo": -3.7
         },
         {
           "estadistica": "saques_meta",
@@ -282650,7 +283208,9 @@ const TRACKER_DATA = [
           "prob": 53.1,
           "cuota_justa": 1.88,
           "ev_pct": -34.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 65.5,
+          "ev_estilo": -18.7
         },
         {
           "estadistica": "saques_meta",
@@ -282661,7 +283221,9 @@ const TRACKER_DATA = [
           "prob": 46.9,
           "cuota_justa": 2.13,
           "ev_pct": 75.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 34.5,
+          "ev_estilo": 29.2
         },
         {
           "estadistica": "saques_meta",
@@ -282672,7 +283234,9 @@ const TRACKER_DATA = [
           "prob": 41.2,
           "cuota_justa": 2.42,
           "ev_pct": -40.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 54.1,
+          "ev_estilo": -22.1
         },
         {
           "estadistica": "saques_meta",
@@ -282683,7 +283247,9 @@ const TRACKER_DATA = [
           "prob": 58.8,
           "cuota_justa": 1.7,
           "ev_pct": 56.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 45.9,
+          "ev_estilo": 22.5
         },
         {
           "estadistica": "saques_meta",
@@ -282694,7 +283260,9 @@ const TRACKER_DATA = [
           "prob": 30.7,
           "cuota_justa": 3.26,
           "ev_pct": -46.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 42.9,
+          "ev_estilo": -25.0
         },
         {
           "estadistica": "saques_meta",
@@ -282705,7 +283273,9 @@ const TRACKER_DATA = [
           "prob": 69.3,
           "cuota_justa": 1.44,
           "ev_pct": 40.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 57.1,
+          "ev_estilo": 15.4
         },
         {
           "estadistica": "saques_meta",
@@ -282716,7 +283286,9 @@ const TRACKER_DATA = [
           "prob": 21.9,
           "cuota_justa": 4.57,
           "ev_pct": -51.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 32.6,
+          "ev_estilo": -28.2
         },
         {
           "estadistica": "saques_meta",
@@ -282727,7 +283299,9 @@ const TRACKER_DATA = [
           "prob": 78.1,
           "cuota_justa": 1.28,
           "ev_pct": 26.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 67.4,
+          "ev_estilo": 9.1
         },
         {
           "estadistica": "saques_meta",
@@ -282738,7 +283312,9 @@ const TRACKER_DATA = [
           "prob": 15.0,
           "cuota_justa": 6.67,
           "ev_pct": -56.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 23.9,
+          "ev_estilo": -30.7
         },
         {
           "estadistica": "saques_meta",
@@ -282749,7 +283325,9 @@ const TRACKER_DATA = [
           "prob": 85.0,
           "cuota_justa": 1.18,
           "ev_pct": 17.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 76.1,
+          "ev_estilo": 5.0
         },
         {
           "estadistica": "saques_meta",
@@ -282760,7 +283338,9 @@ const TRACKER_DATA = [
           "prob": 9.9,
           "cuota_justa": 10.1,
           "ev_pct": -60.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 16.9,
+          "ev_estilo": -33.4
         },
         {
           "estadistica": "saques_meta",
@@ -282771,7 +283351,9 @@ const TRACKER_DATA = [
           "prob": 90.1,
           "cuota_justa": 1.11,
           "ev_pct": 10.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 83.1,
+          "ev_estilo": 2.3
         },
         {
           "estadistica": "saques_meta",
@@ -282782,7 +283364,9 @@ const TRACKER_DATA = [
           "prob": 6.3,
           "cuota_justa": 15.84,
           "ev_pct": -65.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 11.5,
+          "ev_estilo": -37.9
         },
         {
           "estadistica": "saques_meta",
@@ -282793,7 +283377,9 @@ const TRACKER_DATA = [
           "prob": 93.7,
           "cuota_justa": 1.07,
           "ev_pct": 5.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 88.5,
+          "ev_estilo": 0.0
         },
         {
           "estadistica": "saques_banda",
@@ -283650,7 +284236,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 5.473,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 9.153,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 14.626,
+            "k": 0.02182
+          },
+          "factor": {
+            "local": 0.8134,
+            "visit": 1.1366
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "270",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -288384,7 +288991,9 @@ const TRACKER_DATA = [
           "prob": 73.4,
           "cuota_justa": 1.36,
           "ev_pct": -12.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 69.5,
+          "ev_estilo": -16.6
         },
         {
           "estadistica": "saques_meta",
@@ -288395,7 +289004,9 @@ const TRACKER_DATA = [
           "prob": 26.6,
           "cuota_justa": 3.75,
           "ev_pct": 10.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 30.5,
+          "ev_estilo": 26.7
         },
         {
           "estadistica": "saques_meta",
@@ -288406,7 +289017,9 @@ const TRACKER_DATA = [
           "prob": 65.2,
           "cuota_justa": 1.53,
           "ev_pct": -13.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 60.7,
+          "ev_estilo": -19.3
         },
         {
           "estadistica": "saques_meta",
@@ -288417,7 +289030,9 @@ const TRACKER_DATA = [
           "prob": 34.8,
           "cuota_justa": 2.87,
           "ev_pct": 9.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 39.3,
+          "ev_estilo": 23.9
         },
         {
           "estadistica": "saques_meta",
@@ -288428,7 +289043,9 @@ const TRACKER_DATA = [
           "prob": 56.6,
           "cuota_justa": 1.77,
           "ev_pct": -15.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 51.5,
+          "ev_estilo": -22.7
         },
         {
           "estadistica": "saques_meta",
@@ -288439,7 +289056,9 @@ const TRACKER_DATA = [
           "prob": 43.4,
           "cuota_justa": 2.3,
           "ev_pct": 6.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 48.5,
+          "ev_estilo": 18.7
         },
         {
           "estadistica": "saques_meta",
@@ -288450,7 +289069,9 @@ const TRACKER_DATA = [
           "prob": 47.9,
           "cuota_justa": 2.09,
           "ev_pct": -16.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 42.6,
+          "ev_estilo": -25.5
         },
         {
           "estadistica": "saques_meta",
@@ -288461,7 +289082,9 @@ const TRACKER_DATA = [
           "prob": 52.1,
           "cuota_justa": 1.92,
           "ev_pct": 4.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 57.4,
+          "ev_estilo": 14.8
         },
         {
           "estadistica": "saques_meta",
@@ -288472,7 +289095,9 @@ const TRACKER_DATA = [
           "prob": 39.5,
           "cuota_justa": 2.53,
           "ev_pct": -16.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 34.2,
+          "ev_estilo": -27.5
         },
         {
           "estadistica": "saques_meta",
@@ -288483,7 +289108,9 @@ const TRACKER_DATA = [
           "prob": 60.5,
           "cuota_justa": 1.65,
           "ev_pct": 1.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 65.8,
+          "ev_estilo": 9.9
         },
         {
           "estadistica": "saques_meta",
@@ -288494,7 +289121,9 @@ const TRACKER_DATA = [
           "prob": 31.7,
           "cuota_justa": 3.15,
           "ev_pct": -16.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 26.7,
+          "ev_estilo": -29.9
         },
         {
           "estadistica": "saques_meta",
@@ -288505,7 +289134,9 @@ const TRACKER_DATA = [
           "prob": 68.3,
           "cuota_justa": 1.47,
           "ev_pct": -1.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 73.3,
+          "ev_estilo": 6.2
         },
         {
           "estadistica": "saques_meta",
@@ -288516,7 +289147,9 @@ const TRACKER_DATA = [
           "prob": 24.9,
           "cuota_justa": 4.02,
           "ev_pct": -17.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 20.3,
+          "ev_estilo": -32.9
         },
         {
           "estadistica": "saques_meta",
@@ -288527,7 +289160,9 @@ const TRACKER_DATA = [
           "prob": 75.1,
           "cuota_justa": 1.33,
           "ev_pct": -2.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 79.7,
+          "ev_estilo": 3.6
         },
         {
           "estadistica": "saques_meta",
@@ -288538,7 +289173,9 @@ const TRACKER_DATA = [
           "prob": 19.1,
           "cuota_justa": 5.25,
           "ev_pct": -19.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 15.1,
+          "ev_estilo": -36.0
         },
         {
           "estadistica": "saques_meta",
@@ -288549,7 +289186,9 @@ const TRACKER_DATA = [
           "prob": 80.9,
           "cuota_justa": 1.24,
           "ev_pct": -2.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 84.9,
+          "ev_estilo": 1.9
         },
         {
           "estadistica": "saques_meta",
@@ -288560,7 +289199,9 @@ const TRACKER_DATA = [
           "prob": 14.2,
           "cuota_justa": 7.02,
           "ev_pct": -21.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 10.9,
+          "ev_estilo": -40.3
         },
         {
           "estadistica": "saques_meta",
@@ -288571,7 +289212,9 @@ const TRACKER_DATA = [
           "prob": 85.8,
           "cuota_justa": 1.17,
           "ev_pct": -3.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 89.1,
+          "ev_estilo": 0.7
         },
         {
           "estadistica": "saques_meta",
@@ -288582,7 +289225,9 @@ const TRACKER_DATA = [
           "prob": 77.7,
           "cuota_justa": 1.29,
           "ev_pct": -10.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 73.0,
+          "ev_estilo": -16.1
         },
         {
           "estadistica": "saques_meta",
@@ -288593,7 +289238,9 @@ const TRACKER_DATA = [
           "prob": 22.3,
           "cuota_justa": 4.49,
           "ev_pct": 11.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 27.0,
+          "ev_estilo": 35.1
         },
         {
           "estadistica": "saques_meta",
@@ -288604,7 +289251,9 @@ const TRACKER_DATA = [
           "prob": 66.5,
           "cuota_justa": 1.5,
           "ev_pct": -13.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 60.5,
+          "ev_estilo": -21.4
         },
         {
           "estadistica": "saques_meta",
@@ -288615,7 +289264,9 @@ const TRACKER_DATA = [
           "prob": 33.5,
           "cuota_justa": 2.99,
           "ev_pct": 12.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 39.5,
+          "ev_estilo": 32.5
         },
         {
           "estadistica": "saques_meta",
@@ -288626,7 +289277,9 @@ const TRACKER_DATA = [
           "prob": 54.4,
           "cuota_justa": 1.84,
           "ev_pct": -15.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 47.6,
+          "ev_estilo": -26.3
         },
         {
           "estadistica": "saques_meta",
@@ -288637,7 +289290,9 @@ const TRACKER_DATA = [
           "prob": 45.6,
           "cuota_justa": 2.2,
           "ev_pct": 7.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 52.4,
+          "ev_estilo": 23.2
         },
         {
           "estadistica": "saques_meta",
@@ -288648,7 +289303,9 @@ const TRACKER_DATA = [
           "prob": 42.6,
           "cuota_justa": 2.35,
           "ev_pct": -16.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 35.6,
+          "ev_estilo": -30.7
         },
         {
           "estadistica": "saques_meta",
@@ -288659,7 +289316,9 @@ const TRACKER_DATA = [
           "prob": 57.4,
           "cuota_justa": 1.74,
           "ev_pct": 3.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 64.4,
+          "ev_estilo": 16.0
         },
         {
           "estadistica": "saques_meta",
@@ -288670,7 +289329,9 @@ const TRACKER_DATA = [
           "prob": 31.9,
           "cuota_justa": 3.13,
           "ev_pct": -18.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 25.3,
+          "ev_estilo": -34.9
         },
         {
           "estadistica": "saques_meta",
@@ -288681,7 +289342,9 @@ const TRACKER_DATA = [
           "prob": 68.1,
           "cuota_justa": 1.47,
           "ev_pct": 0.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 74.7,
+          "ev_estilo": 9.8
         },
         {
           "estadistica": "saques_meta",
@@ -288692,7 +289355,9 @@ const TRACKER_DATA = [
           "prob": 23.0,
           "cuota_justa": 4.36,
           "ev_pct": -18.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 17.2,
+          "ev_estilo": -38.9
         },
         {
           "estadistica": "saques_meta",
@@ -288703,7 +289368,9 @@ const TRACKER_DATA = [
           "prob": 77.0,
           "cuota_justa": 1.3,
           "ev_pct": -2.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 82.8,
+          "ev_estilo": 5.1
         },
         {
           "estadistica": "saques_meta",
@@ -288714,7 +289381,9 @@ const TRACKER_DATA = [
           "prob": 15.9,
           "cuota_justa": 6.3,
           "ev_pct": -20.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 11.2,
+          "ev_estilo": -44.0
         },
         {
           "estadistica": "saques_meta",
@@ -288725,7 +289394,9 @@ const TRACKER_DATA = [
           "prob": 84.1,
           "cuota_justa": 1.19,
           "ev_pct": -3.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 88.8,
+          "ev_estilo": 2.1
         },
         {
           "estadistica": "saques_meta",
@@ -288736,7 +289407,9 @@ const TRACKER_DATA = [
           "prob": 81.7,
           "cuota_justa": 1.22,
           "ev_pct": -7.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 82.1,
+          "ev_estilo": -7.2
         },
         {
           "estadistica": "saques_meta",
@@ -288747,7 +289420,9 @@ const TRACKER_DATA = [
           "prob": 18.3,
           "cuota_justa": 5.46,
           "ev_pct": 0.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 17.9,
+          "ev_estilo": -1.6
         },
         {
           "estadistica": "saques_meta",
@@ -288758,7 +289433,9 @@ const TRACKER_DATA = [
           "prob": 70.4,
           "cuota_justa": 1.42,
           "ev_pct": -9.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 70.7,
+          "ev_estilo": -9.5
         },
         {
           "estadistica": "saques_meta",
@@ -288769,7 +289446,9 @@ const TRACKER_DATA = [
           "prob": 29.6,
           "cuota_justa": 3.37,
           "ev_pct": 3.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 29.3,
+          "ev_estilo": 2.6
         },
         {
           "estadistica": "saques_meta",
@@ -288780,7 +289459,9 @@ const TRACKER_DATA = [
           "prob": 57.6,
           "cuota_justa": 1.74,
           "ev_pct": -11.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 57.7,
+          "ev_estilo": -11.7
         },
         {
           "estadistica": "saques_meta",
@@ -288791,7 +289472,9 @@ const TRACKER_DATA = [
           "prob": 42.4,
           "cuota_justa": 2.36,
           "ev_pct": 1.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 42.3,
+          "ev_estilo": 1.4
         },
         {
           "estadistica": "saques_meta",
@@ -288802,7 +289485,9 @@ const TRACKER_DATA = [
           "prob": 44.8,
           "cuota_justa": 2.23,
           "ev_pct": -12.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 44.7,
+          "ev_estilo": -12.8
         },
         {
           "estadistica": "saques_meta",
@@ -288813,7 +289498,9 @@ const TRACKER_DATA = [
           "prob": 55.2,
           "cuota_justa": 1.81,
           "ev_pct": -1.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 55.3,
+          "ev_estilo": -1.6
         },
         {
           "estadistica": "saques_meta",
@@ -288824,7 +289511,9 @@ const TRACKER_DATA = [
           "prob": 33.2,
           "cuota_justa": 3.01,
           "ev_pct": -12.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 32.8,
+          "ev_estilo": -13.0
         },
         {
           "estadistica": "saques_meta",
@@ -288835,7 +289524,9 @@ const TRACKER_DATA = [
           "prob": 66.8,
           "cuota_justa": 1.5,
           "ev_pct": -3.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 67.2,
+          "ev_estilo": -2.6
         },
         {
           "estadistica": "saques_meta",
@@ -288846,7 +289537,9 @@ const TRACKER_DATA = [
           "prob": 23.4,
           "cuota_justa": 4.26,
           "ev_pct": -13.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 23.0,
+          "ev_estilo": -15.0
         },
         {
           "estadistica": "saques_meta",
@@ -288857,7 +289550,9 @@ const TRACKER_DATA = [
           "prob": 76.6,
           "cuota_justa": 1.31,
           "ev_pct": -4.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 77.0,
+          "ev_estilo": -3.7
         },
         {
           "estadistica": "saques_meta",
@@ -288868,7 +289563,9 @@ const TRACKER_DATA = [
           "prob": 15.8,
           "cuota_justa": 6.31,
           "ev_pct": -16.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 15.3,
+          "ev_estilo": -18.8
         },
         {
           "estadistica": "saques_meta",
@@ -288879,7 +289576,9 @@ const TRACKER_DATA = [
           "prob": 84.2,
           "cuota_justa": 1.19,
           "ev_pct": -4.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 84.7,
+          "ev_estilo": -4.3
         },
         {
           "estadistica": "saques_banda",
@@ -289736,7 +290435,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 1.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.581,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 7.357,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 14.939,
+            "k": 0.02052
+          },
+          "factor": {
+            "local": 0.9281,
+            "visit": 0.9974
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "271",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -294589,7 +295309,9 @@ const TRACKER_DATA = [
           "prob": 70.1,
           "cuota_justa": 1.43,
           "ev_pct": -14.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 70.1,
+          "ev_estilo": -14.5
         },
         {
           "estadistica": "saques_meta",
@@ -294600,7 +295322,9 @@ const TRACKER_DATA = [
           "prob": 29.9,
           "cuota_justa": 3.34,
           "ev_pct": 21.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 29.9,
+          "ev_estilo": 21.1
         },
         {
           "estadistica": "saques_meta",
@@ -294611,7 +295335,9 @@ const TRACKER_DATA = [
           "prob": 62.0,
           "cuota_justa": 1.61,
           "ev_pct": -17.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 61.8,
+          "ev_estilo": -17.2
         },
         {
           "estadistica": "saques_meta",
@@ -294622,7 +295348,9 @@ const TRACKER_DATA = [
           "prob": 38.0,
           "cuota_justa": 2.63,
           "ev_pct": 17.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 38.2,
+          "ev_estilo": 18.5
         },
         {
           "estadistica": "saques_meta",
@@ -294633,7 +295361,9 @@ const TRACKER_DATA = [
           "prob": 53.5,
           "cuota_justa": 1.87,
           "ev_pct": -18.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 53.1,
+          "ev_estilo": -19.3
         },
         {
           "estadistica": "saques_meta",
@@ -294644,7 +295374,9 @@ const TRACKER_DATA = [
           "prob": 46.5,
           "cuota_justa": 2.15,
           "ev_pct": 12.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 46.9,
+          "ev_estilo": 13.4
         },
         {
           "estadistica": "saques_meta",
@@ -294655,7 +295387,9 @@ const TRACKER_DATA = [
           "prob": 45.1,
           "cuota_justa": 2.22,
           "ev_pct": -19.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 44.5,
+          "ev_estilo": -20.7
         },
         {
           "estadistica": "saques_meta",
@@ -294666,7 +295400,9 @@ const TRACKER_DATA = [
           "prob": 54.9,
           "cuota_justa": 1.82,
           "ev_pct": 8.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 55.5,
+          "ev_estilo": 9.8
         },
         {
           "estadistica": "saques_meta",
@@ -294677,7 +295413,9 @@ const TRACKER_DATA = [
           "prob": 37.1,
           "cuota_justa": 2.69,
           "ev_pct": -21.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 36.4,
+          "ev_estilo": -22.8
         },
         {
           "estadistica": "saques_meta",
@@ -294688,7 +295426,9 @@ const TRACKER_DATA = [
           "prob": 62.9,
           "cuota_justa": 1.59,
           "ev_pct": 5.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 63.6,
+          "ev_estilo": 6.2
         },
         {
           "estadistica": "saques_meta",
@@ -294699,7 +295439,9 @@ const TRACKER_DATA = [
           "prob": 29.8,
           "cuota_justa": 3.35,
           "ev_pct": -23.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 29.0,
+          "ev_estilo": -25.4
         },
         {
           "estadistica": "saques_meta",
@@ -294710,7 +295452,9 @@ const TRACKER_DATA = [
           "prob": 70.2,
           "cuota_justa": 1.43,
           "ev_pct": 3.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 71.0,
+          "ev_estilo": 4.3
         },
         {
           "estadistica": "saques_meta",
@@ -294721,7 +295465,9 @@ const TRACKER_DATA = [
           "prob": 23.4,
           "cuota_justa": 4.27,
           "ev_pct": -23.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 22.6,
+          "ev_estilo": -26.6
         },
         {
           "estadistica": "saques_meta",
@@ -294732,7 +295478,9 @@ const TRACKER_DATA = [
           "prob": 76.6,
           "cuota_justa": 1.31,
           "ev_pct": 0.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 77.4,
+          "ev_estilo": 1.4
         },
         {
           "estadistica": "saques_meta",
@@ -294743,7 +295491,9 @@ const TRACKER_DATA = [
           "prob": 18.0,
           "cuota_justa": 5.56,
           "ev_pct": -25.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 17.1,
+          "ev_estilo": -28.9
         },
         {
           "estadistica": "saques_meta",
@@ -294754,7 +295504,9 @@ const TRACKER_DATA = [
           "prob": 82.0,
           "cuota_justa": 1.22,
           "ev_pct": -0.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 82.9,
+          "ev_estilo": 0.3
         },
         {
           "estadistica": "saques_meta",
@@ -294765,7 +295517,9 @@ const TRACKER_DATA = [
           "prob": 13.5,
           "cuota_justa": 7.41,
           "ev_pct": -28.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 12.7,
+          "ev_estilo": -32.7
         },
         {
           "estadistica": "saques_meta",
@@ -294776,7 +295530,9 @@ const TRACKER_DATA = [
           "prob": 86.5,
           "cuota_justa": 1.16,
           "ev_pct": -2.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 87.3,
+          "ev_estilo": -1.3
         },
         {
           "estadistica": "saques_meta",
@@ -294787,7 +295543,9 @@ const TRACKER_DATA = [
           "prob": 85.8,
           "cuota_justa": 1.17,
           "ev_pct": 0.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 85.7,
+          "ev_estilo": 0.3
         },
         {
           "estadistica": "saques_meta",
@@ -294798,7 +295556,9 @@ const TRACKER_DATA = [
           "prob": 14.2,
           "cuota_justa": 7.06,
           "ev_pct": -34.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 14.3,
+          "ev_estilo": -34.2
         },
         {
           "estadistica": "saques_meta",
@@ -294809,7 +295569,9 @@ const TRACKER_DATA = [
           "prob": 77.2,
           "cuota_justa": 1.29,
           "ev_pct": 4.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 76.9,
+          "ev_estilo": 3.8
         },
         {
           "estadistica": "saques_meta",
@@ -294820,7 +295582,9 @@ const TRACKER_DATA = [
           "prob": 22.8,
           "cuota_justa": 4.39,
           "ev_pct": -30.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 23.1,
+          "ev_estilo": -29.4
         },
         {
           "estadistica": "saques_meta",
@@ -294831,7 +295595,9 @@ const TRACKER_DATA = [
           "prob": 67.0,
           "cuota_justa": 1.49,
           "ev_pct": 8.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 66.3,
+          "ev_estilo": 7.4
         },
         {
           "estadistica": "saques_meta",
@@ -294842,7 +295608,9 @@ const TRACKER_DATA = [
           "prob": 33.0,
           "cuota_justa": 3.03,
           "ev_pct": -27.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 33.7,
+          "ev_estilo": -25.9
         },
         {
           "estadistica": "saques_meta",
@@ -294853,7 +295621,9 @@ const TRACKER_DATA = [
           "prob": 56.0,
           "cuota_justa": 1.79,
           "ev_pct": 15.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 54.9,
+          "ev_estilo": 13.7
         },
         {
           "estadistica": "saques_meta",
@@ -294864,7 +295634,9 @@ const TRACKER_DATA = [
           "prob": 44.0,
           "cuota_justa": 2.27,
           "ev_pct": -25.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 45.1,
+          "ev_estilo": -23.4
         },
         {
           "estadistica": "saques_meta",
@@ -294875,7 +295647,9 @@ const TRACKER_DATA = [
           "prob": 45.1,
           "cuota_justa": 2.22,
           "ev_pct": 26.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 43.7,
+          "ev_estilo": 22.4
         },
         {
           "estadistica": "saques_meta",
@@ -294886,7 +295660,9 @@ const TRACKER_DATA = [
           "prob": 54.9,
           "cuota_justa": 1.82,
           "ev_pct": -23.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 56.3,
+          "ev_estilo": -21.2
         },
         {
           "estadistica": "saques_meta",
@@ -294897,7 +295673,9 @@ const TRACKER_DATA = [
           "prob": 34.9,
           "cuota_justa": 2.86,
           "ev_pct": 36.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 33.4,
+          "ev_estilo": 30.4
         },
         {
           "estadistica": "saques_meta",
@@ -294908,7 +295686,9 @@ const TRACKER_DATA = [
           "prob": 65.1,
           "cuota_justa": 1.54,
           "ev_pct": -20.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 66.6,
+          "ev_estilo": -18.1
         },
         {
           "estadistica": "saques_meta",
@@ -294919,7 +295699,9 @@ const TRACKER_DATA = [
           "prob": 26.1,
           "cuota_justa": 3.83,
           "ev_pct": 43.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 24.6,
+          "ev_estilo": 35.3
         },
         {
           "estadistica": "saques_meta",
@@ -294930,7 +295712,9 @@ const TRACKER_DATA = [
           "prob": 73.9,
           "cuota_justa": 1.35,
           "ev_pct": -16.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 75.4,
+          "ev_estilo": -14.8
         },
         {
           "estadistica": "saques_meta",
@@ -294941,7 +295725,9 @@ const TRACKER_DATA = [
           "prob": 64.5,
           "cuota_justa": 1.55,
           "ev_pct": -27.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 65.7,
+          "ev_estilo": -25.8
         },
         {
           "estadistica": "saques_meta",
@@ -294952,7 +295738,9 @@ const TRACKER_DATA = [
           "prob": 35.5,
           "cuota_justa": 2.82,
           "ev_pct": 95.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 34.3,
+          "ev_estilo": 88.6
         },
         {
           "estadistica": "saques_meta",
@@ -294963,7 +295751,9 @@ const TRACKER_DATA = [
           "prob": 51.0,
           "cuota_justa": 1.96,
           "ev_pct": -35.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 52.0,
+          "ev_estilo": -34.5
         },
         {
           "estadistica": "saques_meta",
@@ -294974,7 +295764,9 @@ const TRACKER_DATA = [
           "prob": 49.0,
           "cuota_justa": 2.04,
           "ev_pct": 78.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 48.0,
+          "ev_estilo": 75.1
         },
         {
           "estadistica": "saques_meta",
@@ -294985,7 +295777,9 @@ const TRACKER_DATA = [
           "prob": 38.1,
           "cuota_justa": 2.62,
           "ev_pct": -44.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 38.9,
+          "ev_estilo": -42.8
         },
         {
           "estadistica": "saques_meta",
@@ -294996,7 +295790,9 @@ const TRACKER_DATA = [
           "prob": 61.9,
           "cuota_justa": 1.62,
           "ev_pct": 57.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 61.1,
+          "ev_estilo": 55.8
         },
         {
           "estadistica": "saques_meta",
@@ -295007,7 +295803,9 @@ const TRACKER_DATA = [
           "prob": 27.0,
           "cuota_justa": 3.7,
           "ev_pct": -50.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 27.5,
+          "ev_estilo": -49.6
         },
         {
           "estadistica": "saques_meta",
@@ -295018,7 +295816,9 @@ const TRACKER_DATA = [
           "prob": 73.0,
           "cuota_justa": 1.37,
           "ev_pct": 39.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 72.5,
+          "ev_estilo": 38.4
         },
         {
           "estadistica": "saques_meta",
@@ -295029,7 +295829,9 @@ const TRACKER_DATA = [
           "prob": 18.3,
           "cuota_justa": 5.48,
           "ev_pct": -56.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 18.5,
+          "ev_estilo": -55.6
         },
         {
           "estadistica": "saques_meta",
@@ -295040,7 +295842,9 @@ const TRACKER_DATA = [
           "prob": 81.7,
           "cuota_justa": 1.22,
           "ev_pct": 25.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 81.5,
+          "ev_estilo": 24.7
         },
         {
           "estadistica": "saques_meta",
@@ -295051,7 +295855,9 @@ const TRACKER_DATA = [
           "prob": 11.8,
           "cuota_justa": 8.5,
           "ev_pct": -61.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 11.8,
+          "ev_estilo": -61.5
         },
         {
           "estadistica": "saques_meta",
@@ -295062,7 +295868,9 @@ const TRACKER_DATA = [
           "prob": 88.2,
           "cuota_justa": 1.13,
           "ev_pct": 15.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 88.2,
+          "ev_estilo": 15.5
         },
         {
           "estadistica": "saques_meta",
@@ -295073,7 +295881,9 @@ const TRACKER_DATA = [
           "prob": 7.3,
           "cuota_justa": 13.75,
           "ev_pct": -67.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 7.2,
+          "ev_estilo": -67.4
         },
         {
           "estadistica": "saques_meta",
@@ -295084,7 +295894,9 @@ const TRACKER_DATA = [
           "prob": 92.7,
           "cuota_justa": 1.08,
           "ev_pct": 9.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 92.8,
+          "ev_estilo": 9.5
         },
         {
           "estadistica": "saques_banda",
@@ -295941,7 +296753,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 9.229,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 6.913,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 16.141,
+            "k": 0.02094
+          },
+          "factor": {
+            "local": 0.9859,
+            "visit": 1.0088
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "272",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -300847,7 +301680,9 @@ const TRACKER_DATA = [
           "prob": 81.3,
           "cuota_justa": 1.23,
           "ev_pct": -6.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 83.2,
+          "ev_estilo": -4.4
         },
         {
           "estadistica": "saques_meta",
@@ -300858,7 +301693,9 @@ const TRACKER_DATA = [
           "prob": 18.7,
           "cuota_justa": 5.34,
           "ev_pct": -8.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 16.8,
+          "ev_estilo": -17.5
         },
         {
           "estadistica": "saques_meta",
@@ -300869,7 +301706,9 @@ const TRACKER_DATA = [
           "prob": 74.1,
           "cuota_justa": 1.35,
           "ev_pct": -6.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 76.3,
+          "ev_estilo": -3.8
         },
         {
           "estadistica": "saques_meta",
@@ -300880,7 +301719,9 @@ const TRACKER_DATA = [
           "prob": 25.9,
           "cuota_justa": 3.87,
           "ev_pct": -5.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 23.7,
+          "ev_estilo": -13.7
         },
         {
           "estadistica": "saques_meta",
@@ -300891,7 +301732,9 @@ const TRACKER_DATA = [
           "prob": 66.1,
           "cuota_justa": 1.51,
           "ev_pct": -7.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 68.5,
+          "ev_estilo": -4.1
         },
         {
           "estadistica": "saques_meta",
@@ -300902,7 +301745,9 @@ const TRACKER_DATA = [
           "prob": 33.9,
           "cuota_justa": 2.95,
           "ev_pct": -5.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 31.5,
+          "ev_estilo": -11.8
         },
         {
           "estadistica": "saques_meta",
@@ -300913,7 +301758,9 @@ const TRACKER_DATA = [
           "prob": 57.5,
           "cuota_justa": 1.74,
           "ev_pct": -6.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 60.0,
+          "ev_estilo": -2.8
         },
         {
           "estadistica": "saques_meta",
@@ -300924,7 +301771,9 @@ const TRACKER_DATA = [
           "prob": 42.5,
           "cuota_justa": 2.35,
           "ev_pct": -6.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 40.0,
+          "ev_estilo": -12.0
         },
         {
           "estadistica": "saques_meta",
@@ -300935,7 +301784,9 @@ const TRACKER_DATA = [
           "prob": 48.8,
           "cuota_justa": 2.05,
           "ev_pct": -5.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 51.2,
+          "ev_estilo": -1.1
         },
         {
           "estadistica": "saques_meta",
@@ -300946,7 +301797,9 @@ const TRACKER_DATA = [
           "prob": 51.2,
           "cuota_justa": 1.95,
           "ev_pct": -6.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 48.8,
+          "ev_estilo": -11.3
         },
         {
           "estadistica": "saques_meta",
@@ -300957,7 +301810,9 @@ const TRACKER_DATA = [
           "prob": 40.4,
           "cuota_justa": 2.47,
           "ev_pct": -4.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 42.6,
+          "ev_estilo": 1.1
         },
         {
           "estadistica": "saques_meta",
@@ -300968,7 +301823,9 @@ const TRACKER_DATA = [
           "prob": 59.6,
           "cuota_justa": 1.68,
           "ev_pct": -7.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 57.4,
+          "ev_estilo": -11.1
         },
         {
           "estadistica": "saques_meta",
@@ -300979,7 +301836,9 @@ const TRACKER_DATA = [
           "prob": 32.6,
           "cuota_justa": 3.06,
           "ev_pct": -3.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 34.6,
+          "ev_estilo": 2.0
         },
         {
           "estadistica": "saques_meta",
@@ -300990,7 +301849,9 @@ const TRACKER_DATA = [
           "prob": 67.4,
           "cuota_justa": 1.48,
           "ev_pct": -8.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 65.4,
+          "ev_estilo": -11.0
         },
         {
           "estadistica": "saques_meta",
@@ -301001,7 +301862,9 @@ const TRACKER_DATA = [
           "prob": 25.7,
           "cuota_justa": 3.89,
           "ev_pct": -2.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 27.3,
+          "ev_estilo": 3.9
         },
         {
           "estadistica": "saques_meta",
@@ -301012,7 +301875,9 @@ const TRACKER_DATA = [
           "prob": 74.3,
           "cuota_justa": 1.35,
           "ev_pct": -7.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 72.7,
+          "ev_estilo": -9.9
         },
         {
           "estadistica": "saques_meta",
@@ -301023,7 +301888,9 @@ const TRACKER_DATA = [
           "prob": 19.8,
           "cuota_justa": 5.06,
           "ev_pct": -3.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 21.1,
+          "ev_estilo": 3.3
         },
         {
           "estadistica": "saques_meta",
@@ -301034,7 +301901,9 @@ const TRACKER_DATA = [
           "prob": 80.2,
           "cuota_justa": 1.25,
           "ev_pct": -7.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 78.9,
+          "ev_estilo": -9.2
         },
         {
           "estadistica": "saques_meta",
@@ -301045,7 +301914,9 @@ const TRACKER_DATA = [
           "prob": 85.5,
           "cuota_justa": 1.17,
           "ev_pct": 0.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 80.1,
+          "ev_estilo": -5.5
         },
         {
           "estadistica": "saques_meta",
@@ -301056,7 +301927,9 @@ const TRACKER_DATA = [
           "prob": 14.5,
           "cuota_justa": 6.91,
           "ev_pct": -34.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 19.9,
+          "ev_estilo": -9.3
         },
         {
           "estadistica": "saques_meta",
@@ -301067,7 +301940,9 @@ const TRACKER_DATA = [
           "prob": 75.7,
           "cuota_justa": 1.32,
           "ev_pct": 4.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 67.9,
+          "ev_estilo": -6.2
         },
         {
           "estadistica": "saques_meta",
@@ -301078,7 +301953,9 @@ const TRACKER_DATA = [
           "prob": 24.3,
           "cuota_justa": 4.11,
           "ev_pct": -29.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 32.1,
+          "ev_estilo": -6.4
         },
         {
           "estadistica": "saques_meta",
@@ -301089,7 +301966,9 @@ const TRACKER_DATA = [
           "prob": 64.0,
           "cuota_justa": 1.56,
           "ev_pct": 10.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 54.6,
+          "ev_estilo": -6.2
         },
         {
           "estadistica": "saques_meta",
@@ -301100,7 +301979,9 @@ const TRACKER_DATA = [
           "prob": 36.0,
           "cuota_justa": 2.78,
           "ev_pct": -26.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 45.4,
+          "ev_estilo": -6.8
         },
         {
           "estadistica": "saques_meta",
@@ -301111,7 +301992,9 @@ const TRACKER_DATA = [
           "prob": 51.6,
           "cuota_justa": 1.94,
           "ev_pct": 17.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 41.4,
+          "ev_estilo": -5.9
         },
         {
           "estadistica": "saques_meta",
@@ -301122,7 +302005,9 @@ const TRACKER_DATA = [
           "prob": 48.4,
           "cuota_justa": 2.07,
           "ev_pct": -22.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 58.6,
+          "ev_estilo": -6.3
         },
         {
           "estadistica": "saques_meta",
@@ -301133,7 +302018,9 @@ const TRACKER_DATA = [
           "prob": 39.8,
           "cuota_justa": 2.51,
           "ev_pct": 27.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 29.8,
+          "ev_estilo": -4.6
         },
         {
           "estadistica": "saques_meta",
@@ -301144,7 +302031,9 @@ const TRACKER_DATA = [
           "prob": 60.2,
           "cuota_justa": 1.66,
           "ev_pct": -20.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 70.2,
+          "ev_estilo": -7.4
         },
         {
           "estadistica": "saques_meta",
@@ -301155,7 +302044,9 @@ const TRACKER_DATA = [
           "prob": 29.3,
           "cuota_justa": 3.41,
           "ev_pct": 34.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 20.4,
+          "ev_estilo": -6.2
         },
         {
           "estadistica": "saques_meta",
@@ -301166,7 +302057,9 @@ const TRACKER_DATA = [
           "prob": 70.7,
           "cuota_justa": 1.41,
           "ev_pct": -17.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 79.6,
+          "ev_estilo": -6.9
         },
         {
           "estadistica": "saques_meta",
@@ -301177,7 +302070,9 @@ const TRACKER_DATA = [
           "prob": 20.7,
           "cuota_justa": 4.83,
           "ev_pct": 36.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 13.3,
+          "ev_estilo": -12.2
         },
         {
           "estadistica": "saques_meta",
@@ -301188,7 +302083,9 @@ const TRACKER_DATA = [
           "prob": 79.3,
           "cuota_justa": 1.26,
           "ev_pct": -13.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 86.7,
+          "ev_estilo": -5.5
         },
         {
           "estadistica": "saques_meta",
@@ -301199,7 +302096,9 @@ const TRACKER_DATA = [
           "prob": 73.9,
           "cuota_justa": 1.35,
           "ev_pct": -15.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 83.1,
+          "ev_estilo": -4.4
         },
         {
           "estadistica": "saques_meta",
@@ -301210,7 +302109,9 @@ const TRACKER_DATA = [
           "prob": 26.1,
           "cuota_justa": 3.82,
           "ev_pct": 30.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 16.9,
+          "ev_estilo": -15.7
         },
         {
           "estadistica": "saques_meta",
@@ -301221,7 +302122,9 @@ const TRACKER_DATA = [
           "prob": 61.8,
           "cuota_justa": 1.62,
           "ev_pct": -19.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 73.3,
+          "ev_estilo": -4.7
         },
         {
           "estadistica": "saques_meta",
@@ -301232,7 +302135,9 @@ const TRACKER_DATA = [
           "prob": 38.2,
           "cuota_justa": 2.61,
           "ev_pct": 28.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 26.7,
+          "ev_estilo": -10.7
         },
         {
           "estadistica": "saques_meta",
@@ -301243,7 +302148,9 @@ const TRACKER_DATA = [
           "prob": 49.2,
           "cuota_justa": 2.03,
           "ev_pct": -23.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 62.0,
+          "ev_estilo": -3.8
         },
         {
           "estadistica": "saques_meta",
@@ -301254,7 +302161,9 @@ const TRACKER_DATA = [
           "prob": 50.8,
           "cuota_justa": 1.97,
           "ev_pct": 19.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 38.0,
+          "ev_estilo": -10.8
         },
         {
           "estadistica": "saques_meta",
@@ -301265,7 +302174,9 @@ const TRACKER_DATA = [
           "prob": 37.4,
           "cuota_justa": 2.67,
           "ev_pct": -27.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 50.3,
+          "ev_estilo": -1.9
         },
         {
           "estadistica": "saques_meta",
@@ -301276,7 +302187,9 @@ const TRACKER_DATA = [
           "prob": 62.6,
           "cuota_justa": 1.6,
           "ev_pct": 12.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 49.7,
+          "ev_estilo": -10.5
         },
         {
           "estadistica": "saques_meta",
@@ -301287,7 +302200,9 @@ const TRACKER_DATA = [
           "prob": 27.2,
           "cuota_justa": 3.68,
           "ev_pct": -30.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 39.1,
+          "ev_estilo": 0.4
         },
         {
           "estadistica": "saques_meta",
@@ -301298,7 +302213,9 @@ const TRACKER_DATA = [
           "prob": 72.8,
           "cuota_justa": 1.37,
           "ev_pct": 7.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 60.9,
+          "ev_estilo": -10.4
         },
         {
           "estadistica": "saques_meta",
@@ -301309,7 +302226,9 @@ const TRACKER_DATA = [
           "prob": 18.9,
           "cuota_justa": 5.29,
           "ev_pct": -32.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 29.1,
+          "ev_estilo": 3.3
         },
         {
           "estadistica": "saques_meta",
@@ -301320,7 +302239,9 @@ const TRACKER_DATA = [
           "prob": 81.1,
           "cuota_justa": 1.23,
           "ev_pct": 3.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 70.9,
+          "ev_estilo": -10.0
         },
         {
           "estadistica": "saques_meta",
@@ -301331,7 +302252,9 @@ const TRACKER_DATA = [
           "prob": 12.6,
           "cuota_justa": 7.92,
           "ev_pct": -36.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 20.8,
+          "ev_estilo": 4.2
         },
         {
           "estadistica": "saques_meta",
@@ -301342,7 +302265,9 @@ const TRACKER_DATA = [
           "prob": 87.4,
           "cuota_justa": 1.14,
           "ev_pct": 0.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 79.2,
+          "ev_estilo": -9.0
         },
         {
           "estadistica": "saques_banda",
@@ -302199,7 +303124,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.106,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.814,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.92,
+            "k": 0.02076
+          },
+          "factor": {
+            "local": 0.8962,
+            "visit": 1.1404
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "273",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -307182,7 +308128,9 @@ const TRACKER_DATA = [
           "prob": 72.0,
           "cuota_justa": 1.39,
           "ev_pct": -13.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 62.2,
+          "ev_estilo": -25.4
         },
         {
           "estadistica": "saques_meta",
@@ -307193,7 +308141,9 @@ const TRACKER_DATA = [
           "prob": 28.0,
           "cuota_justa": 3.57,
           "ev_pct": 16.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 37.8,
+          "ev_estilo": 56.9
         },
         {
           "estadistica": "saques_meta",
@@ -307204,7 +308154,9 @@ const TRACKER_DATA = [
           "prob": 63.7,
           "cuota_justa": 1.57,
           "ev_pct": -15.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 52.7,
+          "ev_estilo": -29.8
         },
         {
           "estadistica": "saques_meta",
@@ -307215,7 +308167,9 @@ const TRACKER_DATA = [
           "prob": 36.3,
           "cuota_justa": 2.75,
           "ev_pct": 14.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 47.3,
+          "ev_estilo": 48.8
         },
         {
           "estadistica": "saques_meta",
@@ -307226,7 +308180,9 @@ const TRACKER_DATA = [
           "prob": 54.9,
           "cuota_justa": 1.82,
           "ev_pct": -17.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 43.4,
+          "ev_estilo": -34.9
         },
         {
           "estadistica": "saques_meta",
@@ -307237,7 +308193,9 @@ const TRACKER_DATA = [
           "prob": 45.1,
           "cuota_justa": 2.22,
           "ev_pct": 10.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 56.6,
+          "ev_estilo": 38.6
         },
         {
           "estadistica": "saques_meta",
@@ -307248,7 +308206,9 @@ const TRACKER_DATA = [
           "prob": 46.2,
           "cuota_justa": 2.17,
           "ev_pct": -19.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 34.7,
+          "ev_estilo": -39.3
         },
         {
           "estadistica": "saques_meta",
@@ -307259,7 +308219,9 @@ const TRACKER_DATA = [
           "prob": 53.8,
           "cuota_justa": 1.86,
           "ev_pct": 7.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 65.3,
+          "ev_estilo": 30.6
         },
         {
           "estadistica": "saques_meta",
@@ -307270,7 +308232,9 @@ const TRACKER_DATA = [
           "prob": 37.8,
           "cuota_justa": 2.64,
           "ev_pct": -19.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 26.9,
+          "ev_estilo": -43.0
         },
         {
           "estadistica": "saques_meta",
@@ -307281,7 +308245,9 @@ const TRACKER_DATA = [
           "prob": 62.2,
           "cuota_justa": 1.61,
           "ev_pct": 3.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 73.1,
+          "ev_estilo": 22.1
         },
         {
           "estadistica": "saques_meta",
@@ -307292,7 +308258,9 @@ const TRACKER_DATA = [
           "prob": 30.2,
           "cuota_justa": 3.31,
           "ev_pct": -20.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 20.3,
+          "ev_estilo": -46.9
         },
         {
           "estadistica": "saques_meta",
@@ -307303,7 +308271,9 @@ const TRACKER_DATA = [
           "prob": 69.8,
           "cuota_justa": 1.43,
           "ev_pct": 1.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 79.7,
+          "ev_estilo": 15.6
         },
         {
           "estadistica": "saques_meta",
@@ -307314,7 +308284,9 @@ const TRACKER_DATA = [
           "prob": 23.6,
           "cuota_justa": 4.25,
           "ev_pct": -22.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 14.8,
+          "ev_estilo": -51.1
         },
         {
           "estadistica": "saques_meta",
@@ -307325,7 +308297,9 @@ const TRACKER_DATA = [
           "prob": 76.4,
           "cuota_justa": 1.31,
           "ev_pct": -0.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 85.2,
+          "ev_estilo": 10.7
         },
         {
           "estadistica": "saques_meta",
@@ -307336,7 +308310,9 @@ const TRACKER_DATA = [
           "prob": 17.9,
           "cuota_justa": 5.59,
           "ev_pct": -23.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 10.6,
+          "ev_estilo": -55.1
         },
         {
           "estadistica": "saques_meta",
@@ -307347,7 +308323,9 @@ const TRACKER_DATA = [
           "prob": 82.1,
           "cuota_justa": 1.22,
           "ev_pct": -1.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 89.4,
+          "ev_estilo": 7.3
         },
         {
           "estadistica": "saques_meta",
@@ -307358,7 +308336,9 @@ const TRACKER_DATA = [
           "prob": 13.3,
           "cuota_justa": 7.53,
           "ev_pct": -26.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 7.3,
+          "ev_estilo": -59.8
         },
         {
           "estadistica": "saques_meta",
@@ -307369,7 +308349,9 @@ const TRACKER_DATA = [
           "prob": 86.7,
           "cuota_justa": 1.15,
           "ev_pct": -2.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 92.7,
+          "ev_estilo": 4.7
         },
         {
           "estadistica": "saques_meta",
@@ -307380,7 +308362,9 @@ const TRACKER_DATA = [
           "prob": 88.5,
           "cuota_justa": 1.13,
           "ev_pct": -1.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 84.4,
+          "ev_estilo": -6.3
         },
         {
           "estadistica": "saques_meta",
@@ -307391,7 +308375,9 @@ const TRACKER_DATA = [
           "prob": 11.5,
           "cuota_justa": 8.68,
           "ev_pct": -30.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 15.6,
+          "ev_estilo": -6.6
         },
         {
           "estadistica": "saques_meta",
@@ -307402,7 +308388,9 @@ const TRACKER_DATA = [
           "prob": 80.0,
           "cuota_justa": 1.25,
           "ev_pct": -0.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 73.9,
+          "ev_estilo": -8.4
         },
         {
           "estadistica": "saques_meta",
@@ -307413,7 +308401,9 @@ const TRACKER_DATA = [
           "prob": 20.0,
           "cuota_justa": 5.0,
           "ev_pct": -22.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 26.1,
+          "ev_estilo": 0.4
         },
         {
           "estadistica": "saques_meta",
@@ -307424,7 +308414,9 @@ const TRACKER_DATA = [
           "prob": 69.4,
           "cuota_justa": 1.44,
           "ev_pct": 2.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 61.6,
+          "ev_estilo": -9.5
         },
         {
           "estadistica": "saques_meta",
@@ -307435,7 +308427,9 @@ const TRACKER_DATA = [
           "prob": 30.6,
           "cuota_justa": 3.27,
           "ev_pct": -21.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 38.4,
+          "ev_estilo": -1.2
         },
         {
           "estadistica": "saques_meta",
@@ -307446,7 +308440,9 @@ const TRACKER_DATA = [
           "prob": 57.7,
           "cuota_justa": 1.73,
           "ev_pct": 5.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 48.8,
+          "ev_estilo": -10.8
         },
         {
           "estadistica": "saques_meta",
@@ -307457,7 +308453,9 @@ const TRACKER_DATA = [
           "prob": 42.3,
           "cuota_justa": 2.37,
           "ev_pct": -19.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 51.2,
+          "ev_estilo": -2.1
         },
         {
           "estadistica": "saques_meta",
@@ -307468,7 +308466,9 @@ const TRACKER_DATA = [
           "prob": 46.0,
           "cuota_justa": 2.17,
           "ev_pct": 11.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 36.7,
+          "ev_estilo": -11.1
         },
         {
           "estadistica": "saques_meta",
@@ -307479,7 +308479,9 @@ const TRACKER_DATA = [
           "prob": 54.0,
           "cuota_justa": 1.85,
           "ev_pct": -17.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 63.3,
+          "ev_estilo": -3.8
         },
         {
           "estadistica": "saques_meta",
@@ -307490,7 +308492,9 @@ const TRACKER_DATA = [
           "prob": 35.1,
           "cuota_justa": 2.85,
           "ev_pct": 17.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 26.3,
+          "ev_estilo": -11.7
         },
         {
           "estadistica": "saques_meta",
@@ -307501,7 +308505,9 @@ const TRACKER_DATA = [
           "prob": 64.9,
           "cuota_justa": 1.54,
           "ev_pct": -16.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 73.7,
+          "ev_estilo": -5.0
         },
         {
           "estadistica": "saques_meta",
@@ -307512,7 +308518,9 @@ const TRACKER_DATA = [
           "prob": 25.8,
           "cuota_justa": 3.88,
           "ev_pct": 23.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 18.1,
+          "ev_estilo": -13.3
         },
         {
           "estadistica": "saques_meta",
@@ -307523,7 +308531,9 @@ const TRACKER_DATA = [
           "prob": 74.2,
           "cuota_justa": 1.35,
           "ev_pct": -13.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 81.9,
+          "ev_estilo": -4.9
         },
         {
           "estadistica": "saques_meta",
@@ -307534,7 +308544,9 @@ const TRACKER_DATA = [
           "prob": 65.0,
           "cuota_justa": 1.54,
           "ev_pct": -23.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 59.0,
+          "ev_estilo": -31.0
         },
         {
           "estadistica": "saques_meta",
@@ -307545,7 +308557,9 @@ const TRACKER_DATA = [
           "prob": 35.0,
           "cuota_justa": 2.86,
           "ev_pct": 60.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 41.0,
+          "ev_estilo": 88.8
         },
         {
           "estadistica": "saques_meta",
@@ -307556,7 +308570,9 @@ const TRACKER_DATA = [
           "prob": 51.5,
           "cuota_justa": 1.94,
           "ev_pct": -30.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 44.7,
+          "ev_estilo": -39.6
         },
         {
           "estadistica": "saques_meta",
@@ -307567,7 +308583,9 @@ const TRACKER_DATA = [
           "prob": 48.5,
           "cuota_justa": 2.06,
           "ev_pct": 47.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 55.3,
+          "ev_estilo": 68.6
         },
         {
           "estadistica": "saques_meta",
@@ -307578,7 +308596,9 @@ const TRACKER_DATA = [
           "prob": 38.7,
           "cuota_justa": 2.59,
           "ev_pct": -37.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 31.9,
+          "ev_estilo": -48.3
         },
         {
           "estadistica": "saques_meta",
@@ -307589,7 +308609,9 @@ const TRACKER_DATA = [
           "prob": 61.3,
           "cuota_justa": 1.63,
           "ev_pct": 34.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 68.1,
+          "ev_estilo": 49.8
         },
         {
           "estadistica": "saques_meta",
@@ -307600,7 +308622,9 @@ const TRACKER_DATA = [
           "prob": 27.5,
           "cuota_justa": 3.63,
           "ev_pct": -43.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 21.5,
+          "ev_estilo": -55.6
         },
         {
           "estadistica": "saques_meta",
@@ -307611,7 +308635,9 @@ const TRACKER_DATA = [
           "prob": 72.5,
           "cuota_justa": 1.38,
           "ev_pct": 23.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 78.5,
+          "ev_estilo": 33.5
         },
         {
           "estadistica": "saques_meta",
@@ -307622,7 +308648,9 @@ const TRACKER_DATA = [
           "prob": 18.7,
           "cuota_justa": 5.36,
           "ev_pct": -47.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 13.7,
+          "ev_estilo": -61.7
         },
         {
           "estadistica": "saques_meta",
@@ -307633,7 +308661,9 @@ const TRACKER_DATA = [
           "prob": 81.3,
           "cuota_justa": 1.23,
           "ev_pct": 13.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 86.3,
+          "ev_estilo": 20.9
         },
         {
           "estadistica": "saques_meta",
@@ -307644,7 +308674,9 @@ const TRACKER_DATA = [
           "prob": 12.1,
           "cuota_justa": 8.28,
           "ev_pct": -52.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 8.3,
+          "ev_estilo": -67.7
         },
         {
           "estadistica": "saques_meta",
@@ -307655,7 +308687,9 @@ const TRACKER_DATA = [
           "prob": 87.9,
           "cuota_justa": 1.14,
           "ev_pct": 8.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 91.7,
+          "ev_estilo": 12.8
         },
         {
           "estadistica": "saques_meta",
@@ -307666,7 +308700,9 @@ const TRACKER_DATA = [
           "prob": 7.5,
           "cuota_justa": 13.34,
           "ev_pct": -58.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 4.8,
+          "ev_estilo": -73.7
         },
         {
           "estadistica": "saques_meta",
@@ -307677,7 +308713,9 @@ const TRACKER_DATA = [
           "prob": 92.5,
           "cuota_justa": 1.08,
           "ev_pct": 4.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 95.2,
+          "ev_estilo": 7.6
         },
         {
           "estadistica": "saques_banda",
@@ -308534,7 +309572,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 1.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.676,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 6.38,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 14.056,
+            "k": 0.02069
+          },
+          "factor": {
+            "local": 0.9077,
+            "visit": 0.9253
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "274",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -313382,7 +314441,9 @@ const TRACKER_DATA = [
           "prob": 75.1,
           "cuota_justa": 1.33,
           "ev_pct": -13.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 77.5,
+          "ev_estilo": -10.9
         },
         {
           "estadistica": "saques_meta",
@@ -313393,7 +314454,9 @@ const TRACKER_DATA = [
           "prob": 24.9,
           "cuota_justa": 4.01,
           "ev_pct": 22.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 22.5,
+          "ev_estilo": 10.4
         },
         {
           "estadistica": "saques_meta",
@@ -313404,7 +314467,9 @@ const TRACKER_DATA = [
           "prob": 66.8,
           "cuota_justa": 1.5,
           "ev_pct": -15.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 69.5,
+          "ev_estilo": -12.5
         },
         {
           "estadistica": "saques_meta",
@@ -313415,7 +314480,9 @@ const TRACKER_DATA = [
           "prob": 33.2,
           "cuota_justa": 3.01,
           "ev_pct": 21.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 30.5,
+          "ev_estilo": 11.5
         },
         {
           "estadistica": "saques_meta",
@@ -313426,7 +314493,9 @@ const TRACKER_DATA = [
           "prob": 57.9,
           "cuota_justa": 1.73,
           "ev_pct": -19.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 60.7,
+          "ev_estilo": -15.0
         },
         {
           "estadistica": "saques_meta",
@@ -313437,7 +314506,9 @@ const TRACKER_DATA = [
           "prob": 42.1,
           "cuota_justa": 2.37,
           "ev_pct": 17.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 39.3,
+          "ev_estilo": 10.1
         },
         {
           "estadistica": "saques_meta",
@@ -313448,7 +314519,9 @@ const TRACKER_DATA = [
           "prob": 48.8,
           "cuota_justa": 2.05,
           "ev_pct": -20.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 51.6,
+          "ev_estilo": -16.4
         },
         {
           "estadistica": "saques_meta",
@@ -313459,7 +314532,9 @@ const TRACKER_DATA = [
           "prob": 51.2,
           "cuota_justa": 1.95,
           "ev_pct": 12.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 48.4,
+          "ev_estilo": 6.4
         },
         {
           "estadistica": "saques_meta",
@@ -313470,7 +314545,9 @@ const TRACKER_DATA = [
           "prob": 40.1,
           "cuota_justa": 2.49,
           "ev_pct": -22.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 42.7,
+          "ev_estilo": -17.5
         },
         {
           "estadistica": "saques_meta",
@@ -313481,7 +314558,9 @@ const TRACKER_DATA = [
           "prob": 59.9,
           "cuota_justa": 1.67,
           "ev_pct": 9.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 57.3,
+          "ev_estilo": 4.2
         },
         {
           "estadistica": "saques_meta",
@@ -313492,7 +314571,9 @@ const TRACKER_DATA = [
           "prob": 32.0,
           "cuota_justa": 3.12,
           "ev_pct": -24.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 34.4,
+          "ev_estilo": -18.4
         },
         {
           "estadistica": "saques_meta",
@@ -313503,7 +314584,9 @@ const TRACKER_DATA = [
           "prob": 68.0,
           "cuota_justa": 1.47,
           "ev_pct": 5.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 65.6,
+          "ev_estilo": 1.7
         },
         {
           "estadistica": "saques_meta",
@@ -313514,7 +314597,9 @@ const TRACKER_DATA = [
           "prob": 24.9,
           "cuota_justa": 4.01,
           "ev_pct": -26.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 27.0,
+          "ev_estilo": -20.5
         },
         {
           "estadistica": "saques_meta",
@@ -313525,7 +314610,9 @@ const TRACKER_DATA = [
           "prob": 75.1,
           "cuota_justa": 1.33,
           "ev_pct": 2.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 73.0,
+          "ev_estilo": -0.7
         },
         {
           "estadistica": "saques_meta",
@@ -313536,7 +314623,9 @@ const TRACKER_DATA = [
           "prob": 18.9,
           "cuota_justa": 5.29,
           "ev_pct": -28.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 20.6,
+          "ev_estilo": -21.8
         },
         {
           "estadistica": "saques_meta",
@@ -313547,7 +314636,9 @@ const TRACKER_DATA = [
           "prob": 81.1,
           "cuota_justa": 1.23,
           "ev_pct": 0.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 79.4,
+          "ev_estilo": -1.5
         },
         {
           "estadistica": "saques_meta",
@@ -313558,7 +314649,9 @@ const TRACKER_DATA = [
           "prob": 14.0,
           "cuota_justa": 7.16,
           "ev_pct": -31.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 15.3,
+          "ev_estilo": -25.1
         },
         {
           "estadistica": "saques_meta",
@@ -313569,7 +314662,9 @@ const TRACKER_DATA = [
           "prob": 86.0,
           "cuota_justa": 1.16,
           "ev_pct": -1.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 84.7,
+          "ev_estilo": -2.6
         },
         {
           "estadistica": "saques_meta",
@@ -313580,7 +314675,9 @@ const TRACKER_DATA = [
           "prob": 84.9,
           "cuota_justa": 1.18,
           "ev_pct": -4.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 79.2,
+          "ev_estilo": -11.3
         },
         {
           "estadistica": "saques_meta",
@@ -313591,7 +314688,9 @@ const TRACKER_DATA = [
           "prob": 15.1,
           "cuota_justa": 6.63,
           "ev_pct": -12.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 20.8,
+          "ev_estilo": 20.4
         },
         {
           "estadistica": "saques_meta",
@@ -313602,7 +314701,9 @@ const TRACKER_DATA = [
           "prob": 73.2,
           "cuota_justa": 1.37,
           "ev_pct": -7.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 65.0,
+          "ev_estilo": -17.4
         },
         {
           "estadistica": "saques_meta",
@@ -313613,7 +314714,9 @@ const TRACKER_DATA = [
           "prob": 26.8,
           "cuota_justa": 3.73,
           "ev_pct": -6.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 35.0,
+          "ev_estilo": 22.5
         },
         {
           "estadistica": "saques_meta",
@@ -313624,7 +314727,9 @@ const TRACKER_DATA = [
           "prob": 59.5,
           "cuota_justa": 1.68,
           "ev_pct": -6.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 49.6,
+          "ev_estilo": -22.1
         },
         {
           "estadistica": "saques_meta",
@@ -313635,7 +314740,9 @@ const TRACKER_DATA = [
           "prob": 40.5,
           "cuota_justa": 2.47,
           "ev_pct": -6.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 50.4,
+          "ev_estilo": 16.8
         },
         {
           "estadistica": "saques_meta",
@@ -313646,7 +314753,9 @@ const TRACKER_DATA = [
           "prob": 45.5,
           "cuota_justa": 2.2,
           "ev_pct": -6.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 35.3,
+          "ev_estilo": -27.6
         },
         {
           "estadistica": "saques_meta",
@@ -313657,7 +314766,9 @@ const TRACKER_DATA = [
           "prob": 54.5,
           "cuota_justa": 1.84,
           "ev_pct": -6.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 64.7,
+          "ev_estilo": 11.2
         },
         {
           "estadistica": "saques_meta",
@@ -313668,7 +314779,9 @@ const TRACKER_DATA = [
           "prob": 32.9,
           "cuota_justa": 3.04,
           "ev_pct": -5.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 23.5,
+          "ev_estilo": -32.5
         },
         {
           "estadistica": "saques_meta",
@@ -313679,7 +314792,9 @@ const TRACKER_DATA = [
           "prob": 67.1,
           "cuota_justa": 1.49,
           "ev_pct": -7.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 76.5,
+          "ev_estilo": 5.5
         },
         {
           "estadistica": "saques_meta",
@@ -313690,7 +314805,9 @@ const TRACKER_DATA = [
           "prob": 22.5,
           "cuota_justa": 4.45,
           "ev_pct": -5.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 14.7,
+          "ev_estilo": -38.1
         },
         {
           "estadistica": "saques_meta",
@@ -313701,7 +314818,9 @@ const TRACKER_DATA = [
           "prob": 77.5,
           "cuota_justa": 1.29,
           "ev_pct": -7.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 85.3,
+          "ev_estilo": 2.3
         },
         {
           "estadistica": "saques_meta",
@@ -313712,7 +314831,9 @@ const TRACKER_DATA = [
           "prob": 14.6,
           "cuota_justa": 6.85,
           "ev_pct": -9.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 8.7,
+          "ev_estilo": -46.0
         },
         {
           "estadistica": "saques_meta",
@@ -313723,7 +314844,9 @@ const TRACKER_DATA = [
           "prob": 85.4,
           "cuota_justa": 1.17,
           "ev_pct": -6.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 91.3,
+          "ev_estilo": 0.4
         },
         {
           "estadistica": "saques_meta",
@@ -313734,7 +314857,9 @@ const TRACKER_DATA = [
           "prob": 67.0,
           "cuota_justa": 1.49,
           "ev_pct": -19.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 76.9,
+          "ev_estilo": -7.0
         },
         {
           "estadistica": "saques_meta",
@@ -313745,7 +314870,9 @@ const TRACKER_DATA = [
           "prob": 33.0,
           "cuota_justa": 3.03,
           "ev_pct": 37.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 23.1,
+          "ev_estilo": -4.0
         },
         {
           "estadistica": "saques_meta",
@@ -313756,7 +314883,9 @@ const TRACKER_DATA = [
           "prob": 54.9,
           "cuota_justa": 1.82,
           "ev_pct": -23.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 66.3,
+          "ev_estilo": -7.8
         },
         {
           "estadistica": "saques_meta",
@@ -313767,7 +314896,9 @@ const TRACKER_DATA = [
           "prob": 45.1,
           "cuota_justa": 2.22,
           "ev_pct": 29.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 33.7,
+          "ev_estilo": -3.3
         },
         {
           "estadistica": "saques_meta",
@@ -313778,7 +314909,9 @@ const TRACKER_DATA = [
           "prob": 43.1,
           "cuota_justa": 2.32,
           "ev_pct": -28.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 55.0,
+          "ev_estilo": -8.2
         },
         {
           "estadistica": "saques_meta",
@@ -313789,7 +314922,9 @@ const TRACKER_DATA = [
           "prob": 56.9,
           "cuota_justa": 1.76,
           "ev_pct": 20.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 45.0,
+          "ev_estilo": -4.5
         },
         {
           "estadistica": "saques_meta",
@@ -313800,7 +314935,9 @@ const TRACKER_DATA = [
           "prob": 32.4,
           "cuota_justa": 3.09,
           "ev_pct": -31.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 43.7,
+          "ev_estilo": -7.3
         },
         {
           "estadistica": "saques_meta",
@@ -313811,7 +314948,9 @@ const TRACKER_DATA = [
           "prob": 67.6,
           "cuota_justa": 1.48,
           "ev_pct": 12.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 56.3,
+          "ev_estilo": -6.0
         },
         {
           "estadistica": "saques_meta",
@@ -313822,7 +314961,9 @@ const TRACKER_DATA = [
           "prob": 23.4,
           "cuota_justa": 4.28,
           "ev_pct": -34.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 33.4,
+          "ev_estilo": -5.7
         },
         {
           "estadistica": "saques_meta",
@@ -313833,7 +314974,9 @@ const TRACKER_DATA = [
           "prob": 76.6,
           "cuota_justa": 1.3,
           "ev_pct": 7.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 66.6,
+          "ev_estilo": -6.8
         },
         {
           "estadistica": "saques_meta",
@@ -313844,7 +314987,9 @@ const TRACKER_DATA = [
           "prob": 16.2,
           "cuota_justa": 6.17,
           "ev_pct": -36.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 24.6,
+          "ev_estilo": -4.0
         },
         {
           "estadistica": "saques_meta",
@@ -313855,7 +315000,9 @@ const TRACKER_DATA = [
           "prob": 83.8,
           "cuota_justa": 1.19,
           "ev_pct": 3.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 75.4,
+          "ev_estilo": -7.3
         },
         {
           "estadistica": "saques_meta",
@@ -313866,7 +315013,9 @@ const TRACKER_DATA = [
           "prob": 10.8,
           "cuota_justa": 9.24,
           "ev_pct": -41.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 17.5,
+          "ev_estilo": -5.8
         },
         {
           "estadistica": "saques_meta",
@@ -313877,7 +315026,9 @@ const TRACKER_DATA = [
           "prob": 89.2,
           "cuota_justa": 1.12,
           "ev_pct": 0.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 82.5,
+          "ev_estilo": -6.7
         },
         {
           "estadistica": "saques_banda",
@@ -314734,7 +315885,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 5.725,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 9.23,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 14.956,
+            "k": 0.02165
+          },
+          "factor": {
+            "local": 0.888,
+            "visit": 1.1243
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "275",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -317231,7 +318403,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 1.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 4.468,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 9.063,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 13.531,
+            "k": 0.02289
+          },
+          "factor": {
+            "local": 0.7035,
+            "visit": 1.1416
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "276",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -322179,7 +323372,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.784,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 6.514,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 14.298,
+            "k": 0.02068
+          },
+          "factor": {
+            "local": 0.9311,
+            "visit": 0.8875
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "277",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -326642,7 +327856,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.798,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 5.587,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 13.385,
+            "k": 0.02108
+          },
+          "factor": {
+            "local": 0.9527,
+            "visit": 0.8651
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "278",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -330825,7 +332060,28 @@ const TRACKER_DATA = [
           "local": 1.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.206,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.06,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.266,
+            "k": 0.02058
+          },
+          "factor": {
+            "local": 0.9632,
+            "visit": 1.0827
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "279",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -335509,7 +336765,9 @@ const TRACKER_DATA = [
           "prob": 78.8,
           "cuota_justa": 1.27,
           "ev_pct": -9.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 76.0,
+          "ev_estilo": -12.6
         },
         {
           "estadistica": "saques_meta",
@@ -335520,7 +336778,9 @@ const TRACKER_DATA = [
           "prob": 21.2,
           "cuota_justa": 4.71,
           "ev_pct": 4.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 24.0,
+          "ev_estilo": 17.6
         },
         {
           "estadistica": "saques_meta",
@@ -335531,7 +336791,9 @@ const TRACKER_DATA = [
           "prob": 71.1,
           "cuota_justa": 1.41,
           "ev_pct": -10.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 67.7,
+          "ev_estilo": -14.7
         },
         {
           "estadistica": "saques_meta",
@@ -335542,7 +336804,9 @@ const TRACKER_DATA = [
           "prob": 28.9,
           "cuota_justa": 3.46,
           "ev_pct": 5.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 32.3,
+          "ev_estilo": 18.0
         },
         {
           "estadistica": "saques_meta",
@@ -335553,7 +336817,9 @@ const TRACKER_DATA = [
           "prob": 62.7,
           "cuota_justa": 1.6,
           "ev_pct": -12.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 58.7,
+          "ev_estilo": -17.9
         },
         {
           "estadistica": "saques_meta",
@@ -335564,7 +336830,9 @@ const TRACKER_DATA = [
           "prob": 37.3,
           "cuota_justa": 2.68,
           "ev_pct": 4.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 41.3,
+          "ev_estilo": 15.8
         },
         {
           "estadistica": "saques_meta",
@@ -335575,7 +336843,9 @@ const TRACKER_DATA = [
           "prob": 53.9,
           "cuota_justa": 1.86,
           "ev_pct": -12.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 49.4,
+          "ev_estilo": -19.9
         },
         {
           "estadistica": "saques_meta",
@@ -335586,7 +336856,9 @@ const TRACKER_DATA = [
           "prob": 46.1,
           "cuota_justa": 2.17,
           "ev_pct": 1.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 50.6,
+          "ev_estilo": 11.2
         },
         {
           "estadistica": "saques_meta",
@@ -335597,7 +336869,9 @@ const TRACKER_DATA = [
           "prob": 45.1,
           "cuota_justa": 2.22,
           "ev_pct": -13.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 40.5,
+          "ev_estilo": -21.8
         },
         {
           "estadistica": "saques_meta",
@@ -335608,7 +336882,9 @@ const TRACKER_DATA = [
           "prob": 54.9,
           "cuota_justa": 1.82,
           "ev_pct": -0.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 59.5,
+          "ev_estilo": 8.3
         },
         {
           "estadistica": "saques_meta",
@@ -335619,7 +336895,9 @@ const TRACKER_DATA = [
           "prob": 36.8,
           "cuota_justa": 2.72,
           "ev_pct": -12.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 32.3,
+          "ev_estilo": -23.5
         },
         {
           "estadistica": "saques_meta",
@@ -335630,7 +336908,9 @@ const TRACKER_DATA = [
           "prob": 63.2,
           "cuota_justa": 1.58,
           "ev_pct": -2.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 67.7,
+          "ev_estilo": 5.0
         },
         {
           "estadistica": "saques_meta",
@@ -335641,7 +336921,9 @@ const TRACKER_DATA = [
           "prob": 29.2,
           "cuota_justa": 3.42,
           "ev_pct": -13.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 25.0,
+          "ev_estilo": -26.3
         },
         {
           "estadistica": "saques_meta",
@@ -335652,7 +336934,9 @@ const TRACKER_DATA = [
           "prob": 70.8,
           "cuota_justa": 1.41,
           "ev_pct": -3.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 75.0,
+          "ev_estilo": 2.0
         },
         {
           "estadistica": "saques_meta",
@@ -335663,7 +336947,9 @@ const TRACKER_DATA = [
           "prob": 22.7,
           "cuota_justa": 4.41,
           "ev_pct": -13.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 18.8,
+          "ev_estilo": -28.5
         },
         {
           "estadistica": "saques_meta",
@@ -335674,7 +336960,9 @@ const TRACKER_DATA = [
           "prob": 77.3,
           "cuota_justa": 1.29,
           "ev_pct": -4.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 81.2,
+          "ev_estilo": 0.7
         },
         {
           "estadistica": "saques_meta",
@@ -335685,7 +336973,9 @@ const TRACKER_DATA = [
           "prob": 17.1,
           "cuota_justa": 5.84,
           "ev_pct": -16.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 13.8,
+          "ev_estilo": -32.4
         },
         {
           "estadistica": "saques_meta",
@@ -335696,7 +336986,9 @@ const TRACKER_DATA = [
           "prob": 82.9,
           "cuota_justa": 1.21,
           "ev_pct": -4.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 86.2,
+          "ev_estilo": -0.9
         },
         {
           "estadistica": "saques_meta",
@@ -335707,7 +336999,9 @@ const TRACKER_DATA = [
           "prob": 75.1,
           "cuota_justa": 1.33,
           "ev_pct": -9.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 69.2,
+          "ev_estilo": -16.9
         },
         {
           "estadistica": "saques_meta",
@@ -335718,7 +337012,9 @@ const TRACKER_DATA = [
           "prob": 24.9,
           "cuota_justa": 4.01,
           "ev_pct": 4.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 30.8,
+          "ev_estilo": 29.2
         },
         {
           "estadistica": "saques_meta",
@@ -335729,7 +337025,9 @@ const TRACKER_DATA = [
           "prob": 63.2,
           "cuota_justa": 1.58,
           "ev_pct": -11.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 56.1,
+          "ev_estilo": -21.5
         },
         {
           "estadistica": "saques_meta",
@@ -335740,7 +337038,9 @@ const TRACKER_DATA = [
           "prob": 36.8,
           "cuota_justa": 2.72,
           "ev_pct": 3.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 43.9,
+          "ev_estilo": 23.9
         },
         {
           "estadistica": "saques_meta",
@@ -335751,7 +337051,9 @@ const TRACKER_DATA = [
           "prob": 50.8,
           "cuota_justa": 1.97,
           "ev_pct": -12.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 43.0,
+          "ev_estilo": -26.1
         },
         {
           "estadistica": "saques_meta",
@@ -335762,7 +337064,9 @@ const TRACKER_DATA = [
           "prob": 49.2,
           "cuota_justa": 2.03,
           "ev_pct": 0.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 57.0,
+          "ev_estilo": 16.9
         },
         {
           "estadistica": "saques_meta",
@@ -335773,7 +337077,9 @@ const TRACKER_DATA = [
           "prob": 39.0,
           "cuota_justa": 2.57,
           "ev_pct": -12.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 31.2,
+          "ev_estilo": -29.7
         },
         {
           "estadistica": "saques_meta",
@@ -335784,7 +337090,9 @@ const TRACKER_DATA = [
           "prob": 61.0,
           "cuota_justa": 1.64,
           "ev_pct": -2.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 68.8,
+          "ev_estilo": 10.0
         },
         {
           "estadistica": "saques_meta",
@@ -335795,7 +337103,9 @@ const TRACKER_DATA = [
           "prob": 28.6,
           "cuota_justa": 3.5,
           "ev_pct": -12.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 21.6,
+          "ev_estilo": -34.2
         },
         {
           "estadistica": "saques_meta",
@@ -335806,7 +337116,9 @@ const TRACKER_DATA = [
           "prob": 71.4,
           "cuota_justa": 1.4,
           "ev_pct": -4.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 78.4,
+          "ev_estilo": 5.1
         },
         {
           "estadistica": "saques_meta",
@@ -335817,7 +337129,9 @@ const TRACKER_DATA = [
           "prob": 20.1,
           "cuota_justa": 4.98,
           "ev_pct": -13.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 14.2,
+          "ev_estilo": -38.8
         },
         {
           "estadistica": "saques_meta",
@@ -335828,7 +337142,9 @@ const TRACKER_DATA = [
           "prob": 79.9,
           "cuota_justa": 1.25,
           "ev_pct": -4.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 85.8,
+          "ev_estilo": 2.1
         },
         {
           "estadistica": "saques_meta",
@@ -335839,7 +337155,9 @@ const TRACKER_DATA = [
           "prob": 13.6,
           "cuota_justa": 7.38,
           "ev_pct": -17.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 9.0,
+          "ev_estilo": -45.3
         },
         {
           "estadistica": "saques_meta",
@@ -335850,7 +337168,9 @@ const TRACKER_DATA = [
           "prob": 86.4,
           "cuota_justa": 1.16,
           "ev_pct": -4.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 91.0,
+          "ev_estilo": 0.1
         },
         {
           "estadistica": "saques_meta",
@@ -335861,7 +337181,9 @@ const TRACKER_DATA = [
           "prob": 81.6,
           "cuota_justa": 1.23,
           "ev_pct": -7.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 83.1,
+          "ev_estilo": -6.1
         },
         {
           "estadistica": "saques_meta",
@@ -335872,7 +337194,9 @@ const TRACKER_DATA = [
           "prob": 18.4,
           "cuota_justa": 5.44,
           "ev_pct": 1.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 16.9,
+          "ev_estilo": -6.9
         },
         {
           "estadistica": "saques_meta",
@@ -335883,7 +337207,9 @@ const TRACKER_DATA = [
           "prob": 70.3,
           "cuota_justa": 1.42,
           "ev_pct": -10.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 72.0,
+          "ev_estilo": -7.8
         },
         {
           "estadistica": "saques_meta",
@@ -335894,7 +337220,9 @@ const TRACKER_DATA = [
           "prob": 29.7,
           "cuota_justa": 3.36,
           "ev_pct": 4.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 28.0,
+          "ev_estilo": -2.1
         },
         {
           "estadistica": "saques_meta",
@@ -335905,7 +337233,9 @@ const TRACKER_DATA = [
           "prob": 57.5,
           "cuota_justa": 1.74,
           "ev_pct": -12.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 59.3,
+          "ev_estilo": -9.3
         },
         {
           "estadistica": "saques_meta",
@@ -335916,7 +337246,9 @@ const TRACKER_DATA = [
           "prob": 42.5,
           "cuota_justa": 2.35,
           "ev_pct": 2.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 40.7,
+          "ev_estilo": -2.3
         },
         {
           "estadistica": "saques_meta",
@@ -335927,7 +337259,9 @@ const TRACKER_DATA = [
           "prob": 44.7,
           "cuota_justa": 2.24,
           "ev_pct": -12.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 46.3,
+          "ev_estilo": -9.6
         },
         {
           "estadistica": "saques_meta",
@@ -335938,7 +337272,9 @@ const TRACKER_DATA = [
           "prob": 55.3,
           "cuota_justa": 1.81,
           "ev_pct": -1.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 53.7,
+          "ev_estilo": -4.5
         },
         {
           "estadistica": "saques_meta",
@@ -335949,7 +337285,9 @@ const TRACKER_DATA = [
           "prob": 33.1,
           "cuota_justa": 3.02,
           "ev_pct": -12.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 34.4,
+          "ev_estilo": -8.8
         },
         {
           "estadistica": "saques_meta",
@@ -335960,7 +337298,9 @@ const TRACKER_DATA = [
           "prob": 66.9,
           "cuota_justa": 1.49,
           "ev_pct": -3.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 65.6,
+          "ev_estilo": -4.9
         },
         {
           "estadistica": "saques_meta",
@@ -335971,7 +337311,9 @@ const TRACKER_DATA = [
           "prob": 23.3,
           "cuota_justa": 4.28,
           "ev_pct": -13.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 24.3,
+          "ev_estilo": -10.1
         },
         {
           "estadistica": "saques_meta",
@@ -335982,7 +337324,9 @@ const TRACKER_DATA = [
           "prob": 76.7,
           "cuota_justa": 1.3,
           "ev_pct": -4.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 75.7,
+          "ev_estilo": -5.4
         },
         {
           "estadistica": "saques_meta",
@@ -335993,7 +337337,9 @@ const TRACKER_DATA = [
           "prob": 15.8,
           "cuota_justa": 6.34,
           "ev_pct": -16.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 16.4,
+          "ev_estilo": -13.1
         },
         {
           "estadistica": "saques_meta",
@@ -336004,7 +337350,9 @@ const TRACKER_DATA = [
           "prob": 84.2,
           "cuota_justa": 1.19,
           "ev_pct": -4.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 83.6,
+          "ev_estilo": -5.5
         },
         {
           "estadistica": "saques_banda",
@@ -336245,7 +337593,28 @@ const TRACKER_DATA = [
           "local": 2.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.223,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 7.485,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 14.708,
+            "k": 0.02053
+          },
+          "factor": {
+            "local": 0.9189,
+            "visit": 1.0161
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "280",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -339322,7 +340691,9 @@ const TRACKER_DATA = [
           "prob": 65.1,
           "cuota_justa": 1.54,
           "ev_pct": -20.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 69.6,
+          "ev_estilo": -15.1
         },
         {
           "estadistica": "saques_meta",
@@ -339333,7 +340704,9 @@ const TRACKER_DATA = [
           "prob": 34.9,
           "cuota_justa": 2.87,
           "ev_pct": 41.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 30.4,
+          "ev_estilo": 23.1
         },
         {
           "estadistica": "saques_meta",
@@ -339344,7 +340717,9 @@ const TRACKER_DATA = [
           "prob": 56.5,
           "cuota_justa": 1.77,
           "ev_pct": -24.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 61.3,
+          "ev_estilo": -17.8
         },
         {
           "estadistica": "saques_meta",
@@ -339355,7 +340730,9 @@ const TRACKER_DATA = [
           "prob": 43.5,
           "cuota_justa": 2.3,
           "ev_pct": 34.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 38.7,
+          "ev_estilo": 19.9
         },
         {
           "estadistica": "saques_meta",
@@ -339366,7 +340743,9 @@ const TRACKER_DATA = [
           "prob": 47.8,
           "cuota_justa": 2.09,
           "ev_pct": -27.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 52.7,
+          "ev_estilo": -19.9
         },
         {
           "estadistica": "saques_meta",
@@ -339377,7 +340756,9 @@ const TRACKER_DATA = [
           "prob": 52.2,
           "cuota_justa": 1.91,
           "ev_pct": 26.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 47.3,
+          "ev_estilo": 14.4
         },
         {
           "estadistica": "saques_meta",
@@ -339388,7 +340769,9 @@ const TRACKER_DATA = [
           "prob": 39.4,
           "cuota_justa": 2.54,
           "ev_pct": -29.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 44.2,
+          "ev_estilo": -21.3
         },
         {
           "estadistica": "saques_meta",
@@ -339399,7 +340782,9 @@ const TRACKER_DATA = [
           "prob": 60.6,
           "cuota_justa": 1.65,
           "ev_pct": 20.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 55.8,
+          "ev_estilo": 10.4
         },
         {
           "estadistica": "saques_meta",
@@ -339410,7 +340795,9 @@ const TRACKER_DATA = [
           "prob": 31.7,
           "cuota_justa": 3.15,
           "ev_pct": -32.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 36.2,
+          "ev_estilo": -23.3
         },
         {
           "estadistica": "saques_meta",
@@ -339421,7 +340808,9 @@ const TRACKER_DATA = [
           "prob": 68.3,
           "cuota_justa": 1.46,
           "ev_pct": 14.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 63.8,
+          "ev_estilo": 6.5
         },
         {
           "estadistica": "saques_meta",
@@ -339432,7 +340821,9 @@ const TRACKER_DATA = [
           "prob": 24.9,
           "cuota_justa": 4.02,
           "ev_pct": -36.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 28.9,
+          "ev_estilo": -25.7
         },
         {
           "estadistica": "saques_meta",
@@ -339443,7 +340834,9 @@ const TRACKER_DATA = [
           "prob": 75.1,
           "cuota_justa": 1.33,
           "ev_pct": 10.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 71.1,
+          "ev_estilo": 4.5
         },
         {
           "estadistica": "saques_meta",
@@ -339454,7 +340847,9 @@ const TRACKER_DATA = [
           "prob": 19.1,
           "cuota_justa": 5.25,
           "ev_pct": -38.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 22.5,
+          "ev_estilo": -26.8
         },
         {
           "estadistica": "saques_meta",
@@ -339465,7 +340860,9 @@ const TRACKER_DATA = [
           "prob": 80.9,
           "cuota_justa": 1.24,
           "ev_pct": 6.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 77.5,
+          "ev_estilo": 1.5
         },
         {
           "estadistica": "saques_meta",
@@ -339476,7 +340873,9 @@ const TRACKER_DATA = [
           "prob": 14.3,
           "cuota_justa": 7.01,
           "ev_pct": -40.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 17.1,
+          "ev_estilo": -28.9
         },
         {
           "estadistica": "saques_meta",
@@ -339487,7 +340886,9 @@ const TRACKER_DATA = [
           "prob": 85.7,
           "cuota_justa": 1.17,
           "ev_pct": 3.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 82.9,
+          "ev_estilo": 0.3
         },
         {
           "estadistica": "saques_meta",
@@ -339498,7 +340899,9 @@ const TRACKER_DATA = [
           "prob": 10.4,
           "cuota_justa": 9.59,
           "ev_pct": -44.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 12.7,
+          "ev_estilo": -32.4
         },
         {
           "estadistica": "saques_meta",
@@ -339509,7 +340912,9 @@ const TRACKER_DATA = [
           "prob": 89.6,
           "cuota_justa": 1.12,
           "ev_pct": 1.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 87.3,
+          "ev_estilo": -1.4
         },
         {
           "estadistica": "saques_meta",
@@ -339520,7 +340925,9 @@ const TRACKER_DATA = [
           "prob": 86.1,
           "cuota_justa": 1.16,
           "ev_pct": -5.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 76.3,
+          "ev_estilo": -16.0
         },
         {
           "estadistica": "saques_meta",
@@ -339531,7 +340938,9 @@ const TRACKER_DATA = [
           "prob": 13.9,
           "cuota_justa": 7.19,
           "ev_pct": -15.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 23.7,
+          "ev_estilo": 44.3
         },
         {
           "estadistica": "saques_meta",
@@ -339542,7 +340951,9 @@ const TRACKER_DATA = [
           "prob": 75.0,
           "cuota_justa": 1.33,
           "ev_pct": -6.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 61.2,
+          "ev_estilo": -23.5
         },
         {
           "estadistica": "saques_meta",
@@ -339553,7 +340964,9 @@ const TRACKER_DATA = [
           "prob": 25.0,
           "cuota_justa": 3.99,
           "ev_pct": -7.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 38.8,
+          "ev_estilo": 43.7
         },
         {
           "estadistica": "saques_meta",
@@ -339564,7 +340977,9 @@ const TRACKER_DATA = [
           "prob": 61.6,
           "cuota_justa": 1.62,
           "ev_pct": -6.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 45.4,
+          "ev_estilo": -30.9
         },
         {
           "estadistica": "saques_meta",
@@ -339575,7 +340990,9 @@ const TRACKER_DATA = [
           "prob": 38.4,
           "cuota_justa": 2.61,
           "ev_pct": -6.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 54.6,
+          "ev_estilo": 33.6
         },
         {
           "estadistica": "saques_meta",
@@ -339586,7 +341003,9 @@ const TRACKER_DATA = [
           "prob": 47.8,
           "cuota_justa": 2.09,
           "ev_pct": -6.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 31.4,
+          "ev_estilo": -38.8
         },
         {
           "estadistica": "saques_meta",
@@ -339597,7 +341016,9 @@ const TRACKER_DATA = [
           "prob": 52.2,
           "cuota_justa": 1.92,
           "ev_pct": -7.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 68.6,
+          "ev_estilo": 22.1
         },
         {
           "estadistica": "saques_meta",
@@ -339608,7 +341029,9 @@ const TRACKER_DATA = [
           "prob": 35.0,
           "cuota_justa": 2.85,
           "ev_pct": -4.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 20.2,
+          "ev_estilo": -45.0
         },
         {
           "estadistica": "saques_meta",
@@ -339619,7 +341042,9 @@ const TRACKER_DATA = [
           "prob": 65.0,
           "cuota_justa": 1.54,
           "ev_pct": -7.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 79.8,
+          "ev_estilo": 13.3
         },
         {
           "estadistica": "saques_meta",
@@ -339630,7 +341055,9 @@ const TRACKER_DATA = [
           "prob": 24.3,
           "cuota_justa": 4.11,
           "ev_pct": -3.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 12.2,
+          "ev_estilo": -51.7
         },
         {
           "estadistica": "saques_meta",
@@ -339641,7 +341068,9 @@ const TRACKER_DATA = [
           "prob": 75.7,
           "cuota_justa": 1.32,
           "ev_pct": -6.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 87.8,
+          "ev_estilo": 8.0
         },
         {
           "estadistica": "saques_meta",
@@ -339652,7 +341081,9 @@ const TRACKER_DATA = [
           "prob": 16.1,
           "cuota_justa": 6.22,
           "ev_pct": -6.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 7.0,
+          "ev_estilo": -59.5
         },
         {
           "estadistica": "saques_meta",
@@ -339663,7 +341094,9 @@ const TRACKER_DATA = [
           "prob": 83.9,
           "cuota_justa": 1.19,
           "ev_pct": -6.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 93.0,
+          "ev_estilo": 4.2
         },
         {
           "estadistica": "saques_meta",
@@ -339674,7 +341107,9 @@ const TRACKER_DATA = [
           "prob": 62.7,
           "cuota_justa": 1.59,
           "ev_pct": -26.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 78.3,
+          "ev_estilo": -7.6
         },
         {
           "estadistica": "saques_meta",
@@ -339685,7 +341120,9 @@ const TRACKER_DATA = [
           "prob": 37.3,
           "cuota_justa": 2.68,
           "ev_pct": 64.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 21.7,
+          "ev_estilo": -4.6
         },
         {
           "estadistica": "saques_meta",
@@ -339696,7 +341133,9 @@ const TRACKER_DATA = [
           "prob": 51.3,
           "cuota_justa": 1.95,
           "ev_pct": -31.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 69.0,
+          "ev_estilo": -7.6
         },
         {
           "estadistica": "saques_meta",
@@ -339707,7 +341146,9 @@ const TRACKER_DATA = [
           "prob": 48.7,
           "cuota_justa": 2.05,
           "ev_pct": 51.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 31.0,
+          "ev_estilo": -3.8
         },
         {
           "estadistica": "saques_meta",
@@ -339718,7 +341159,9 @@ const TRACKER_DATA = [
           "prob": 40.3,
           "cuota_justa": 2.48,
           "ev_pct": -36.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 58.8,
+          "ev_estilo": -7.7
         },
         {
           "estadistica": "saques_meta",
@@ -339729,7 +341172,9 @@ const TRACKER_DATA = [
           "prob": 59.7,
           "cuota_justa": 1.67,
           "ev_pct": 37.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 41.2,
+          "ev_estilo": -5.2
         },
         {
           "estadistica": "saques_meta",
@@ -339740,7 +341185,9 @@ const TRACKER_DATA = [
           "prob": 30.4,
           "cuota_justa": 3.29,
           "ev_pct": -40.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 48.4,
+          "ev_estilo": -5.6
         },
         {
           "estadistica": "saques_meta",
@@ -339751,7 +341198,9 @@ const TRACKER_DATA = [
           "prob": 69.6,
           "cuota_justa": 1.44,
           "ev_pct": 25.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 51.6,
+          "ev_estilo": -7.1
         },
         {
           "estadistica": "saques_meta",
@@ -339762,7 +341211,9 @@ const TRACKER_DATA = [
           "prob": 22.2,
           "cuota_justa": 4.51,
           "ev_pct": -44.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 38.5,
+          "ev_estilo": -3.7
         },
         {
           "estadistica": "saques_meta",
@@ -339773,7 +341224,9 @@ const TRACKER_DATA = [
           "prob": 77.8,
           "cuota_justa": 1.28,
           "ev_pct": 16.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 61.5,
+          "ev_estilo": -7.8
         },
         {
           "estadistica": "saques_meta",
@@ -339784,7 +341237,9 @@ const TRACKER_DATA = [
           "prob": 15.6,
           "cuota_justa": 6.42,
           "ev_pct": -48.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 29.7,
+          "ev_estilo": -2.0
         },
         {
           "estadistica": "saques_meta",
@@ -339795,7 +341250,9 @@ const TRACKER_DATA = [
           "prob": 84.4,
           "cuota_justa": 1.18,
           "ev_pct": 9.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 70.3,
+          "ev_estilo": -8.6
         },
         {
           "estadistica": "saques_meta",
@@ -339806,7 +341263,9 @@ const TRACKER_DATA = [
           "prob": 10.6,
           "cuota_justa": 9.43,
           "ev_pct": -52.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 22.2,
+          "ev_estilo": -0.3
         },
         {
           "estadistica": "saques_meta",
@@ -339817,7 +341276,9 @@ const TRACKER_DATA = [
           "prob": 89.4,
           "cuota_justa": 1.12,
           "ev_pct": 5.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 77.8,
+          "ev_estilo": -8.1
         },
         {
           "estadistica": "saques_banda",
@@ -340058,7 +341519,28 @@ const TRACKER_DATA = [
           "local": 1.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 5.45,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 10.657,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 16.107,
+            "k": 0.02266
+          },
+          "factor": {
+            "local": 0.824,
+            "visit": 1.1944
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "281",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -342718,7 +344200,9 @@ const TRACKER_DATA = [
           "prob": 75.0,
           "cuota_justa": 1.33,
           "ev_pct": -10.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 77.6,
+          "ev_estilo": -7.6
         },
         {
           "estadistica": "saques_meta",
@@ -342729,7 +344213,9 @@ const TRACKER_DATA = [
           "prob": 25.0,
           "cuota_justa": 4.0,
           "ev_pct": 7.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 22.4,
+          "ev_estilo": -3.9
         },
         {
           "estadistica": "saques_meta",
@@ -342740,7 +344226,9 @@ const TRACKER_DATA = [
           "prob": 66.7,
           "cuota_justa": 1.5,
           "ev_pct": -12.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 69.7,
+          "ev_estilo": -8.0
         },
         {
           "estadistica": "saques_meta",
@@ -342751,7 +344239,9 @@ const TRACKER_DATA = [
           "prob": 33.3,
           "cuota_justa": 3.0,
           "ev_pct": 6.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 30.3,
+          "ev_estilo": -2.9
         },
         {
           "estadistica": "saques_meta",
@@ -342762,7 +344252,9 @@ const TRACKER_DATA = [
           "prob": 57.8,
           "cuota_justa": 1.73,
           "ev_pct": -13.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 60.9,
+          "ev_estilo": -8.7
         },
         {
           "estadistica": "saques_meta",
@@ -342773,7 +344265,9 @@ const TRACKER_DATA = [
           "prob": 42.2,
           "cuota_justa": 2.37,
           "ev_pct": 4.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 39.1,
+          "ev_estilo": -3.4
         },
         {
           "estadistica": "saques_meta",
@@ -342784,7 +344278,9 @@ const TRACKER_DATA = [
           "prob": 48.7,
           "cuota_justa": 2.05,
           "ev_pct": -14.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 51.8,
+          "ev_estilo": -9.3
         },
         {
           "estadistica": "saques_meta",
@@ -342795,7 +344291,9 @@ const TRACKER_DATA = [
           "prob": 51.3,
           "cuota_justa": 1.95,
           "ev_pct": 2.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 48.2,
+          "ev_estilo": -3.7
         },
         {
           "estadistica": "saques_meta",
@@ -342806,7 +344304,9 @@ const TRACKER_DATA = [
           "prob": 40.0,
           "cuota_justa": 2.5,
           "ev_pct": -15.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 42.9,
+          "ev_estilo": -9.0
         },
         {
           "estadistica": "saques_meta",
@@ -342817,7 +344317,9 @@ const TRACKER_DATA = [
           "prob": 60.0,
           "cuota_justa": 1.67,
           "ev_pct": 0.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 57.1,
+          "ev_estilo": -4.7
         },
         {
           "estadistica": "saques_meta",
@@ -342828,7 +344330,9 @@ const TRACKER_DATA = [
           "prob": 31.9,
           "cuota_justa": 3.13,
           "ev_pct": -15.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 34.6,
+          "ev_estilo": -8.4
         },
         {
           "estadistica": "saques_meta",
@@ -342839,7 +344343,9 @@ const TRACKER_DATA = [
           "prob": 68.1,
           "cuota_justa": 1.47,
           "ev_pct": -2.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 65.4,
+          "ev_estilo": -5.8
         },
         {
           "estadistica": "saques_meta",
@@ -342850,7 +344356,9 @@ const TRACKER_DATA = [
           "prob": 24.8,
           "cuota_justa": 4.03,
           "ev_pct": -15.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 27.1,
+          "ev_estilo": -7.9
         },
         {
           "estadistica": "saques_meta",
@@ -342861,7 +344369,9 @@ const TRACKER_DATA = [
           "prob": 75.2,
           "cuota_justa": 1.33,
           "ev_pct": -3.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 72.9,
+          "ev_estilo": -5.9
         },
         {
           "estadistica": "saques_meta",
@@ -342872,7 +344382,9 @@ const TRACKER_DATA = [
           "prob": 18.8,
           "cuota_justa": 5.32,
           "ev_pct": -17.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 20.7,
+          "ev_estilo": -9.1
         },
         {
           "estadistica": "saques_meta",
@@ -342883,7 +344395,9 @@ const TRACKER_DATA = [
           "prob": 81.2,
           "cuota_justa": 1.23,
           "ev_pct": -3.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 79.3,
+          "ev_estilo": -5.6
         },
         {
           "estadistica": "saques_meta",
@@ -342894,7 +344408,9 @@ const TRACKER_DATA = [
           "prob": 13.9,
           "cuota_justa": 7.21,
           "ev_pct": -20.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 15.4,
+          "ev_estilo": -12.5
         },
         {
           "estadistica": "saques_meta",
@@ -342905,7 +344421,9 @@ const TRACKER_DATA = [
           "prob": 86.1,
           "cuota_justa": 1.16,
           "ev_pct": -3.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 84.6,
+          "ev_estilo": -5.2
         },
         {
           "estadistica": "saques_meta",
@@ -342916,7 +344434,9 @@ const TRACKER_DATA = [
           "prob": 85.8,
           "cuota_justa": 1.17,
           "ev_pct": -1.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 82.3,
+          "ev_estilo": -5.3
         },
         {
           "estadistica": "saques_meta",
@@ -342927,7 +344447,9 @@ const TRACKER_DATA = [
           "prob": 14.2,
           "cuota_justa": 7.03,
           "ev_pct": -28.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 17.7,
+          "ev_estilo": -11.6
         },
         {
           "estadistica": "saques_meta",
@@ -342938,7 +344460,9 @@ const TRACKER_DATA = [
           "prob": 74.5,
           "cuota_justa": 1.34,
           "ev_pct": 0.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 69.3,
+          "ev_estilo": -6.5
         },
         {
           "estadistica": "saques_meta",
@@ -342949,7 +344473,9 @@ const TRACKER_DATA = [
           "prob": 25.5,
           "cuota_justa": 3.92,
           "ev_pct": -22.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 30.7,
+          "ev_estilo": -6.2
         },
         {
           "estadistica": "saques_meta",
@@ -342960,7 +344486,9 @@ const TRACKER_DATA = [
           "prob": 61.1,
           "cuota_justa": 1.64,
           "ev_pct": 3.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 54.5,
+          "ev_estilo": -7.4
         },
         {
           "estadistica": "saques_meta",
@@ -342971,7 +344499,9 @@ const TRACKER_DATA = [
           "prob": 38.9,
           "cuota_justa": 2.57,
           "ev_pct": -19.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 45.5,
+          "ev_estilo": -5.8
         },
         {
           "estadistica": "saques_meta",
@@ -342982,7 +344512,9 @@ const TRACKER_DATA = [
           "prob": 47.2,
           "cuota_justa": 2.12,
           "ev_pct": 9.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 40.1,
+          "ev_estilo": -6.9
         },
         {
           "estadistica": "saques_meta",
@@ -342993,7 +344525,9 @@ const TRACKER_DATA = [
           "prob": 52.8,
           "cuota_justa": 1.89,
           "ev_pct": -17.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 59.9,
+          "ev_estilo": -6.0
         },
         {
           "estadistica": "saques_meta",
@@ -343004,7 +344538,9 @@ const TRACKER_DATA = [
           "prob": 34.4,
           "cuota_justa": 2.9,
           "ev_pct": 15.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 27.7,
+          "ev_estilo": -7.2
         },
         {
           "estadistica": "saques_meta",
@@ -343015,7 +344551,9 @@ const TRACKER_DATA = [
           "prob": 65.6,
           "cuota_justa": 1.53,
           "ev_pct": -14.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 72.3,
+          "ev_estilo": -6.0
         },
         {
           "estadistica": "saques_meta",
@@ -343026,7 +344564,9 @@ const TRACKER_DATA = [
           "prob": 23.8,
           "cuota_justa": 4.2,
           "ev_pct": 19.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 18.0,
+          "ev_estilo": -9.9
         },
         {
           "estadistica": "saques_meta",
@@ -343037,7 +344577,9 @@ const TRACKER_DATA = [
           "prob": 76.2,
           "cuota_justa": 1.31,
           "ev_pct": -12.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 82.0,
+          "ev_estilo": -5.7
         },
         {
           "estadistica": "saques_meta",
@@ -343048,7 +344590,9 @@ const TRACKER_DATA = [
           "prob": 15.7,
           "cuota_justa": 6.39,
           "ev_pct": 14.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 11.1,
+          "ev_estilo": -19.1
         },
         {
           "estadistica": "saques_meta",
@@ -343059,7 +344603,9 @@ const TRACKER_DATA = [
           "prob": 84.3,
           "cuota_justa": 1.19,
           "ev_pct": -9.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 88.9,
+          "ev_estilo": -4.9
         },
         {
           "estadistica": "saques_meta",
@@ -343070,7 +344616,9 @@ const TRACKER_DATA = [
           "prob": 65.5,
           "cuota_justa": 1.53,
           "ev_pct": -20.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 74.3,
+          "ev_estilo": -9.4
         },
         {
           "estadistica": "saques_meta",
@@ -343081,7 +344629,9 @@ const TRACKER_DATA = [
           "prob": 34.5,
           "cuota_justa": 2.9,
           "ev_pct": 36.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 25.7,
+          "ev_estilo": 1.7
         },
         {
           "estadistica": "saques_meta",
@@ -343092,7 +344642,9 @@ const TRACKER_DATA = [
           "prob": 53.3,
           "cuota_justa": 1.87,
           "ev_pct": -24.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 63.2,
+          "ev_estilo": -10.3
         },
         {
           "estadistica": "saques_meta",
@@ -343103,7 +344655,9 @@ const TRACKER_DATA = [
           "prob": 46.7,
           "cuota_justa": 2.14,
           "ev_pct": 28.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 36.8,
+          "ev_estilo": 1.3
         },
         {
           "estadistica": "saques_meta",
@@ -343114,7 +344668,9 @@ const TRACKER_DATA = [
           "prob": 41.5,
           "cuota_justa": 2.41,
           "ev_pct": -28.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 51.5,
+          "ev_estilo": -11.4
         },
         {
           "estadistica": "saques_meta",
@@ -343125,7 +344681,9 @@ const TRACKER_DATA = [
           "prob": 58.5,
           "cuota_justa": 1.71,
           "ev_pct": 20.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 48.5,
+          "ev_estilo": -0.5
         },
         {
           "estadistica": "saques_meta",
@@ -343136,7 +344694,9 @@ const TRACKER_DATA = [
           "prob": 30.9,
           "cuota_justa": 3.24,
           "ev_pct": -31.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 40.2,
+          "ev_estilo": -10.7
         },
         {
           "estadistica": "saques_meta",
@@ -343147,7 +344707,9 @@ const TRACKER_DATA = [
           "prob": 69.1,
           "cuota_justa": 1.45,
           "ev_pct": 12.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 59.8,
+          "ev_estilo": -3.2
         },
         {
           "estadistica": "saques_meta",
@@ -343158,7 +344720,9 @@ const TRACKER_DATA = [
           "prob": 22.1,
           "cuota_justa": 4.53,
           "ev_pct": -34.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 30.2,
+          "ev_estilo": -11.0
         },
         {
           "estadistica": "saques_meta",
@@ -343169,7 +344733,9 @@ const TRACKER_DATA = [
           "prob": 77.9,
           "cuota_justa": 1.28,
           "ev_pct": 6.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 69.8,
+          "ev_estilo": -5.0
         },
         {
           "estadistica": "saques_meta",
@@ -343180,7 +344746,9 @@ const TRACKER_DATA = [
           "prob": 15.1,
           "cuota_justa": 6.61,
           "ev_pct": -37.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 21.8,
+          "ev_estilo": -10.8
         },
         {
           "estadistica": "saques_meta",
@@ -343191,7 +344759,9 @@ const TRACKER_DATA = [
           "prob": 84.9,
           "cuota_justa": 1.18,
           "ev_pct": 2.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 78.2,
+          "ev_estilo": -5.3
         },
         {
           "estadistica": "saques_meta",
@@ -343202,7 +344772,9 @@ const TRACKER_DATA = [
           "prob": 10.0,
           "cuota_justa": 9.99,
           "ev_pct": -42.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 15.1,
+          "ev_estilo": -13.8
         },
         {
           "estadistica": "saques_meta",
@@ -343213,7 +344785,9 @@ const TRACKER_DATA = [
           "prob": 90.0,
           "cuota_justa": 1.11,
           "ev_pct": 0.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 84.9,
+          "ev_estilo": -4.9
         },
         {
           "estadistica": "saques_banda",
@@ -343454,7 +345028,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.057,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.919,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 14.976,
+            "k": 0.02127
+          },
+          "factor": {
+            "local": 0.9221,
+            "visit": 1.1049
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "282",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -346623,7 +348218,9 @@ const TRACKER_DATA = [
           "prob": 77.5,
           "cuota_justa": 1.29,
           "ev_pct": -10.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 81.2,
+          "ev_estilo": -5.8
         },
         {
           "estadistica": "saques_meta",
@@ -346634,7 +348231,9 @@ const TRACKER_DATA = [
           "prob": 22.5,
           "cuota_justa": 4.44,
           "ev_pct": 6.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 18.8,
+          "ev_estilo": -10.8
         },
         {
           "estadistica": "saques_meta",
@@ -346645,7 +348244,9 @@ const TRACKER_DATA = [
           "prob": 70.0,
           "cuota_justa": 1.43,
           "ev_pct": -11.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 74.3,
+          "ev_estilo": -5.6
         },
         {
           "estadistica": "saques_meta",
@@ -346656,7 +348257,9 @@ const TRACKER_DATA = [
           "prob": 30.0,
           "cuota_justa": 3.33,
           "ev_pct": 6.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 25.7,
+          "ev_estilo": -8.9
         },
         {
           "estadistica": "saques_meta",
@@ -346667,7 +348270,9 @@ const TRACKER_DATA = [
           "prob": 61.8,
           "cuota_justa": 1.62,
           "ev_pct": -12.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 66.6,
+          "ev_estilo": -5.5
         },
         {
           "estadistica": "saques_meta",
@@ -346678,7 +348283,9 @@ const TRACKER_DATA = [
           "prob": 38.2,
           "cuota_justa": 2.62,
           "ev_pct": 5.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 33.4,
+          "ev_estilo": -8.1
         },
         {
           "estadistica": "saques_meta",
@@ -346689,7 +348296,9 @@ const TRACKER_DATA = [
           "prob": 53.3,
           "cuota_justa": 1.88,
           "ev_pct": -13.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 58.3,
+          "ev_estilo": -5.6
         },
         {
           "estadistica": "saques_meta",
@@ -346700,7 +348309,9 @@ const TRACKER_DATA = [
           "prob": 46.7,
           "cuota_justa": 2.14,
           "ev_pct": 2.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 41.7,
+          "ev_estilo": -8.2
         },
         {
           "estadistica": "saques_meta",
@@ -346711,7 +348322,9 @@ const TRACKER_DATA = [
           "prob": 44.9,
           "cuota_justa": 2.23,
           "ev_pct": -13.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 49.8,
+          "ev_estilo": -3.8
         },
         {
           "estadistica": "saques_meta",
@@ -346722,7 +348335,9 @@ const TRACKER_DATA = [
           "prob": 55.1,
           "cuota_justa": 1.82,
           "ev_pct": 0.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 50.2,
+          "ev_estilo": -8.7
         },
         {
           "estadistica": "saques_meta",
@@ -346733,7 +348348,9 @@ const TRACKER_DATA = [
           "prob": 36.9,
           "cuota_justa": 2.71,
           "ev_pct": -13.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 41.6,
+          "ev_estilo": -2.2
         },
         {
           "estadistica": "saques_meta",
@@ -346744,7 +348361,9 @@ const TRACKER_DATA = [
           "prob": 63.1,
           "cuota_justa": 1.59,
           "ev_pct": -2.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 58.4,
+          "ev_estilo": -9.5
         },
         {
           "estadistica": "saques_meta",
@@ -346755,7 +348374,9 @@ const TRACKER_DATA = [
           "prob": 29.6,
           "cuota_justa": 3.37,
           "ev_pct": -13.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 33.9,
+          "ev_estilo": -1.0
         },
         {
           "estadistica": "saques_meta",
@@ -346766,7 +348387,9 @@ const TRACKER_DATA = [
           "prob": 70.4,
           "cuota_justa": 1.42,
           "ev_pct": -3.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 66.1,
+          "ev_estilo": -9.4
         },
         {
           "estadistica": "saques_meta",
@@ -346777,7 +348400,9 @@ const TRACKER_DATA = [
           "prob": 23.2,
           "cuota_justa": 4.3,
           "ev_pct": -14.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 27.0,
+          "ev_estilo": -0.2
         },
         {
           "estadistica": "saques_meta",
@@ -346788,7 +348413,9 @@ const TRACKER_DATA = [
           "prob": 76.8,
           "cuota_justa": 1.3,
           "ev_pct": -4.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 73.0,
+          "ev_estilo": -8.7
         },
         {
           "estadistica": "saques_meta",
@@ -346799,7 +348426,9 @@ const TRACKER_DATA = [
           "prob": 17.8,
           "cuota_justa": 5.62,
           "ev_pct": -15.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 21.0,
+          "ev_estilo": -0.4
         },
         {
           "estadistica": "saques_meta",
@@ -346810,7 +348439,9 @@ const TRACKER_DATA = [
           "prob": 82.2,
           "cuota_justa": 1.22,
           "ev_pct": -4.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 79.0,
+          "ev_estilo": -8.3
         },
         {
           "estadistica": "saques_meta",
@@ -346821,7 +348452,9 @@ const TRACKER_DATA = [
           "prob": 82.4,
           "cuota_justa": 1.21,
           "ev_pct": -2.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 76.4,
+          "ev_estilo": -9.8
         },
         {
           "estadistica": "saques_meta",
@@ -346832,7 +348465,9 @@ const TRACKER_DATA = [
           "prob": 17.6,
           "cuota_justa": 5.69,
           "ev_pct": -20.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 23.6,
+          "ev_estilo": 7.3
         },
         {
           "estadistica": "saques_meta",
@@ -346843,7 +348478,9 @@ const TRACKER_DATA = [
           "prob": 71.4,
           "cuota_justa": 1.4,
           "ev_pct": -1.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 63.2,
+          "ev_estilo": -12.8
         },
         {
           "estadistica": "saques_meta",
@@ -346854,7 +348491,9 @@ const TRACKER_DATA = [
           "prob": 28.6,
           "cuota_justa": 3.49,
           "ev_pct": -16.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 36.8,
+          "ev_estilo": 7.4
         },
         {
           "estadistica": "saques_meta",
@@ -346865,7 +348504,9 @@ const TRACKER_DATA = [
           "prob": 58.8,
           "cuota_justa": 1.7,
           "ev_pct": 1.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 49.3,
+          "ev_estilo": -15.3
         },
         {
           "estadistica": "saques_meta",
@@ -346876,7 +348517,9 @@ const TRACKER_DATA = [
           "prob": 41.2,
           "cuota_justa": 2.43,
           "ev_pct": -15.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 50.7,
+          "ev_estilo": 4.0
         },
         {
           "estadistica": "saques_meta",
@@ -346887,7 +348530,9 @@ const TRACKER_DATA = [
           "prob": 46.1,
           "cuota_justa": 2.17,
           "ev_pct": 4.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 36.2,
+          "ev_estilo": -17.8
         },
         {
           "estadistica": "saques_meta",
@@ -346898,7 +348543,9 @@ const TRACKER_DATA = [
           "prob": 53.9,
           "cuota_justa": 1.85,
           "ev_pct": -13.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 63.8,
+          "ev_estilo": 2.1
         },
         {
           "estadistica": "saques_meta",
@@ -346909,7 +348556,9 @@ const TRACKER_DATA = [
           "prob": 34.4,
           "cuota_justa": 2.91,
           "ev_pct": 10.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 25.2,
+          "ev_estilo": -19.5
         },
         {
           "estadistica": "saques_meta",
@@ -346920,7 +348569,9 @@ const TRACKER_DATA = [
           "prob": 65.6,
           "cuota_justa": 1.52,
           "ev_pct": -13.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 74.8,
+          "ev_estilo": -1.2
         },
         {
           "estadistica": "saques_meta",
@@ -346931,7 +348582,9 @@ const TRACKER_DATA = [
           "prob": 24.5,
           "cuota_justa": 4.09,
           "ev_pct": 12.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 16.6,
+          "ev_estilo": -23.8
         },
         {
           "estadistica": "saques_meta",
@@ -346942,7 +348595,9 @@ const TRACKER_DATA = [
           "prob": 75.5,
           "cuota_justa": 1.32,
           "ev_pct": -11.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 83.4,
+          "ev_estilo": -2.4
         },
         {
           "estadistica": "saques_meta",
@@ -346953,7 +348608,9 @@ const TRACKER_DATA = [
           "prob": 16.7,
           "cuota_justa": 6.0,
           "ev_pct": 10.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 10.4,
+          "ev_estilo": -31.4
         },
         {
           "estadistica": "saques_meta",
@@ -346964,7 +348621,9 @@ const TRACKER_DATA = [
           "prob": 83.3,
           "cuota_justa": 1.2,
           "ev_pct": -9.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 89.6,
+          "ev_estilo": -2.3
         },
         {
           "estadistica": "saques_meta",
@@ -346975,7 +348634,9 @@ const TRACKER_DATA = [
           "prob": 71.8,
           "cuota_justa": 1.39,
           "ev_pct": -15.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 82.7,
+          "ev_estilo": -3.2
         },
         {
           "estadistica": "saques_meta",
@@ -346986,7 +348647,9 @@ const TRACKER_DATA = [
           "prob": 28.2,
           "cuota_justa": 3.55,
           "ev_pct": 32.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 17.3,
+          "ev_estilo": -18.9
         },
         {
           "estadistica": "saques_meta",
@@ -346997,7 +348660,9 @@ const TRACKER_DATA = [
           "prob": 60.5,
           "cuota_justa": 1.65,
           "ev_pct": -20.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 73.8,
+          "ev_estilo": -2.6
         },
         {
           "estadistica": "saques_meta",
@@ -347008,7 +348673,9 @@ const TRACKER_DATA = [
           "prob": 39.5,
           "cuota_justa": 2.53,
           "ev_pct": 26.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 26.2,
+          "ev_estilo": -16.1
         },
         {
           "estadistica": "saques_meta",
@@ -347019,7 +348686,9 @@ const TRACKER_DATA = [
           "prob": 48.9,
           "cuota_justa": 2.04,
           "ev_pct": -23.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 63.5,
+          "ev_estilo": -0.3
         },
         {
           "estadistica": "saques_meta",
@@ -347030,7 +348699,9 @@ const TRACKER_DATA = [
           "prob": 51.1,
           "cuota_justa": 1.96,
           "ev_pct": 18.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 36.5,
+          "ev_estilo": -15.3
         },
         {
           "estadistica": "saques_meta",
@@ -347041,7 +348712,9 @@ const TRACKER_DATA = [
           "prob": 38.0,
           "cuota_justa": 2.63,
           "ev_pct": -26.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 52.7,
+          "ev_estilo": 2.8
         },
         {
           "estadistica": "saques_meta",
@@ -347052,7 +348725,9 @@ const TRACKER_DATA = [
           "prob": 62.0,
           "cuota_justa": 1.61,
           "ev_pct": 11.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 47.3,
+          "ev_estilo": -14.9
         },
         {
           "estadistica": "saques_meta",
@@ -347063,7 +348738,9 @@ const TRACKER_DATA = [
           "prob": 28.3,
           "cuota_justa": 3.53,
           "ev_pct": -27.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 42.2,
+          "ev_estilo": 7.6
         },
         {
           "estadistica": "saques_meta",
@@ -347074,7 +348751,9 @@ const TRACKER_DATA = [
           "prob": 71.7,
           "cuota_justa": 1.4,
           "ev_pct": 5.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 57.8,
+          "ev_estilo": -15.0
         },
         {
           "estadistica": "saques_meta",
@@ -347085,7 +348764,9 @@ const TRACKER_DATA = [
           "prob": 20.4,
           "cuota_justa": 4.91,
           "ev_pct": -30.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 32.6,
+          "ev_estilo": 10.8
         },
         {
           "estadistica": "saques_meta",
@@ -347096,7 +348777,9 @@ const TRACKER_DATA = [
           "prob": 79.6,
           "cuota_justa": 1.26,
           "ev_pct": 2.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 67.4,
+          "ev_estilo": -13.0
         },
         {
           "estadistica": "saques_meta",
@@ -347107,7 +348790,9 @@ const TRACKER_DATA = [
           "prob": 14.1,
           "cuota_justa": 7.09,
           "ev_pct": -33.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 24.3,
+          "ev_estilo": 14.3
         },
         {
           "estadistica": "saques_meta",
@@ -347118,7 +348803,9 @@ const TRACKER_DATA = [
           "prob": 85.9,
           "cuota_justa": 1.16,
           "ev_pct": 0.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 75.7,
+          "ev_estilo": -11.4
         },
         {
           "estadistica": "saques_banda",
@@ -347359,7 +349046,28 @@ const TRACKER_DATA = [
           "local": 1.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.708,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 10.059,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 16.767,
+            "k": 0.02134
+          },
+          "factor": {
+            "local": 0.8973,
+            "visit": 1.1543
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "283",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -350012,7 +351720,9 @@ const TRACKER_DATA = [
           "prob": 77.0,
           "cuota_justa": 1.3,
           "ev_pct": -8.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 76.4,
+          "ev_estilo": -9.1
         },
         {
           "estadistica": "saques_meta",
@@ -350023,7 +351733,9 @@ const TRACKER_DATA = [
           "prob": 23.0,
           "cuota_justa": 4.35,
           "ev_pct": -1.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 23.6,
+          "ev_estilo": 1.4
         },
         {
           "estadistica": "saques_meta",
@@ -350034,7 +351746,9 @@ const TRACKER_DATA = [
           "prob": 69.0,
           "cuota_justa": 1.45,
           "ev_pct": -8.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 68.2,
+          "ev_estilo": -9.9
         },
         {
           "estadistica": "saques_meta",
@@ -350045,7 +351759,9 @@ const TRACKER_DATA = [
           "prob": 31.0,
           "cuota_justa": 3.23,
           "ev_pct": -0.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 31.8,
+          "ev_estilo": 1.6
         },
         {
           "estadistica": "saques_meta",
@@ -350056,7 +351772,9 @@ const TRACKER_DATA = [
           "prob": 60.4,
           "cuota_justa": 1.66,
           "ev_pct": -9.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 59.4,
+          "ev_estilo": -10.9
         },
         {
           "estadistica": "saques_meta",
@@ -350067,7 +351785,9 @@ const TRACKER_DATA = [
           "prob": 39.6,
           "cuota_justa": 2.52,
           "ev_pct": -2.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 40.6,
+          "ev_estilo": 0.3
         },
         {
           "estadistica": "saques_meta",
@@ -350078,7 +351798,9 @@ const TRACKER_DATA = [
           "prob": 51.4,
           "cuota_justa": 1.95,
           "ev_pct": -10.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 50.3,
+          "ev_estilo": -12.0
         },
         {
           "estadistica": "saques_meta",
@@ -350089,7 +351811,9 @@ const TRACKER_DATA = [
           "prob": 48.6,
           "cuota_justa": 2.06,
           "ev_pct": -2.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 49.7,
+          "ev_estilo": -0.6
         },
         {
           "estadistica": "saques_meta",
@@ -350100,7 +351824,9 @@ const TRACKER_DATA = [
           "prob": 42.6,
           "cuota_justa": 2.35,
           "ev_pct": -9.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 41.4,
+          "ev_estilo": -12.2
         },
         {
           "estadistica": "saques_meta",
@@ -350111,7 +351837,9 @@ const TRACKER_DATA = [
           "prob": 57.4,
           "cuota_justa": 1.74,
           "ev_pct": -4.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 58.6,
+          "ev_estilo": -2.2
         },
         {
           "estadistica": "saques_meta",
@@ -350122,7 +351850,9 @@ const TRACKER_DATA = [
           "prob": 34.4,
           "cuota_justa": 2.9,
           "ev_pct": -8.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 33.2,
+          "ev_estilo": -12.0
         },
         {
           "estadistica": "saques_meta",
@@ -350133,7 +351863,9 @@ const TRACKER_DATA = [
           "prob": 65.6,
           "cuota_justa": 1.53,
           "ev_pct": -5.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 66.8,
+          "ev_estilo": -3.8
         },
         {
           "estadistica": "saques_meta",
@@ -350144,7 +351876,9 @@ const TRACKER_DATA = [
           "prob": 27.1,
           "cuota_justa": 3.69,
           "ev_pct": -7.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 25.9,
+          "ev_estilo": -11.9
         },
         {
           "estadistica": "saques_meta",
@@ -350155,7 +351889,9 @@ const TRACKER_DATA = [
           "prob": 72.9,
           "cuota_justa": 1.37,
           "ev_pct": -6.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 74.1,
+          "ev_estilo": -4.4
         },
         {
           "estadistica": "saques_meta",
@@ -350166,7 +351902,9 @@ const TRACKER_DATA = [
           "prob": 20.8,
           "cuota_justa": 4.81,
           "ev_pct": -8.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 19.7,
+          "ev_estilo": -13.4
         },
         {
           "estadistica": "saques_meta",
@@ -350177,7 +351915,9 @@ const TRACKER_DATA = [
           "prob": 79.2,
           "cuota_justa": 1.26,
           "ev_pct": -5.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 80.3,
+          "ev_estilo": -4.4
         },
         {
           "estadistica": "saques_meta",
@@ -350188,7 +351928,9 @@ const TRACKER_DATA = [
           "prob": 15.5,
           "cuota_justa": 6.44,
           "ev_pct": -11.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 14.6,
+          "ev_estilo": -17.0
         },
         {
           "estadistica": "saques_meta",
@@ -350199,7 +351941,9 @@ const TRACKER_DATA = [
           "prob": 84.5,
           "cuota_justa": 1.18,
           "ev_pct": -5.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 85.4,
+          "ev_estilo": -4.3
         },
         {
           "estadistica": "saques_meta",
@@ -350210,7 +351954,9 @@ const TRACKER_DATA = [
           "prob": 86.8,
           "cuota_justa": 1.15,
           "ev_pct": 0.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 73.8,
+          "ev_estilo": -14.4
         },
         {
           "estadistica": "saques_meta",
@@ -350221,7 +351967,9 @@ const TRACKER_DATA = [
           "prob": 13.2,
           "cuota_justa": 7.57,
           "ev_pct": -37.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 26.2,
+          "ev_estilo": 24.3
         },
         {
           "estadistica": "saques_meta",
@@ -350232,7 +351980,9 @@ const TRACKER_DATA = [
           "prob": 76.0,
           "cuota_justa": 1.32,
           "ev_pct": 4.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 58.0,
+          "ev_estilo": -20.0
         },
         {
           "estadistica": "saques_meta",
@@ -350243,7 +351993,9 @@ const TRACKER_DATA = [
           "prob": 24.0,
           "cuota_justa": 4.17,
           "ev_pct": -30.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 42.0,
+          "ev_estilo": 21.9
         },
         {
           "estadistica": "saques_meta",
@@ -350254,7 +352006,9 @@ const TRACKER_DATA = [
           "prob": 62.9,
           "cuota_justa": 1.59,
           "ev_pct": 10.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 42.1,
+          "ev_estilo": -26.4
         },
         {
           "estadistica": "saques_meta",
@@ -350265,7 +352019,9 @@ const TRACKER_DATA = [
           "prob": 37.1,
           "cuota_justa": 2.7,
           "ev_pct": -25.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 57.9,
+          "ev_estilo": 15.9
         },
         {
           "estadistica": "saques_meta",
@@ -350276,7 +352032,9 @@ const TRACKER_DATA = [
           "prob": 49.2,
           "cuota_justa": 2.03,
           "ev_pct": 19.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 28.3,
+          "ev_estilo": -31.5
         },
         {
           "estadistica": "saques_meta",
@@ -350287,7 +352045,9 @@ const TRACKER_DATA = [
           "prob": 50.8,
           "cuota_justa": 1.97,
           "ev_pct": -22.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 71.7,
+          "ev_estilo": 9.0
         },
         {
           "estadistica": "saques_meta",
@@ -350298,7 +352058,9 @@ const TRACKER_DATA = [
           "prob": 36.4,
           "cuota_justa": 2.75,
           "ev_pct": 29.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 17.7,
+          "ev_estilo": -37.0
         },
         {
           "estadistica": "saques_meta",
@@ -350309,7 +352071,9 @@ const TRACKER_DATA = [
           "prob": 63.6,
           "cuota_justa": 1.57,
           "ev_pct": -19.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 82.3,
+          "ev_estilo": 4.5
         },
         {
           "estadistica": "saques_meta",
@@ -350320,7 +352084,9 @@ const TRACKER_DATA = [
           "prob": 25.5,
           "cuota_justa": 3.92,
           "ev_pct": 35.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 10.4,
+          "ev_estilo": -44.7
         },
         {
           "estadistica": "saques_meta",
@@ -350331,7 +352097,9 @@ const TRACKER_DATA = [
           "prob": 74.5,
           "cuota_justa": 1.34,
           "ev_pct": -15.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 89.6,
+          "ev_estilo": 2.1
         },
         {
           "estadistica": "saques_meta",
@@ -350342,7 +352110,9 @@ const TRACKER_DATA = [
           "prob": 17.0,
           "cuota_justa": 5.87,
           "ev_pct": 31.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 5.8,
+          "ev_estilo": -55.5
         },
         {
           "estadistica": "saques_meta",
@@ -350353,7 +352123,9 @@ const TRACKER_DATA = [
           "prob": 83.0,
           "cuota_justa": 1.21,
           "ev_pct": -12.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 94.2,
+          "ev_estilo": -0.1
         },
         {
           "estadistica": "saques_meta",
@@ -350364,7 +352136,9 @@ const TRACKER_DATA = [
           "prob": 67.1,
           "cuota_justa": 1.49,
           "ev_pct": -18.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 79.5,
+          "ev_estilo": -3.8
         },
         {
           "estadistica": "saques_meta",
@@ -350375,7 +352149,9 @@ const TRACKER_DATA = [
           "prob": 32.9,
           "cuota_justa": 3.04,
           "ev_pct": 36.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 20.5,
+          "ev_estilo": -14.9
         },
         {
           "estadistica": "saques_meta",
@@ -350386,7 +352162,9 @@ const TRACKER_DATA = [
           "prob": 55.1,
           "cuota_justa": 1.81,
           "ev_pct": -23.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 69.6,
+          "ev_estilo": -3.3
         },
         {
           "estadistica": "saques_meta",
@@ -350397,7 +352175,9 @@ const TRACKER_DATA = [
           "prob": 44.9,
           "cuota_justa": 2.23,
           "ev_pct": 27.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 30.4,
+          "ev_estilo": -13.4
         },
         {
           "estadistica": "saques_meta",
@@ -350408,7 +352188,9 @@ const TRACKER_DATA = [
           "prob": 43.3,
           "cuota_justa": 2.31,
           "ev_pct": -27.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 58.7,
+          "ev_estilo": -2.0
         },
         {
           "estadistica": "saques_meta",
@@ -350419,7 +352201,9 @@ const TRACKER_DATA = [
           "prob": 56.7,
           "cuota_justa": 1.76,
           "ev_pct": 19.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 41.3,
+          "ev_estilo": -13.2
         },
         {
           "estadistica": "saques_meta",
@@ -350430,7 +352214,9 @@ const TRACKER_DATA = [
           "prob": 32.6,
           "cuota_justa": 3.07,
           "ev_pct": -30.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 47.5,
+          "ev_estilo": 2.2
         },
         {
           "estadistica": "saques_meta",
@@ -350441,7 +352227,9 @@ const TRACKER_DATA = [
           "prob": 67.4,
           "cuota_justa": 1.48,
           "ev_pct": 11.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 52.5,
+          "ev_estilo": -13.5
         },
         {
           "estadistica": "saques_meta",
@@ -350452,7 +352240,9 @@ const TRACKER_DATA = [
           "prob": 23.5,
           "cuota_justa": 4.25,
           "ev_pct": -33.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 37.1,
+          "ev_estilo": 5.7
         },
         {
           "estadistica": "saques_meta",
@@ -350463,7 +352253,9 @@ const TRACKER_DATA = [
           "prob": 76.5,
           "cuota_justa": 1.31,
           "ev_pct": 6.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 62.9,
+          "ev_estilo": -12.6
         },
         {
           "estadistica": "saques_meta",
@@ -350474,7 +352266,9 @@ const TRACKER_DATA = [
           "prob": 16.3,
           "cuota_justa": 6.13,
           "ev_pct": -36.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 27.9,
+          "ev_estilo": 8.7
         },
         {
           "estadistica": "saques_meta",
@@ -350485,7 +352279,9 @@ const TRACKER_DATA = [
           "prob": 83.7,
           "cuota_justa": 1.2,
           "ev_pct": 2.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 72.1,
+          "ev_estilo": -11.3
         },
         {
           "estadistica": "saques_meta",
@@ -350496,7 +352292,9 @@ const TRACKER_DATA = [
           "prob": 10.9,
           "cuota_justa": 9.15,
           "ev_pct": -41.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 20.2,
+          "ev_estilo": 9.2
         },
         {
           "estadistica": "saques_meta",
@@ -350507,7 +352305,9 @@ const TRACKER_DATA = [
           "prob": 89.1,
           "cuota_justa": 1.12,
           "ev_pct": 0.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 79.8,
+          "ev_estilo": -9.8
         },
         {
           "estadistica": "saques_banda",
@@ -350748,7 +352548,28 @@ const TRACKER_DATA = [
           "local": 1.0,
           "visit": 1.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 5.234,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 9.576,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 14.81,
+            "k": 0.02228
+          },
+          "factor": {
+            "local": 0.7789,
+            "visit": 1.1641
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "284",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -354758,7 +356579,9 @@ const TRACKER_DATA = [
           "prob": 73.0,
           "cuota_justa": 1.37,
           "ev_pct": -13.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 66.3,
+          "ev_estilo": -21.1
         },
         {
           "estadistica": "saques_meta",
@@ -354769,7 +356592,9 @@ const TRACKER_DATA = [
           "prob": 27.0,
           "cuota_justa": 3.7,
           "ev_pct": 16.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 33.7,
+          "ev_estilo": 44.9
         },
         {
           "estadistica": "saques_meta",
@@ -354780,7 +356605,9 @@ const TRACKER_DATA = [
           "prob": 65.2,
           "cuota_justa": 1.53,
           "ev_pct": -14.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 57.6,
+          "ev_estilo": -24.6
         },
         {
           "estadistica": "saques_meta",
@@ -354791,7 +356618,9 @@ const TRACKER_DATA = [
           "prob": 34.8,
           "cuota_justa": 2.87,
           "ev_pct": 14.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 42.4,
+          "ev_estilo": 40.0
         },
         {
           "estadistica": "saques_meta",
@@ -354802,7 +356631,9 @@ const TRACKER_DATA = [
           "prob": 56.9,
           "cuota_justa": 1.76,
           "ev_pct": -16.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 48.7,
+          "ev_estilo": -28.4
         },
         {
           "estadistica": "saques_meta",
@@ -354813,7 +356644,9 @@ const TRACKER_DATA = [
           "prob": 43.1,
           "cuota_justa": 2.32,
           "ev_pct": 10.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 51.3,
+          "ev_estilo": 31.8
         },
         {
           "estadistica": "saques_meta",
@@ -354824,7 +356657,9 @@ const TRACKER_DATA = [
           "prob": 48.6,
           "cuota_justa": 2.06,
           "ev_pct": -17.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 40.1,
+          "ev_estilo": -31.7
         },
         {
           "estadistica": "saques_meta",
@@ -354835,7 +356670,9 @@ const TRACKER_DATA = [
           "prob": 51.4,
           "cuota_justa": 1.95,
           "ev_pct": 6.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 59.9,
+          "ev_estilo": 23.9
         },
         {
           "estadistica": "saques_meta",
@@ -354846,7 +356683,9 @@ const TRACKER_DATA = [
           "prob": 40.5,
           "cuota_justa": 2.47,
           "ev_pct": -18.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 32.2,
+          "ev_estilo": -34.9
         },
         {
           "estadistica": "saques_meta",
@@ -354857,7 +356696,9 @@ const TRACKER_DATA = [
           "prob": 59.5,
           "cuota_justa": 1.68,
           "ev_pct": 4.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 67.8,
+          "ev_estilo": 18.6
         },
         {
           "estadistica": "saques_meta",
@@ -354868,7 +356709,9 @@ const TRACKER_DATA = [
           "prob": 33.0,
           "cuota_justa": 3.03,
           "ev_pct": -19.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 25.2,
+          "ev_estilo": -38.3
         },
         {
           "estadistica": "saques_meta",
@@ -354879,7 +356722,9 @@ const TRACKER_DATA = [
           "prob": 67.0,
           "cuota_justa": 1.49,
           "ev_pct": 0.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 74.8,
+          "ev_estilo": 12.2
         },
         {
           "estadistica": "saques_meta",
@@ -354890,7 +356735,9 @@ const TRACKER_DATA = [
           "prob": 26.3,
           "cuota_justa": 3.8,
           "ev_pct": -19.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 19.2,
+          "ev_estilo": -41.4
         },
         {
           "estadistica": "saques_meta",
@@ -354901,7 +356748,9 @@ const TRACKER_DATA = [
           "prob": 73.7,
           "cuota_justa": 1.36,
           "ev_pct": -0.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 80.8,
+          "ev_estilo": 9.1
         },
         {
           "estadistica": "saques_meta",
@@ -354912,7 +356761,9 @@ const TRACKER_DATA = [
           "prob": 20.5,
           "cuota_justa": 4.89,
           "ev_pct": -21.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 14.3,
+          "ev_estilo": -45.0
         },
         {
           "estadistica": "saques_meta",
@@ -354923,7 +356774,9 @@ const TRACKER_DATA = [
           "prob": 79.5,
           "cuota_justa": 1.26,
           "ev_pct": -2.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 85.7,
+          "ev_estilo": 5.4
         },
         {
           "estadistica": "saques_meta",
@@ -354934,7 +356787,9 @@ const TRACKER_DATA = [
           "prob": 15.6,
           "cuota_justa": 6.42,
           "ev_pct": -22.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 10.4,
+          "ev_estilo": -48.2
         },
         {
           "estadistica": "saques_meta",
@@ -354945,7 +356800,9 @@ const TRACKER_DATA = [
           "prob": 84.4,
           "cuota_justa": 1.18,
           "ev_pct": -2.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 89.6,
+          "ev_estilo": 3.1
         },
         {
           "estadistica": "saques_meta",
@@ -354956,7 +356813,9 @@ const TRACKER_DATA = [
           "prob": 75.5,
           "cuota_justa": 1.32,
           "ev_pct": -7.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 71.0,
+          "ev_estilo": -13.4
         },
         {
           "estadistica": "saques_meta",
@@ -354967,7 +356826,9 @@ const TRACKER_DATA = [
           "prob": 24.5,
           "cuota_justa": 4.09,
           "ev_pct": -3.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 29.0,
+          "ev_estilo": 14.6
         },
         {
           "estadistica": "saques_meta",
@@ -354978,7 +356839,9 @@ const TRACKER_DATA = [
           "prob": 65.0,
           "cuota_justa": 1.54,
           "ev_pct": -7.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 59.3,
+          "ev_estilo": -15.8
         },
         {
           "estadistica": "saques_meta",
@@ -354989,7 +356852,9 @@ const TRACKER_DATA = [
           "prob": 35.0,
           "cuota_justa": 2.85,
           "ev_pct": -3.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 40.7,
+          "ev_estilo": 11.9
         },
         {
           "estadistica": "saques_meta",
@@ -355000,7 +356865,9 @@ const TRACKER_DATA = [
           "prob": 53.7,
           "cuota_justa": 1.86,
           "ev_pct": -7.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 47.4,
+          "ev_estilo": -18.5
         },
         {
           "estadistica": "saques_meta",
@@ -355011,7 +356878,9 @@ const TRACKER_DATA = [
           "prob": 46.3,
           "cuota_justa": 2.16,
           "ev_pct": -5.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 52.6,
+          "ev_estilo": 7.9
         },
         {
           "estadistica": "saques_meta",
@@ -355022,7 +356891,9 @@ const TRACKER_DATA = [
           "prob": 42.7,
           "cuota_justa": 2.34,
           "ev_pct": -5.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 36.2,
+          "ev_estilo": -19.6
         },
         {
           "estadistica": "saques_meta",
@@ -355033,7 +356904,9 @@ const TRACKER_DATA = [
           "prob": 57.3,
           "cuota_justa": 1.75,
           "ev_pct": -7.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 63.8,
+          "ev_estilo": 3.3
         },
         {
           "estadistica": "saques_meta",
@@ -355044,7 +356917,9 @@ const TRACKER_DATA = [
           "prob": 32.7,
           "cuota_justa": 3.06,
           "ev_pct": -3.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 26.5,
+          "ev_estilo": -21.8
         },
         {
           "estadistica": "saques_meta",
@@ -355055,7 +356930,9 @@ const TRACKER_DATA = [
           "prob": 67.3,
           "cuota_justa": 1.49,
           "ev_pct": -8.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 73.5,
+          "ev_estilo": -0.1
         },
         {
           "estadistica": "saques_meta",
@@ -355066,7 +356943,9 @@ const TRACKER_DATA = [
           "prob": 24.2,
           "cuota_justa": 4.14,
           "ev_pct": -0.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 18.7,
+          "ev_estilo": -23.5
         },
         {
           "estadistica": "saques_meta",
@@ -355077,7 +356956,9 @@ const TRACKER_DATA = [
           "prob": 75.8,
           "cuota_justa": 1.32,
           "ev_pct": -8.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 81.3,
+          "ev_estilo": -1.6
         },
         {
           "estadistica": "saques_meta",
@@ -355088,7 +356969,9 @@ const TRACKER_DATA = [
           "prob": 17.3,
           "cuota_justa": 5.8,
           "ev_pct": -1.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 12.6,
+          "ev_estilo": -28.0
         },
         {
           "estadistica": "saques_meta",
@@ -355099,7 +356982,9 @@ const TRACKER_DATA = [
           "prob": 82.7,
           "cuota_justa": 1.21,
           "ev_pct": -7.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 87.4,
+          "ev_estilo": -2.1
         },
         {
           "estadistica": "saques_meta",
@@ -355110,7 +356995,9 @@ const TRACKER_DATA = [
           "prob": 71.5,
           "cuota_justa": 1.4,
           "ev_pct": -16.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 67.5,
+          "ev_estilo": -21.0
         },
         {
           "estadistica": "saques_meta",
@@ -355121,7 +357008,9 @@ const TRACKER_DATA = [
           "prob": 28.5,
           "cuota_justa": 3.51,
           "ev_pct": 31.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 32.5,
+          "ev_estilo": 49.5
         },
         {
           "estadistica": "saques_meta",
@@ -355132,7 +357021,9 @@ const TRACKER_DATA = [
           "prob": 58.9,
           "cuota_justa": 1.7,
           "ev_pct": -20.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 54.0,
+          "ev_estilo": -27.0
         },
         {
           "estadistica": "saques_meta",
@@ -355143,7 +357034,9 @@ const TRACKER_DATA = [
           "prob": 41.1,
           "cuota_justa": 2.43,
           "ev_pct": 25.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 46.0,
+          "ev_estilo": 40.2
         },
         {
           "estadistica": "saques_meta",
@@ -355154,7 +357047,9 @@ const TRACKER_DATA = [
           "prob": 46.2,
           "cuota_justa": 2.16,
           "ev_pct": -25.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 40.9,
+          "ev_estilo": -33.7
         },
         {
           "estadistica": "saques_meta",
@@ -355165,7 +357060,9 @@ const TRACKER_DATA = [
           "prob": 53.8,
           "cuota_justa": 1.86,
           "ev_pct": 18.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 59.1,
+          "ev_estilo": 30.0
         },
         {
           "estadistica": "saques_meta",
@@ -355176,7 +357073,9 @@ const TRACKER_DATA = [
           "prob": 34.5,
           "cuota_justa": 2.9,
           "ev_pct": -28.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 29.4,
+          "ev_estilo": -39.2
         },
         {
           "estadistica": "saques_meta",
@@ -355187,7 +357086,9 @@ const TRACKER_DATA = [
           "prob": 65.5,
           "cuota_justa": 1.53,
           "ev_pct": 11.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 70.6,
+          "ev_estilo": 20.1
         },
         {
           "estadistica": "saques_meta",
@@ -355198,7 +357099,9 @@ const TRACKER_DATA = [
           "prob": 24.6,
           "cuota_justa": 4.07,
           "ev_pct": -31.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 20.0,
+          "ev_estilo": -44.0
         },
         {
           "estadistica": "saques_meta",
@@ -355209,7 +357112,9 @@ const TRACKER_DATA = [
           "prob": 75.4,
           "cuota_justa": 1.33,
           "ev_pct": 5.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 80.0,
+          "ev_estilo": 12.0
         },
         {
           "estadistica": "saques_meta",
@@ -355220,7 +357125,9 @@ const TRACKER_DATA = [
           "prob": 16.8,
           "cuota_justa": 5.96,
           "ev_pct": -34.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 13.0,
+          "ev_estilo": -49.3
         },
         {
           "estadistica": "saques_meta",
@@ -355231,7 +357138,9 @@ const TRACKER_DATA = [
           "prob": 83.2,
           "cuota_justa": 1.2,
           "ev_pct": 2.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 87.0,
+          "ev_estilo": 7.0
         },
         {
           "estadistica": "saques_meta",
@@ -355242,7 +357151,9 @@ const TRACKER_DATA = [
           "prob": 11.0,
           "cuota_justa": 9.11,
           "ev_pct": -39.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 8.1,
+          "ev_estilo": -55.6
         },
         {
           "estadistica": "saques_meta",
@@ -355253,7 +357164,9 @@ const TRACKER_DATA = [
           "prob": 89.0,
           "cuota_justa": 1.12,
           "ev_pct": 0.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 91.9,
+          "ev_estilo": 3.9
         },
         {
           "estadistica": "saques_banda",
@@ -355494,7 +357407,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 1.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 8.562,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 7.067,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.63,
+            "k": 0.02071
+          },
+          "factor": {
+            "local": 0.9361,
+            "visit": 0.9441
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "285",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -359315,7 +361249,28 @@ const TRACKER_DATA = [
           "local": 1.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.526,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 7.209,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 13.736,
+            "k": 0.02057
+          },
+          "factor": {
+            "local": 0.9047,
+            "visit": 0.9677
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "286",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -362818,7 +364773,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.537,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.211,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 14.749,
+            "k": 0.02078
+          },
+          "factor": {
+            "local": 0.8291,
+            "visit": 1.0651
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "287",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -365530,7 +367506,28 @@ const TRACKER_DATA = [
           "local": 1.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 5.362,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 10.305,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.667,
+            "k": 0.02256
+          },
+          "factor": {
+            "local": 0.7815,
+            "visit": 1.1155
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "288",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -368562,7 +370559,28 @@ const TRACKER_DATA = [
           "local": 3.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 5.713,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.114,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 13.827,
+            "k": 0.02114
+          },
+          "factor": {
+            "local": 0.7603,
+            "visit": 1.0635
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "289",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -372302,7 +374320,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.797,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.583,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 16.38,
+            "k": 0.02057
+          },
+          "factor": {
+            "local": 0.9885,
+            "visit": 1.1595
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "290",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -375884,7 +377923,28 @@ const TRACKER_DATA = [
           "local": 2.0,
           "visit": 1.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.19,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 7.997,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 14.187,
+            "k": 0.02085
+          },
+          "factor": {
+            "local": 0.8839,
+            "visit": 1.0684
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "291",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -379611,7 +381671,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.291,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.759,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 16.05,
+            "k": 0.02069
+          },
+          "factor": {
+            "local": 0.8896,
+            "visit": 1.1825
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "292",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -383182,7 +385263,28 @@ const TRACKER_DATA = [
           "local": 1.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.659,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 9.088,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.747,
+            "k": 0.02101
+          },
+          "factor": {
+            "local": 0.8956,
+            "visit": 1.1426
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "293",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -386237,7 +388339,28 @@ const TRACKER_DATA = [
           "local": 1.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.643,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.517,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.16,
+            "k": 0.02083
+          },
+          "factor": {
+            "local": 0.8623,
+            "visit": 1.0625
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "294",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -389616,7 +391739,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 8.112,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 6.86,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 14.972,
+            "k": 0.02066
+          },
+          "factor": {
+            "local": 0.9606,
+            "visit": 0.9624
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "295",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -392908,7 +395052,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.372,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 7.921,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.292,
+            "k": 0.02055
+          },
+          "factor": {
+            "local": 0.8634,
+            "visit": 0.8818
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "296",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -396094,7 +398259,28 @@ const TRACKER_DATA = [
           "local": 2.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.741,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.369,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.11,
+            "k": 0.02076
+          },
+          "factor": {
+            "local": 0.9096,
+            "visit": 1.1428
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "297",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -400967,7 +403153,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 8.186,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 6.824,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.01,
+            "k": 0.02069
+          },
+          "factor": {
+            "local": 0.9718,
+            "visit": 0.9793
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "298",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -404291,7 +406498,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 3.719,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 10.823,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 14.541,
+            "k": 0.02542
+          },
+          "factor": {
+            "local": 0.6734,
+            "visit": 1.1883
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "299",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -408197,7 +410425,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 2.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.854,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.651,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.505,
+            "k": 0.0208
+          },
+          "factor": {
+            "local": 0.8139,
+            "visit": 1.175
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "300",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -412177,7 +414426,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 5.859,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 7.68,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 13.539,
+            "k": 0.02089
+          },
+          "factor": {
+            "local": 0.8449,
+            "visit": 1.0791
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "301",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -415953,7 +418223,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.247,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.923,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.17,
+            "k": 0.02116
+          },
+          "factor": {
+            "local": 0.9247,
+            "visit": 1.1192
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "302",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -419767,7 +422058,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.389,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 7.46,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 13.849,
+            "k": 0.02064
+          },
+          "factor": {
+            "local": 0.8697,
+            "visit": 1.0745
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "303",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -424469,7 +426781,28 @@ const TRACKER_DATA = [
           "local": 1.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.207,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 9.037,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.244,
+            "k": 0.02123
+          },
+          "factor": {
+            "local": 0.8757,
+            "visit": 1.1579
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "304",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -428782,7 +431115,28 @@ const TRACKER_DATA = [
           "local": 1.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.701,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 9.131,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 16.832,
+            "k": 0.02067
+          },
+          "factor": {
+            "local": 1.0016,
+            "visit": 1.0843
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "305",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -432337,7 +434691,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.848,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.911,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.759,
+            "k": 0.02087
+          },
+          "factor": {
+            "local": 0.9699,
+            "visit": 1.093
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "306",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -435996,7 +438371,28 @@ const TRACKER_DATA = [
           "local": 1.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 8.239,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 7.554,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.792,
+            "k": 0.02056
+          },
+          "factor": {
+            "local": 0.9919,
+            "visit": 1.0347
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "307",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -440315,7 +442711,9 @@ const TRACKER_DATA = [
           "prob": 72.8,
           "cuota_justa": 1.37,
           "ev_pct": -13.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 73.9,
+          "ev_estilo": -12.0
         },
         {
           "estadistica": "saques_meta",
@@ -440326,7 +442724,9 @@ const TRACKER_DATA = [
           "prob": 27.2,
           "cuota_justa": 3.68,
           "ev_pct": 16.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 26.1,
+          "ev_estilo": 12.1
         },
         {
           "estadistica": "saques_meta",
@@ -440337,7 +442737,9 @@ const TRACKER_DATA = [
           "prob": 64.1,
           "cuota_justa": 1.56,
           "ev_pct": -15.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 65.3,
+          "ev_estilo": -13.8
         },
         {
           "estadistica": "saques_meta",
@@ -440348,7 +442750,9 @@ const TRACKER_DATA = [
           "prob": 35.9,
           "cuota_justa": 2.79,
           "ev_pct": 14.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 34.7,
+          "ev_estilo": 11.1
         },
         {
           "estadistica": "saques_meta",
@@ -440359,7 +442763,9 @@ const TRACKER_DATA = [
           "prob": 55.0,
           "cuota_justa": 1.82,
           "ev_pct": -17.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 56.0,
+          "ev_estilo": -15.9
         },
         {
           "estadistica": "saques_meta",
@@ -440370,7 +442776,9 @@ const TRACKER_DATA = [
           "prob": 45.0,
           "cuota_justa": 2.22,
           "ev_pct": 11.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 44.0,
+          "ev_estilo": 8.6
         },
         {
           "estadistica": "saques_meta",
@@ -440381,7 +442789,9 @@ const TRACKER_DATA = [
           "prob": 45.9,
           "cuota_justa": 2.18,
           "ev_pct": -19.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 46.8,
+          "ev_estilo": -18.2
         },
         {
           "estadistica": "saques_meta",
@@ -440392,7 +442802,9 @@ const TRACKER_DATA = [
           "prob": 54.1,
           "cuota_justa": 1.85,
           "ev_pct": 8.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 53.2,
+          "ev_estilo": 6.5
         },
         {
           "estadistica": "saques_meta",
@@ -440403,7 +442815,9 @@ const TRACKER_DATA = [
           "prob": 37.2,
           "cuota_justa": 2.69,
           "ev_pct": -21.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 37.9,
+          "ev_estilo": -19.7
         },
         {
           "estadistica": "saques_meta",
@@ -440414,7 +442828,9 @@ const TRACKER_DATA = [
           "prob": 62.8,
           "cuota_justa": 1.59,
           "ev_pct": 4.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 62.1,
+          "ev_estilo": 3.7
         },
         {
           "estadistica": "saques_meta",
@@ -440425,7 +442841,9 @@ const TRACKER_DATA = [
           "prob": 29.3,
           "cuota_justa": 3.41,
           "ev_pct": -22.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 29.8,
+          "ev_estilo": -21.0
         },
         {
           "estadistica": "saques_meta",
@@ -440436,7 +442854,9 @@ const TRACKER_DATA = [
           "prob": 70.7,
           "cuota_justa": 1.41,
           "ev_pct": 1.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 70.2,
+          "ev_estilo": 1.1
         },
         {
           "estadistica": "saques_meta",
@@ -440447,7 +442867,9 @@ const TRACKER_DATA = [
           "prob": 22.5,
           "cuota_justa": 4.45,
           "ev_pct": -23.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 22.8,
+          "ev_estilo": -22.5
         },
         {
           "estadistica": "saques_meta",
@@ -440458,7 +442880,9 @@ const TRACKER_DATA = [
           "prob": 77.5,
           "cuota_justa": 1.29,
           "ev_pct": -0.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 77.2,
+          "ev_estilo": -0.4
         },
         {
           "estadistica": "saques_meta",
@@ -440469,7 +442893,9 @@ const TRACKER_DATA = [
           "prob": 16.8,
           "cuota_justa": 5.95,
           "ev_pct": -26.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 17.0,
+          "ev_estilo": -25.4
         },
         {
           "estadistica": "saques_meta",
@@ -440480,7 +442906,9 @@ const TRACKER_DATA = [
           "prob": 83.2,
           "cuota_justa": 1.2,
           "ev_pct": -1.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 83.0,
+          "ev_estilo": -1.2
         },
         {
           "estadistica": "saques_meta",
@@ -440491,7 +442919,9 @@ const TRACKER_DATA = [
           "prob": 12.2,
           "cuota_justa": 8.18,
           "ev_pct": -30.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 12.3,
+          "ev_estilo": -30.1
         },
         {
           "estadistica": "saques_meta",
@@ -440502,7 +442932,9 @@ const TRACKER_DATA = [
           "prob": 87.8,
           "cuota_justa": 1.14,
           "ev_pct": -1.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 87.7,
+          "ev_estilo": -1.7
         },
         {
           "estadistica": "saques_meta",
@@ -440513,7 +442945,9 @@ const TRACKER_DATA = [
           "prob": 81.2,
           "cuota_justa": 1.23,
           "ev_pct": -4.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 79.2,
+          "ev_estilo": -6.6
         },
         {
           "estadistica": "saques_meta",
@@ -440524,7 +442958,9 @@ const TRACKER_DATA = [
           "prob": 18.8,
           "cuota_justa": 5.31,
           "ev_pct": -14.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 20.8,
+          "ev_estilo": -5.2
         },
         {
           "estadistica": "saques_meta",
@@ -440535,7 +442971,9 @@ const TRACKER_DATA = [
           "prob": 69.7,
           "cuota_justa": 1.44,
           "ev_pct": -3.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 66.8,
+          "ev_estilo": -7.9
         },
         {
           "estadistica": "saques_meta",
@@ -440546,7 +442984,9 @@ const TRACKER_DATA = [
           "prob": 30.3,
           "cuota_justa": 3.3,
           "ev_pct": -11.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 33.2,
+          "ev_estilo": -2.9
         },
         {
           "estadistica": "saques_meta",
@@ -440557,7 +442997,9 @@ const TRACKER_DATA = [
           "prob": 56.8,
           "cuota_justa": 1.76,
           "ev_pct": -2.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 53.2,
+          "ev_estilo": -8.5
         },
         {
           "estadistica": "saques_meta",
@@ -440568,7 +443010,9 @@ const TRACKER_DATA = [
           "prob": 43.2,
           "cuota_justa": 2.31,
           "ev_pct": -11.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 46.8,
+          "ev_estilo": -4.1
         },
         {
           "estadistica": "saques_meta",
@@ -440579,7 +443023,9 @@ const TRACKER_DATA = [
           "prob": 44.0,
           "cuota_justa": 2.27,
           "ev_pct": -0.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 40.1,
+          "ev_estilo": -9.0
         },
         {
           "estadistica": "saques_meta",
@@ -440590,7 +443036,9 @@ const TRACKER_DATA = [
           "prob": 56.0,
           "cuota_justa": 1.78,
           "ev_pct": -10.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 59.9,
+          "ev_estilo": -4.1
         },
         {
           "estadistica": "saques_meta",
@@ -440601,7 +443049,9 @@ const TRACKER_DATA = [
           "prob": 32.4,
           "cuota_justa": 3.09,
           "ev_pct": 3.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 28.6,
+          "ev_estilo": -8.5
         },
         {
           "estadistica": "saques_meta",
@@ -440612,7 +443062,9 @@ const TRACKER_DATA = [
           "prob": 67.6,
           "cuota_justa": 1.48,
           "ev_pct": -10.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 71.4,
+          "ev_estilo": -5.7
         },
         {
           "estadistica": "saques_meta",
@@ -440623,7 +443075,9 @@ const TRACKER_DATA = [
           "prob": 22.8,
           "cuota_justa": 4.4,
           "ev_pct": 4.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 19.4,
+          "ev_estilo": -10.9
         },
         {
           "estadistica": "saques_meta",
@@ -440634,7 +443088,9 @@ const TRACKER_DATA = [
           "prob": 77.2,
           "cuota_justa": 1.29,
           "ev_pct": -9.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 80.6,
+          "ev_estilo": -5.7
         },
         {
           "estadistica": "saques_meta",
@@ -440645,7 +443101,9 @@ const TRACKER_DATA = [
           "prob": 15.3,
           "cuota_justa": 6.54,
           "ev_pct": 0.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 12.5,
+          "ev_estilo": -17.5
         },
         {
           "estadistica": "saques_meta",
@@ -440656,7 +443114,9 @@ const TRACKER_DATA = [
           "prob": 84.7,
           "cuota_justa": 1.18,
           "ev_pct": -7.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 87.5,
+          "ev_estilo": -4.6
         },
         {
           "estadistica": "saques_meta",
@@ -440667,7 +443127,9 @@ const TRACKER_DATA = [
           "prob": 66.5,
           "cuota_justa": 1.5,
           "ev_pct": -20.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 71.3,
+          "ev_estilo": -14.5
         },
         {
           "estadistica": "saques_meta",
@@ -440678,7 +443140,9 @@ const TRACKER_DATA = [
           "prob": 33.5,
           "cuota_justa": 2.98,
           "ev_pct": 40.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 28.7,
+          "ev_estilo": 20.6
         },
         {
           "estadistica": "saques_meta",
@@ -440689,7 +443153,9 @@ const TRACKER_DATA = [
           "prob": 53.1,
           "cuota_justa": 1.88,
           "ev_pct": -25.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 58.4,
+          "ev_estilo": -18.2
         },
         {
           "estadistica": "saques_meta",
@@ -440700,7 +443166,9 @@ const TRACKER_DATA = [
           "prob": 46.9,
           "cuota_justa": 2.13,
           "ev_pct": 32.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 41.6,
+          "ev_estilo": 17.2
         },
         {
           "estadistica": "saques_meta",
@@ -440711,7 +443179,9 @@ const TRACKER_DATA = [
           "prob": 40.3,
           "cuota_justa": 2.48,
           "ev_pct": -30.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 45.4,
+          "ev_estilo": -21.9
         },
         {
           "estadistica": "saques_meta",
@@ -440722,7 +443192,9 @@ const TRACKER_DATA = [
           "prob": 59.7,
           "cuota_justa": 1.67,
           "ev_pct": 22.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 54.6,
+          "ev_estilo": 11.9
         },
         {
           "estadistica": "saques_meta",
@@ -440733,7 +443205,9 @@ const TRACKER_DATA = [
           "prob": 29.0,
           "cuota_justa": 3.45,
           "ev_pct": -34.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 33.5,
+          "ev_estilo": -24.6
         },
         {
           "estadistica": "saques_meta",
@@ -440744,7 +443218,9 @@ const TRACKER_DATA = [
           "prob": 71.0,
           "cuota_justa": 1.41,
           "ev_pct": 13.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 66.5,
+          "ev_estilo": 6.4
         },
         {
           "estadistica": "saques_meta",
@@ -440755,7 +443231,9 @@ const TRACKER_DATA = [
           "prob": 19.9,
           "cuota_justa": 5.04,
           "ev_pct": -39.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 23.5,
+          "ev_estilo": -28.2
         },
         {
           "estadistica": "saques_meta",
@@ -440766,7 +443244,9 @@ const TRACKER_DATA = [
           "prob": 80.1,
           "cuota_justa": 1.25,
           "ev_pct": 7.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 76.5,
+          "ev_estilo": 2.4
         },
         {
           "estadistica": "saques_meta",
@@ -440777,7 +443257,9 @@ const TRACKER_DATA = [
           "prob": 13.0,
           "cuota_justa": 7.69,
           "ev_pct": -44.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 15.8,
+          "ev_estilo": -32.1
         },
         {
           "estadistica": "saques_meta",
@@ -440788,7 +443270,9 @@ const TRACKER_DATA = [
           "prob": 87.0,
           "cuota_justa": 1.15,
           "ev_pct": 3.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 84.2,
+          "ev_estilo": 0.2
         },
         {
           "estadistica": "saques_meta",
@@ -440799,7 +443283,9 @@ const TRACKER_DATA = [
           "prob": 8.2,
           "cuota_justa": 12.25,
           "ev_pct": -50.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 10.1,
+          "ev_estilo": -38.3
         },
         {
           "estadistica": "saques_meta",
@@ -440810,7 +443296,9 @@ const TRACKER_DATA = [
           "prob": 91.8,
           "cuota_justa": 1.09,
           "ev_pct": 1.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 89.9,
+          "ev_estilo": -1.1
         },
         {
           "estadistica": "saques_banda",
@@ -441047,7 +443535,28 @@ const TRACKER_DATA = [
           "local": 1.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.002,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 7.413,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 14.415,
+            "k": 0.02054
+          },
+          "factor": {
+            "local": 0.9581,
+            "visit": 1.0563
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "308",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -444587,7 +447096,9 @@ const TRACKER_DATA = [
           "prob": 75.2,
           "cuota_justa": 1.33,
           "ev_pct": -9.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 78.3,
+          "ev_estilo": -6.0
         },
         {
           "estadistica": "saques_meta",
@@ -444598,7 +447109,9 @@ const TRACKER_DATA = [
           "prob": 24.8,
           "cuota_justa": 4.03,
           "ev_pct": 2.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 21.7,
+          "ev_estilo": -9.9
         },
         {
           "estadistica": "saques_meta",
@@ -444609,7 +447122,9 @@ const TRACKER_DATA = [
           "prob": 67.3,
           "cuota_justa": 1.49,
           "ev_pct": -10.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 70.8,
+          "ev_estilo": -5.8
         },
         {
           "estadistica": "saques_meta",
@@ -444620,7 +447135,9 @@ const TRACKER_DATA = [
           "prob": 32.7,
           "cuota_justa": 3.06,
           "ev_pct": 2.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 29.2,
+          "ev_estilo": -8.0
         },
         {
           "estadistica": "saques_meta",
@@ -444631,7 +447148,9 @@ const TRACKER_DATA = [
           "prob": 58.9,
           "cuota_justa": 1.7,
           "ev_pct": -11.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 62.6,
+          "ev_estilo": -6.2
         },
         {
           "estadistica": "saques_meta",
@@ -444642,7 +447161,9 @@ const TRACKER_DATA = [
           "prob": 41.1,
           "cuota_justa": 2.43,
           "ev_pct": 0.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 37.4,
+          "ev_estilo": -8.3
         },
         {
           "estadistica": "saques_meta",
@@ -444653,7 +447174,9 @@ const TRACKER_DATA = [
           "prob": 50.2,
           "cuota_justa": 1.99,
           "ev_pct": -12.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 53.9,
+          "ev_estilo": -5.6
         },
         {
           "estadistica": "saques_meta",
@@ -444664,7 +447187,9 @@ const TRACKER_DATA = [
           "prob": 49.8,
           "cuota_justa": 2.01,
           "ev_pct": -0.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 46.1,
+          "ev_estilo": -7.9
         },
         {
           "estadistica": "saques_meta",
@@ -444675,7 +447200,9 @@ const TRACKER_DATA = [
           "prob": 41.8,
           "cuota_justa": 2.39,
           "ev_pct": -11.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 45.4,
+          "ev_estilo": -3.8
         },
         {
           "estadistica": "saques_meta",
@@ -444686,7 +447213,9 @@ const TRACKER_DATA = [
           "prob": 58.2,
           "cuota_justa": 1.72,
           "ev_pct": -2.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 54.6,
+          "ev_estilo": -8.7
         },
         {
           "estadistica": "saques_meta",
@@ -444697,7 +447226,9 @@ const TRACKER_DATA = [
           "prob": 33.9,
           "cuota_justa": 2.95,
           "ev_pct": -11.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 37.2,
+          "ev_estilo": -2.5
         },
         {
           "estadistica": "saques_meta",
@@ -444708,7 +447239,9 @@ const TRACKER_DATA = [
           "prob": 66.1,
           "cuota_justa": 1.51,
           "ev_pct": -4.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 62.8,
+          "ev_estilo": -8.9
         },
         {
           "estadistica": "saques_meta",
@@ -444719,7 +447252,9 @@ const TRACKER_DATA = [
           "prob": 26.9,
           "cuota_justa": 3.72,
           "ev_pct": -11.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 29.7,
+          "ev_estilo": -1.8
         },
         {
           "estadistica": "saques_meta",
@@ -444730,7 +447265,9 @@ const TRACKER_DATA = [
           "prob": 73.1,
           "cuota_justa": 1.37,
           "ev_pct": -4.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 70.3,
+          "ev_estilo": -8.7
         },
         {
           "estadistica": "saques_meta",
@@ -444741,7 +447278,9 @@ const TRACKER_DATA = [
           "prob": 20.8,
           "cuota_justa": 4.81,
           "ev_pct": -11.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 23.2,
+          "ev_estilo": -1.4
         },
         {
           "estadistica": "saques_meta",
@@ -444752,7 +447291,9 @@ const TRACKER_DATA = [
           "prob": 79.2,
           "cuota_justa": 1.26,
           "ev_pct": -4.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 76.8,
+          "ev_estilo": -7.8
         },
         {
           "estadistica": "saques_meta",
@@ -444763,7 +447304,9 @@ const TRACKER_DATA = [
           "prob": 15.7,
           "cuota_justa": 6.37,
           "ev_pct": -13.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 17.7,
+          "ev_estilo": -2.8
         },
         {
           "estadistica": "saques_meta",
@@ -444774,7 +447317,9 @@ const TRACKER_DATA = [
           "prob": 84.3,
           "cuota_justa": 1.19,
           "ev_pct": -4.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 82.3,
+          "ev_estilo": -7.0
         },
         {
           "estadistica": "saques_meta",
@@ -444785,7 +447330,9 @@ const TRACKER_DATA = [
           "prob": 84.3,
           "cuota_justa": 1.19,
           "ev_pct": -3.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 79.9,
+          "ev_estilo": -8.2
         },
         {
           "estadistica": "saques_meta",
@@ -444796,7 +447343,9 @@ const TRACKER_DATA = [
           "prob": 15.7,
           "cuota_justa": 6.36,
           "ev_pct": -21.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 20.1,
+          "ev_estilo": 0.7
         },
         {
           "estadistica": "saques_meta",
@@ -444807,7 +447356,9 @@ const TRACKER_DATA = [
           "prob": 73.9,
           "cuota_justa": 1.35,
           "ev_pct": -2.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 67.7,
+          "ev_estilo": -10.7
         },
         {
           "estadistica": "saques_meta",
@@ -444818,7 +447369,9 @@ const TRACKER_DATA = [
           "prob": 26.1,
           "cuota_justa": 3.84,
           "ev_pct": -16.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 32.3,
+          "ev_estilo": 3.5
         },
         {
           "estadistica": "saques_meta",
@@ -444829,7 +447382,9 @@ const TRACKER_DATA = [
           "prob": 61.8,
           "cuota_justa": 1.62,
           "ev_pct": 0.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 54.2,
+          "ev_estilo": -12.1
         },
         {
           "estadistica": "saques_meta",
@@ -444840,7 +447395,9 @@ const TRACKER_DATA = [
           "prob": 38.2,
           "cuota_justa": 2.62,
           "ev_pct": -15.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 45.8,
+          "ev_estilo": 1.6
         },
         {
           "estadistica": "saques_meta",
@@ -444851,7 +447408,9 @@ const TRACKER_DATA = [
           "prob": 49.3,
           "cuota_justa": 2.03,
           "ev_pct": 3.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 41.1,
+          "ev_estilo": -13.6
         },
         {
           "estadistica": "saques_meta",
@@ -444862,7 +447421,9 @@ const TRACKER_DATA = [
           "prob": 50.7,
           "cuota_justa": 1.97,
           "ev_pct": -15.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 58.9,
+          "ev_estilo": -1.7
         },
         {
           "estadistica": "saques_meta",
@@ -444873,7 +447434,9 @@ const TRACKER_DATA = [
           "prob": 37.5,
           "cuota_justa": 2.67,
           "ev_pct": 8.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 29.5,
+          "ev_estilo": -14.3
         },
         {
           "estadistica": "saques_meta",
@@ -444884,7 +447447,9 @@ const TRACKER_DATA = [
           "prob": 62.5,
           "cuota_justa": 1.6,
           "ev_pct": -13.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 70.5,
+          "ev_estilo": -2.8
         },
         {
           "estadistica": "saques_meta",
@@ -444895,7 +447460,9 @@ const TRACKER_DATA = [
           "prob": 27.2,
           "cuota_justa": 3.67,
           "ev_pct": 13.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 20.2,
+          "ev_estilo": -16.3
         },
         {
           "estadistica": "saques_meta",
@@ -444906,7 +447473,9 @@ const TRACKER_DATA = [
           "prob": 72.8,
           "cuota_justa": 1.37,
           "ev_pct": -12.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 79.8,
+          "ev_estilo": -3.4
         },
         {
           "estadistica": "saques_meta",
@@ -444917,7 +447486,9 @@ const TRACKER_DATA = [
           "prob": 19.0,
           "cuota_justa": 5.27,
           "ev_pct": 11.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 13.1,
+          "ev_estilo": -22.6
         },
         {
           "estadistica": "saques_meta",
@@ -444928,7 +447499,9 @@ const TRACKER_DATA = [
           "prob": 81.0,
           "cuota_justa": 1.23,
           "ev_pct": -10.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 86.9,
+          "ev_estilo": -3.6
         },
         {
           "estadistica": "saques_meta",
@@ -444939,7 +447512,9 @@ const TRACKER_DATA = [
           "prob": 77.0,
           "cuota_justa": 1.3,
           "ev_pct": -13.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 85.3,
+          "ev_estilo": -3.6
         },
         {
           "estadistica": "saques_meta",
@@ -444950,7 +447525,9 @@ const TRACKER_DATA = [
           "prob": 23.0,
           "cuota_justa": 4.35,
           "ev_pct": 26.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 14.7,
+          "ev_estilo": -19.0
         },
         {
           "estadistica": "saques_meta",
@@ -444961,7 +447538,9 @@ const TRACKER_DATA = [
           "prob": 65.6,
           "cuota_justa": 1.52,
           "ev_pct": -17.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 76.2,
+          "ev_estilo": -3.9
         },
         {
           "estadistica": "saques_meta",
@@ -444972,7 +447551,9 @@ const TRACKER_DATA = [
           "prob": 34.4,
           "cuota_justa": 2.91,
           "ev_pct": 25.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 23.8,
+          "ev_estilo": -13.3
         },
         {
           "estadistica": "saques_meta",
@@ -444983,7 +447564,9 @@ const TRACKER_DATA = [
           "prob": 53.5,
           "cuota_justa": 1.87,
           "ev_pct": -21.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 65.6,
+          "ev_estilo": -3.6
         },
         {
           "estadistica": "saques_meta",
@@ -444994,7 +447577,9 @@ const TRACKER_DATA = [
           "prob": 46.5,
           "cuota_justa": 2.15,
           "ev_pct": 18.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 34.4,
+          "ev_estilo": -12.2
         },
         {
           "estadistica": "saques_meta",
@@ -445005,7 +447590,9 @@ const TRACKER_DATA = [
           "prob": 41.6,
           "cuota_justa": 2.4,
           "ev_pct": -23.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 54.1,
+          "ev_estilo": -1.0
         },
         {
           "estadistica": "saques_meta",
@@ -445016,7 +447603,9 @@ const TRACKER_DATA = [
           "prob": 58.4,
           "cuota_justa": 1.71,
           "ev_pct": 11.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 45.9,
+          "ev_estilo": -12.4
         },
         {
           "estadistica": "saques_meta",
@@ -445027,7 +447616,9 @@ const TRACKER_DATA = [
           "prob": 31.0,
           "cuota_justa": 3.23,
           "ev_pct": -25.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 42.9,
+          "ev_estilo": 2.9
         },
         {
           "estadistica": "saques_meta",
@@ -445038,7 +447629,9 @@ const TRACKER_DATA = [
           "prob": 69.0,
           "cuota_justa": 1.45,
           "ev_pct": 5.6,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 57.1,
+          "ev_estilo": -12.6
         },
         {
           "estadistica": "saques_meta",
@@ -445049,7 +447642,9 @@ const TRACKER_DATA = [
           "prob": 22.1,
           "cuota_justa": 4.52,
           "ev_pct": -28.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 32.6,
+          "ev_estilo": 6.1
         },
         {
           "estadistica": "saques_meta",
@@ -445060,7 +447655,9 @@ const TRACKER_DATA = [
           "prob": 77.9,
           "cuota_justa": 1.28,
           "ev_pct": 2.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 67.4,
+          "ev_estilo": -11.8
         },
         {
           "estadistica": "saques_meta",
@@ -445071,7 +447668,9 @@ const TRACKER_DATA = [
           "prob": 15.2,
           "cuota_justa": 6.57,
           "ev_pct": -31.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 23.9,
+          "ev_estilo": 7.6
         },
         {
           "estadistica": "saques_meta",
@@ -445082,7 +447681,9 @@ const TRACKER_DATA = [
           "prob": 84.8,
           "cuota_justa": 1.18,
           "ev_pct": 0.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 76.1,
+          "ev_estilo": -10.2
         },
         {
           "estadistica": "saques_banda",
@@ -445323,7 +447924,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.082,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 9.154,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 16.236,
+            "k": 0.02085
+          },
+          "factor": {
+            "local": 0.9153,
+            "visit": 1.1325
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "309",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -448668,7 +451290,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.564,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 7.571,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 14.135,
+            "k": 0.02062
+          },
+          "factor": {
+            "local": 0.9663,
+            "visit": 0.9949
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "310",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -452772,7 +455415,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.09,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 6.803,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 13.892,
+            "k": 0.02053
+          },
+          "factor": {
+            "local": 0.863,
+            "visit": 0.9336
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "311",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -457539,7 +460203,28 @@ const TRACKER_DATA = [
           "local": 2.0,
           "visit": 1.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 5.71,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 7.778,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 13.488,
+            "k": 0.021
+          },
+          "factor": {
+            "local": 0.7953,
+            "visit": 1.0638
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "312",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -462017,7 +464702,9 @@ const TRACKER_DATA = [
           "prob": 74.7,
           "cuota_justa": 1.34,
           "ev_pct": -14.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 72.4,
+          "ev_estilo": -16.7
         },
         {
           "estadistica": "saques_meta",
@@ -462028,7 +464715,9 @@ const TRACKER_DATA = [
           "prob": 25.3,
           "cuota_justa": 3.96,
           "ev_pct": 23.9,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 27.6,
+          "ev_estilo": 35.2
         },
         {
           "estadistica": "saques_meta",
@@ -462039,7 +464728,9 @@ const TRACKER_DATA = [
           "prob": 66.4,
           "cuota_justa": 1.51,
           "ev_pct": -16.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 63.5,
+          "ev_estilo": -19.9
         },
         {
           "estadistica": "saques_meta",
@@ -462050,7 +464741,9 @@ const TRACKER_DATA = [
           "prob": 33.6,
           "cuota_justa": 2.97,
           "ev_pct": 22.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 36.5,
+          "ev_estilo": 33.1
         },
         {
           "estadistica": "saques_meta",
@@ -462061,7 +464754,9 @@ const TRACKER_DATA = [
           "prob": 57.4,
           "cuota_justa": 1.74,
           "ev_pct": -19.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 54.2,
+          "ev_estilo": -24.1
         },
         {
           "estadistica": "saques_meta",
@@ -462072,7 +464767,9 @@ const TRACKER_DATA = [
           "prob": 42.6,
           "cuota_justa": 2.35,
           "ev_pct": 19.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 45.8,
+          "ev_estilo": 28.2
         },
         {
           "estadistica": "saques_meta",
@@ -462083,7 +464780,9 @@ const TRACKER_DATA = [
           "prob": 48.3,
           "cuota_justa": 2.07,
           "ev_pct": -21.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 44.9,
+          "ev_estilo": -27.2
         },
         {
           "estadistica": "saques_meta",
@@ -462094,7 +464793,9 @@ const TRACKER_DATA = [
           "prob": 51.7,
           "cuota_justa": 1.94,
           "ev_pct": 13.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 55.1,
+          "ev_estilo": 21.2
         },
         {
           "estadistica": "saques_meta",
@@ -462105,7 +464806,9 @@ const TRACKER_DATA = [
           "prob": 39.6,
           "cuota_justa": 2.53,
           "ev_pct": -23.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 36.1,
+          "ev_estilo": -30.3
         },
         {
           "estadistica": "saques_meta",
@@ -462116,7 +464819,9 @@ const TRACKER_DATA = [
           "prob": 60.4,
           "cuota_justa": 1.66,
           "ev_pct": 9.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 63.9,
+          "ev_estilo": 16.2
         },
         {
           "estadistica": "saques_meta",
@@ -462127,7 +464832,9 @@ const TRACKER_DATA = [
           "prob": 31.6,
           "cuota_justa": 3.17,
           "ev_pct": -25.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 28.2,
+          "ev_estilo": -33.1
         },
         {
           "estadistica": "saques_meta",
@@ -462138,7 +464845,9 @@ const TRACKER_DATA = [
           "prob": 68.4,
           "cuota_justa": 1.46,
           "ev_pct": 6.1,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 71.8,
+          "ev_estilo": 11.2
         },
         {
           "estadistica": "saques_meta",
@@ -462149,7 +464858,9 @@ const TRACKER_DATA = [
           "prob": 24.5,
           "cuota_justa": 4.08,
           "ev_pct": -27.7,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 21.4,
+          "ev_estilo": -36.8
         },
         {
           "estadistica": "saques_meta",
@@ -462160,7 +464871,9 @@ const TRACKER_DATA = [
           "prob": 75.5,
           "cuota_justa": 1.32,
           "ev_pct": 2.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 78.6,
+          "ev_estilo": 6.8
         },
         {
           "estadistica": "saques_meta",
@@ -462171,7 +464884,9 @@ const TRACKER_DATA = [
           "prob": 18.5,
           "cuota_justa": 5.4,
           "ev_pct": -29.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 15.8,
+          "ev_estilo": -39.9
         },
         {
           "estadistica": "saques_meta",
@@ -462182,7 +464897,9 @@ const TRACKER_DATA = [
           "prob": 81.5,
           "cuota_justa": 1.23,
           "ev_pct": 1.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 84.2,
+          "ev_estilo": 4.4
         },
         {
           "estadistica": "saques_meta",
@@ -462193,7 +464910,9 @@ const TRACKER_DATA = [
           "prob": 13.6,
           "cuota_justa": 7.33,
           "ev_pct": -33.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 11.4,
+          "ev_estilo": -44.3
         },
         {
           "estadistica": "saques_meta",
@@ -462204,7 +464923,9 @@ const TRACKER_DATA = [
           "prob": 86.4,
           "cuota_justa": 1.16,
           "ev_pct": -0.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 88.6,
+          "ev_estilo": 1.9
         },
         {
           "estadistica": "saques_meta",
@@ -462215,7 +464936,9 @@ const TRACKER_DATA = [
           "prob": 62.5,
           "cuota_justa": 1.6,
           "ev_pct": -25.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 52.2,
+          "ev_estilo": -37.4
         },
         {
           "estadistica": "saques_meta",
@@ -462226,7 +464949,9 @@ const TRACKER_DATA = [
           "prob": 37.5,
           "cuota_justa": 2.66,
           "ev_pct": 57.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 47.8,
+          "ev_estilo": 100.8
         },
         {
           "estadistica": "saques_meta",
@@ -462237,7 +464962,9 @@ const TRACKER_DATA = [
           "prob": 48.7,
           "cuota_justa": 2.05,
           "ev_pct": -31.8,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 37.8,
+          "ev_estilo": -47.0
         },
         {
           "estadistica": "saques_meta",
@@ -462248,7 +464975,9 @@ const TRACKER_DATA = [
           "prob": 51.3,
           "cuota_justa": 1.95,
           "ev_pct": 44.6,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 62.2,
+          "ev_estilo": 75.3
         },
         {
           "estadistica": "saques_meta",
@@ -462259,7 +464988,9 @@ const TRACKER_DATA = [
           "prob": 35.9,
           "cuota_justa": 2.78,
           "ev_pct": -38.2,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 25.7,
+          "ev_estilo": -55.8
         },
         {
           "estadistica": "saques_meta",
@@ -462270,7 +465001,9 @@ const TRACKER_DATA = [
           "prob": 64.1,
           "cuota_justa": 1.56,
           "ev_pct": 31.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 74.3,
+          "ev_estilo": 52.4
         },
         {
           "estadistica": "saques_meta",
@@ -462281,7 +465014,9 @@ const TRACKER_DATA = [
           "prob": 25.1,
           "cuota_justa": 3.99,
           "ev_pct": -43.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 16.4,
+          "ev_estilo": -63.1
         },
         {
           "estadistica": "saques_meta",
@@ -462292,7 +465027,9 @@ const TRACKER_DATA = [
           "prob": 74.9,
           "cuota_justa": 1.33,
           "ev_pct": 19.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 83.6,
+          "ev_estilo": 33.8
         },
         {
           "estadistica": "saques_meta",
@@ -462303,7 +465040,9 @@ const TRACKER_DATA = [
           "prob": 16.7,
           "cuota_justa": 6.0,
           "ev_pct": -49.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 9.9,
+          "ev_estilo": -69.8
         },
         {
           "estadistica": "saques_meta",
@@ -462314,7 +465053,9 @@ const TRACKER_DATA = [
           "prob": 83.3,
           "cuota_justa": 1.2,
           "ev_pct": 11.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 90.1,
+          "ev_estilo": 20.7
         },
         {
           "estadistica": "saques_meta",
@@ -462325,7 +465066,9 @@ const TRACKER_DATA = [
           "prob": 10.6,
           "cuota_justa": 9.45,
           "ev_pct": -54.5,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 5.7,
+          "ev_estilo": -75.6
         },
         {
           "estadistica": "saques_meta",
@@ -462336,7 +465079,9 @@ const TRACKER_DATA = [
           "prob": 89.4,
           "cuota_justa": 1.12,
           "ev_pct": 6.4,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 94.3,
+          "ev_estilo": 12.3
         },
         {
           "estadistica": "saques_meta",
@@ -462347,7 +465092,9 @@ const TRACKER_DATA = [
           "prob": 6.4,
           "cuota_justa": 15.56,
           "ev_pct": -60.8,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 3.1,
+          "ev_estilo": -81.1
         },
         {
           "estadistica": "saques_meta",
@@ -462358,7 +465105,9 @@ const TRACKER_DATA = [
           "prob": 93.6,
           "cuota_justa": 1.07,
           "ev_pct": 2.9,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 96.9,
+          "ev_estilo": 6.6
         },
         {
           "estadistica": "saques_meta",
@@ -462369,7 +465118,9 @@ const TRACKER_DATA = [
           "prob": 85.5,
           "cuota_justa": 1.17,
           "ev_pct": -3.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 88.3,
+          "ev_estilo": -0.2
         },
         {
           "estadistica": "saques_meta",
@@ -462380,7 +465131,9 @@ const TRACKER_DATA = [
           "prob": 14.5,
           "cuota_justa": 6.88,
           "ev_pct": -20.0,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 11.7,
+          "ev_estilo": -35.7
         },
         {
           "estadistica": "saques_meta",
@@ -462391,7 +465144,9 @@ const TRACKER_DATA = [
           "prob": 75.6,
           "cuota_justa": 1.32,
           "ev_pct": -3.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 79.5,
+          "ev_estilo": 1.8
         },
         {
           "estadistica": "saques_meta",
@@ -462402,7 +465157,9 @@ const TRACKER_DATA = [
           "prob": 24.4,
           "cuota_justa": 4.09,
           "ev_pct": -14.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 20.5,
+          "ev_estilo": -28.4
         },
         {
           "estadistica": "saques_meta",
@@ -462413,7 +465170,9 @@ const TRACKER_DATA = [
           "prob": 63.9,
           "cuota_justa": 1.57,
           "ev_pct": -2.3,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 68.6,
+          "ev_estilo": 5.0
         },
         {
           "estadistica": "saques_meta",
@@ -462424,7 +465183,9 @@ const TRACKER_DATA = [
           "prob": 36.1,
           "cuota_justa": 2.77,
           "ev_pct": -13.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 31.4,
+          "ev_estilo": -24.6
         },
         {
           "estadistica": "saques_meta",
@@ -462435,7 +465196,9 @@ const TRACKER_DATA = [
           "prob": 51.5,
           "cuota_justa": 1.94,
           "ev_pct": 0.4,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 56.5,
+          "ev_estilo": 10.2
         },
         {
           "estadistica": "saques_meta",
@@ -462446,7 +465209,9 @@ const TRACKER_DATA = [
           "prob": 48.5,
           "cuota_justa": 2.06,
           "ev_pct": -13.7,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 43.5,
+          "ev_estilo": -22.6
         },
         {
           "estadistica": "saques_meta",
@@ -462457,7 +465222,9 @@ const TRACKER_DATA = [
           "prob": 39.6,
           "cuota_justa": 2.52,
           "ev_pct": 5.1,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 44.5,
+          "ev_estilo": 17.9
         },
         {
           "estadistica": "saques_meta",
@@ -462468,7 +465235,9 @@ const TRACKER_DATA = [
           "prob": 60.4,
           "cuota_justa": 1.66,
           "ev_pct": -12.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 55.5,
+          "ev_estilo": -19.5
         },
         {
           "estadistica": "saques_meta",
@@ -462479,7 +465248,9 @@ const TRACKER_DATA = [
           "prob": 29.2,
           "cuota_justa": 3.43,
           "ev_pct": 8.0,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 33.5,
+          "ev_estilo": 23.8
         },
         {
           "estadistica": "saques_meta",
@@ -462490,7 +465261,9 @@ const TRACKER_DATA = [
           "prob": 70.8,
           "cuota_justa": 1.41,
           "ev_pct": -11.5,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 66.5,
+          "ev_estilo": -16.8
         },
         {
           "estadistica": "saques_meta",
@@ -462501,7 +465274,9 @@ const TRACKER_DATA = [
           "prob": 20.6,
           "cuota_justa": 4.85,
           "ev_pct": 9.2,
-          "acerto": false
+          "acerto": false,
+          "prob_estilo": 24.1,
+          "ev_estilo": 27.7
         },
         {
           "estadistica": "saques_meta",
@@ -462512,7 +465287,9 @@ const TRACKER_DATA = [
           "prob": 79.4,
           "cuota_justa": 1.26,
           "ev_pct": -10.3,
-          "acerto": true
+          "acerto": true,
+          "prob_estilo": 75.9,
+          "ev_estilo": -14.2
         },
         {
           "estadistica": "saques_banda",
@@ -463369,7 +466146,28 @@ const TRACKER_DATA = [
           "local": 2.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 5.897,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.319,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 14.217,
+            "k": 0.02112
+          },
+          "factor": {
+            "local": 0.8826,
+            "visit": 1.0506
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "313",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -467894,7 +470692,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.417,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 7.822,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.239,
+            "k": 0.02053
+          },
+          "factor": {
+            "local": 0.9863,
+            "visit": 1.0202
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "314",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -471869,7 +474688,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.003,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.873,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.877,
+            "k": 0.0208
+          },
+          "factor": {
+            "local": 0.919,
+            "visit": 1.0977
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "315",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -476271,7 +479111,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 8.027,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.988,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 17.015,
+            "k": 0.02059
+          },
+          "factor": {
+            "local": 1.0473,
+            "visit": 1.1025
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "316",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -480424,7 +483285,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.264,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 9.903,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 16.167,
+            "k": 0.02156
+          },
+          "factor": {
+            "local": 0.883,
+            "visit": 1.0583
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "317",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -484695,7 +487577,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.09,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.914,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.005,
+            "k": 0.02125
+          },
+          "factor": {
+            "local": 0.8668,
+            "visit": 1.1568
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "318",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -488276,7 +491179,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 5.904,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 10.126,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 16.03,
+            "k": 0.02194
+          },
+          "factor": {
+            "local": 0.8646,
+            "visit": 1.2346
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "319",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -492251,7 +495175,28 @@ const TRACKER_DATA = [
           "local": 0.0,
           "visit": 0.0
         }
-      }
+      },
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.334,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 7.562,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 13.896,
+            "k": 0.02068
+          },
+          "factor": {
+            "local": 0.8517,
+            "visit": 1.0452
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "320",
     "reglas_d2": "hipotesis-2026-11-02",
@@ -496603,7 +499548,28 @@ const TRACKER_DATA = [
           "cuota_justa": 1.2,
           "ev_pct": -4.2
         }
-      ]
+      ],
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 7.306,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.355,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.662,
+            "k": 0.02061
+          },
+          "factor": {
+            "local": 0.9478,
+            "visit": 1.1284
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "321",
     "reglas_d2": "hipotesis-2026-11-02"
@@ -499419,7 +502385,28 @@ const TRACKER_DATA = [
           "cuota_justa": 1.2,
           "ev_pct": -1.7
         }
-      ]
+      ],
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.248,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 11.13,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 17.379,
+            "k": 0.02214
+          },
+          "factor": {
+            "local": 0.8636,
+            "visit": 1.1505
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "322",
     "reglas_d2": "hipotesis-2026-11-02"
@@ -501881,7 +504868,28 @@ const TRACKER_DATA = [
           "cuota_justa": 1.17,
           "ev_pct": -1.3
         }
-      ]
+      ],
+      "estilo": {
+        "saques_meta": {
+          "local": {
+            "mu": 6.937,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.191,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.129,
+            "k": 0.02066
+          },
+          "factor": {
+            "local": 0.9915,
+            "visit": 1.0813
+          }
+        }
+      },
+      "estilo_backfill": "2026-12-06"
     },
     "id_origen": "323",
     "reglas_d2": "hipotesis-2026-11-02"
