@@ -33,6 +33,23 @@ function _ladoKey(k,lamL,lamV){
 const GOL_GRUPO={victoria_local:'1x2',empate:'1x2',victoria_visit:'1x2',do1x:'do',dox2:'do',over15:'over',over25:'over',over35:'over',
   under25:'under',under35:'under',under45:'under',btts:'btts',over05_local:'o05',over05_visit:'o05',hcp2_des:'hcp',hcp3_des:'hcp',corners65:'cornersTot',corners75:'cornersTot'};
 
+// Patrón legible de una selección (para «qué líneas elige» cada regla). No es variable de ninguna regla.
+// pos = línea − línea promedio; línea promedio = media del modelo redondeada hacia abajo − 0.5 (media 12.3 → Over 11.5 = pos 0).
+const TIPO_LBL={remates:'Remates',remates_puerta:'A puerta',corners_equipo:'Córners'};
+const GOL_LBL={empate:'Empate',over15:'Over 1.5',over25:'Over 2.5',over35:'Over 3.5',over45:'Over 4.5',under25:'Under 2.5',under35:'Under 3.5',under45:'Under 4.5',btts:'BTTS',corners65:'Córners tot. 6.5',corners75:'Córners tot. 7.5'};
+const _rol=(lado,fav)=>lado===fav?'fav':'desfav';
+const _pos=p=>p==null?'pos ?':'pos '+(p>0?'+':'')+p;
+function _pataTxt(k,favLado,mu){
+  let m=/^(local|visit)_(remates_puerta|remates|corners_equipo)_over([\d.]+)$/.exec(k);
+  if(m){ const muE=num(((mu||{})[m[1]]||{})[m[2]]); return TIPO_LBL[m[2]]+' '+_rol(m[1],favLado)+' '+_pos(muE==null?null:Math.round(+m[3]-(Math.floor(muE)-0.5))); }
+  m=/^over05_(local|visit)$/.exec(k); if(m)return 'Over 0.5 '+_rol(m[1],favLado);
+  m=/^hcp(\d)_(local|visit|des)$/.exec(k); if(m)return 'HCP +'+m[1]+' '+(m[2]==='des'?'desfav':_rol(m[2],favLado));
+  if(k==='victoria_local'||k==='victoria_visit')return 'Gana '+_rol(k==='victoria_local'?'local':'visit',favLado);
+  if(k==='do1x'||k==='dox2')return 'DO '+_rol(k==='do1x'?'local':'visit',favLado);
+  return GOL_LBL[k]||k;
+}
+const _sg0=x=>(x>0?'+':'')+x;
+
 function expFilas(DATA){
   const rows=[];
   for(const e of DATA){
@@ -67,10 +84,10 @@ function expFilas(DATA){
       return f;
     };
     const base=(cuota,prob,ev)=>{ const c=+cuota; const p=num(prob); return {cuota:c, pimp:r4(1/c), prob:p==null?null:r4(p/100), ev:num(ev), edge:p==null?null:r4(p/100-1/c)}; };
-    const mk=(fam,grupo,sub,lado,key,it,win,extra)=>{
+    const mk=(fam,grupo,sub,lado,key,it,win,extra,patron)=>{
       const f=Object.assign(base(it.cuota,it.prob,it.ev_pct),{lamT:M.lamT,lamDif:M.lamDif,lamMax:M.lamMax,lamMin:M.lamMin,cFav:M.cFav,cO15:M.cO15,cO25:M.cO25,cBtts:M.cBtts,jornada:M.jornada,remT:(M.remL!=null&&M.remV!=null)?M.remL+M.remV:null},extra||{});
       ladoF(lado,f);
-      push({key,fam,grupo,sub,lado,liga:M.liga,cuota:+it.cuota,win,etiqueta:it.etiqueta||key,f});
+      push({key,fam,grupo,sub,lado,liga:M.liga,cuota:+it.cuota,win,etiqueta:it.etiqueta||key,f,patron:patron||null});
     };
     // 1) apuestas + watchlist (goles, por equipo, combinadas validadas)
     const items=[];
@@ -81,7 +98,7 @@ function expFilas(DATA){
       const key=k+'|'+(it.linea==null?'':it.linea);
       if(k.indexOf('+')>=0){ // combinada (COMBO o COMBINADA)
         const patas=k.split('+'); const cls=patas.map(_claseKey).sort().join('+');
-        mk('comb','comb:'+cls,'val',null,key,it,win,{nPatasEq:patas.filter(p=>/remates|corners_equipo/.test(p)).length,lift:num(it.lift)});
+        mk('comb','comb:'+cls,'val',null,key,it,win,{nPatasEq:patas.filter(p=>/remates|corners_equipo/.test(p)).length,lift:num(it.lift)},patas.map(p=>_pataTxt(p,favLado,mu)).sort().join(' + '));
         continue;
       }
       const mEq=/^(local|visit)_(remates_puerta|remates|corners_equipo)$/.exec(k);
@@ -93,23 +110,25 @@ function expFilas(DATA){
         mk('equipo','eq:'+tipo,tipo,lado,key,it,win,{linea:lin,mu:muE,gap:muE==null?null:r4(lin-muE),gapRel:muE?r4((lin-muE)/muE):null,
           posProm:promedio==null?null:r4(lin-promedio),probML:num(it.prob_ml)==null?null:r4(it.prob_ml/100),probM3:num(it.prob_m3)==null?null:r4(it.prob_m3/100),
           evML:num(it.ev_ml),evM3:num(it.ev_m3),gapML:muM==null?null:r4(lin-muM),edgeML:num(it.prob_ml)==null?null:r4(it.prob_ml/100-1/it.cuota),
-          edgeM3:num(it.prob_m3)==null?null:r4(it.prob_m3/100-1/it.cuota)});
+          edgeM3:num(it.prob_m3)==null?null:r4(it.prob_m3/100-1/it.cuota)},
+          _rol(lado,favLado)+' ('+(L?'local':'visita')+') · '+_pos(promedio==null?null:Math.round(lin-promedio)));
         continue;
       }
-      if(GOL_GRUPO[k]){ mk('goles','gol:'+GOL_GRUPO[k],k,_ladoKey(k,lamL,lamV),key,it,win); }
+      if(GOL_GRUPO[k]){ mk('goles','gol:'+GOL_GRUPO[k],k,_ladoKey(k,lamL,lamV),key,it,win,null,_pataTxt(k,favLado,mu)); }
     }
     // 2) combinadas extra (no validadas) con cuota
     for(const w of (e.combinadas_extra||[])){
       if(!w.cotizada||!num(w.cuota))continue;
       const k=w.mercado; const patas=k.split('+'); const cls=patas.map(_claseKey).sort().join('+');
-      mk('comb','comb:'+cls,'extra:'+(w.motivo||''),null,'CX|'+k,w,w.acerto==null?null:!!w.acerto,{nPatasEq:patas.filter(p=>/remates|corners_equipo/.test(p)).length,lift:num(w.lift)});
+      mk('comb','comb:'+cls,'extra:'+(w.motivo||''),null,'CX|'+k,w,w.acerto==null?null:!!w.acerto,{nPatasEq:patas.filter(p=>/remates|corners_equipo/.test(p)).length,lift:num(w.lift)},patas.map(p=>_pataTxt(p,favLado,mu)).sort().join(' + '));
     }
     // 3) remates totales y a puerta totales del partido
     for(const [blk,nom] of [[e.remates_total,'remTot'],[e.puerta_total,'pueTot']]){
       if(!blk||!blk.items)continue; const muT=num(blk.mu_total);
       for(const it of blk.items){ if(!num(it.cuota))continue;
         const lin=+it.linea;
-        mk('totales','tot:'+nom+':'+it.lado,nom,null,nom+'|'+it.lado+'|'+lin,it,it.acerto==null?null:!!it.acerto,{linea:lin,mu:muT,gap:muT==null?null:r4(lin-muT),gapRel:muT?r4((lin-muT)/muT):null,esOver:it.lado==='over'?1:0});
+        mk('totales','tot:'+nom+':'+it.lado,nom,null,nom+'|'+it.lado+'|'+lin,it,it.acerto==null?null:!!it.acerto,{linea:lin,mu:muT,gap:muT==null?null:r4(lin-muT),gapRel:muT?r4((lin-muT)/muT):null,esOver:it.lado==='over'?1:0},
+          (it.lado==='over'?'Más':'Menos')+' · línea − media '+(muT==null?'?':_sg0(Math.round(lin-muT))));
       }
     }
     // 4) estadísticas extra de Betano
@@ -123,7 +142,8 @@ function expFilas(DATA){
       mk('stats','stx:'+est+':'+(amb==='total'?'total':'equipo')+':'+it.lado,est,lado,'SX|'+est+'|'+amb+'|'+it.lado+'|'+lin,it,it.acerto==null?null:!!it.acerto,
         {linea:lin,mu:muS,gap:muS==null?null:r4(lin-muS),gapRel:muS?r4((lin-muS)/muS):null,muOppStat:muOpp,esOver:it.lado==='over'?1:0,
          posL:posL,posMax:posL==null?null:Math.max(posL,1-posL),pasT:(pasL!=null&&pasV!=null)?pasL+pasV:null,
-         faltasT:num(((sx.faltas||{}).total||{}).mu),tacklesT:num(((sx.tackles||{}).total||{}).mu)});
+         faltasT:num(((sx.faltas||{}).total||{}).mu),tacklesT:num(((sx.tackles||{}).total||{}).mu)},
+        (it.lado==='over'?'Más':'Menos')+' '+(lado?_rol(lado,favLado):'total')+' · línea '+(muS?_sg0(Math.round((lin-muS)/muS*20)*5)+' % de la media':'?'));
     }
   }
   return rows;
@@ -195,18 +215,38 @@ const sg=x=>x==null?'—':(x>=0?'+':'')+x.toFixed(2);
 const pc=(x,e)=>x==null?'—':((x>=0?'+':'')+(x*100).toFixed(1)+' %'+(e!=null&&isFinite(e)?' <span style="color:var(--text3)">±'+(e*100).toFixed(0)+'</span>':''));
 const col=x=>x==null?'':(x>0?'color:var(--green,#2e9e5b)':'color:var(--red,#d0453b)');
 
+const EXP_DESC=70, EXP_CONF=100;   // 2026-12-06, a pedido: con 70 partidos solo se descarta; con 100, veredicto
+// Desglose de lo que elige una regla: patrón de la selección (pata, favorito o no, posición de la línea) en ANTES y en PRUEBA REAL
+function expDetalle(el,cid){
+  if(!el.open)return; const box=el.querySelector('div'); if(box.dataset.ok)return;
+  const M=G.EXP_META, c=G.EXP_CAND.find(x=>x.id===cid); const rows=(G._expRows||expFilas(_DATA)).filter(r=>r.win!=null&&expCumple(c,r));
+  const m=new Map();
+  for(const r of rows){ const k=r.patron||r.etiqueta; const o=m.get(k)||{a:[],b:[]}; (r.id<=M.corte_id?o.a:o.b).push(r); m.set(k,o); }
+  const L=[...m.entries()].sort((x,y)=>(y[1].a.length+y[1].b.length)-(x[1].a.length+x[1].b.length));
+  const cel=(sel)=>{ if(!sel.length)return '<td>—</td><td></td><td></td><td></td>'; const s=expStats(sel);
+    return '<td>'+s.n+' <span style="color:var(--text3)">('+s.p+' p)</span></td><td>'+(100*s.w/s.n).toFixed(0)+' %</td><td>'+s.cm.toFixed(2)+'</td><td style="'+col(s.pl)+'">'+sg(s.pl)+' <span style="color:var(--text3)">('+(s.roi>=0?'+':'')+(100*s.roi).toFixed(0)+' %)</span></td>'; };
+  let h='<div style="font-size:10.5px;color:var(--text3);margin:4px 0">fav / desfav = equipo de mayor / menor λ final. <b>pos</b> = línea − línea promedio (media del modelo redondeada hacia abajo − 0.5: media 12.3 → Over 11.5 es pos 0; −1 = una línea más baja, más fácil). En totales y estadísticas, distancia de la línea a la media del modelo.</div>'
+    +'<table class="hm-table" style="font-size:10.5px;white-space:nowrap"><tr><th>selección</th><th colspan="4">ANTES (#001–#'+M.corte_id+')</th><th colspan="4">PRUEBA REAL</th></tr>'
+    +'<tr><th></th><th>líneas</th><th>acierto</th><th>cuota</th><th>P&L (ROI)</th><th>líneas</th><th>acierto</th><th>cuota</th><th>P&L (ROI)</th></tr>';
+  for(const [k,o] of L.slice(0,25)) h+='<tr><td>'+k+'</td>'+cel(o.a)+cel(o.b)+'</tr>';
+  if(L.length>25){ const ra=[],rb=[]; for(const [,o] of L.slice(25)){ra.push(...o.a);rb.push(...o.b);} h+='<tr><td style="color:var(--text3)">resto ('+(L.length-25)+' tipos)</td>'+cel(ra)+cel(rb)+'</tr>'; }
+  box.innerHTML=h+'</table>'; box.dataset.ok=1;
+}
+G.expDetalle=expDetalle;
+
 function renderExploracion(){
   const out=document.getElementById('exp-out'); if(!out)return;
   if(!G.EXP_CAND||!G.EXP_META){out.innerHTML='<p>No se cargó exp_candidatas.js.</p>';return;}
-  const M=G.EXP_META, C=G.EXP_CAND, META=M.meta_partidos;
-  const rows=expFilas(_DATA);
+  const M=G.EXP_META, C=G.EXP_CAND, META=EXP_CONF;
+  const rows=expFilas(_DATA); G._expRows=rows;
   const real=rows.filter(r=>r.id>M.corte_id&&r.win!=null), pend=rows.filter(r=>r.id>M.corte_id&&r.win==null);
   const nReal=new Set(real.map(r=>r.id)).size;
   const fFam=(document.getElementById('exp-fam')||{}).value||'todas', fNiv=(document.getElementById('exp-niv')||{}).value||'todos',
         fOrd=(document.getElementById('exp-ord')||{}).value||'tcomp', fCon=!!(document.getElementById('exp-con')||{}).checked;
   const res=C.map(c=>{ const sel=real.filter(r=>expCumple(c,r)); const s=expStats(sel);
     let est='en curso', ec='var(--text3)';
-    if(s.p>=META){ if(s.roi-s.roiE>0&&s.upp-s.uppE>0){est='SE SOSTIENE';ec='var(--green,#2e9e5b)';} else if(s.roi+s.roiE<0){est='DESCARTADA';ec='var(--red,#d0453b)';} else est='sin concluir'; }
+    if(s.p>=EXP_CONF){ if(s.roi-s.roiE>0&&s.upp-s.uppE>0){est='SE SOSTIENE';ec='var(--green,#2e9e5b)';} else if(s.roi+s.roiE<0){est='DESCARTADA';ec='var(--red,#d0453b)';} else est='sin concluir'; }
+    else if(s.p>=EXP_DESC&&s.roi+s.roiE<0){est='DESCARTADA';ec='var(--red,#d0453b)';}
     return {c,s,sel,est,ec}; });
   // conjunto (cada línea una sola vez)
   const juntas=(f)=>{ const m=new Map(); for(const x of res) if(f(x.c)) for(const r of x.sel) m.set(r.id+'|'+r.key,r); return expStats([...m.values()]); };
@@ -224,10 +264,11 @@ function renderExploracion(){
     +'quedó toda regla con ROI y u/partido positivos en las dos partes (búsqueda con t ≥ 1 y ≥ 8 partidos; comprobación con ≥ 4), quitando las casi repetidas. <b>Nivel A</b> = además la comprobación sola tiene t ≥ 1.645. <b>Nivel C</b> = las de ROI y P&L más altos en <b>todos</b> los partidos cerrados aunque no hayan pasado la comprobación por separado (t ≥ 1.5 sobre la muestra completa, ≥ 12 partidos; hasta 3 por mercado): lo más probable es que sean azar, y justamente por eso se dejan para que las contraste la PRUEBA REAL.</p>';
   h+='<div style="border:1px solid var(--border);border-radius:8px;padding:10px 12px;margin:0 0 12px;font-size:12px"><b>¿Cuánto de esto es azar?</b> Reglas probadas: <b>'+M.reglas_probadas.toLocaleString('es-ES')+'</b>. Con resultados simulados sin ninguna ventaja (mismos partidos, mismas cuotas, mismo acierto medio por mercado, 10 veces) el mismo procedimiento da '
     +'<b>'+Math.min(...nC)+'–'+Math.max(...nC)+'</b> candidatas (media '+avg(nC).toFixed(0)+'); con los datos reales salieron <b>'+M.real[0]+'</b>. De nivel A el azar da <b>'+Math.min(...nA)+'–'+Math.max(...nA)+'</b> (media '+avg(nA).toFixed(0)+') y los datos reales <b>'+M.real[1]+'</b>; de nivel C el azar da <b>'+Math.min(...nCC)+'–'+Math.max(...nCC)+'</b> (media '+avg(nCC).toFixed(0)+') y los datos reales <b>'+M.real[3]+'</b>. '
-    +'Es decir: <b>casi todas pueden ser azar</b>; hay algo más de lo esperable en A y en C (señal de que alguna podría ser real), pero no se puede saber cuáles. Por eso nada se apuesta: <b>la PRUEBA REAL decide</b> (partidos con id &gt; '+M.corte_id+'; meta '+META+' partidos con selección por regla; «SE SOSTIENE» = ROI − ±90 % &gt; 0 y u/partido − ±90 % &gt; 0; «DESCARTADA» = ROI + ±90 % &lt; 0). '
+    +'Es decir: <b>casi todas pueden ser azar</b>; hay algo más de lo esperable en A y en C (señal de que alguna podría ser real), pero no se puede saber cuáles. Por eso nada se apuesta: <b>la PRUEBA REAL decide</b> (partidos con id &gt; '+M.corte_id+'; con <b>'+EXP_DESC+' partidos</b> con selección por regla solo se puede <b>descartar</b> («DESCARTADA» = ROI + ±90 % &lt; 0); con <b>'+EXP_CONF+'</b> se da el veredicto («SE SOSTIENE» = ROI − ±90 % &gt; 0 y u/partido − ±90 % &gt; 0). '
+    +'Con 30–50 partidos el ±90 % ronda ±20–26 % y solo confirmaría ventajas enormes; con 100, ±14 %. <b>Comparaciones múltiples:</b> aunque ninguna regla tuviera ventaja, hasta ~5 % de las que lleguen a '+EXP_CONF+' partidos saldrían «SE SOSTIENE» por azar; una sola sostenida no prueba nada, cuenta si son bastantes más que esas o si siguen en pie con más partidos. '
     +'Reglas <b>fijadas el '+M.fecha+'</b>: no se cambian ni se agregan después de ver partidos nuevos (se generan con <code>exploracion/explorar.py</code>).</div>';
   h+='<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 8px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+Math.min(100,nReal/META*100)+'%;height:100%;background:var(--accent,#378add)"></div></div><span><b>'+nReal+'</b> partidos cerrados posteriores al #'+M.corte_id+' · '
-    +'SE SOSTIENE '+cnt('SE SOSTIENE')+' · DESCARTADA '+cnt('DESCARTADA')+' · sin concluir '+cnt('sin concluir')+' · en curso '+cnt('en curso')+'</span></div>';
+    +'SE SOSTIENE '+cnt('SE SOSTIENE')+' (esperables por azar ≈ '+Math.round(0.05*res.filter(x=>x.s.p>=EXP_CONF).length)+')' +' · DESCARTADA '+cnt('DESCARTADA')+' · sin concluir '+cnt('sin concluir')+' · en curso '+cnt('en curso')+'</span></div>';
   h+='<div style="font-size:12px;font-weight:600;margin:10px 0 4px">PRUEBA REAL — todas las candidatas juntas (cada línea cuenta una vez aunque la elijan varias)</div>';
   h+='<table class="hm-table" style="font-size:12px"><tr><th></th><th>partidos</th><th>líneas</th><th>acierto</th><th>cuota media</th><th>P&L</th><th>ROI ±90 %</th><th>u/partido ±90 %</th></tr>'+filaJ('Todas',jT)+filaJ('Nivel A',jA)+filaJ('Nivel B',jB)+filaJ('Nivel C',jC)+'</table>';
   h+='<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:12px;margin:14px 0 6px"><label><b>Familia</b> <select id="exp-fam" onchange="renderExploracion()" style="font-size:12px"><option value="todas">Todas</option>'+Object.entries(FAM).map(([k,v])=>'<option value="'+k+'"'+(k===fFam?' selected':'')+'>'+v+'</option>').join('')+'</select></label>'
@@ -242,12 +283,12 @@ function renderExploracion(){
     +'<tr><th style="'+SA+BL+'">líneas / part.</th><th style="'+SA+'">P&L búsq.</th><th style="'+SA+'">ROI búsq.</th><th style="'+SA+'">P&L comprob.</th><th style="'+SA+'">ROI comprob.</th><th style="'+SA+'">P&L total</th><th style="'+SA+'">ROI total</th>'
     +'<th style="'+SP+BL+'">part.</th><th style="'+SP+'">líneas</th><th style="'+SP+'">acierto</th><th style="'+SP+'">cuota</th><th style="'+SP+'">P&L</th><th style="'+SP+'">ROI ±90 %</th><th style="'+SP+'">u/part. ±90 %</th></tr>';
   for(const x of lista){ const c=x.c,s=x.s;
-    h+='<tr><td>'+c.id+'</td><td>'+c.nivel+'</td><td>'+grupoTxt(c.grupo)+'</td><td style="white-space:normal">'+condTxt(c)+'</td>'
+    h+='<tr><td>'+c.id+'</td><td>'+c.nivel+'</td><td>'+grupoTxt(c.grupo)+'</td><td style="white-space:normal">'+condTxt(c)+'<details ontoggle="expDetalle(this,&quot;'+c.id+'&quot;)"><summary style="cursor:pointer;font-size:11px;color:var(--accent,#378add)">qué líneas elige</summary><div></div></details></td>'
       +'<td style="'+SA+BL+'">'+c.tot.n+' / '+c.tot.p+'</td>'
       +plc(c.bus.pl,SA)+'<td style="'+SA+col(c.bus.roi)+'">'+pc(c.bus.roi)+' <span style="color:var(--text3)">('+c.bus.p+' p)</span></td>'
       +plc(c.comp.pl,SA)+'<td style="'+SA+col(c.comp.roi)+'">'+pc(c.comp.roi)+' <span style="color:var(--text3)">('+c.comp.p+' p)</span></td>'
       +'<td style="'+SA+col(c.tot.pl)+';font-weight:600">'+sg(c.tot.pl)+'</td><td style="'+SA+col(c.tot.roi)+'">'+pc(c.tot.roi,c.tot.roiE)+'</td>'
-      +'<td style="'+SP+BL+'">'+s.p+'<span style="color:var(--text3)">/'+META+'</span></td><td style="'+SP+'">'+s.n+'</td><td style="'+SP+'">'+(s.n?(100*s.w/s.n).toFixed(0)+' %':'—')+'</td><td style="'+SP+'">'+(s.cm?s.cm.toFixed(2):'—')+'</td>'
+      +'<td style="'+SP+BL+'">'+s.p+'<span style="color:var(--text3)">/'+EXP_DESC+'·'+EXP_CONF+'</span></td><td style="'+SP+'">'+s.n+'</td><td style="'+SP+'">'+(s.n?(100*s.w/s.n).toFixed(0)+' %':'—')+'</td><td style="'+SP+'">'+(s.cm?s.cm.toFixed(2):'—')+'</td>'
       +'<td style="'+SP+col(s.n?s.pl:null)+';font-weight:600">'+sg(s.n?s.pl:null)+'</td><td style="'+SP+col(s.roi)+'">'+pc(s.roi,s.roiE)+'</td><td style="'+SP+col(s.upp)+'">'+(s.upp==null?'—':sg(s.upp)+(s.uppE!=null?' <span style="color:var(--text3)">±'+s.uppE.toFixed(2)+'</span>':''))+'</td>'
       +'<td style="'+BL+'color:'+x.ec+';font-weight:600">'+x.est+'</td></tr>'; }
   h+='</table></div>';
@@ -276,7 +317,7 @@ function renderExploracion(){
 }
 
 // ── Candidata SM-E: saques de meta con la media ajustada por estilo (2026-12-06, a pedido; reglas FIJADAS antes de ver su resultado) ──
-const SM_CORTE_ID=163, SM_N=30;
+const SM_CORTE_ID=163, SM_DESC=70, SM_N=100;
 function _smLineas(est){
   const L=[];
   for(const e of _DATA){ const sx=e.stats_extra; if(!sx||!sx.items)continue; const id=parseInt(e.id,10);
@@ -311,7 +352,7 @@ function _smRender(M){
     +'La versión con estilo multiplica esa media por un factor fijo según la posesión, los remates y el xG previos de los dos equipos y según quién es local (coeficientes ajustados el 2026-12-06 con 806 equipo-partido de SofaScore; fuera de muestra bajó el error '+(E?E.mejora_estilo.toFixed(1):'~8')+' % y mejoró en 4 de 5 bloques de tiempo y en 4 de 5 ligas). '
     +'Regla de lectura del factor: el local y el equipo con más xG hacen menos saques de meta (el rival remata menos). La media con estilo se guarda aparte (<code>stats_extra.estilo</code>, <code>prob_estilo</code> / <code>ev_estilo</code> en cada línea): <b>no cambia ninguna probabilidad ni apuesta</b>. '
     +'Los partidos #001–#'+SM_CORTE_ID+' se rellenaron con datos anteriores a cada partido (la media vigente recalculada coincide con la guardada en los 60), pero los coeficientes se ajustaron con datos que incluyen esos partidos: esa fila es optimista. '
-    +'<b>Reglas fijadas antes de ver su resultado con cuotas</b>; prueba real = id &gt; '+SM_CORTE_ID+', meta '+SM_N+' partidos con líneas de saques de meta (Betano no siempre las publica). Se sostiene si SM-E1 cumple ROI − ±90 % &gt; 0 y u/partido − ±90 % &gt; 0 y le gana a la referencia vigente.</p>';
+    +'<b>Reglas fijadas antes de ver su resultado con cuotas</b>; prueba real = id &gt; '+SM_CORTE_ID+', con '+SM_DESC+' partidos con líneas de saques de meta (Betano no siempre las publica) solo se puede descartar (ROI + ±90 % &lt; 0); con '+SM_N+', veredicto. Se sostiene si SM-E1 cumple ROI − ±90 % &gt; 0 y u/partido − ±90 % &gt; 0 y le gana a la referencia vigente.</p>';
   h+='<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 8px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+Math.min(100,nReal/SM_N*100)+'%;height:100%;background:var(--accent,#378add)"></div></div><span><b>'+nReal+'</b> de '+SM_N+' partidos con saques de meta cerrados posteriores al #'+SM_CORTE_ID+'</span></div>';
   h+='<div style="font-size:12px;font-weight:600;margin:8px 0 4px">PRUEBA REAL (id &gt; '+SM_CORTE_ID+')</div>'+tabla(true)+cal(true);
   h+='<div style="font-size:12px;font-weight:600;margin:12px 0 4px">Partidos #001–#'+SM_CORTE_ID+' (optimista)</div>'+tabla(false)+cal(false);
@@ -319,7 +360,7 @@ function _smRender(M){
 }
 // ── Candidata TK-N: tackles con la media corregida por el NIVEL reciente de la liga (2026-12-06, a pedido; reglas FIJADAS) ──
 // prob_estilo / ev_estilo de las líneas de tackles = media vigente × (media de los últimos 100 equipo-partido de la liga ÷ base de 400).
-const TK_CORTE_ID=163, TK_N=30;
+const TK_CORTE_ID=163, TK_DESC=70, TK_N=100;
 function _tkRender(){
   const L=_smLineas('tackles'), Lc=L.filter(x=>x.win!=null);
   const reglas=[
@@ -345,7 +386,7 @@ function _tkRender(){
     +'La corrección multiplica la media por (media de los últimos <b>100</b> equipo-partido de la liga ÷ base); N se eligió con el 60 % más antiguo de 806 equipo-partido de SofaScore y en el 40 % más nuevo bajó el error 1.5 % (deviance), con 4 de 6 bloques de tiempo y 3 de 5 ligas a favor: <b>mejora chica e irregular</b>. '
     +'Con las cuotas del d2 (#001–#'+TK_CORTE_ID+', 52 partidos) predijo mejor que la cuota (tabla de probabilidad abajo), pero en ese tramo casi todo «Más» ganó: la casa también iba atrasada, así que el modelo puede no estar aportando nada que no dé apostar «Más» a ciegas. Por eso las reglas se comparan con esos controles. '
     +'Se guarda aparte (<code>stats_extra.estilo.tackles</code>, <code>prob_estilo</code> / <code>ev_estilo</code>): <b>no cambia ninguna probabilidad ni apuesta</b>. N y k fijados el 2026-12-06 (<code>exploracion/tackles_nivel.py</code>). '
-    +'<b>Las reglas se escribieron después de mirar #001–#'+TK_CORTE_ID+'</b> (esa fila es optimista); prueba real = id &gt; '+TK_CORTE_ID+', meta '+TK_N+' partidos con líneas de tackles. Se sostiene si TK-N1 cumple ROI − ±90 % &gt; 0 y u/partido − ±90 % &gt; 0, le gana a la referencia vigente <b>y al control «una línea Más por partido»</b>, y la P con nivel sigue con menor Brier que la cuota.</p>';
+    +'<b>Las reglas se escribieron después de mirar #001–#'+TK_CORTE_ID+'</b> (esa fila es optimista); prueba real = id &gt; '+TK_CORTE_ID+', con '+TK_DESC+' partidos con líneas de tackles solo se puede descartar (ROI + ±90 % &lt; 0); con '+TK_N+', veredicto. Se sostiene si TK-N1 cumple ROI − ±90 % &gt; 0 y u/partido − ±90 % &gt; 0, le gana a la referencia vigente <b>y al control «una línea Más por partido»</b>, y la P con nivel sigue con menor Brier que la cuota.</p>';
   h+='<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 8px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+Math.min(100,nReal/TK_N*100)+'%;height:100%;background:var(--accent,#378add)"></div></div><span><b>'+nReal+'</b> de '+TK_N+' partidos con tackles cerrados posteriores al #'+TK_CORTE_ID+'</span></div>';
   h+='<div style="font-size:12px;font-weight:600;margin:8px 0 4px">PRUEBA REAL (id &gt; '+TK_CORTE_ID+')</div>'+tabla(true)+cal(true);
   h+='<div style="font-size:12px;font-weight:600;margin:12px 0 4px">Partidos #001–#'+TK_CORTE_ID+' (optimista)</div>'+tabla(false)+cal(false);
