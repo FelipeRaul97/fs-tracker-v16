@@ -262,6 +262,7 @@ function renderExploracion(){
     h+='</details>';
   }
   h+=_smRender(M);
+  h+=_tkRender();
   // estilo y estadísticas
   const E=G.EXP_ESTILO||{};
   const VE={pos:'posesión propia',posR:'posesión del rival',rem:'remates propios',remR:'remates que concede el rival',xg:'xG propio',xgR:'xG que concede el rival',loc:'local'};
@@ -276,10 +277,10 @@ function renderExploracion(){
 
 // ── Candidata SM-E: saques de meta con la media ajustada por estilo (2026-12-06, a pedido; reglas FIJADAS antes de ver su resultado) ──
 const SM_CORTE_ID=163, SM_N=30;
-function _smLineas(){
+function _smLineas(est){
   const L=[];
   for(const e of _DATA){ const sx=e.stats_extra; if(!sx||!sx.items)continue; const id=parseInt(e.id,10);
-    for(const it of sx.items){ if(it.estadistica!=='saques_meta'||it.prob_estilo==null||!it.cuota)continue;
+    for(const it of sx.items){ if(it.estadistica!==(est||'saques_meta')||it.prob_estilo==null||!it.cuota)continue;
       L.push({id,key:it.ambito+'|'+it.lado+'|'+it.linea,amb:it.ambito,lado:it.lado,linea:it.linea,cuota:+it.cuota,p:it.prob/100,pe:it.prob_estilo/100,ev:it.ev_pct,eve:it.ev_estilo,win:it.acerto==null?null:!!it.acerto}); } }
   return L;
 }
@@ -314,6 +315,40 @@ function _smRender(M){
   h+='<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 8px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+Math.min(100,nReal/SM_N*100)+'%;height:100%;background:var(--accent,#378add)"></div></div><span><b>'+nReal+'</b> de '+SM_N+' partidos con saques de meta cerrados posteriores al #'+SM_CORTE_ID+'</span></div>';
   h+='<div style="font-size:12px;font-weight:600;margin:8px 0 4px">PRUEBA REAL (id &gt; '+SM_CORTE_ID+')</div>'+tabla(true)+cal(true);
   h+='<div style="font-size:12px;font-weight:600;margin:12px 0 4px">Partidos #001–#'+SM_CORTE_ID+' (optimista)</div>'+tabla(false)+cal(false);
+  return h;
+}
+// ── Candidata TK-N: tackles con la media corregida por el NIVEL reciente de la liga (2026-12-06, a pedido; reglas FIJADAS) ──
+// prob_estilo / ev_estilo de las líneas de tackles = media vigente × (media de los últimos 100 equipo-partido de la liga ÷ base de 400).
+const TK_CORTE_ID=163, TK_N=30;
+function _tkRender(){
+  const L=_smLineas('tackles'), Lc=L.filter(x=>x.win!=null);
+  const reglas=[
+    ['TK-N1 · principal: EV con nivel &gt; 0 (una línea por partido y ámbito, mayor EV×P con nivel)',L=>_smElegir(L,x=>x.eve>0,'eve','pe')],
+    ['TK-N2 · solo lo que agrega el nivel: EV con nivel &gt; 0 y EV vigente ≤ 0',L=>_smElegir(L,x=>x.eve>0&&x.ev<=0,'eve','pe')],
+    ['TK-N3 · solo «Más» del total: EV con nivel &gt; 0 (una línea por partido)',L=>_smElegir(L,x=>x.amb==='total'&&x.lado==='over'&&x.eve>0,'eve','pe')],
+    ['referencia · modelo vigente: EV &gt; 0 (misma forma de elegir)',L=>_smElegir(L,x=>x.ev>0,'ev','p')],
+    ['control · todas las líneas «Más»',L=>L.filter(x=>x.lado==='over')],
+    ['control · una línea «Más» por partido y ámbito, la de cuota más cercana a 1.90',L=>{ const m=new Map(); for(const x of L){ if(x.lado!=='over')continue; const k=x.id+'|'+x.amb, d=Math.abs(x.cuota-1.9), o=m.get(k); if(!o||d<o.d)m.set(k,{x,d}); } return [...m.values()].map(o=>o.x); }],
+    ['control · todas las líneas «Menos»',L=>L.filter(x=>x.lado==='under')]];
+  const fila=(nom,s)=>'<tr><td style="white-space:normal">'+nom+'</td><td>'+s.p+'</td><td>'+s.n+'</td><td>'+(s.n?(100*s.w/s.n).toFixed(0)+' %':'—')+'</td><td>'+(s.cm?s.cm.toFixed(2):'—')+'</td><td style="'+col(s.n?s.pl:null)+'">'+sg(s.n?s.pl:null)+'</td><td style="'+col(s.roi)+'">'+pc(s.roi,s.roiE)+'</td><td style="'+col(s.upp)+'">'+(s.upp==null?'—':sg(s.upp)+(s.uppE!=null?' <span style="color:var(--text3)">±'+s.uppE.toFixed(2)+'</span>':''))+'</td></tr>';
+  const cab='<tr><th>regla</th><th>partidos</th><th>líneas</th><th>acierto</th><th>cuota</th><th>P&L</th><th>ROI ±90 %</th><th>u/partido ±90 %</th></tr>';
+  const tabla=real=>{ const sub=Lc.filter(x=>real?x.id>TK_CORTE_ID:x.id<=TK_CORTE_ID); return '<table class="hm-table" style="font-size:12px">'+cab+reglas.map(([n,f])=>fila(n,expStats(f(sub)))).join('')+'</table>'; };
+  const cal=real=>{ const O=Lc.filter(x=>x.lado==='over'&&(real?x.id>TK_CORTE_ID:x.id<=TK_CORTE_ID)); if(!O.length)return '<p style="font-size:12px;color:var(--text3)">Sin líneas cerradas todavía.</p>';
+    const y=x=>x.win?1:0, cl=q=>Math.min(0.999,Math.max(0.001,q));
+    const fuentes=[['modelo vigente',x=>x.p],['con nivel de la liga',x=>x.pe],['cuota (1/cuota ÷ 1.06)',x=>1/x.cuota/1.06]];
+    return '<table class="hm-table" style="font-size:12px"><tr><th>probabilidad de «Más»</th><th>líneas</th><th>P media</th><th>acierto real</th><th>Brier ×100</th><th>log-loss</th></tr>'
+      +fuentes.map(([n,f])=>{ const N=O.length, pm=O.reduce((a,x)=>a+f(x),0)/N, ac=O.reduce((a,x)=>a+y(x),0)/N, br=O.reduce((a,x)=>a+Math.pow(f(x)-y(x),2),0)/N, ll=-O.reduce((a,x)=>a+(y(x)?Math.log(cl(f(x))):Math.log(1-cl(f(x)))),0)/N;
+        return '<tr><td>'+n+'</td><td>'+N+'</td><td>'+(100*pm).toFixed(1)+' %</td><td>'+(100*ac).toFixed(1)+' %</td><td>'+(100*br).toFixed(2)+'</td><td>'+ll.toFixed(4)+'</td></tr>'; }).join('')+'</table>'; };
+  const nReal=new Set(Lc.filter(x=>x.id>TK_CORTE_ID).map(x=>x.id)).size;
+  let h='<div style="font-size:13px;font-weight:700;margin:22px 0 4px">Candidata TK-N — tackles con la media corregida por el nivel reciente de la liga</div>';
+  h+='<p style="font-size:12px;color:var(--text3);margin:0 0 6px">El modelo vigente usa como nivel de la liga la media de sus últimos 400 equipo-partido (casi toda la temporada). Los tackles vienen subiendo y esa base va atrasada: en los partidos más recientes el real superó a la media del modelo en ~0.9 tackles por equipo. '
+    +'La corrección multiplica la media por (media de los últimos <b>100</b> equipo-partido de la liga ÷ base); N se eligió con el 60 % más antiguo de 806 equipo-partido de SofaScore y en el 40 % más nuevo bajó el error 1.5 % (deviance), con 4 de 6 bloques de tiempo y 3 de 5 ligas a favor: <b>mejora chica e irregular</b>. '
+    +'Con las cuotas del d2 (#001–#'+TK_CORTE_ID+', 52 partidos) predijo mejor que la cuota (tabla de probabilidad abajo), pero en ese tramo casi todo «Más» ganó: la casa también iba atrasada, así que el modelo puede no estar aportando nada que no dé apostar «Más» a ciegas. Por eso las reglas se comparan con esos controles. '
+    +'Se guarda aparte (<code>stats_extra.estilo.tackles</code>, <code>prob_estilo</code> / <code>ev_estilo</code>): <b>no cambia ninguna probabilidad ni apuesta</b>. N y k fijados el 2026-12-06 (<code>exploracion/tackles_nivel.py</code>). '
+    +'<b>Las reglas se escribieron después de mirar #001–#'+TK_CORTE_ID+'</b> (esa fila es optimista); prueba real = id &gt; '+TK_CORTE_ID+', meta '+TK_N+' partidos con líneas de tackles. Se sostiene si TK-N1 cumple ROI − ±90 % &gt; 0 y u/partido − ±90 % &gt; 0, le gana a la referencia vigente <b>y al control «una línea Más por partido»</b>, y la P con nivel sigue con menor Brier que la cuota.</p>';
+  h+='<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 8px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+Math.min(100,nReal/TK_N*100)+'%;height:100%;background:var(--accent,#378add)"></div></div><span><b>'+nReal+'</b> de '+TK_N+' partidos con tackles cerrados posteriores al #'+TK_CORTE_ID+'</span></div>';
+  h+='<div style="font-size:12px;font-weight:600;margin:8px 0 4px">PRUEBA REAL (id &gt; '+TK_CORTE_ID+')</div>'+tabla(true)+cal(true);
+  h+='<div style="font-size:12px;font-weight:600;margin:12px 0 4px">Partidos #001–#'+TK_CORTE_ID+' (optimista)</div>'+tabla(false)+cal(false);
   return h;
 }
 G.renderExploracion=renderExploracion;
