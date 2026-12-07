@@ -234,15 +234,22 @@ function renderExploracion(){
     +'<label><b>Nivel</b> <select id="exp-niv" onchange="renderExploracion()" style="font-size:12px">'+[['todos','A, B y C'],['A','A'],['B','B'],['C','C']].map(([k,v])=>'<option value="'+k+'"'+(k===fNiv?' selected':'')+'>'+v+'</option>').join('')+'</select></label>'
     +'<label><b>Orden</b> <select id="exp-ord" onchange="renderExploracion()" style="font-size:12px">'+[['tcomp','fuerza en la comprobación'],['upp','PRUEBA REAL: u/partido'],['p','PRUEBA REAL: partidos'],['id','id']].map(([k,v])=>'<option value="'+k+'"'+(k===fOrd?' selected':'')+'>'+v+'</option>').join('')+'</select></label>'
     +'<label><input type="checkbox" id="exp-con" onchange="renderExploracion()"'+(fCon?' checked':'')+'> solo con partidos en PRUEBA REAL</label><span style="color:var(--text3)">'+lista.length+' de '+C.length+' candidatas</span></div>';
-  h+='<div style="overflow-x:auto"><table class="hm-table" style="font-size:11.5px;white-space:nowrap"><tr><th rowspan="2">id</th><th rowspan="2">niv.</th><th rowspan="2">mercado</th><th rowspan="2" style="white-space:normal;min-width:260px">condiciones</th>'
-    +'<th colspan="3" style="text-align:center">antes (#001–#'+M.corte_id+')</th><th colspan="7" style="text-align:center">PRUEBA REAL (id &gt; '+M.corte_id+')</th><th rowspan="2">estado</th></tr>'
-    +'<tr><th>líneas / part.</th><th>ROI búsqueda</th><th>ROI comprob.</th><th>part.</th><th>líneas</th><th>acierto</th><th>cuota</th><th>P&L</th><th>ROI ±90 %</th><th>u/part. ±90 %</th></tr>';
+  // ANTES (gris) y PRUEBA REAL (azul) separados por color de fondo y un borde grueso al empezar cada bloque
+  const SA='background:rgba(127,127,127,.13);', SP='background:rgba(55,138,221,.16);', BL='border-left:3px solid var(--text2,#666);';
+  const plc=(v,ex)=>'<td style="'+ex+col(v)+'">'+sg(v)+'</td>';
+  h+='<div style="overflow-x:auto"><table class="hm-table" style="font-size:11.5px;white-space:nowrap"><tr><th rowspan="2">id</th><th rowspan="2">niv.</th><th rowspan="2">mercado</th><th rowspan="2" style="white-space:normal;min-width:240px">condiciones</th>'
+    +'<th colspan="7" style="text-align:center;'+SA+BL+'">ANTES · partidos #001–#'+M.corte_id+' (donde se encontró la regla)</th><th colspan="7" style="text-align:center;'+SP+BL+'">PRUEBA REAL · partidos con id &gt; '+M.corte_id+'</th><th rowspan="2" style="'+BL+'">estado</th></tr>'
+    +'<tr><th style="'+SA+BL+'">líneas / part.</th><th style="'+SA+'">P&L búsq.</th><th style="'+SA+'">ROI búsq.</th><th style="'+SA+'">P&L comprob.</th><th style="'+SA+'">ROI comprob.</th><th style="'+SA+'">P&L total</th><th style="'+SA+'">ROI total</th>'
+    +'<th style="'+SP+BL+'">part.</th><th style="'+SP+'">líneas</th><th style="'+SP+'">acierto</th><th style="'+SP+'">cuota</th><th style="'+SP+'">P&L</th><th style="'+SP+'">ROI ±90 %</th><th style="'+SP+'">u/part. ±90 %</th></tr>';
   for(const x of lista){ const c=x.c,s=x.s;
     h+='<tr><td>'+c.id+'</td><td>'+c.nivel+'</td><td>'+grupoTxt(c.grupo)+'</td><td style="white-space:normal">'+condTxt(c)+'</td>'
-      +'<td>'+c.tot.n+' / '+c.tot.p+'</td><td style="'+col(c.bus.roi)+'">'+pc(c.bus.roi)+' <span style="color:var(--text3)">('+c.bus.p+' p)</span></td><td style="'+col(c.comp.roi)+'">'+pc(c.comp.roi)+' <span style="color:var(--text3)">('+c.comp.p+' p)</span></td>'
-      +'<td>'+s.p+'<span style="color:var(--text3)">/'+META+'</span></td><td>'+s.n+'</td><td>'+(s.n?(100*s.w/s.n).toFixed(0)+' %':'—')+'</td><td>'+(s.cm?s.cm.toFixed(2):'—')+'</td>'
-      +'<td style="'+col(s.n?s.pl:null)+'">'+sg(s.n?s.pl:null)+'</td><td style="'+col(s.roi)+'">'+pc(s.roi,s.roiE)+'</td><td style="'+col(s.upp)+'">'+(s.upp==null?'—':sg(s.upp)+(s.uppE!=null?' <span style="color:var(--text3)">±'+s.uppE.toFixed(2)+'</span>':''))+'</td>'
-      +'<td style="color:'+x.ec+';font-weight:600">'+x.est+'</td></tr>'; }
+      +'<td style="'+SA+BL+'">'+c.tot.n+' / '+c.tot.p+'</td>'
+      +plc(c.bus.pl,SA)+'<td style="'+SA+col(c.bus.roi)+'">'+pc(c.bus.roi)+' <span style="color:var(--text3)">('+c.bus.p+' p)</span></td>'
+      +plc(c.comp.pl,SA)+'<td style="'+SA+col(c.comp.roi)+'">'+pc(c.comp.roi)+' <span style="color:var(--text3)">('+c.comp.p+' p)</span></td>'
+      +'<td style="'+SA+col(c.tot.pl)+';font-weight:600">'+sg(c.tot.pl)+'</td><td style="'+SA+col(c.tot.roi)+'">'+pc(c.tot.roi,c.tot.roiE)+'</td>'
+      +'<td style="'+SP+BL+'">'+s.p+'<span style="color:var(--text3)">/'+META+'</span></td><td style="'+SP+'">'+s.n+'</td><td style="'+SP+'">'+(s.n?(100*s.w/s.n).toFixed(0)+' %':'—')+'</td><td style="'+SP+'">'+(s.cm?s.cm.toFixed(2):'—')+'</td>'
+      +'<td style="'+SP+col(s.n?s.pl:null)+';font-weight:600">'+sg(s.n?s.pl:null)+'</td><td style="'+SP+col(s.roi)+'">'+pc(s.roi,s.roiE)+'</td><td style="'+SP+col(s.upp)+'">'+(s.upp==null?'—':sg(s.upp)+(s.uppE!=null?' <span style="color:var(--text3)">±'+s.uppE.toFixed(2)+'</span>':''))+'</td>'
+      +'<td style="'+BL+'color:'+x.ec+';font-weight:600">'+x.est+'</td></tr>'; }
   h+='</table></div>';
   // partidos pendientes: qué elige cada candidata
   const pidx=[...new Set(pend.map(r=>r.id))].sort((a,b)=>a-b);
