@@ -5594,13 +5594,13 @@ const HIP_LBL={H1:'Over 1.5 · λ total ≥ 3.0',H2:'Over 2.5 · λ total ≥ 3.
 // Patrón = favorito o no (mayor λ final; empate: local) · lado · pos = línea − línea promedio (media del engine redondeada hacia abajo − 0.5).
 let _DES=null; const _DES_STORE={};
 function _desIni(){ _DES=[]; }
-function _desFin(key,corte){ const D=_DES||[]; _DES=null; const m=new Map();
-  D.forEach(([lbl,lst])=>{ const n=lbl.replace(/<span[^>]*>\s*·[^<]*<\/span>/g,'').replace(/<[^>]+>/g,'').replace(/\s*\(#\d+[–-]#\d+\)/g,'').replace(/\s*—\s*PRUEBA REAL/,'').trim();
+function _desFin(key,corte,opt){ const D=_DES||[]; _DES=null; const m=new Map();
+  D.forEach(([lbl,lst])=>{ const n=lbl.replace(/<span[^>]*>\s*·[^<]*<\/span>/g,'').replace(/<[^>]+>/g,'').replace(/\s*\(#\d+[–-]#\d+\)/g,'').replace(/\s*—\s*PRUEBA REAL/,'').replace(/\s*·\s*(SE SOSTIENE|DESCARTADA|sin concluir)\s*$/,'').trim();
     if(/todas las líneas/.test(n)) return; m.set(n,(m.get(n)||[]).concat(lst)); });
-  return _desHtml(key,corte,[...m.entries()].map(([n,l])=>[n,[...new Set(l)]])); }
-function _desHtml(key,corte,reglas){
-  _DES_STORE[key]={corte,reglas};
-  return '<details style="margin:6px 0 14px" ontoggle="if(this.open)_desPintar(\''+key+'\',0)"><summary style="cursor:pointer;font-size:12px;color:var(--accent,#378add)">Qué líneas elige cada regla (favorito o no, lado y posición de la línea)</summary><div id="des-'+key+'"></div></details>'; }
+  return _desHtml(key,corte,[...m.entries()].map(([n,l])=>[n,[...new Set(l)]]),opt); }
+function _desHtml(key,corte,reglas,opt){      // opt: {pat: función que da el patrón de una línea, nota, titulo}
+  opt=opt||{}; _DES_STORE[key]={corte,reglas,pat:opt.pat||null,nota:opt.nota||null};
+  return '<details style="margin:6px 0 14px" ontoggle="if(this.open)_desPintar(\''+key+'\',0)"><summary style="cursor:pointer;font-size:12px;color:var(--accent,#378add)">'+(opt.titulo||'Qué líneas elige cada regla (favorito o no, lado y posición de la línea)')+'</summary><div id="des-'+key+'"></div></details>'; }
 function _desPat(x,idx){
   const a=x.a||null, mk=(a&&a.mercado)||'';
   const lado=x.lado||(mk?(mk.startsWith('local')?'local':'visit'):null), mc=x.merc||(mk?mk.replace(/^(local|visit)_/,''):null);
@@ -5612,15 +5612,15 @@ function _desPat(x,idx){
 }
 function _desPintar(key,i){
   const S=_DES_STORE[key], box=document.getElementById('des-'+key); if(!S||!box) return; i=+i||0;
-  const idx=new Map(_DATA.map(p=>[+p.id,p])), R=S.reglas[i]; if(!R){ box.innerHTML='<p style="font-size:12px;color:var(--text3)">Sin líneas cerradas.</p>'; return; }
+  const idx=new Map(_DATA.map(p=>[+p.id,p])), R0=S.reglas[i], R=R0&&[R0[0],R0[1].filter(x=>x.win!=null)];   // solo líneas resueltas if(!R){ box.innerHTML='<p style="font-size:12px;color:var(--text3)">Sin líneas cerradas.</p>'; return; }
   const st=l=>{ if(!l.length) return '<td class="num" style="color:var(--text3)">—</td><td></td><td></td><td></td>';
     const pl=l.reduce((t,x)=>t+(x.win?x.cuota-1:-1),0), w=l.filter(x=>x.win).length, np=new Set(l.map(x=>x.id)).size, cm=l.reduce((t,x)=>t+x.cuota,0)/l.length;
     return '<td class="num">'+l.length+' <span style="color:var(--text3)">('+np+' p)</span></td><td class="num">'+Math.round(100*w/l.length)+'%</td><td class="num">'+cm.toFixed(2)+'</td><td class="num '+(pl>=0?'pl-pos':'pl-neg')+'">'+(pl>=0?'+':'')+pl.toFixed(2)+' <span style="color:var(--text3)">('+(pl>=0?'+':'')+Math.round(100*pl/l.length)+'%)</span></td>'; };
-  const m=new Map(); R[1].forEach(x=>{ const k=_desPat(x,idx), o=m.get(k)||{a:[],b:[]}; (x.id<=S.corte?o.a:o.b).push(x); m.set(k,o); });
+  const m=new Map(); R[1].forEach(x=>{ const k=(S.pat||_desPat)(x,idx), o=m.get(k)||{a:[],b:[]}; (x.id<=S.corte?o.a:o.b).push(x); m.set(k,o); });
   const L=[...m.entries()].sort((x,y)=>(y[1].a.length+y[1].b.length)-(x[1].a.length+x[1].b.length));
   const cn=String(S.corte).padStart(3,'0');
   let h='<div style="display:flex;gap:8px;align-items:center;font-size:12px;margin:6px 0"><b>Regla</b> <select onchange="_desPintar(\''+key+'\',this.value)" style="font-size:12px;max-width:720px">'+S.reglas.map((r,j)=>'<option value="'+j+'"'+(j===i?' selected':'')+'>'+r[0]+'</option>').join('')+'</select></div>'
-    +'<p style="font-size:11px;color:var(--text3);margin:0 0 6px">fav / desfav = equipo de mayor / menor λ final. <b>pos</b> = línea − línea promedio (media del engine redondeada hacia abajo − 0.5: media 12.3 → Over 11.5 es pos 0; −1 = una línea más baja, más fácil; +1 = una más alta). Solo describe lo que la regla ya elige: no cambia la regla.</p>'
+    +'<p style="font-size:11px;color:var(--text3);margin:0 0 6px">'+(S.nota||'fav / desfav = equipo de mayor / menor λ final. <b>pos</b> = línea − línea promedio (media del engine redondeada hacia abajo − 0.5: media 12.3 → Over 11.5 es pos 0; −1 = una línea más baja, más fácil; +1 = una más alta).')+' Solo describe lo que la regla ya elige: no cambia la regla.</p>'
     +'<div class="table-wrap table-wrap-scroll"><table class="hm-table" style="font-size:12px"><thead><tr><th style="text-align:left">Selección</th><th colspan="4">ANTES (#001–#'+cn+')</th><th colspan="4">PRUEBA REAL (#'+String(S.corte+1).padStart(3,'0')+' en adelante)</th></tr>'
     +'<tr><th></th><th class="num">Líneas</th><th class="num">Acierto</th><th class="num">Cuota</th><th class="num">P&amp;L (ROI)</th><th class="num">Líneas</th><th class="num">Acierto</th><th class="num">Cuota</th><th class="num">P&amp;L (ROI)</th></tr></thead><tbody>';
   L.forEach(([k,o])=>{ h+='<tr><td style="text-align:left">'+k+'</td>'+st(o.a)+st(o.b)+'</tr>'; });
@@ -7233,7 +7233,7 @@ function _stxCandLista(est,lado,reg){
     const its=sx.items.filter(i=>i.estadistica===est&&i.ambito==='total'&&i.lado===lado);
     const mu=sx.mu&&sx.mu[est]&&sx.mu[est].total?+sx.mu[est].total.mu:null;
     const c=_stxCandElige(its,reg,mu,est,lado); if(!c) return;
-    L.push({id:+p.id,cuota:+c.cuota,win:c.acerto==null?null:!!c.acerto,linea:+c.linea}); });
+    L.push({id:+p.id,cuota:+c.cuota,win:c.acerto==null?null:!!c.acerto,linea:+c.linea,mu,est,sl:lado}); });
   return L;
 }
 function _stxCandChip(lst){
@@ -7243,7 +7243,14 @@ function _stxCandChip(lst){
   if(s.roi+s.moe<0) return ' <b class="pl-neg" style="font-size:11px">· DESCARTADA</b>';
   return ' <span style="font-size:11px;color:var(--text3)">· sin concluir</span>';
 }
+// Patrón del desglose de ⑧: distancia de la línea elegida a la media del modelo (total del partido), en unidades de la estadística.
+function _stxPat(x){
+  if(x.mu==null) return 'sin media del modelo';
+  const d=Math.round(+x.linea-x.mu), fac=x.sl==='over'?d<0:d>0;
+  return 'línea − media '+(d>0?'+':'')+d+(d===0?' (en la media)':(fac?' (más fácil que la media)':' (más difícil que la media)'));
+}
 function _stxCandHtml(){
+  _desIni();
   const tabla=(real)=>{
     const f=l=>l.filter(x=>real?x.id>STX_CAND_CORTE_ID:x.id<=STX_CAND_CORTE_ID);
     let h='';
@@ -7258,7 +7265,9 @@ function _stxCandHtml(){
     +'<b>Ojo:</b> en #107–#'+STX_CAND_CORTE_ID+' los tackles por partido subieron de ~33 a ~37 en todas las ligas y las líneas seguían el historial; si ese cambio se mantiene o se revierte, el ROI de Tackles «Más» lo refleja, así que compárese siempre con el control «Menos». Solo medición: nunca PICK, REMATE ni COMBO.</p>'
     +'<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 8px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+Math.min(100,nReal/STX_N*100)+'%;height:100%;background:var(--accent,#378add)"></div></div><span><b>'+nReal+'</b> de '+STX_N+' partidos cerrados posteriores al #'+STX_CAND_CORTE_ID+'</span></div>'
     +'<div style="font-size:12px;font-weight:600;margin:10px 0 4px">PRUEBA REAL (partidos con id &gt; '+STX_CAND_CORTE_ID+')</div>'+tabla(true)
-    +'<div style="font-size:12px;font-weight:600;margin:16px 0 4px">Muestra en la que se pensó (#107–#'+STX_CAND_CORTE_ID+', optimista)</div>'+tabla(false);
+    +'<div style="font-size:12px;font-weight:600;margin:16px 0 4px">Muestra en la que se pensó (#107–#'+STX_CAND_CORTE_ID+', optimista)</div>'+tabla(false)
+    +_desFin('stx8',STX_CAND_CORTE_ID,{pat:_stxPat,titulo:'Qué líneas elige cada regla (distancia de la línea a la media del modelo)',
+      nota:'<b>línea − media</b> = línea elegida menos la media del modelo para el total del partido, redondeada a la unidad (tackles, faltas y saques de banda). En un «Más», una línea por debajo de la media es más fácil; en un «Menos», una por encima. ANTES = #107–#'+STX_CAND_CORTE_ID+' (las estadísticas de Betano se registran desde el #107).'});
 }
 function renderAll(){
   _d2OcultarReglasD1();
