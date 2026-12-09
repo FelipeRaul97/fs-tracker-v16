@@ -2357,7 +2357,8 @@ const TRACKER_DATA = [
         "corners_equipo": 3.846
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "002",
@@ -2475,18 +2476,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "PERDIDA",
         "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Coventry",
-        "cuota": 1.14,
-        "prob": 90.9,
-        "ev_pct": 3.6,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.14
       },
       {
         "tipo": "COMBO",
@@ -2662,6 +2651,15 @@ const TRACKER_DATA = [
         "prob": 74.8,
         "ev_pct": -4.3,
         "acerto": false
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Coventry",
+        "cuota": 1.14,
+        "prob": 90.9,
+        "ev_pct": 3.6,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta",
@@ -4567,7 +4565,8 @@ const TRACKER_DATA = [
         "corners_equipo": 3.896
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "003",
@@ -4665,18 +4664,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.34
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Tottenham",
-        "cuota": 1.15,
-        "prob": 80.7,
-        "ev_pct": -7.2,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.15
       },
       {
         "tipo": "PICK",
@@ -4881,6 +4868,15 @@ const TRACKER_DATA = [
         "cuota": 1.29,
         "prob": 74.5,
         "ev_pct": -3.9,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Tottenham",
+        "cuota": 1.15,
+        "prob": 80.7,
+        "ev_pct": -7.2,
         "acerto": true
       },
       {
@@ -7238,7 +7234,8 @@ const TRACKER_DATA = [
         "corners_equipo": 4.79
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "004",
@@ -7325,18 +7322,6 @@ const TRACKER_DATA = [
     "resultado_partido": "1-0",
     "goles_esperados": "3.36",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.18,
-        "prob": 85.0,
-        "ev_pct": 0.3,
-        "hipotesis": "H1",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -7548,6 +7533,15 @@ const TRACKER_DATA = [
         "prob": 84.2,
         "ev_pct": 0.2,
         "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.18,
+        "prob": 85.0,
+        "ev_pct": 0.3,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo",
@@ -10098,7 +10092,8 @@ const TRACKER_DATA = [
         "corners_equipo": 6.014
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "005",
@@ -10185,18 +10180,6 @@ const TRACKER_DATA = [
     "resultado_partido": "1-2",
     "goles_esperados": "3.93",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Bayern Munich",
-        "cuota": 1.11,
-        "prob": 83.6,
-        "ev_pct": -7.2,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.11
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -10400,6 +10383,15 @@ const TRACKER_DATA = [
         "cuota": 1.2,
         "prob": 71.8,
         "ev_pct": -13.8,
+        "acerto": true
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Bayern Munich",
+        "cuota": 1.11,
+        "prob": 83.6,
+        "ev_pct": -7.2,
         "acerto": true
       },
       {
@@ -12147,7 +12139,8 @@ const TRACKER_DATA = [
         "corners_equipo": 7.003
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "006",
@@ -12234,30 +12227,6 @@ const TRACKER_DATA = [
     "resultado_partido": "2-1",
     "goles_esperados": "3.66",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Borussia Dortmund o Empate",
-        "cuota": 1.1,
-        "prob": 91.7,
-        "ev_pct": 0.9,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.1
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.12,
-        "prob": 87.5,
-        "ev_pct": -2.0,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.12
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -12453,6 +12422,24 @@ const TRACKER_DATA = [
         "cuota": 1.2,
         "prob": 73.8,
         "ev_pct": -11.4,
+        "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Borussia Dortmund o Empate",
+        "cuota": 1.1,
+        "prob": 91.7,
+        "ev_pct": 0.9,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.12,
+        "prob": 87.5,
+        "ev_pct": -2.0,
         "acerto": true
       },
       {
@@ -13452,7 +13439,8 @@ const TRACKER_DATA = [
         "corners_equipo": 3.435
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "007",
@@ -13539,18 +13527,6 @@ const TRACKER_DATA = [
     "resultado_partido": "5-2",
     "goles_esperados": "3.88",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO RB Leipzig o Empate",
-        "cuota": 1.18,
-        "prob": 83.1,
-        "ev_pct": -1.9,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.18
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -13760,6 +13736,15 @@ const TRACKER_DATA = [
         "prob": 76.7,
         "ev_pct": -9.5,
         "acerto": false
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO RB Leipzig o Empate",
+        "cuota": 1.18,
+        "prob": 83.1,
+        "ev_pct": -1.9,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo",
@@ -15210,7 +15195,8 @@ const TRACKER_DATA = [
         "corners_equipo": 4.472
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "008",
@@ -15238,18 +15224,6 @@ const TRACKER_DATA = [
     "resultado_partido": "2-2",
     "goles_esperados": "3.13",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.17,
-        "prob": 82.5,
-        "ev_pct": -3.5,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.17
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -15460,6 +15434,15 @@ const TRACKER_DATA = [
         "cuota": 1.24,
         "prob": 80.7,
         "ev_pct": 0.1,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.17,
+        "prob": 82.5,
+        "ev_pct": -3.5,
         "acerto": true
       },
       {
@@ -18163,7 +18146,8 @@ const TRACKER_DATA = [
         "corners_equipo": 5.28
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "009",
@@ -19653,7 +19637,8 @@ const TRACKER_DATA = [
         "corners_equipo": 3.096
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "010",
@@ -19704,18 +19689,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.31
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Deportivo La Coruna",
-        "cuota": 1.2,
-        "prob": 83.0,
-        "ev_pct": -0.4,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.2
       },
       {
         "tipo": "COMBO",
@@ -19905,6 +19878,15 @@ const TRACKER_DATA = [
         "cuota": 1.28,
         "prob": 71.5,
         "ev_pct": -8.5,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Deportivo La Coruna",
+        "cuota": 1.2,
+        "prob": 83.0,
+        "ev_pct": -0.4,
         "acerto": true
       },
       {
@@ -22221,7 +22203,8 @@ const TRACKER_DATA = [
         "corners_equipo": 4.711
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "011",
@@ -22249,18 +22232,6 @@ const TRACKER_DATA = [
     "resultado_partido": "1-0",
     "goles_esperados": "3.62",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.11,
-        "prob": 87.3,
-        "ev_pct": -3.1,
-        "hipotesis": "H1",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -22462,6 +22433,15 @@ const TRACKER_DATA = [
         "prob": 85.8,
         "ev_pct": -0.5,
         "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.11,
+        "prob": 87.3,
+        "ev_pct": -3.1,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo",
@@ -24221,7 +24201,8 @@ const TRACKER_DATA = [
         "corners_equipo": 4.564
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "012",
@@ -24249,30 +24230,6 @@ const TRACKER_DATA = [
     "resultado_partido": "3-1",
     "goles_esperados": "3.06",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Manchester City",
-        "cuota": 1.23,
-        "prob": 76.1,
-        "ev_pct": -6.4,
-        "hipotesis": "H6",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.22,
-        "prob": 81.8,
-        "ev_pct": -0.2,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.22
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -24472,6 +24429,24 @@ const TRACKER_DATA = [
         "cuota": 1.29,
         "prob": 71.0,
         "ev_pct": -8.4,
+        "acerto": true
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Manchester City",
+        "cuota": 1.23,
+        "prob": 76.1,
+        "ev_pct": -6.4,
+        "acerto": false
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.22,
+        "prob": 81.8,
+        "ev_pct": -0.2,
         "acerto": true
       },
       {
@@ -26846,7 +26821,8 @@ const TRACKER_DATA = [
         "corners_equipo": 5.314
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "013",
@@ -29063,7 +29039,8 @@ const TRACKER_DATA = [
         "corners_equipo": 4.72
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "014",
@@ -29130,18 +29107,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "GANADA",
         "pl": 0.25
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Auxerre",
-        "cuota": 1.14,
-        "prob": 88.9,
-        "ev_pct": 1.3,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.14
       },
       {
         "tipo": "COMBO",
@@ -29299,6 +29264,15 @@ const TRACKER_DATA = [
         "prob": 70.0,
         "ev_pct": -10.4,
         "acerto": false
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Auxerre",
+        "cuota": 1.14,
+        "prob": 88.9,
+        "ev_pct": 1.3,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo",
@@ -31337,7 +31311,8 @@ const TRACKER_DATA = [
         "corners_equipo": 4.867
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "015",
@@ -31365,18 +31340,6 @@ const TRACKER_DATA = [
     "resultado_partido": "3-0",
     "goles_esperados": "3.45",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.12,
-        "prob": 85.7,
-        "ev_pct": -4.0,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.12
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -31564,6 +31527,15 @@ const TRACKER_DATA = [
         "cuota": 1.23,
         "prob": 80.7,
         "ev_pct": -0.7,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.12,
+        "prob": 85.7,
+        "ev_pct": -4.0,
         "acerto": true
       },
       {
@@ -32792,7 +32764,8 @@ const TRACKER_DATA = [
         "corners_equipo": 3.416
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "016",
@@ -34893,7 +34866,8 @@ const TRACKER_DATA = [
         "corners_equipo": 6.072
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "017",
@@ -36160,7 +36134,8 @@ const TRACKER_DATA = [
         "corners_equipo": 2.985
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "018",
@@ -36216,22 +36191,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.5
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Lazio",
-        "cuota": 1.21,
-        "prob": 75.4,
-        "ev_pct": -8.8,
-        "cuota_justa": 1.26,
-        "cuota_segura": 1.36,
-        "acierto_hist": 79.3,
-        "n_hist": 237,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.21
       },
       {
         "tipo": "COMBO",
@@ -36452,6 +36411,19 @@ const TRACKER_DATA = [
         "cuota": 1.33,
         "prob": 76.6,
         "ev_pct": 1.9,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Lazio",
+        "cuota": 1.21,
+        "prob": 75.4,
+        "ev_pct": -8.8,
+        "cuota_justa": 1.26,
+        "cuota_segura": 1.36,
+        "acierto_hist": 79.3,
+        "n_hist": 237,
         "acerto": true
       },
       {
@@ -38987,7 +38959,8 @@ const TRACKER_DATA = [
         "corners_equipo": 4.253
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "019",
@@ -42146,7 +42119,8 @@ const TRACKER_DATA = [
         "corners_equipo": 5.006
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "020",
@@ -42175,30 +42149,6 @@ const TRACKER_DATA = [
     "resultado_partido": "1-3",
     "goles_esperados": "3.27",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Liverpool",
-        "cuota": 1.18,
-        "prob": 75.1,
-        "ev_pct": -11.4,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.18
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.19,
-        "prob": 84.0,
-        "ev_pct": -0.0,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.19
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -42384,6 +42334,24 @@ const TRACKER_DATA = [
         "cuota": 1.24,
         "prob": 78.1,
         "ev_pct": -3.2,
+        "acerto": true
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Liverpool",
+        "cuota": 1.18,
+        "prob": 75.1,
+        "ev_pct": -11.4,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.19,
+        "prob": 84.0,
+        "ev_pct": -0.0,
         "acerto": true
       },
       {
@@ -44512,7 +44480,8 @@ const TRACKER_DATA = [
         "corners_equipo": 5.998
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "021",
@@ -47406,7 +47375,8 @@ const TRACKER_DATA = [
         "corners_equipo": 5.111
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "022",
@@ -47435,18 +47405,6 @@ const TRACKER_DATA = [
     "resultado_partido": "2-0",
     "goles_esperados": "3.15",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.2,
-        "prob": 82.8,
-        "ev_pct": -0.6,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.2
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -47685,6 +47643,15 @@ const TRACKER_DATA = [
         "cuota": 1.22,
         "prob": 81.1,
         "ev_pct": -1.1,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.2,
+        "prob": 82.8,
+        "ev_pct": -0.6,
         "acerto": true
       },
       {
@@ -49816,7 +49783,8 @@ const TRACKER_DATA = [
         "corners_equipo": 4.283
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "023",
@@ -49872,18 +49840,6 @@ const TRACKER_DATA = [
         "hipotesis": "H4",
         "estado": "GANADA",
         "pl": 0.62
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.24,
-        "prob": 84.0,
-        "ev_pct": 4.2,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.24
       },
       {
         "tipo": "PICK",
@@ -50053,6 +50009,15 @@ const TRACKER_DATA = [
         "cuota": 1.37,
         "prob": 71.3,
         "ev_pct": -2.3,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.24,
+        "prob": 84.0,
+        "ev_pct": 4.2,
         "acerto": true
       },
       {
@@ -52048,7 +52013,8 @@ const TRACKER_DATA = [
         "corners_equipo": 5.391
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "024",
@@ -55068,7 +55034,8 @@ const TRACKER_DATA = [
         "corners_equipo": 4.505
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "025",
@@ -55099,18 +55066,6 @@ const TRACKER_DATA = [
     "apuestas": [
       {
         "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Milan",
-        "cuota": 1.23,
-        "prob": 75.8,
-        "ev_pct": -6.8,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.23
-      },
-      {
-        "tipo": "PICK",
         "mercado": "under35",
         "linea": null,
         "etiqueta": "Under 3.5",
@@ -55136,18 +55091,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "GANADA",
         "pl": 0.32
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Genoa",
-        "cuota": 1.1,
-        "prob": 89.6,
-        "ev_pct": -1.4,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.1
       },
       {
         "tipo": "PUERTA",
@@ -55304,6 +55247,24 @@ const TRACKER_DATA = [
         "prob": 70.6,
         "ev_pct": 2.4,
         "acerto": false
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Milan",
+        "cuota": 1.23,
+        "prob": 75.8,
+        "ev_pct": -6.8,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Genoa",
+        "cuota": 1.1,
+        "prob": 89.6,
+        "ev_pct": -1.4,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta",
@@ -57523,7 +57484,8 @@ const TRACKER_DATA = [
         "corners_equipo": 5.008
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "026",
@@ -57563,18 +57525,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "GANADA",
         "pl": 0.3
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.14,
-        "prob": 84.8,
-        "ev_pct": -3.3,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.14
       },
       {
         "tipo": "PICK",
@@ -57767,6 +57717,15 @@ const TRACKER_DATA = [
         "cuota": 1.19,
         "prob": 79.3,
         "ev_pct": -5.6,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.14,
+        "prob": 84.8,
+        "ev_pct": -3.3,
         "acerto": true
       },
       {
@@ -60335,7 +60294,8 @@ const TRACKER_DATA = [
         "corners_equipo": 5.75
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "027",
@@ -60395,18 +60355,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "GANADA",
         "pl": 0.42
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Rayo Vallecano",
-        "cuota": 1.15,
-        "prob": 91.2,
-        "ev_pct": 4.9,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.15
       },
       {
         "tipo": "COMBO",
@@ -60581,6 +60529,15 @@ const TRACKER_DATA = [
         "cuota": 1.2,
         "prob": 82.7,
         "ev_pct": -0.8,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Rayo Vallecano",
+        "cuota": 1.15,
+        "prob": 91.2,
+        "ev_pct": 4.9,
         "acerto": true
       },
       {
@@ -63049,7 +63006,8 @@ const TRACKER_DATA = [
         "corners_equipo": 4.4
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "028",
@@ -63105,18 +63063,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.36
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Lyon",
-        "cuota": 1.14,
-        "prob": 82.4,
-        "ev_pct": -6.1,
-        "hipotesis": "H7",
-        "estado": "PERDIDA",
-        "pl": -1.0
       },
       {
         "tipo": "COMBO",
@@ -63317,6 +63263,15 @@ const TRACKER_DATA = [
         "prob": 74.0,
         "ev_pct": -8.2,
         "acerto": true
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Lyon",
+        "cuota": 1.14,
+        "prob": 82.4,
+        "ev_pct": -6.1,
+        "acerto": false
       },
       {
         "mercado": "local_remates",
@@ -66086,7 +66041,8 @@ const TRACKER_DATA = [
         "corners_equipo": 4.706
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "029",
@@ -66115,18 +66071,6 @@ const TRACKER_DATA = [
     "resultado_partido": "1-1",
     "goles_esperados": "3.10",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Monaco",
-        "cuota": 1.17,
-        "prob": 75.1,
-        "ev_pct": -12.1,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.17
-      },
       {
         "tipo": "PICK",
         "mercado": "over15",
@@ -66358,6 +66302,15 @@ const TRACKER_DATA = [
         "cuota": 1.5,
         "prob": 67.8,
         "ev_pct": 1.7,
+        "acerto": true
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Monaco",
+        "cuota": 1.17,
+        "prob": 75.1,
+        "ev_pct": -12.1,
         "acerto": true
       },
       {
@@ -68501,7 +68454,8 @@ const TRACKER_DATA = [
         "corners_equipo": 5.072
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "030",
@@ -71313,7 +71267,8 @@ const TRACKER_DATA = [
         "corners_equipo": 5.034
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "031",
@@ -71373,18 +71328,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "GANADA",
         "pl": 0.44
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Le Havre",
-        "cuota": 1.18,
-        "prob": 81.9,
-        "ev_pct": -3.4,
-        "hipotesis": "H7",
-        "estado": "PERDIDA",
-        "pl": -1.0
       },
       {
         "tipo": "COMBO",
@@ -71550,6 +71493,15 @@ const TRACKER_DATA = [
         "cuota": 1.33,
         "prob": 66.7,
         "ev_pct": -11.3,
+        "acerto": false
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Le Havre",
+        "cuota": 1.18,
+        "prob": 81.9,
+        "ev_pct": -3.4,
         "acerto": false
       },
       {
@@ -73806,7 +73758,8 @@ const TRACKER_DATA = [
         "corners_equipo": 3.892
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "032",
@@ -73858,18 +73811,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "GANADA",
         "pl": 0.26
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Freiburg o Empate",
-        "cuota": 1.12,
-        "prob": 82.7,
-        "ev_pct": -7.4,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.12
       },
       {
         "tipo": "PICK",
@@ -74063,6 +74004,15 @@ const TRACKER_DATA = [
         "prob": 76.4,
         "ev_pct": 8.5,
         "acerto": false
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Freiburg o Empate",
+        "cuota": 1.12,
+        "prob": 82.7,
+        "ev_pct": -7.4,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo",
@@ -75577,7 +75527,8 @@ const TRACKER_DATA = [
         "corners_equipo": 3.509
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "033",
@@ -75606,18 +75557,6 @@ const TRACKER_DATA = [
     "resultado_partido": "4-4",
     "goles_esperados": "3.27",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.17,
-        "prob": 84.1,
-        "ev_pct": -1.6,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.17
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -75830,6 +75769,15 @@ const TRACKER_DATA = [
         "cuota": 1.24,
         "prob": 75.0,
         "ev_pct": -7.0,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.17,
+        "prob": 84.1,
+        "ev_pct": -1.6,
         "acerto": true
       },
       {
@@ -77841,7 +77789,8 @@ const TRACKER_DATA = [
         "corners_equipo": 3.83
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "034",
@@ -77885,18 +77834,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "GANADA",
         "pl": 0.36
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.18,
-        "prob": 85.5,
-        "ev_pct": 0.9,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.18
       },
       {
         "tipo": "PICK",
@@ -78105,6 +78042,15 @@ const TRACKER_DATA = [
         "prob": 79.5,
         "ev_pct": 7.3,
         "acerto": false
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.18,
+        "prob": 85.5,
+        "ev_pct": 0.9,
+        "acerto": true
       },
       {
         "mercado": "local_remates_puerta",
@@ -79894,7 +79840,8 @@ const TRACKER_DATA = [
         "corners_equipo": 3.665
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "035",
@@ -79954,18 +79901,6 @@ const TRACKER_DATA = [
         "hipotesis": "H4",
         "estado": "GANADA",
         "pl": 0.52
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.21,
-        "prob": 85.1,
-        "ev_pct": 3.0,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.21
       },
       {
         "tipo": "PICK",
@@ -80158,6 +80093,15 @@ const TRACKER_DATA = [
         "cuota": 1.29,
         "prob": 75.0,
         "ev_pct": -3.2,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.21,
+        "prob": 85.1,
+        "ev_pct": 3.0,
         "acerto": true
       },
       {
@@ -82286,7 +82230,8 @@ const TRACKER_DATA = [
         "corners_equipo": 4.347
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "036",
@@ -82338,18 +82283,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "PERDIDA",
         "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Fiorentina",
-        "cuota": 1.23,
-        "prob": 69.8,
-        "ev_pct": -14.1,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.23
       },
       {
         "tipo": "COMBO",
@@ -82534,6 +82467,15 @@ const TRACKER_DATA = [
         "cuota": 1.32,
         "prob": 71.1,
         "ev_pct": -6.1,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Fiorentina",
+        "cuota": 1.23,
+        "prob": 69.8,
+        "ev_pct": -14.1,
         "acerto": true
       },
       {
@@ -84601,7 +84543,8 @@ const TRACKER_DATA = [
         "corners_equipo": 5.098
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "037",
@@ -84630,18 +84573,6 @@ const TRACKER_DATA = [
     "resultado_partido": "1-2",
     "goles_esperados": "3.78",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.11,
-        "prob": 88.5,
-        "ev_pct": -1.8,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.11
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -84811,6 +84742,15 @@ const TRACKER_DATA = [
         "prob": 73.6,
         "ev_pct": -12.4,
         "acerto": false
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.11,
+        "prob": 88.5,
+        "ev_pct": -1.8,
+        "acerto": true
       },
       {
         "mercado": "local_remates",
@@ -87122,7 +87062,8 @@ const TRACKER_DATA = [
         "corners_equipo": 5.545
       }
     },
-    "mu_m3_version": "M3-2026-11-11"
+    "mu_m3_version": "M3-2026-11-11",
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "038",
@@ -87162,30 +87103,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.5
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Espanyol",
-        "cuota": 1.22,
-        "prob": 85.1,
-        "ev_pct": 3.8,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.22
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Ath Bilbao o Empate",
-        "cuota": 1.15,
-        "prob": 84.7,
-        "ev_pct": -2.6,
-        "hipotesis": "H6",
-        "estado": "PERDIDA",
-        "pl": -1.0
       },
       {
         "tipo": "PICK",
@@ -87386,6 +87303,24 @@ const TRACKER_DATA = [
         "prob": 72.2,
         "ev_pct": -10.5,
         "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Espanyol",
+        "cuota": 1.22,
+        "prob": 85.1,
+        "ev_pct": 3.8,
+        "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Ath Bilbao o Empate",
+        "cuota": 1.15,
+        "prob": 84.7,
+        "ev_pct": -2.6,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_puerta",
@@ -89284,7 +89219,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "039",
@@ -89313,18 +89249,6 @@ const TRACKER_DATA = [
     "resultado_partido": "1-1",
     "goles_esperados": "4.18",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over25",
-        "linea": null,
-        "etiqueta": "Over 2.5",
-        "cuota": 1.17,
-        "prob": 76.7,
-        "ev_pct": -10.3,
-        "hipotesis": "H2",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
       {
         "tipo": "PICK",
         "mercado": "over35",
@@ -89539,6 +89463,15 @@ const TRACKER_DATA = [
         "cuota": 1.11,
         "prob": 89.7,
         "ev_pct": -0.4,
+        "acerto": false
+      },
+      {
+        "mercado": "over25",
+        "linea": null,
+        "etiqueta": "Over 2.5",
+        "cuota": 1.17,
+        "prob": 76.7,
+        "ev_pct": -10.3,
         "acerto": false
       },
       {
@@ -90333,7 +90266,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "040",
@@ -90362,30 +90296,6 @@ const TRACKER_DATA = [
     "resultado_partido": "1-1",
     "goles_esperados": "3.26",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Manchester City o Empate",
-        "cuota": 1.12,
-        "prob": 85.9,
-        "ev_pct": -3.8,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.12
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.15,
-        "prob": 84.0,
-        "ev_pct": -3.4,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.15
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -90589,6 +90499,24 @@ const TRACKER_DATA = [
         "cuota": 1.17,
         "prob": 76.5,
         "ev_pct": -10.5,
+        "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Manchester City o Empate",
+        "cuota": 1.12,
+        "prob": 85.9,
+        "ev_pct": -3.8,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.15,
+        "prob": 84.0,
+        "ev_pct": -3.4,
         "acerto": true
       },
       {
@@ -92400,7 +92328,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "041",
@@ -92442,22 +92371,6 @@ const TRACKER_DATA = [
         "acierto_hist": 77.9,
         "n_hist": 308,
         "hipotesis": "H5a",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Deportivo La Coruna",
-        "cuota": 1.21,
-        "prob": 79.7,
-        "ev_pct": -3.6,
-        "cuota_justa": 1.26,
-        "cuota_segura": 1.36,
-        "acierto_hist": 79.3,
-        "n_hist": 237,
-        "hipotesis": "H7",
         "estado": "PERDIDA",
         "pl": -1.0
       },
@@ -92634,6 +92547,19 @@ const TRACKER_DATA = [
         "prob": 71.2,
         "ev_pct": -8.9,
         "acerto": true
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Deportivo La Coruna",
+        "cuota": 1.21,
+        "prob": 79.7,
+        "ev_pct": -3.6,
+        "cuota_justa": 1.26,
+        "cuota_segura": 1.36,
+        "acierto_hist": 79.3,
+        "n_hist": 237,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo",
@@ -94781,7 +94707,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "042",
@@ -94821,18 +94748,6 @@ const TRACKER_DATA = [
         "hipotesis": "H4",
         "estado": "PERDIDA",
         "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.19,
-        "prob": 81.6,
-        "ev_pct": -2.9,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.19
       },
       {
         "tipo": "PICK",
@@ -95022,6 +94937,15 @@ const TRACKER_DATA = [
         "prob": 84.9,
         "ev_pct": 11.2,
         "acerto": false
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.19,
+        "prob": 81.6,
+        "ev_pct": -2.9,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta",
@@ -96161,7 +96085,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "043",
@@ -96205,18 +96130,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.55
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Lazio o Empate",
-        "cuota": 1.12,
-        "prob": 86.9,
-        "ev_pct": -2.7,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.12
       },
       {
         "tipo": "PICK",
@@ -96377,6 +96290,15 @@ const TRACKER_DATA = [
         "cuota": 1.3,
         "prob": 73.7,
         "ev_pct": -4.2,
+        "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Lazio o Empate",
+        "cuota": 1.12,
+        "prob": 86.9,
+        "ev_pct": -2.7,
         "acerto": true
       },
       {
@@ -97981,7 +97903,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "044",
@@ -98010,30 +97933,6 @@ const TRACKER_DATA = [
     "resultado_partido": "0-1",
     "goles_esperados": "3.22",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Borussia Dortmund",
-        "cuota": 1.19,
-        "prob": 77.6,
-        "ev_pct": -7.7,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.19
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.17,
-        "prob": 83.5,
-        "ev_pct": -2.3,
-        "hipotesis": "H1",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -98231,6 +98130,24 @@ const TRACKER_DATA = [
         "prob": 78.6,
         "ev_pct": 2.2,
         "acerto": true
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Borussia Dortmund",
+        "cuota": 1.19,
+        "prob": 77.6,
+        "ev_pct": -7.7,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.17,
+        "prob": 83.5,
+        "ev_pct": -2.3,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_puerta",
@@ -100665,7 +100582,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "045",
@@ -100694,18 +100612,6 @@ const TRACKER_DATA = [
     "resultado_partido": "4-0",
     "goles_esperados": "3.43",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.12,
-        "prob": 85.6,
-        "ev_pct": -4.1,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.12
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -100907,6 +100813,15 @@ const TRACKER_DATA = [
         "cuota": 1.2,
         "prob": 83.2,
         "ev_pct": -0.2,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.12,
+        "prob": 85.6,
+        "ev_pct": -4.1,
         "acerto": true
       },
       {
@@ -102182,7 +102097,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "046",
@@ -102211,30 +102127,6 @@ const TRACKER_DATA = [
     "resultado_partido": "1-5",
     "goles_esperados": "3.26",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o RasenBallsport Leipzig",
-        "cuota": 1.16,
-        "prob": 76.0,
-        "ev_pct": -11.8,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.16
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.14,
-        "prob": 84.0,
-        "ev_pct": -4.2,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.14
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -102420,6 +102312,24 @@ const TRACKER_DATA = [
         "cuota": 1.19,
         "prob": 80.4,
         "ev_pct": -4.3,
+        "acerto": true
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o RasenBallsport Leipzig",
+        "cuota": 1.16,
+        "prob": 76.0,
+        "ev_pct": -11.8,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.14,
+        "prob": 84.0,
+        "ev_pct": -4.2,
         "acerto": true
       },
       {
@@ -104536,7 +104446,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": true
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "047",
@@ -104576,18 +104487,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "GANADA",
         "pl": 0.53
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.11,
-        "prob": 86.9,
-        "ev_pct": -3.5,
-        "hipotesis": "H1",
-        "estado": "PERDIDA",
-        "pl": -1.0
       },
       {
         "tipo": "PICK",
@@ -104795,6 +104694,15 @@ const TRACKER_DATA = [
         "prob": 80.8,
         "ev_pct": -3.0,
         "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.11,
+        "prob": 86.9,
+        "ev_pct": -3.5,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo",
@@ -107282,7 +107190,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "048",
@@ -107311,18 +107220,6 @@ const TRACKER_DATA = [
     "resultado_partido": "0-1",
     "goles_esperados": "3.14",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.18,
-        "prob": 82.7,
-        "ev_pct": -2.4,
-        "hipotesis": "H1",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -107529,6 +107426,15 @@ const TRACKER_DATA = [
         "prob": 77.3,
         "ev_pct": 2.8,
         "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.18,
+        "prob": 82.7,
+        "ev_pct": -2.4,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_puerta",
@@ -109888,7 +109794,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "049",
@@ -113144,7 +113051,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "050",
@@ -113200,18 +113108,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.42
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Sunderland",
-        "cuota": 1.14,
-        "prob": 88.3,
-        "ev_pct": 0.7,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.14
       },
       {
         "tipo": "REMATE",
@@ -113396,6 +113292,15 @@ const TRACKER_DATA = [
         "cuota": 1.28,
         "prob": 70.6,
         "ev_pct": -9.6,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Sunderland",
+        "cuota": 1.14,
+        "prob": 88.3,
+        "ev_pct": 0.7,
         "acerto": true
       },
       {
@@ -116084,7 +115989,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "051",
@@ -116140,18 +116046,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "PERDIDA",
         "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Nottingham Forest",
-        "cuota": 1.1,
-        "prob": 86.3,
-        "ev_pct": -5.1,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.1
       },
       {
         "tipo": "COMBO",
@@ -116325,6 +116219,15 @@ const TRACKER_DATA = [
         "cuota": 1.25,
         "prob": 69.9,
         "ev_pct": -12.6,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Nottingham Forest",
+        "cuota": 1.1,
+        "prob": 86.3,
+        "ev_pct": -5.1,
         "acerto": true
       },
       {
@@ -118868,7 +118771,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "052",
@@ -118897,30 +118801,6 @@ const TRACKER_DATA = [
     "resultado_partido": "2-3",
     "goles_esperados": "3.38",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Paris Saint Germain",
-        "cuota": 1.16,
-        "prob": 78.7,
-        "ev_pct": -8.7,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.16
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.12,
-        "prob": 85.2,
-        "ev_pct": -4.6,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.12
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -119114,6 +118994,24 @@ const TRACKER_DATA = [
         "prob": 68.1,
         "ev_pct": -12.8,
         "acerto": false
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Paris Saint Germain",
+        "cuota": 1.16,
+        "prob": 78.7,
+        "ev_pct": -8.7,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.12,
+        "prob": 85.2,
+        "ev_pct": -4.6,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo",
@@ -121096,7 +120994,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "053",
@@ -121125,18 +121024,6 @@ const TRACKER_DATA = [
     "resultado_partido": "1-5",
     "goles_esperados": "3.10",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.17,
-        "prob": 82.2,
-        "ev_pct": -3.8,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.17
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -121361,6 +121248,15 @@ const TRACKER_DATA = [
         "cuota": 1.34,
         "prob": 81.3,
         "ev_pct": 8.9,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.17,
+        "prob": 82.2,
+        "ev_pct": -3.8,
         "acerto": true
       },
       {
@@ -122694,7 +122590,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": true
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "054",
@@ -122756,18 +122653,6 @@ const TRACKER_DATA = [
         "prob": 65.9,
         "ev_pct": -3.1,
         "hipotesis": "H4",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.16,
-        "prob": 87.9,
-        "ev_pct": 2.0,
-        "hipotesis": "H1",
         "estado": "PERDIDA",
         "pl": -1.0
       },
@@ -122931,6 +122816,15 @@ const TRACKER_DATA = [
         "prob": 83.9,
         "ev_pct": 4.0,
         "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.16,
+        "prob": 87.9,
+        "ev_pct": 2.0,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta",
@@ -125052,7 +124946,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "055",
@@ -125083,18 +124978,6 @@ const TRACKER_DATA = [
     "apuestas": [
       {
         "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Arsenal",
-        "cuota": 1.17,
-        "prob": 79.5,
-        "ev_pct": -7.0,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.17
-      },
-      {
-        "tipo": "PICK",
         "mercado": "under35",
         "linea": null,
         "etiqueta": "Under 3.5",
@@ -125120,18 +125003,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "GANADA",
         "pl": 0.53
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Newcastle United",
-        "cuota": 1.19,
-        "prob": 84.6,
-        "ev_pct": 0.7,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.19
       },
       {
         "tipo": "REMATE",
@@ -125308,6 +125179,24 @@ const TRACKER_DATA = [
         "cuota": 1.22,
         "prob": 73.7,
         "ev_pct": -10.1,
+        "acerto": true
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Arsenal",
+        "cuota": 1.17,
+        "prob": 79.5,
+        "ev_pct": -7.0,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Newcastle United",
+        "cuota": 1.19,
+        "prob": 84.6,
+        "ev_pct": 0.7,
         "acerto": true
       },
       {
@@ -127383,7 +127272,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "056",
@@ -127423,18 +127313,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.39
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Sevilla",
-        "cuota": 1.2,
-        "prob": 80.6,
-        "ev_pct": -3.3,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.2
       },
       {
         "tipo": "PUERTA",
@@ -127620,6 +127498,15 @@ const TRACKER_DATA = [
         "cuota": 1.34,
         "prob": 69.7,
         "ev_pct": -6.6,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Sevilla",
+        "cuota": 1.2,
+        "prob": 80.6,
+        "ev_pct": -3.3,
         "acerto": true
       },
       {
@@ -130607,7 +130494,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "057",
@@ -130659,18 +130547,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.3
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Lyon",
-        "cuota": 1.21,
-        "prob": 80.4,
-        "ev_pct": -2.7,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.21
       },
       {
         "tipo": "REMATE",
@@ -130866,6 +130742,15 @@ const TRACKER_DATA = [
         "cuota": 1.28,
         "prob": 72.0,
         "ev_pct": -7.8,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Lyon",
+        "cuota": 1.21,
+        "prob": 80.4,
+        "ev_pct": -2.7,
         "acerto": true
       },
       {
@@ -133588,7 +133473,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "058",
@@ -133632,18 +133518,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.65
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Monaco o Empate",
-        "cuota": 1.13,
-        "prob": 86.6,
-        "ev_pct": -2.1,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.13
       },
       {
         "tipo": "PICK",
@@ -133856,6 +133730,15 @@ const TRACKER_DATA = [
         "prob": 73.6,
         "ev_pct": -6.5,
         "acerto": false
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Monaco o Empate",
+        "cuota": 1.13,
+        "prob": 86.6,
+        "ev_pct": -2.1,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta",
@@ -135809,7 +135692,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "059",
@@ -135865,22 +135749,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.5
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Brest",
-        "cuota": 1.22,
-        "prob": 79.1,
-        "ev_pct": -3.5,
-        "cuota_justa": 1.26,
-        "cuota_segura": 1.36,
-        "acierto_hist": 79.3,
-        "n_hist": 237,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.22
       },
       {
         "tipo": "COMBO",
@@ -136066,6 +135934,19 @@ const TRACKER_DATA = [
         "cuota": 1.34,
         "prob": 70.9,
         "ev_pct": -5.0,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Brest",
+        "cuota": 1.22,
+        "prob": 79.1,
+        "ev_pct": -3.5,
+        "cuota_justa": 1.26,
+        "cuota_segura": 1.36,
+        "acierto_hist": 79.3,
+        "n_hist": 237,
         "acerto": true
       },
       {
@@ -138619,7 +138500,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "060",
@@ -138648,18 +138530,6 @@ const TRACKER_DATA = [
     "resultado_partido": "2-1",
     "goles_esperados": "3.03",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.13,
-        "prob": 81.4,
-        "ev_pct": -8.0,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.13
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -138881,6 +138751,15 @@ const TRACKER_DATA = [
         "cuota": 1.29,
         "prob": 73.3,
         "ev_pct": -5.4,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.13,
+        "prob": 81.4,
+        "ev_pct": -8.0,
         "acerto": true
       },
       {
@@ -140518,7 +140397,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "061",
@@ -140547,18 +140427,6 @@ const TRACKER_DATA = [
     "resultado_partido": "4-0",
     "goles_esperados": "2.86",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Juventus o Empate",
-        "cuota": 1.11,
-        "prob": 92.8,
-        "ev_pct": 3.0,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.11
-      },
       {
         "tipo": "PICK",
         "mercado": "under35",
@@ -140782,6 +140650,15 @@ const TRACKER_DATA = [
         "prob": 80.6,
         "ev_pct": -0.1,
         "acerto": false
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Juventus o Empate",
+        "cuota": 1.11,
+        "prob": 92.8,
+        "ev_pct": 3.0,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta",
@@ -142024,7 +141901,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "062",
@@ -142053,18 +141931,6 @@ const TRACKER_DATA = [
     "resultado_partido": "3-2",
     "goles_esperados": "4.17",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over25",
-        "linea": null,
-        "etiqueta": "Over 2.5",
-        "cuota": 1.19,
-        "prob": 76.8,
-        "ev_pct": -8.6,
-        "hipotesis": "H2",
-        "estado": "GANADA",
-        "pl": 0.19
-      },
       {
         "tipo": "PICK",
         "mercado": "over35",
@@ -142257,6 +142123,15 @@ const TRACKER_DATA = [
         "cuota": 1.11,
         "prob": 80.3,
         "ev_pct": -10.9,
+        "acerto": true
+      },
+      {
+        "mercado": "over25",
+        "linea": null,
+        "etiqueta": "Over 2.5",
+        "cuota": 1.19,
+        "prob": 76.8,
+        "ev_pct": -8.6,
         "acerto": true
       },
       {
@@ -143729,7 +143604,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "063",
@@ -143781,30 +143657,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "GANADA",
         "pl": 0.57
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Brighton",
-        "cuota": 1.14,
-        "prob": 77.7,
-        "ev_pct": -11.4,
-        "hipotesis": "H6",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Hull",
-        "cuota": 1.21,
-        "prob": 86.9,
-        "ev_pct": 5.1,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.21
       },
       {
         "tipo": "COMBO",
@@ -144002,6 +143854,24 @@ const TRACKER_DATA = [
         "prob": 77.4,
         "ev_pct": -8.7,
         "acerto": false
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Brighton",
+        "cuota": 1.14,
+        "prob": 77.7,
+        "ev_pct": -11.4,
+        "acerto": false
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Hull",
+        "cuota": 1.21,
+        "prob": 86.9,
+        "ev_pct": 5.1,
+        "acerto": true
       },
       {
         "mercado": "local_remates",
@@ -145982,7 +145852,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "064",
@@ -147509,7 +147380,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "065",
@@ -147540,18 +147412,6 @@ const TRACKER_DATA = [
     "apuestas": [
       {
         "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Bologna o Empate",
-        "cuota": 1.23,
-        "prob": 83.6,
-        "ev_pct": 2.8,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.23
-      },
-      {
-        "tipo": "PICK",
         "mercado": "under35",
         "linea": null,
         "etiqueta": "Under 3.5",
@@ -147573,18 +147433,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "GANADA",
         "pl": 0.36
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Udinese",
-        "cuota": 1.12,
-        "prob": 84.6,
-        "ev_pct": -5.2,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.12
       },
       {
         "tipo": "PUERTA",
@@ -147740,6 +147588,24 @@ const TRACKER_DATA = [
         "cuota": 1.34,
         "prob": 71.7,
         "ev_pct": -3.9,
+        "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Bologna o Empate",
+        "cuota": 1.23,
+        "prob": 83.6,
+        "ev_pct": 2.8,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Udinese",
+        "cuota": 1.12,
+        "prob": 84.6,
+        "ev_pct": -5.2,
         "acerto": true
       },
       {
@@ -149796,7 +149662,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "066",
@@ -149825,18 +149692,6 @@ const TRACKER_DATA = [
     "resultado_partido": "3-2",
     "goles_esperados": "3.21",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.12,
-        "prob": 83.4,
-        "ev_pct": -6.6,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.12
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -150012,6 +149867,15 @@ const TRACKER_DATA = [
         "cuota": 1.16,
         "prob": 82.0,
         "ev_pct": -4.9,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.12,
+        "prob": 83.4,
+        "ev_pct": -6.6,
         "acerto": true
       },
       {
@@ -152960,7 +152824,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": true
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "067",
@@ -153004,18 +152869,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.31
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Rennes",
-        "cuota": 1.13,
-        "prob": 81.2,
-        "ev_pct": -8.2,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.13
       },
       {
         "tipo": "PICK",
@@ -153207,6 +153060,15 @@ const TRACKER_DATA = [
         "cuota": 1.31,
         "prob": 71.6,
         "ev_pct": -6.2,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Rennes",
+        "cuota": 1.13,
+        "prob": 81.2,
+        "ev_pct": -8.2,
         "acerto": true
       },
       {
@@ -155924,7 +155786,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "068",
@@ -155966,18 +155829,6 @@ const TRACKER_DATA = [
         "acierto_hist": 66.3,
         "n_hist": 341,
         "hipotesis": "H5a",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Hamburg",
-        "cuota": 1.2,
-        "prob": 86.3,
-        "ev_pct": 3.6,
-        "hipotesis": "H7",
         "estado": "PERDIDA",
         "pl": -1.0
       },
@@ -156178,6 +156029,15 @@ const TRACKER_DATA = [
         "prob": 79.5,
         "ev_pct": 1.8,
         "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Hamburg",
+        "cuota": 1.2,
+        "prob": 86.3,
+        "ev_pct": 3.6,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta",
@@ -158112,7 +157972,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": true
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "069",
@@ -158141,18 +158002,6 @@ const TRACKER_DATA = [
     "resultado_partido": "4-0",
     "goles_esperados": "3.35",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.16,
-        "prob": 84.9,
-        "ev_pct": -1.5,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.16
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -158356,6 +158205,15 @@ const TRACKER_DATA = [
         "cuota": 1.24,
         "prob": 73.5,
         "ev_pct": -8.9,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.16,
+        "prob": 84.9,
+        "ev_pct": -1.5,
         "acerto": true
       },
       {
@@ -160757,7 +160615,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "070",
@@ -160786,18 +160645,6 @@ const TRACKER_DATA = [
     "resultado_partido": "5-1",
     "goles_esperados": "3.59",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.14,
-        "prob": 87.0,
-        "ev_pct": -0.8,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.14
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -160922,6 +160769,15 @@ const TRACKER_DATA = [
         "ev_pct": -7.8,
         "regla_d2": "over25 + under35: ventana de exactamente 3 goles",
         "acerto": false
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.14,
+        "prob": 87.0,
+        "ev_pct": -0.8,
+        "acerto": true
       },
       {
         "mercado": "visit_remates",
@@ -162986,7 +162842,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": true
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "071",
@@ -163026,30 +162883,6 @@ const TRACKER_DATA = [
         "hipotesis": "H2",
         "estado": "GANADA",
         "pl": 0.53
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Marseille o Empate",
-        "cuota": 1.14,
-        "prob": 83.4,
-        "ev_pct": -4.9,
-        "hipotesis": "H6",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.17,
-        "prob": 86.2,
-        "ev_pct": 0.9,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.17
       },
       {
         "tipo": "PICK",
@@ -163201,6 +163034,24 @@ const TRACKER_DATA = [
         "ev_pct": -13.0,
         "regla_d2": "over25 + under35: ventana de exactamente 3 goles",
         "acerto": false
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Marseille o Empate",
+        "cuota": 1.14,
+        "prob": 83.4,
+        "ev_pct": -4.9,
+        "acerto": false
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.17,
+        "prob": 86.2,
+        "ev_pct": 0.9,
+        "acerto": true
       },
       {
         "mercado": "visit_remates",
@@ -165145,7 +164996,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "072",
@@ -165174,30 +165026,6 @@ const TRACKER_DATA = [
     "resultado_partido": "4-4",
     "goles_esperados": "3.46",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Inter",
-        "cuota": 1.19,
-        "prob": 75.7,
-        "ev_pct": -9.9,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.19
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.13,
-        "prob": 85.8,
-        "ev_pct": -3.0,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.13
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -165339,6 +165167,24 @@ const TRACKER_DATA = [
         "ev_pct": -1.7,
         "regla_d2": "over25 + under35: ventana de exactamente 3 goles",
         "acerto": false
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Inter",
+        "cuota": 1.19,
+        "prob": 75.7,
+        "ev_pct": -9.9,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.13,
+        "prob": 85.8,
+        "ev_pct": -3.0,
+        "acerto": true
       },
       {
         "mercado": "visit_remates",
@@ -167199,7 +167045,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "073",
@@ -167242,18 +167089,6 @@ const TRACKER_DATA = [
       },
       {
         "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Atletico Madrid",
-        "cuota": 1.13,
-        "prob": 80.5,
-        "ev_pct": -9.0,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.13
-      },
-      {
-        "tipo": "PICK",
         "mercado": "under35",
         "linea": null,
         "etiqueta": "Under 3.5",
@@ -167267,18 +167102,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.26
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Getafe",
-        "cuota": 1.17,
-        "prob": 87.8,
-        "ev_pct": 2.7,
-        "hipotesis": "H7",
-        "estado": "PERDIDA",
-        "pl": -1.0
       },
       {
         "tipo": "COMBO",
@@ -167431,6 +167254,24 @@ const TRACKER_DATA = [
         "cuota": 1.91,
         "prob": 56.3,
         "ev_pct": 7.5,
+        "acerto": false
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Atletico Madrid",
+        "cuota": 1.13,
+        "prob": 80.5,
+        "ev_pct": -9.0,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Getafe",
+        "cuota": 1.17,
+        "prob": 87.8,
+        "ev_pct": 2.7,
         "acerto": false
       },
       {
@@ -169102,7 +168943,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "074",
@@ -169160,22 +169002,6 @@ const TRACKER_DATA = [
         "acierto_hist": 66.3,
         "n_hist": 341,
         "hipotesis": "H5a",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Everton",
-        "cuota": 1.21,
-        "prob": 75.2,
-        "ev_pct": -9.0,
-        "cuota_justa": 1.26,
-        "cuota_segura": 1.36,
-        "acierto_hist": 79.3,
-        "n_hist": 237,
-        "hipotesis": "H7",
         "estado": "PERDIDA",
         "pl": -1.0
       },
@@ -169374,6 +169200,19 @@ const TRACKER_DATA = [
         "prob": 78.7,
         "ev_pct": -5.6,
         "acerto": true
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Everton",
+        "cuota": 1.21,
+        "prob": 75.2,
+        "ev_pct": -9.0,
+        "cuota_justa": 1.26,
+        "cuota_segura": 1.36,
+        "acierto_hist": 79.3,
+        "n_hist": 237,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_puerta",
@@ -172428,7 +172267,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "075",
@@ -175551,7 +175391,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "076",
@@ -175580,18 +175421,6 @@ const TRACKER_DATA = [
     "resultado_partido": "3-3",
     "goles_esperados": "3.05",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.18,
-        "prob": 81.7,
-        "ev_pct": -3.6,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.18
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -175739,6 +175568,15 @@ const TRACKER_DATA = [
         "n_hist": 246,
         "regla_d2": "over25 + under35: ventana de exactamente 3 goles",
         "acerto": false
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.18,
+        "prob": 81.7,
+        "ev_pct": -3.6,
+        "acerto": true
       },
       {
         "mercado": "visit_remates",
@@ -177989,7 +177827,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "077",
@@ -180752,7 +180591,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "078",
@@ -180804,22 +180644,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.29
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Venezia",
-        "cuota": 1.18,
-        "prob": 76.8,
-        "ev_pct": -9.4,
-        "cuota_justa": 1.33,
-        "cuota_segura": 1.47,
-        "acierto_hist": 75.3,
-        "n_hist": 166,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.18
       },
       {
         "tipo": "COMBO",
@@ -180967,6 +180791,19 @@ const TRACKER_DATA = [
         "acierto_hist": 58.7,
         "n_hist": 606,
         "acerto": false
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Venezia",
+        "cuota": 1.18,
+        "prob": 76.8,
+        "ev_pct": -9.4,
+        "cuota_justa": 1.33,
+        "cuota_segura": 1.47,
+        "acierto_hist": 75.3,
+        "n_hist": 166,
+        "acerto": true
       },
       {
         "mercado": "local_remates",
@@ -183381,7 +183218,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "079",
@@ -183410,18 +183248,6 @@ const TRACKER_DATA = [
     "resultado_partido": "1-3",
     "goles_esperados": "3.68",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.14,
-        "prob": 87.7,
-        "ev_pct": -0.0,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.14
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -183611,6 +183437,15 @@ const TRACKER_DATA = [
         "cuota": 1.22,
         "prob": 80.1,
         "ev_pct": -2.3,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.14,
+        "prob": 87.7,
+        "ev_pct": -0.0,
         "acerto": true
       },
       {
@@ -185698,7 +185533,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "080",
@@ -185754,18 +185590,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "GANADA",
         "pl": 0.5
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Rayo Vallecano",
-        "cuota": 1.18,
-        "prob": 88.8,
-        "ev_pct": 4.8,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.18
       },
       {
         "tipo": "REMATE",
@@ -185955,6 +185779,15 @@ const TRACKER_DATA = [
         "cuota": 1.18,
         "prob": 82.2,
         "ev_pct": -3.0,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Rayo Vallecano",
+        "cuota": 1.18,
+        "prob": 88.8,
+        "ev_pct": 4.8,
         "acerto": true
       },
       {
@@ -188186,7 +188019,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "081",
@@ -188215,30 +188049,6 @@ const TRACKER_DATA = [
     "resultado_partido": "3-0",
     "goles_esperados": "3.37",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Frosinone o Empate",
-        "cuota": 1.17,
-        "prob": 82.1,
-        "ev_pct": -3.9,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.17
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.13,
-        "prob": 85.0,
-        "ev_pct": -4.0,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.13
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -188414,6 +188224,24 @@ const TRACKER_DATA = [
         "cuota": 1.14,
         "prob": 87.2,
         "ev_pct": -0.6,
+        "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Frosinone o Empate",
+        "cuota": 1.17,
+        "prob": 82.1,
+        "ev_pct": -3.9,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.13,
+        "prob": 85.0,
+        "ev_pct": -4.0,
         "acerto": true
       },
       {
@@ -189913,7 +189741,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "083",
@@ -189953,18 +189782,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "PERDIDA",
         "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.19,
-        "prob": 83.9,
-        "ev_pct": -0.2,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.19
       },
       {
         "tipo": "PICK",
@@ -190127,6 +189944,15 @@ const TRACKER_DATA = [
         "cuota": 1.24,
         "prob": 78.6,
         "ev_pct": -2.5,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.19,
+        "prob": 83.9,
+        "ev_pct": -0.2,
         "acerto": true
       },
       {
@@ -192693,7 +192519,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "084",
@@ -192742,30 +192569,6 @@ const TRACKER_DATA = [
         "cuota": 1.6,
         "prob": 71.2,
         "ev_pct": 13.9,
-        "hipotesis": "H7",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Leeds o Empate",
-        "cuota": 1.15,
-        "prob": 80.7,
-        "ev_pct": -7.2,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.15
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Coventry",
-        "cuota": 1.22,
-        "prob": 87.7,
-        "ev_pct": 7.0,
         "hipotesis": "H7",
         "estado": "PERDIDA",
         "pl": -1.0
@@ -192946,6 +192749,24 @@ const TRACKER_DATA = [
         "prob": 69.3,
         "ev_pct": -11.3,
         "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Leeds o Empate",
+        "cuota": 1.15,
+        "prob": 80.7,
+        "ev_pct": -7.2,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Coventry",
+        "cuota": 1.22,
+        "prob": 87.7,
+        "ev_pct": 7.0,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_puerta",
@@ -194772,7 +194593,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "085",
@@ -194815,18 +194637,6 @@ const TRACKER_DATA = [
       },
       {
         "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Athletic Club",
-        "cuota": 1.21,
-        "prob": 81.9,
-        "ev_pct": -0.9,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.21
-      },
-      {
-        "tipo": "PICK",
         "mercado": "hcp2_des",
         "linea": null,
         "etiqueta": "HCP +2 Malaga",
@@ -194836,18 +194646,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "GANADA",
         "pl": 0.4
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Malaga",
-        "cuota": 1.14,
-        "prob": 85.1,
-        "ev_pct": -3.0,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.14
       },
       {
         "tipo": "COMBO",
@@ -195039,6 +194837,24 @@ const TRACKER_DATA = [
         "cuota": 1.29,
         "prob": 73.2,
         "ev_pct": -5.6,
+        "acerto": true
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Athletic Club",
+        "cuota": 1.21,
+        "prob": 81.9,
+        "ev_pct": -0.9,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Malaga",
+        "cuota": 1.14,
+        "prob": 85.1,
+        "ev_pct": -3.0,
         "acerto": true
       },
       {
@@ -196771,7 +196587,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "086",
@@ -199110,7 +198927,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": true
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "087",
@@ -201143,7 +200961,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": true
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "088",
@@ -201190,18 +201009,6 @@ const TRACKER_DATA = [
       },
       {
         "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Atletico Madrid",
-        "cuota": 1.14,
-        "prob": 80.2,
-        "ev_pct": -8.6,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.14
-      },
-      {
-        "tipo": "PICK",
         "mercado": "hcp2_des",
         "linea": null,
         "etiqueta": "HCP +2 Elche",
@@ -201211,18 +201018,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "GANADA",
         "pl": 0.62
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Elche",
-        "cuota": 1.24,
-        "prob": 83.3,
-        "ev_pct": 3.3,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.24
       },
       {
         "tipo": "COMBO",
@@ -201416,6 +201211,24 @@ const TRACKER_DATA = [
         "prob": 72.0,
         "ev_pct": -4.2,
         "acerto": false
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Atletico Madrid",
+        "cuota": 1.14,
+        "prob": 80.2,
+        "ev_pct": -8.6,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Elche",
+        "cuota": 1.24,
+        "prob": 83.3,
+        "ev_pct": 3.3,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta",
@@ -203435,7 +203248,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "089",
@@ -203464,18 +203278,6 @@ const TRACKER_DATA = [
     "resultado_partido": "2-0",
     "goles_esperados": "3.16",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.15,
-        "prob": 82.9,
-        "ev_pct": -4.7,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.15
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -203678,6 +203480,15 @@ const TRACKER_DATA = [
         "cuota": 1.29,
         "prob": 71.4,
         "ev_pct": -7.9,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.15,
+        "prob": 82.9,
+        "ev_pct": -4.7,
         "acerto": true
       },
       {
@@ -204874,7 +204685,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "090",
@@ -208019,7 +207831,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "091",
@@ -208068,18 +207881,6 @@ const TRACKER_DATA = [
         "cuota": 1.44,
         "prob": 73.6,
         "ev_pct": 6.0,
-        "hipotesis": "H7",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Troyes",
-        "cuota": 1.15,
-        "prob": 88.9,
-        "ev_pct": 2.2,
         "hipotesis": "H7",
         "estado": "PERDIDA",
         "pl": -1.0
@@ -208274,6 +208075,15 @@ const TRACKER_DATA = [
         "prob": 63.6,
         "ev_pct": -17.3,
         "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Troyes",
+        "cuota": 1.15,
+        "prob": 88.9,
+        "ev_pct": 2.2,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta",
@@ -210570,7 +210380,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "092",
@@ -210599,18 +210410,6 @@ const TRACKER_DATA = [
     "resultado_partido": "4-0",
     "goles_esperados": "3.05",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.18,
-        "prob": 81.6,
-        "ev_pct": -3.7,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.18
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -210829,6 +210628,15 @@ const TRACKER_DATA = [
         "cuota": 1.27,
         "prob": 83.2,
         "ev_pct": 5.7,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.18,
+        "prob": 81.6,
+        "ev_pct": -3.7,
         "acerto": true
       },
       {
@@ -211898,7 +211706,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "093",
@@ -213491,7 +213300,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "094",
@@ -213520,30 +213330,6 @@ const TRACKER_DATA = [
     "resultado_partido": "1-1",
     "goles_esperados": "3.09",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Liverpool",
-        "cuota": 1.23,
-        "prob": 76.2,
-        "ev_pct": -6.3,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.23
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.22,
-        "prob": 82.2,
-        "ev_pct": 0.3,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.22
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -213767,6 +213553,24 @@ const TRACKER_DATA = [
         "cuota": 1.21,
         "prob": 78.2,
         "ev_pct": -5.4,
+        "acerto": true
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Liverpool",
+        "cuota": 1.23,
+        "prob": 76.2,
+        "ev_pct": -6.3,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.22,
+        "prob": 82.2,
+        "ev_pct": 0.3,
         "acerto": true
       },
       {
@@ -216348,7 +216152,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": true
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "095",
@@ -216388,18 +216193,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "GANADA",
         "pl": 0.33
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.21,
-        "prob": 82.0,
-        "ev_pct": -0.8,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.21
       },
       {
         "tipo": "PICK",
@@ -216604,6 +216397,15 @@ const TRACKER_DATA = [
         "cuota": 1.33,
         "prob": 75.2,
         "ev_pct": 0.0,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.21,
+        "prob": 82.0,
+        "ev_pct": -0.8,
         "acerto": true
       },
       {
@@ -219416,7 +219218,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "096",
@@ -219463,18 +219266,6 @@ const TRACKER_DATA = [
       },
       {
         "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Napoli",
-        "cuota": 1.21,
-        "prob": 82.1,
-        "ev_pct": -0.7,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.21
-      },
-      {
-        "tipo": "PICK",
         "mercado": "hcp2_des",
         "linea": null,
         "etiqueta": "HCP +2 Sassuolo",
@@ -219484,18 +219275,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "GANADA",
         "pl": 0.47
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Sassuolo",
-        "cuota": 1.17,
-        "prob": 82.0,
-        "ev_pct": -4.1,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.17
       },
       {
         "tipo": "REMATE",
@@ -219663,6 +219442,24 @@ const TRACKER_DATA = [
         "cuota": 1.28,
         "prob": 79.2,
         "ev_pct": 1.4,
+        "acerto": true
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Napoli",
+        "cuota": 1.21,
+        "prob": 82.1,
+        "ev_pct": -0.7,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Sassuolo",
+        "cuota": 1.17,
+        "prob": 82.0,
+        "ev_pct": -4.1,
         "acerto": true
       },
       {
@@ -222182,7 +221979,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": true
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "097",
@@ -225127,7 +224925,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "098",
@@ -225156,18 +224955,6 @@ const TRACKER_DATA = [
     "resultado_partido": "0-1",
     "goles_esperados": "3.19",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.18,
-        "prob": 83.2,
-        "ev_pct": -1.8,
-        "hipotesis": "H1",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -225378,6 +225165,15 @@ const TRACKER_DATA = [
         "prob": 79.1,
         "ev_pct": -6.7,
         "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.18,
+        "prob": 83.2,
+        "ev_pct": -1.8,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_puerta",
@@ -227263,7 +227059,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "099",
@@ -230523,7 +230320,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "100",
@@ -230567,18 +230365,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "GANADA",
         "pl": 0.47
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.16,
-        "prob": 85.8,
-        "ev_pct": -0.5,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.16
       },
       {
         "tipo": "PICK",
@@ -230764,6 +230550,15 @@ const TRACKER_DATA = [
         "cuota": 1.31,
         "prob": 76.0,
         "ev_pct": -0.4,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.16,
+        "prob": 85.8,
+        "ev_pct": -0.5,
         "acerto": true
       },
       {
@@ -233113,7 +232908,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "101",
@@ -234634,7 +234430,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": true
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "102",
@@ -234674,18 +234471,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "PERDIDA",
         "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.14,
-        "prob": 84.2,
-        "ev_pct": -4.0,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.14
       },
       {
         "tipo": "PICK",
@@ -234885,6 +234670,15 @@ const TRACKER_DATA = [
         "prob": 76.5,
         "ev_pct": -1.3,
         "acerto": false
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.14,
+        "prob": 84.2,
+        "ev_pct": -4.0,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo",
@@ -237534,7 +237328,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "103",
@@ -237590,22 +237385,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "PERDIDA",
         "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Monaco",
-        "cuota": 1.21,
-        "prob": 79.7,
-        "ev_pct": -3.6,
-        "cuota_justa": 1.26,
-        "cuota_segura": 1.36,
-        "acierto_hist": 79.3,
-        "n_hist": 237,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.21
       },
       {
         "tipo": "COMBO",
@@ -237790,6 +237569,19 @@ const TRACKER_DATA = [
         "prob": 70.3,
         "ev_pct": -12.8,
         "acerto": false
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Monaco",
+        "cuota": 1.21,
+        "prob": 79.7,
+        "ev_pct": -3.6,
+        "cuota_justa": 1.26,
+        "cuota_segura": 1.36,
+        "acierto_hist": 79.3,
+        "n_hist": 237,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo",
@@ -240441,7 +240233,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "104",
@@ -243532,7 +243325,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "105",
@@ -246645,7 +246439,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": false,
       "visit_corners_equipo_over6.5": false,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "106",
@@ -246676,18 +246471,6 @@ const TRACKER_DATA = [
     "apuestas": [
       {
         "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Milan",
-        "cuota": 1.22,
-        "prob": 79.8,
-        "ev_pct": -2.6,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.22
-      },
-      {
-        "tipo": "PICK",
         "mercado": "under35",
         "linea": null,
         "etiqueta": "Under 3.5",
@@ -246713,18 +246496,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "GANADA",
         "pl": 0.39
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Cagliari",
-        "cuota": 1.13,
-        "prob": 84.4,
-        "ev_pct": -4.6,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.13
       },
       {
         "tipo": "COMBO",
@@ -246904,6 +246675,24 @@ const TRACKER_DATA = [
         "cuota": 1.38,
         "prob": 71.7,
         "ev_pct": -1.1,
+        "acerto": true
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Milan",
+        "cuota": 1.22,
+        "prob": 79.8,
+        "ev_pct": -2.6,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Cagliari",
+        "cuota": 1.13,
+        "prob": 84.4,
+        "ev_pct": -4.6,
         "acerto": true
       },
       {
@@ -249132,7 +248921,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "107",
@@ -249192,18 +248982,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.47
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Ipswich",
-        "cuota": 1.19,
-        "prob": 71.4,
-        "ev_pct": -15.0,
-        "hipotesis": "H7",
-        "estado": "PERDIDA",
-        "pl": -1.0
       },
       {
         "tipo": "COMBO",
@@ -249370,6 +249148,15 @@ const TRACKER_DATA = [
         "prob": 70.5,
         "ev_pct": -6.2,
         "acerto": true
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Ipswich",
+        "cuota": 1.19,
+        "prob": 71.4,
+        "ev_pct": -15.0,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo",
@@ -255204,18 +254991,6 @@ const TRACKER_DATA = [
           "pl": 0.47
         },
         {
-          "tipo": "PICK",
-          "mercado": "hcp2_des",
-          "linea": null,
-          "etiqueta": "HCP +2 Ipswich",
-          "cuota": 1.2,
-          "prob": 71.4,
-          "ev_pct": -14.3,
-          "hipotesis": "H7",
-          "estado": "PERDIDA",
-          "pl": -1.0
-        },
-        {
           "tipo": "COMBO",
           "mercado": "do1x+over05_local",
           "etiqueta": "DO L o Empate + Over 0.5 L",
@@ -255305,7 +255080,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over5.5": true,
       "visit_corners_equipo_over6.5": true,
       "visit_corners_equipo_over7.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "108",
@@ -255334,18 +255110,6 @@ const TRACKER_DATA = [
     "resultado_partido": "0-4",
     "goles_esperados": "3.39",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Real Madrid",
-        "cuota": 1.15,
-        "prob": 75.1,
-        "ev_pct": -13.6,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.15
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -255496,6 +255260,15 @@ const TRACKER_DATA = [
         "prob": 56.1,
         "ev_pct": 17.8,
         "acerto": false
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Real Madrid",
+        "cuota": 1.15,
+        "prob": 75.1,
+        "ev_pct": -13.6,
+        "acerto": true
       },
       {
         "mercado": "local_remates",
@@ -259986,30 +259759,6 @@ const TRACKER_DATA = [
       "apuestas_alt": [
         {
           "tipo": "PICK",
-          "mercado": "dox2",
-          "linea": null,
-          "etiqueta": "DO Empate o Real Madrid",
-          "cuota": 1.14,
-          "prob": 75.1,
-          "ev_pct": -14.4,
-          "hipotesis": "H6",
-          "estado": "GANADA",
-          "pl": 0.14
-        },
-        {
-          "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.1,
-          "prob": 85.2,
-          "ev_pct": -6.3,
-          "hipotesis": "H1",
-          "estado": "GANADA",
-          "pl": 0.1
-        },
-        {
-          "tipo": "PICK",
           "mercado": "over25",
           "linea": null,
           "etiqueta": "Over 2.5",
@@ -260185,7 +259934,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": true,
       "visit_corners_equipo_over9.5": true,
       "visit_corners_equipo_over10.5": true
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "109",
@@ -260214,30 +259964,6 @@ const TRACKER_DATA = [
     "resultado_partido": "2-1",
     "goles_esperados": "3.87",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Barcelona o Empate",
-        "cuota": 1.14,
-        "prob": 83.1,
-        "ev_pct": -5.3,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.14
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.11,
-        "prob": 89.1,
-        "ev_pct": -1.1,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.11
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -260362,6 +260088,24 @@ const TRACKER_DATA = [
         "prob": 45.9,
         "ev_pct": -10.5,
         "regla_d2": "over35 + under35: apuestas complementarias (una pierde siempre)",
+        "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Barcelona o Empate",
+        "cuota": 1.14,
+        "prob": 83.1,
+        "ev_pct": -5.3,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.11,
+        "prob": 89.1,
+        "ev_pct": -1.1,
         "acerto": true
       },
       {
@@ -263679,30 +263423,6 @@ const TRACKER_DATA = [
       "apuestas_alt": [
         {
           "tipo": "PICK",
-          "mercado": "do1x",
-          "linea": null,
-          "etiqueta": "DO Barcelona o Empate",
-          "cuota": 1.14,
-          "prob": 83.1,
-          "ev_pct": -5.3,
-          "hipotesis": "H6",
-          "estado": "GANADA",
-          "pl": 0.14
-        },
-        {
-          "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.1,
-          "prob": 89.1,
-          "ev_pct": -2.0,
-          "hipotesis": "H1",
-          "estado": "GANADA",
-          "pl": 0.1
-        },
-        {
-          "tipo": "PICK",
           "mercado": "over25",
           "linea": null,
           "etiqueta": "Over 2.5",
@@ -263861,7 +263581,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "110",
@@ -263901,18 +263622,6 @@ const TRACKER_DATA = [
         "hipotesis": "H2",
         "estado": "GANADA",
         "pl": 0.55
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.18,
-        "prob": 85.5,
-        "ev_pct": 0.9,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.18
       },
       {
         "tipo": "PICK",
@@ -264025,6 +263734,15 @@ const TRACKER_DATA = [
         "prob": 55.3,
         "ev_pct": -10.4,
         "regla_d2": "over25 + under35: ventana de exactamente 3 goles",
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.18,
+        "prob": 85.5,
+        "ev_pct": 0.9,
         "acerto": true
       },
       {
@@ -269002,18 +268720,6 @@ const TRACKER_DATA = [
         },
         {
           "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.18,
-          "prob": 85.5,
-          "ev_pct": 0.9,
-          "hipotesis": "H1",
-          "estado": "GANADA",
-          "pl": 0.18
-        },
-        {
-          "tipo": "PICK",
           "mercado": "btts",
           "linea": null,
           "etiqueta": "BTTS",
@@ -269164,7 +268870,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "111",
@@ -269193,30 +268900,6 @@ const TRACKER_DATA = [
     "resultado_partido": "2-0",
     "goles_esperados": "3.06",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Manchester City o Empate",
-        "cuota": 1.21,
-        "prob": 82.1,
-        "ev_pct": -0.7,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.21
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.22,
-        "prob": 81.8,
-        "ev_pct": -0.2,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.22
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -269350,6 +269033,24 @@ const TRACKER_DATA = [
         "acierto_hist": 63.8,
         "n_hist": 246,
         "regla_d2": "over25 + under35: ventana de exactamente 3 goles",
+        "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Manchester City o Empate",
+        "cuota": 1.21,
+        "prob": 82.1,
+        "ev_pct": -0.7,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.22,
+        "prob": 81.8,
+        "ev_pct": -0.2,
         "acerto": true
       },
       {
@@ -274679,30 +274380,6 @@ const TRACKER_DATA = [
       "apuestas_alt": [
         {
           "tipo": "PICK",
-          "mercado": "do1x",
-          "linea": null,
-          "etiqueta": "DO Manchester City o Empate",
-          "cuota": 1.19,
-          "prob": 82.1,
-          "ev_pct": -2.3,
-          "hipotesis": "H6",
-          "estado": "GANADA",
-          "pl": 0.19
-        },
-        {
-          "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.22,
-          "prob": 81.8,
-          "ev_pct": -0.2,
-          "hipotesis": "H1",
-          "estado": "GANADA",
-          "pl": 0.22
-        },
-        {
-          "tipo": "PICK",
           "mercado": "over25",
           "linea": null,
           "etiqueta": "Over 2.5",
@@ -274872,7 +274549,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "112",
@@ -280660,7 +280338,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "113",
@@ -280700,18 +280379,6 @@ const TRACKER_DATA = [
         "hipotesis": "H4",
         "estado": "GANADA",
         "pl": 0.98
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.2,
-        "prob": 81.7,
-        "ev_pct": -2.0,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.2
       },
       {
         "tipo": "PICK",
@@ -280860,6 +280527,15 @@ const TRACKER_DATA = [
         "acierto_hist": 63.8,
         "n_hist": 246,
         "regla_d2": "over25 + under35: ventana de exactamente 3 goles",
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.2,
+        "prob": 81.7,
+        "ev_pct": -2.0,
         "acerto": true
       },
       {
@@ -285711,18 +285387,6 @@ const TRACKER_DATA = [
         },
         {
           "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.2,
-          "prob": 81.7,
-          "ev_pct": -2.0,
-          "hipotesis": "H1",
-          "estado": "GANADA",
-          "pl": 0.2
-        },
-        {
-          "tipo": "PICK",
           "mercado": "over25",
           "linea": null,
           "etiqueta": "Over 2.5",
@@ -285891,7 +285555,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "114",
@@ -285959,18 +285624,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "GANADA",
         "pl": 0.3
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Brentford",
-        "cuota": 1.1,
-        "prob": 87.7,
-        "ev_pct": -3.5,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.1
       },
       {
         "tipo": "REMATE",
@@ -286100,6 +285753,15 @@ const TRACKER_DATA = [
         "cuota": 1.27,
         "prob": 80.2,
         "ev_pct": 1.9,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Brentford",
+        "cuota": 1.1,
+        "prob": 87.7,
+        "ev_pct": -3.5,
         "acerto": true
       },
       {
@@ -292266,7 +291928,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "115",
@@ -292306,18 +291969,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "GANADA",
         "pl": 0.47
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.18,
-        "prob": 84.4,
-        "ev_pct": -0.4,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.18
       },
       {
         "tipo": "PICK",
@@ -292458,6 +292109,15 @@ const TRACKER_DATA = [
         "prob": 58.0,
         "ev_pct": -6.0,
         "regla_d2": "over25 + under35: ventana de exactamente 3 goles",
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.18,
+        "prob": 84.4,
+        "ev_pct": -0.4,
         "acerto": true
       },
       {
@@ -298464,18 +298124,6 @@ const TRACKER_DATA = [
         },
         {
           "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.19,
-          "prob": 84.4,
-          "ev_pct": 0.4,
-          "hipotesis": "H1",
-          "estado": "GANADA",
-          "pl": 0.19
-        },
-        {
-          "tipo": "PICK",
           "mercado": "over25",
           "linea": null,
           "etiqueta": "Over 2.5",
@@ -298619,7 +298267,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "116",
@@ -305029,7 +304678,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "117",
@@ -311580,7 +311230,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "118",
@@ -311640,18 +311291,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.35
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Fulham",
-        "cuota": 1.11,
-        "prob": 90.1,
-        "ev_pct": 0.0,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.11
       },
       {
         "tipo": "COMBO",
@@ -311849,6 +311488,15 @@ const TRACKER_DATA = [
         "prob": 76.4,
         "ev_pct": -12.1,
         "acerto": false
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Fulham",
+        "cuota": 1.11,
+        "prob": 90.1,
+        "ev_pct": 0.0,
+        "acerto": true
       },
       {
         "mercado": "local_remates_puerta",
@@ -316754,7 +316402,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "119",
@@ -316783,18 +316432,6 @@ const TRACKER_DATA = [
     "resultado_partido": "1-0",
     "goles_esperados": "4.39",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over25",
-        "linea": null,
-        "etiqueta": "Over 2.5",
-        "cuota": 1.2,
-        "prob": 79.0,
-        "ev_pct": -5.2,
-        "hipotesis": "H2",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
       {
         "tipo": "PICK",
         "mercado": "over35",
@@ -317026,6 +316663,15 @@ const TRACKER_DATA = [
         "prob": 87.8,
         "ev_pct": 3.6,
         "acerto": true
+      },
+      {
+        "mercado": "over25",
+        "linea": null,
+        "etiqueta": "Over 2.5",
+        "cuota": 1.2,
+        "prob": 79.0,
+        "ev_pct": -5.2,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta",
@@ -319727,18 +319373,6 @@ const TRACKER_DATA = [
       "apuestas_analisis": [
         {
           "tipo": "PICK",
-          "mercado": "over25",
-          "linea": null,
-          "etiqueta": "Over 2.5",
-          "cuota": 1.22,
-          "prob": 79.0,
-          "ev_pct": -3.6,
-          "hipotesis": "H2",
-          "estado": "PERDIDA",
-          "pl": -1.0
-        },
-        {
-          "tipo": "PICK",
           "mercado": "over35",
           "linea": null,
           "etiqueta": "Over 3.5",
@@ -319942,7 +319576,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "120",
@@ -324983,30 +324618,6 @@ const TRACKER_DATA = [
       "apuestas_analisis": [
         {
           "tipo": "PICK",
-          "mercado": "dox2",
-          "linea": null,
-          "etiqueta": "DO Empate o Roma",
-          "cuota": 1.22,
-          "prob": 71.6,
-          "ev_pct": -12.6,
-          "hipotesis": "H6",
-          "estado": "PERDIDA",
-          "pl": -1.0
-        },
-        {
-          "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.23,
-          "prob": 81.8,
-          "ev_pct": 0.6,
-          "hipotesis": "H1",
-          "estado": "PERDIDA",
-          "pl": -1.0
-        },
-        {
-          "tipo": "PICK",
           "mercado": "over25",
           "linea": null,
           "etiqueta": "Over 2.5",
@@ -325183,7 +324794,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": true,
       "visit_corners_equipo_over9.5": true,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "121",
@@ -325212,30 +324824,6 @@ const TRACKER_DATA = [
     "resultado_partido": "0-2",
     "goles_esperados": "3.12",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Paris Saint Germain",
-        "cuota": 1.13,
-        "prob": 76.8,
-        "ev_pct": -13.2,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.13
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.1,
-        "prob": 82.4,
-        "ev_pct": -9.4,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.1
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -325455,6 +325043,24 @@ const TRACKER_DATA = [
         "cuota": 1.45,
         "prob": 70.6,
         "ev_pct": 2.4,
+        "acerto": true
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Paris Saint Germain",
+        "cuota": 1.13,
+        "prob": 76.8,
+        "ev_pct": -13.2,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.1,
+        "prob": 82.4,
+        "ev_pct": -9.4,
         "acerto": true
       },
       {
@@ -329451,30 +329057,6 @@ const TRACKER_DATA = [
       "apuestas_analisis": [
         {
           "tipo": "PICK",
-          "mercado": "dox2",
-          "linea": null,
-          "etiqueta": "DO Empate o Paris Saint Germain",
-          "cuota": 1.15,
-          "prob": 76.8,
-          "ev_pct": -11.7,
-          "hipotesis": "H6",
-          "estado": "GANADA",
-          "pl": 0.15
-        },
-        {
-          "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.14,
-          "prob": 82.4,
-          "ev_pct": -6.1,
-          "hipotesis": "H1",
-          "estado": "GANADA",
-          "pl": 0.14
-        },
-        {
-          "tipo": "PICK",
           "mercado": "over25",
           "linea": null,
           "etiqueta": "Over 2.5",
@@ -329667,7 +329249,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "122",
@@ -329727,18 +329310,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "GANADA",
         "pl": 0.34
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Espanyol",
-        "cuota": 1.11,
-        "prob": 91.0,
-        "ev_pct": 1.0,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.11
       },
       {
         "tipo": "COMBO",
@@ -329940,6 +329511,15 @@ const TRACKER_DATA = [
         "cuota": 1.27,
         "prob": 70.0,
         "ev_pct": -11.1,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Espanyol",
+        "cuota": 1.11,
+        "prob": 91.0,
+        "ev_pct": 1.0,
         "acerto": true
       },
       {
@@ -333843,7 +333423,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "123",
@@ -333883,18 +333464,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "PERDIDA",
         "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.17,
-        "prob": 85.0,
-        "ev_pct": -0.6,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.17
       },
       {
         "tipo": "PICK",
@@ -334091,6 +333660,15 @@ const TRACKER_DATA = [
         "cuota": 1.21,
         "prob": 75.7,
         "ev_pct": -8.4,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.17,
+        "prob": 85.0,
+        "ev_pct": -0.6,
         "acerto": true
       },
       {
@@ -338705,7 +338283,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "124",
@@ -338734,18 +338313,6 @@ const TRACKER_DATA = [
     "resultado_partido": "3-1",
     "goles_esperados": "3.18",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.15,
-        "prob": 83.2,
-        "ev_pct": -4.3,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.15
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -338939,6 +338506,15 @@ const TRACKER_DATA = [
         "cuota": 1.29,
         "prob": 76.1,
         "ev_pct": -1.8,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.15,
+        "prob": 83.2,
+        "ev_pct": -4.3,
         "acerto": true
       },
       {
@@ -342661,7 +342237,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "125",
@@ -342690,30 +342267,6 @@ const TRACKER_DATA = [
     "resultado_partido": "2-1",
     "goles_esperados": "3.07",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Leeds o Empate",
-        "cuota": 1.13,
-        "prob": 90.2,
-        "ev_pct": 1.9,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.13
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.24,
-        "prob": 81.9,
-        "ev_pct": 1.6,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.24
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -342910,6 +342463,24 @@ const TRACKER_DATA = [
         "prob": 74.3,
         "ev_pct": -4.9,
         "acerto": false
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Leeds o Empate",
+        "cuota": 1.13,
+        "prob": 90.2,
+        "ev_pct": 1.9,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.24,
+        "prob": 81.9,
+        "ev_pct": 1.6,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta",
@@ -346191,7 +345762,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "126",
@@ -346220,18 +345792,6 @@ const TRACKER_DATA = [
     "resultado_partido": "3-3",
     "goles_esperados": "3.37",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.19,
-        "prob": 85.0,
-        "ev_pct": 1.1,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.19
-      },
       {
         "tipo": "PICK",
         "mercado": "btts",
@@ -346424,6 +345984,15 @@ const TRACKER_DATA = [
         "cuota": 1.22,
         "prob": 81.1,
         "ev_pct": -1.1,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.19,
+        "prob": 85.0,
+        "ev_pct": 1.1,
         "acerto": true
       },
       {
@@ -350239,7 +349808,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "127",
@@ -350283,18 +349853,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.53
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Bournemouth o Empate",
-        "cuota": 1.1,
-        "prob": 88.2,
-        "ev_pct": -3.0,
-        "hipotesis": "H6",
-        "estado": "PERDIDA",
-        "pl": -1.0
       },
       {
         "tipo": "PICK",
@@ -350484,6 +350042,15 @@ const TRACKER_DATA = [
         "prob": 77.0,
         "ev_pct": -9.1,
         "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Bournemouth o Empate",
+        "cuota": 1.1,
+        "prob": 88.2,
+        "ev_pct": -3.0,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo",
@@ -353771,7 +353338,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "128",
@@ -353815,18 +353383,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.38
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Nottingham Forest",
-        "cuota": 1.2,
-        "prob": 80.2,
-        "ev_pct": -3.8,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.2
       },
       {
         "tipo": "COMBO",
@@ -354044,6 +353600,15 @@ const TRACKER_DATA = [
         "cuota": 1.28,
         "prob": 74.0,
         "ev_pct": -5.3,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Nottingham Forest",
+        "cuota": 1.2,
+        "prob": 80.2,
+        "ev_pct": -3.8,
         "acerto": true
       },
       {
@@ -358669,7 +358234,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "129",
@@ -358709,18 +358275,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "GANADA",
         "pl": 0.28
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.18,
-        "prob": 81.7,
-        "ev_pct": -3.6,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.18
       },
       {
         "tipo": "PICK",
@@ -358907,6 +358461,15 @@ const TRACKER_DATA = [
         "cuota": 1.28,
         "prob": 74.7,
         "ev_pct": -4.4,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.18,
+        "prob": 81.7,
+        "ev_pct": -3.6,
         "acerto": true
       },
       {
@@ -362541,7 +362104,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "130",
@@ -362581,18 +362145,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "GANADA",
         "pl": 0.38
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.15,
-        "prob": 85.3,
-        "ev_pct": -1.9,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.15
       },
       {
         "tipo": "PICK",
@@ -362786,6 +362338,15 @@ const TRACKER_DATA = [
         "cuota": 1.19,
         "prob": 83.7,
         "ev_pct": -0.4,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.15,
+        "prob": 85.3,
+        "ev_pct": -1.9,
         "acerto": true
       },
       {
@@ -366095,7 +365656,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "131",
@@ -366124,18 +365686,6 @@ const TRACKER_DATA = [
     "resultado_partido": "3-1",
     "goles_esperados": "3.64",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Bayer Leverkusen o Empate",
-        "cuota": 1.1,
-        "prob": 90.8,
-        "ev_pct": -0.1,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.1
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -366338,6 +365888,15 @@ const TRACKER_DATA = [
         "cuota": 1.22,
         "prob": 84.9,
         "ev_pct": 3.6,
+        "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Bayer Leverkusen o Empate",
+        "cuota": 1.1,
+        "prob": 90.8,
+        "ev_pct": -0.1,
         "acerto": true
       },
       {
@@ -368858,7 +368417,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "132",
@@ -368887,18 +368447,6 @@ const TRACKER_DATA = [
     "resultado_partido": "1-3",
     "goles_esperados": "3.88",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.1,
-        "prob": 89.2,
-        "ev_pct": -1.9,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.1
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -369085,6 +368633,15 @@ const TRACKER_DATA = [
         "cuota": 1.19,
         "prob": 83.6,
         "ev_pct": -0.5,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.1,
+        "prob": 89.2,
+        "ev_pct": -1.9,
         "acerto": true
       },
       {
@@ -371941,7 +371498,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "133",
@@ -371993,18 +371551,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.4
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Hamburger SV",
-        "cuota": 1.2,
-        "prob": 81.0,
-        "ev_pct": -2.8,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.2
       },
       {
         "tipo": "COMBO",
@@ -372189,6 +371735,15 @@ const TRACKER_DATA = [
         "prob": 78.1,
         "ev_pct": 0.7,
         "acerto": false
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Hamburger SV",
+        "cuota": 1.2,
+        "prob": 81.0,
+        "ev_pct": -2.8,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo",
@@ -375732,7 +375287,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "134",
@@ -375761,18 +375317,6 @@ const TRACKER_DATA = [
     "resultado_partido": "2-1",
     "goles_esperados": "3.28",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.14,
-        "prob": 84.2,
-        "ev_pct": -4.0,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.14
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -375988,6 +375532,15 @@ const TRACKER_DATA = [
         "cuota": 1.22,
         "prob": 81.2,
         "ev_pct": -0.9,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.14,
+        "prob": 84.2,
+        "ev_pct": -4.0,
         "acerto": true
       },
       {
@@ -379365,7 +378918,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "135",
@@ -379405,18 +378959,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "PERDIDA",
         "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.18,
-        "prob": 84.9,
-        "ev_pct": 0.2,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.18
       },
       {
         "tipo": "PICK",
@@ -379607,6 +379149,15 @@ const TRACKER_DATA = [
         "cuota": 1.16,
         "prob": 83.4,
         "ev_pct": -3.3,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.18,
+        "prob": 84.9,
+        "ev_pct": 0.2,
         "acerto": true
       },
       {
@@ -383131,7 +382682,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": true,
       "visit_corners_equipo_over9.5": true,
       "visit_corners_equipo_over10.5": true
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "136",
@@ -386732,7 +386284,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "137",
@@ -386772,18 +386325,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "GANADA",
         "pl": 0.33
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.13,
-        "prob": 84.0,
-        "ev_pct": -5.1,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.13
       },
       {
         "tipo": "PICK",
@@ -386980,6 +386521,15 @@ const TRACKER_DATA = [
         "cuota": 1.17,
         "prob": 81.5,
         "ev_pct": -4.6,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.13,
+        "prob": 84.0,
+        "ev_pct": -5.1,
         "acerto": true
       },
       {
@@ -389835,7 +389385,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "138",
@@ -389879,18 +389430,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.65
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Como",
-        "cuota": 1.12,
-        "prob": 82.5,
-        "ev_pct": -7.6,
-        "hipotesis": "H6",
-        "estado": "PERDIDA",
-        "pl": -1.0
       },
       {
         "tipo": "PICK",
@@ -390103,6 +389642,15 @@ const TRACKER_DATA = [
         "cuota": 1.35,
         "prob": 71.4,
         "ev_pct": -3.6,
+        "acerto": false
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Como",
+        "cuota": 1.12,
+        "prob": 82.5,
+        "ev_pct": -7.6,
         "acerto": false
       },
       {
@@ -393265,7 +392813,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "139",
@@ -393294,18 +392843,6 @@ const TRACKER_DATA = [
     "resultado_partido": "4-4",
     "goles_esperados": "3.99",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Inter",
-        "cuota": 1.19,
-        "prob": 82.3,
-        "ev_pct": -2.1,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.19
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -393515,6 +393052,15 @@ const TRACKER_DATA = [
         "cuota": 1.17,
         "prob": 83.6,
         "ev_pct": -2.2,
+        "acerto": true
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Inter",
+        "cuota": 1.19,
+        "prob": 82.3,
+        "ev_pct": -2.1,
         "acerto": true
       },
       {
@@ -396608,7 +396154,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "140",
@@ -396651,18 +396198,6 @@ const TRACKER_DATA = [
       },
       {
         "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Lille o Empate",
-        "cuota": 1.13,
-        "prob": 85.3,
-        "ev_pct": -3.6,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.13
-      },
-      {
-        "tipo": "PICK",
         "mercado": "hcp2_des",
         "linea": null,
         "etiqueta": "HCP +2 Auxerre",
@@ -396672,18 +396207,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "GANADA",
         "pl": 0.65
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Auxerre",
-        "cuota": 1.23,
-        "prob": 84.7,
-        "ev_pct": 4.2,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.23
       },
       {
         "tipo": "COMBO",
@@ -396872,6 +396395,24 @@ const TRACKER_DATA = [
         "cuota": 1.27,
         "prob": 74.3,
         "ev_pct": -5.6,
+        "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Lille o Empate",
+        "cuota": 1.13,
+        "prob": 85.3,
+        "ev_pct": -3.6,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Auxerre",
+        "cuota": 1.23,
+        "prob": 84.7,
+        "ev_pct": 4.2,
         "acerto": true
       },
       {
@@ -399845,7 +399386,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "141",
@@ -399885,18 +399427,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "GANADA",
         "pl": 0.33
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.17,
-        "prob": 84.2,
-        "ev_pct": -1.5,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.17
       },
       {
         "tipo": "PICK",
@@ -400058,6 +399588,15 @@ const TRACKER_DATA = [
         "cuota": 1.27,
         "prob": 76.8,
         "ev_pct": -2.5,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.17,
+        "prob": 84.2,
+        "ev_pct": -1.5,
         "acerto": true
       },
       {
@@ -405449,18 +404988,6 @@ const TRACKER_DATA = [
         },
         {
           "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.18,
-          "prob": 84.2,
-          "ev_pct": -0.6,
-          "hipotesis": "H1",
-          "estado": "GANADA",
-          "pl": 0.18
-        },
-        {
-          "tipo": "PICK",
           "mercado": "over25",
           "linea": null,
           "etiqueta": "Over 2.5",
@@ -405622,7 +405149,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "142",
@@ -405666,18 +405194,6 @@ const TRACKER_DATA = [
         "hipotesis": "H4",
         "estado": "GANADA",
         "pl": 0.83
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.12,
-        "prob": 87.3,
-        "ev_pct": -2.2,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.12
       },
       {
         "tipo": "PICK",
@@ -405880,6 +405396,15 @@ const TRACKER_DATA = [
         "prob": 76.9,
         "ev_pct": -0.8,
         "acerto": false
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.12,
+        "prob": 87.3,
+        "ev_pct": -2.2,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta",
@@ -408786,7 +408311,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "143",
@@ -412849,7 +412375,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "144",
@@ -412893,18 +412420,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "GANADA",
         "pl": 0.52
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Paris FC o Empate",
-        "cuota": 1.13,
-        "prob": 84.4,
-        "ev_pct": -4.6,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.13
       },
       {
         "tipo": "PICK",
@@ -413110,6 +412625,15 @@ const TRACKER_DATA = [
         "prob": 70.0,
         "ev_pct": -0.6,
         "acerto": false
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Paris FC o Empate",
+        "cuota": 1.13,
+        "prob": 84.4,
+        "ev_pct": -4.6,
+        "acerto": true
       },
       {
         "mercado": "local_remates_puerta",
@@ -416733,18 +416257,6 @@ const TRACKER_DATA = [
         },
         {
           "tipo": "PICK",
-          "mercado": "do1x",
-          "linea": null,
-          "etiqueta": "DO Paris FC o Empate",
-          "cuota": 1.14,
-          "prob": 84.4,
-          "ev_pct": -3.8,
-          "hipotesis": "H6",
-          "estado": "GANADA",
-          "pl": 0.14
-        },
-        {
-          "tipo": "PICK",
           "mercado": "hcp2_des",
           "linea": null,
           "etiqueta": "HCP +2 Le Mans",
@@ -416913,7 +416425,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "145",
@@ -416942,18 +416455,6 @@ const TRACKER_DATA = [
     "resultado_partido": "2-1",
     "goles_esperados": "3.07",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.18,
-        "prob": 82.0,
-        "ev_pct": -3.2,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.18
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -417175,6 +416676,15 @@ const TRACKER_DATA = [
         "cuota": 1.27,
         "prob": 75.5,
         "ev_pct": -4.1,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.18,
+        "prob": 82.0,
+        "ev_pct": -3.2,
         "acerto": true
       },
       {
@@ -420576,18 +420086,6 @@ const TRACKER_DATA = [
       "apuestas_analisis": [
         {
           "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.17,
-          "prob": 82.0,
-          "ev_pct": -4.1,
-          "hipotesis": "H1",
-          "estado": "GANADA",
-          "pl": 0.17
-        },
-        {
-          "tipo": "PICK",
           "mercado": "over25",
           "linea": null,
           "etiqueta": "Over 2.5",
@@ -420780,7 +420278,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "146",
@@ -420809,30 +420308,6 @@ const TRACKER_DATA = [
     "resultado_partido": "0-1",
     "goles_esperados": "3.20",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Lens o Empate",
-        "cuota": 1.1,
-        "prob": 90.9,
-        "ev_pct": -0.0,
-        "hipotesis": "H6",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.17,
-        "prob": 83.3,
-        "ev_pct": -2.5,
-        "hipotesis": "H1",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -421028,6 +420503,24 @@ const TRACKER_DATA = [
         "prob": 72.7,
         "ev_pct": -9.9,
         "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Lens o Empate",
+        "cuota": 1.1,
+        "prob": 90.9,
+        "ev_pct": -0.0,
+        "acerto": false
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.17,
+        "prob": 83.3,
+        "ev_pct": -2.5,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_puerta",
@@ -424478,30 +423971,6 @@ const TRACKER_DATA = [
       "apuestas_analisis": [
         {
           "tipo": "PICK",
-          "mercado": "do1x",
-          "linea": null,
-          "etiqueta": "DO Lens o Empate",
-          "cuota": 1.1,
-          "prob": 90.9,
-          "ev_pct": -0.0,
-          "hipotesis": "H6",
-          "estado": "PERDIDA",
-          "pl": -1.0
-        },
-        {
-          "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.15,
-          "prob": 83.3,
-          "ev_pct": -4.2,
-          "hipotesis": "H1",
-          "estado": "PERDIDA",
-          "pl": -1.0
-        },
-        {
-          "tipo": "PICK",
           "mercado": "over25",
           "linea": null,
           "etiqueta": "Over 2.5",
@@ -424674,7 +424143,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "147",
@@ -429546,7 +429016,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "148",
@@ -429598,18 +429069,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "GANADA",
         "pl": 0.34
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Torino",
-        "cuota": 1.2,
-        "prob": 83.1,
-        "ev_pct": -0.3,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.2
       },
       {
         "tipo": "COMBO",
@@ -429812,6 +429271,15 @@ const TRACKER_DATA = [
         "prob": 74.4,
         "ev_pct": 11.6,
         "acerto": false
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Torino",
+        "cuota": 1.2,
+        "prob": 83.1,
+        "ev_pct": -0.3,
+        "acerto": true
       },
       {
         "mercado": "local_remates_puerta",
@@ -433153,7 +432621,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "149",
@@ -436747,7 +436216,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": true,
       "visit_corners_equipo_over9.5": true,
       "visit_corners_equipo_over10.5": true
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "150",
@@ -436785,30 +436255,6 @@ const TRACKER_DATA = [
         "prob": 66.5,
         "ev_pct": 9.7,
         "hipotesis": "H2",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Borussia Dortmund",
-        "cuota": 1.2,
-        "prob": 83.7,
-        "ev_pct": 0.4,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.2
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.21,
-        "prob": 85.9,
-        "ev_pct": 3.9,
-        "hipotesis": "H1",
         "estado": "PERDIDA",
         "pl": -1.0
       },
@@ -437011,6 +436457,24 @@ const TRACKER_DATA = [
         "cuota": 1.33,
         "prob": 74.5,
         "ev_pct": -0.9,
+        "acerto": false
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Borussia Dortmund",
+        "cuota": 1.2,
+        "prob": 83.7,
+        "ev_pct": 0.4,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.21,
+        "prob": 85.9,
+        "ev_pct": 3.9,
         "acerto": false
       },
       {
@@ -441038,30 +440502,6 @@ const TRACKER_DATA = [
         },
         {
           "tipo": "PICK",
-          "mercado": "dox2",
-          "linea": null,
-          "etiqueta": "DO Empate o Borussia Dortmund",
-          "cuota": 1.2,
-          "prob": 83.7,
-          "ev_pct": 0.4,
-          "hipotesis": "H6",
-          "estado": "GANADA",
-          "pl": 0.2
-        },
-        {
-          "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.2,
-          "prob": 85.9,
-          "ev_pct": 3.1,
-          "hipotesis": "H1",
-          "estado": "PERDIDA",
-          "pl": -1.0
-        },
-        {
-          "tipo": "PICK",
           "mercado": "btts",
           "linea": null,
           "etiqueta": "BTTS",
@@ -441238,7 +440678,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "151",
@@ -441290,18 +440731,6 @@ const TRACKER_DATA = [
         "hipotesis": "H5a",
         "estado": "PERDIDA",
         "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Fulham",
-        "cuota": 1.2,
-        "prob": 81.5,
-        "ev_pct": -2.2,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.2
       },
       {
         "tipo": "COMBO",
@@ -441506,6 +440935,15 @@ const TRACKER_DATA = [
         "cuota": 1.27,
         "prob": 76.7,
         "ev_pct": -2.6,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Fulham",
+        "cuota": 1.2,
+        "prob": 81.5,
+        "ev_pct": -2.2,
         "acerto": true
       },
       {
@@ -445683,7 +445121,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "152",
@@ -445739,18 +445178,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "GANADA",
         "pl": 0.35
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Sunderland",
-        "cuota": 1.12,
-        "prob": 86.2,
-        "ev_pct": -3.5,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.12
       },
       {
         "tipo": "COMBO",
@@ -445923,6 +445350,15 @@ const TRACKER_DATA = [
         "cuota": 1.3,
         "prob": 73.1,
         "ev_pct": -5.0,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Sunderland",
+        "cuota": 1.12,
+        "prob": 86.2,
+        "ev_pct": -3.5,
         "acerto": true
       },
       {
@@ -450102,7 +449538,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "153",
@@ -453498,7 +452935,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "154",
@@ -453527,18 +452965,6 @@ const TRACKER_DATA = [
     "resultado_partido": "1-1",
     "goles_esperados": "3.02",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.16,
-        "prob": 81.3,
-        "ev_pct": -5.7,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.16
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -453753,6 +453179,15 @@ const TRACKER_DATA = [
         "cuota": 1.27,
         "prob": 76.8,
         "ev_pct": -2.5,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.16,
+        "prob": 81.3,
+        "ev_pct": -5.7,
         "acerto": true
       },
       {
@@ -458208,18 +457643,6 @@ const TRACKER_DATA = [
       "apuestas_analisis": [
         {
           "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.15,
-          "prob": 81.3,
-          "ev_pct": -6.5,
-          "hipotesis": "H1",
-          "estado": "GANADA",
-          "pl": 0.15
-        },
-        {
-          "tipo": "PICK",
           "mercado": "over25",
           "linea": null,
           "etiqueta": "Over 2.5",
@@ -458380,7 +457803,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "155",
@@ -458409,18 +457833,6 @@ const TRACKER_DATA = [
     "resultado_partido": "4-3",
     "goles_esperados": "3.07",
     "apuestas": [
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.19,
-        "prob": 81.9,
-        "ev_pct": -2.5,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.19
-      },
       {
         "tipo": "PICK",
         "mercado": "over25",
@@ -458604,6 +458016,15 @@ const TRACKER_DATA = [
         "prob": 78.3,
         "ev_pct": -2.9,
         "acerto": false
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.19,
+        "prob": 81.9,
+        "ev_pct": -2.5,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo",
@@ -463133,18 +462554,6 @@ const TRACKER_DATA = [
       "apuestas_analisis": [
         {
           "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.22,
-          "prob": 81.9,
-          "ev_pct": -0.1,
-          "hipotesis": "H1",
-          "estado": "GANADA",
-          "pl": 0.22
-        },
-        {
-          "tipo": "PICK",
           "mercado": "over25",
           "linea": null,
           "etiqueta": "Over 2.5",
@@ -463270,7 +462679,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "156",
@@ -463338,18 +462748,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "GANADA",
         "pl": 0.31
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Tottenham",
-        "cuota": 1.1,
-        "prob": 87.4,
-        "ev_pct": -3.9,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.1
       },
       {
         "tipo": "REMATE",
@@ -463526,6 +462924,15 @@ const TRACKER_DATA = [
         "prob": 74.6,
         "ev_pct": -7.5,
         "acerto": false
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Tottenham",
+        "cuota": 1.1,
+        "prob": 87.4,
+        "ev_pct": -3.9,
+        "acerto": true
       },
       {
         "mercado": "local_remates",
@@ -469345,18 +468752,6 @@ const TRACKER_DATA = [
           "pl": 0.3
         },
         {
-          "tipo": "PICK",
-          "mercado": "hcp3_des",
-          "linea": null,
-          "etiqueta": "HCP +3 Tottenham",
-          "cuota": 1.1,
-          "prob": 87.4,
-          "ev_pct": -3.9,
-          "hipotesis": "H7",
-          "estado": "GANADA",
-          "pl": 0.1
-        },
-        {
           "tipo": "REMATE",
           "mercado": "local_remates",
           "linea": 14.5,
@@ -469498,7 +468893,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "157",
@@ -469550,18 +468946,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "PERDIDA",
         "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.14,
-        "prob": 88.6,
-        "ev_pct": 1.0,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.14
       },
       {
         "tipo": "PICK",
@@ -469754,6 +469138,15 @@ const TRACKER_DATA = [
         "cuota": 1.15,
         "prob": 88.4,
         "ev_pct": 1.7,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.14,
+        "prob": 88.6,
+        "ev_pct": 1.0,
         "acerto": true
       },
       {
@@ -473707,18 +473100,6 @@ const TRACKER_DATA = [
         },
         {
           "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.12,
-          "prob": 88.6,
-          "ev_pct": -0.8,
-          "hipotesis": "H1",
-          "estado": "GANADA",
-          "pl": 0.12
-        },
-        {
-          "tipo": "PICK",
           "mercado": "over25",
           "linea": null,
           "etiqueta": "Over 2.5",
@@ -473915,7 +473296,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "158",
@@ -473946,18 +473328,6 @@ const TRACKER_DATA = [
     "apuestas": [
       {
         "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Juventus o Empate",
-        "cuota": 1.12,
-        "prob": 92.0,
-        "ev_pct": 3.0,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.12
-      },
-      {
-        "tipo": "PICK",
         "mercado": "under35",
         "linea": null,
         "etiqueta": "Under 3.5",
@@ -473965,18 +473335,6 @@ const TRACKER_DATA = [
         "prob": 70.2,
         "ev_pct": -8.0,
         "hipotesis": "H5a",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Udinese",
-        "cuota": 1.19,
-        "prob": 75.6,
-        "ev_pct": -10.0,
-        "hipotesis": "H7",
         "estado": "PERDIDA",
         "pl": -1.0
       },
@@ -474175,6 +473533,24 @@ const TRACKER_DATA = [
         "prob": 73.6,
         "ev_pct": -9.5,
         "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Juventus o Empate",
+        "cuota": 1.12,
+        "prob": 92.0,
+        "ev_pct": 3.0,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Udinese",
+        "cuota": 1.19,
+        "prob": 75.6,
+        "ev_pct": -10.0,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_puerta",
@@ -477662,18 +477038,6 @@ const TRACKER_DATA = [
       "apuestas_analisis": [
         {
           "tipo": "PICK",
-          "mercado": "do1x",
-          "linea": null,
-          "etiqueta": "DO Juventus o Empate",
-          "cuota": 1.12,
-          "prob": 92.0,
-          "ev_pct": 3.0,
-          "hipotesis": "H6",
-          "estado": "GANADA",
-          "pl": 0.12
-        },
-        {
-          "tipo": "PICK",
           "mercado": "under35",
           "linea": null,
           "etiqueta": "Under 3.5",
@@ -477681,18 +477045,6 @@ const TRACKER_DATA = [
           "prob": 70.2,
           "ev_pct": -1.7,
           "hipotesis": "H5a",
-          "estado": "PERDIDA",
-          "pl": -1.0
-        },
-        {
-          "tipo": "PICK",
-          "mercado": "hcp3_des",
-          "linea": null,
-          "etiqueta": "HCP +3 Udinese",
-          "cuota": 1.24,
-          "prob": 75.6,
-          "ev_pct": -6.3,
-          "hipotesis": "H7",
           "estado": "PERDIDA",
           "pl": -1.0
         },
@@ -477857,7 +477209,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "159",
@@ -477901,30 +477254,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "GANADA",
         "pl": 0.47
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "under35",
-        "linea": null,
-        "etiqueta": "Under 3.5",
-        "cuota": 1.15,
-        "prob": 84.6,
-        "ev_pct": -2.7,
-        "hipotesis": "H5a",
-        "estado": "GANADA",
-        "pl": 0.15
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Getafe",
-        "cuota": 1.11,
-        "prob": 86.4,
-        "ev_pct": -4.1,
-        "hipotesis": "H7",
-        "estado": "PERDIDA",
-        "pl": -1.0
       },
       {
         "tipo": "COMBO",
@@ -478131,6 +477460,24 @@ const TRACKER_DATA = [
         "cuota": 1.4,
         "prob": 71.4,
         "ev_pct": -0.0,
+        "acerto": false
+      },
+      {
+        "mercado": "under35",
+        "linea": null,
+        "etiqueta": "Under 3.5",
+        "cuota": 1.15,
+        "prob": 84.6,
+        "ev_pct": -2.7,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Getafe",
+        "cuota": 1.11,
+        "prob": 86.4,
+        "ev_pct": -4.1,
         "acerto": false
       },
       {
@@ -482198,30 +481545,6 @@ const TRACKER_DATA = [
           "pl": 0.5
         },
         {
-          "tipo": "PICK",
-          "mercado": "under35",
-          "linea": null,
-          "etiqueta": "Under 3.5",
-          "cuota": 1.16,
-          "prob": 84.6,
-          "ev_pct": -1.9,
-          "hipotesis": "H5a",
-          "estado": "GANADA",
-          "pl": 0.16
-        },
-        {
-          "tipo": "PICK",
-          "mercado": "hcp2_des",
-          "linea": null,
-          "etiqueta": "HCP +2 Getafe",
-          "cuota": 1.1,
-          "prob": 86.4,
-          "ev_pct": -5.0,
-          "hipotesis": "H7",
-          "estado": "PERDIDA",
-          "pl": -1.0
-        },
-        {
           "tipo": "COMBO",
           "mercado": "hcp2_local+local_remates_puerta_over3.5",
           "etiqueta": "HCP +2 L + L Remates a puerta Over 3.5",
@@ -482402,7 +481725,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "160",
@@ -482442,18 +481766,6 @@ const TRACKER_DATA = [
         "hipotesis": "H6",
         "estado": "GANADA",
         "pl": 0.34
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.16,
-        "prob": 82.2,
-        "ev_pct": -4.6,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.16
       },
       {
         "tipo": "PICK",
@@ -482656,6 +481968,15 @@ const TRACKER_DATA = [
         "cuota": 1.28,
         "prob": 78.6,
         "ev_pct": 0.6,
+        "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.16,
+        "prob": 82.2,
+        "ev_pct": -4.6,
         "acerto": true
       },
       {
@@ -485871,7 +485192,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "161",
@@ -485929,18 +485251,6 @@ const TRACKER_DATA = [
         "acierto_hist": 62.7,
         "n_hist": 260,
         "hipotesis": "H4",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.21,
-        "prob": 84.4,
-        "ev_pct": 2.1,
-        "hipotesis": "H1",
         "estado": "PERDIDA",
         "pl": -1.0
       },
@@ -486145,6 +485455,15 @@ const TRACKER_DATA = [
         "prob": 72.8,
         "ev_pct": -6.8,
         "acerto": true
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.21,
+        "prob": 84.4,
+        "ev_pct": 2.1,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_puerta",
@@ -490841,18 +490160,6 @@ const TRACKER_DATA = [
       "apuestas_analisis": [
         {
           "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.18,
-          "prob": 84.4,
-          "ev_pct": -0.4,
-          "hipotesis": "H1",
-          "estado": "PERDIDA",
-          "pl": -1.0
-        },
-        {
-          "tipo": "PICK",
           "mercado": "over25",
           "linea": null,
           "etiqueta": "Over 2.5",
@@ -491025,7 +490332,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "162",
@@ -494516,7 +493824,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "163",
@@ -494560,30 +493869,6 @@ const TRACKER_DATA = [
         "hipotesis": "H2",
         "estado": "GANADA",
         "pl": 0.7
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Atletico Madrid o Empate",
-        "cuota": 1.18,
-        "prob": 81.8,
-        "ev_pct": -3.5,
-        "hipotesis": "H6",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "over15",
-        "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.23,
-        "prob": 82.8,
-        "ev_pct": 1.8,
-        "hipotesis": "H1",
-        "estado": "GANADA",
-        "pl": 0.23
       },
       {
         "tipo": "PICK",
@@ -494762,6 +494047,24 @@ const TRACKER_DATA = [
         "cuota": 1.24,
         "prob": 78.4,
         "ev_pct": -2.8,
+        "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Atletico Madrid o Empate",
+        "cuota": 1.18,
+        "prob": 81.8,
+        "ev_pct": -3.5,
+        "acerto": false
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.23,
+        "prob": 82.8,
+        "ev_pct": 1.8,
         "acerto": true
       },
       {
@@ -498435,30 +497738,6 @@ const TRACKER_DATA = [
       "apuestas_analisis": [
         {
           "tipo": "PICK",
-          "mercado": "do1x",
-          "linea": null,
-          "etiqueta": "DO Atletico Madrid o Empate",
-          "cuota": 1.2,
-          "prob": 81.8,
-          "ev_pct": -1.8,
-          "hipotesis": "H6",
-          "estado": "PERDIDA",
-          "pl": -1.0
-        },
-        {
-          "tipo": "PICK",
-          "mercado": "over15",
-          "linea": null,
-          "etiqueta": "Over 1.5",
-          "cuota": 1.17,
-          "prob": 82.8,
-          "ev_pct": -3.1,
-          "hipotesis": "H1",
-          "estado": "GANADA",
-          "pl": 0.17
-        },
-        {
-          "tipo": "PICK",
           "mercado": "over25",
           "linea": null,
           "etiqueta": "Over 2.5",
@@ -498630,7 +497909,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "164",
@@ -503763,7 +503043,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "165",
@@ -503794,18 +503075,6 @@ const TRACKER_DATA = [
     "apuestas": [
       {
         "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Fiorentina o Empate",
-        "cuota": 1.21,
-        "prob": 81.8,
-        "ev_pct": -1.0,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.21
-      },
-      {
-        "tipo": "PICK",
         "mercado": "under35",
         "linea": null,
         "etiqueta": "Under 3.5",
@@ -503831,18 +503100,6 @@ const TRACKER_DATA = [
         "hipotesis": "H7",
         "estado": "PERDIDA",
         "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Cagliari",
-        "cuota": 1.15,
-        "prob": 85.3,
-        "ev_pct": -1.9,
-        "hipotesis": "H7",
-        "estado": "GANADA",
-        "pl": 0.15
       },
       {
         "tipo": "COMBO",
@@ -504037,6 +503294,24 @@ const TRACKER_DATA = [
         "cuota": 1.26,
         "prob": 81.1,
         "ev_pct": 2.2,
+        "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Fiorentina o Empate",
+        "cuota": 1.21,
+        "prob": 81.8,
+        "ev_pct": -1.0,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Cagliari",
+        "cuota": 1.15,
+        "prob": 85.3,
+        "ev_pct": -1.9,
         "acerto": true
       },
       {
@@ -506981,7 +506256,8 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   },
   {
     "id": "166",
@@ -507012,18 +506288,6 @@ const TRACKER_DATA = [
     "apuestas": [
       {
         "tipo": "PICK",
-        "mercado": "do1x",
-        "linea": null,
-        "etiqueta": "DO Sevilla o Empate",
-        "cuota": 1.13,
-        "prob": 87.0,
-        "ev_pct": -1.7,
-        "hipotesis": "H6",
-        "estado": "GANADA",
-        "pl": 0.13
-      },
-      {
-        "tipo": "PICK",
         "mercado": "under35",
         "linea": null,
         "etiqueta": "Under 3.5",
@@ -507045,18 +506309,6 @@ const TRACKER_DATA = [
         "etiqueta": "HCP +2 Malaga",
         "cuota": 1.62,
         "prob": 61.5,
-        "ev_pct": -0.4,
-        "hipotesis": "H7",
-        "estado": "PERDIDA",
-        "pl": -1.0
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Malaga",
-        "cuota": 1.23,
-        "prob": 81.0,
         "ev_pct": -0.4,
         "hipotesis": "H7",
         "estado": "PERDIDA",
@@ -507253,6 +506505,24 @@ const TRACKER_DATA = [
         "prob": 72.3,
         "ev_pct": -6.0,
         "acerto": true
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Sevilla o Empate",
+        "cuota": 1.13,
+        "prob": 87.0,
+        "ev_pct": -1.7,
+        "acerto": true
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Malaga",
+        "cuota": 1.23,
+        "prob": 81.0,
+        "ev_pct": -0.4,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_puerta",
@@ -509806,6 +509076,7 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
-    }
+    },
+    "piso_cuota_retro": "2026-12-09"
   }
 ];

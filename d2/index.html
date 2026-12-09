@@ -874,7 +874,7 @@
           <tr><td style="text-align:left"><b>PICK</b></td>
             <td style="text-align:left;font-size:12px">Una barrera de λ propia por familia: <b>H1</b> Over 1.5 y <b>H2</b> Over 2.5 con λ total ≥ 3.0 · <b>H3</b> Over 3.5 con ≥ 3.4 · <b>H4</b> BTTS con λ total ≥ 3.0 y diferencia |λ local − λ visita| ≥ 0.4 ·
               <b>H5a</b> Under 3.5 sin barrera de λ (la cuota ya filtra) · <b>H6</b> DO solo del favorito (y si tiene línea validada, debe cruzarla) · <b>H7</b> Hándicap +2 con λ total &lt; 3.0 y diferencia &lt; 1.2; +3 con λ total &lt; 3.0.
-              Cuota entre <b>1.10 y 2.00</b>. Sin tope de PICK por partido, sin exigir EV &gt; 0 ni línea validada (salvo el DO). Over 2.5 y Under 3.5 no van juntos (queda el Over 2.5). Under 2.5 (H5b), Under 4.5, 1X2 y Over 0.5 por equipo no entran: van al watchlist.</td>
+              Cuota entre <b>1.25 y 2.00</b> (piso 1.25 desde 2026-12-09, a pedido; antes 1.10: la banda 1.10–1.25 rindió −10u y toda cuota &lt; 1.25 está en el watchlist desde el primer partido). Sin tope de PICK por partido, sin exigir EV &gt; 0 ni línea validada (salvo el DO). Over 2.5 y Under 3.5 no van juntos (queda el Over 2.5). Under 2.5 (H5b), Under 4.5, 1X2 y Over 0.5 por equipo no entran: van al watchlist.</td>
             <td style="text-align:left;font-size:12px">EV &gt; 0, máximo 2 por partido (mayor P%), cuota ≤ 2.0, línea validada (Vía A) o filtro de edge (Vía B), unicidad de totales y de hándicap, DO solo del favorito.</td></tr>
           <tr><td style="text-align:left"><b>COMBO</b></td>
             <td style="text-align:left;font-size:12px">La combinada validada que cruza su cuota justa y tiene mayor P%, <b>salvo</b> si es un par <b>C1 Remates + ST</b>, <b>C2 Corners + Remates</b> o <b>C3 ST + Over 0.5 por equipo</b>, o si tiene una pata de <b>hándicap con λ total ≥ 3.0</b> (<b>C4</b>, la misma barrera de H7): entonces baja al watchlist (<code>regla_d2</code>) y el partido queda sin COMBO. Sin reemplazo; la siguiente candidata queda marcada (<code>reemplazo_d2</code>) para medirla.</td>
@@ -893,16 +893,16 @@
       <div class="card card-full">
         <div class="card-title">Una barrera propia por familia — ¿qué habría pasado con cada hipótesis?</div>
         <p style="font-size:12px;color:var(--text3);margin:0 0 10px">Cada fila es una <b>hipótesis</b> (no una regla activa) con su contraste: el mismo mercado cuando NO cumple la condición.
-          Sin exigir EV &gt; 0, con cuota entre 1.10 y 2.0 (ningún PICK por debajo de 1.10). <b>Por apuesta</b>: Apuestas, ROI y P&amp;L. <b>Por partido</b>: «u / partido» suma las unidades de todas las selecciones de un mismo partido y usa ese
+          Sin exigir EV &gt; 0, con cuota entre 1.25 y 2.0 (ningún PICK por debajo de 1.25; desde el 2026-12-09, antes 1.10). <b>Por apuesta</b>: Apuestas, ROI y P&amp;L. <b>Por partido</b>: «u / partido» suma las unidades de todas las selecciones de un mismo partido y usa ese
           total como un dato (el ±90% de ahí es el honesto; entre paréntesis, partidos). DO: solo el del favorito (equipo de mayor λ), y si tiene línea validada debe cruzarla.
           Los umbrales salen de datos ya vistos: se confirman o se descartan con lo que se acumule.</p>
         <div id="mej-hip"></div>
       </div>
     </div>
-    <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Piso de cuota 1.10</div>
+    <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Piso de cuota 1.25</div>
     <div class="grid2" style="margin-bottom:16px">
       <div class="card card-full">
-        <div class="card-title">PICK de goles por cuota — ¿hizo bien el piso en dejar fuera las cuotas &lt; 1.10?</div>
+        <div class="card-title">PICK de goles por cuota — ¿hizo bien el piso en dejar fuera las cuotas &lt; 1.25?</div>
         <div id="hip-cuota"></div>
       </div>
     </div>
@@ -1241,7 +1241,7 @@
       <p style="font-size:12px;color:var(--text3);margin:0 0 10px">
         Regla vigente en el dashboard 2 (desde el partido 1). La <b>diferencia</b> es |λ local − λ visita|. En el dashboard 1 las tablas miden lo que
         <i>habría</i> dado la regla sobre los partidos cerrados (no la aplica); en el 2 se llenan con sus propios cierres. Se recalcula entero desde <code>data.js</code>.
-        Cuota considerada: 1.10 – 2.00. «Brecha» = acierto real − probabilidad del modelo (pp) con su ±90%.</p>
+        Cuota considerada: 1.25 – 2.00. «Brecha» = acierto real − probabilidad del modelo (pp) con su ±90%.</p>
       <div id="dif-h4"></div>
     </div>
   </div>
@@ -1252,7 +1252,7 @@
       <p style="font-size:12px;color:var(--text3);margin:0 0 10px">
         Regla vigente en el dashboard 2 (desde el partido 1) para el +2; el +3 solo lleva λ total &lt; 3.0 y se muestra aparte para comparar.
         La <b>diferencia</b> es |λ local − λ visita|. En el dashboard 1 las tablas miden lo que <i>habría</i> dado la regla; en el 2 se llenan con sus cierres.
-        Cuota considerada: 1.10 – 2.00. «Brecha» = acierto real − probabilidad del modelo (pp) con su ±90%.</p>
+        Cuota considerada: 1.25 – 2.00. «Brecha» = acierto real − probabilidad del modelo (pp) con su ±90%.</p>
       <div id="dif-h7"></div>
       <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Para comparar: hándicap +3 (sin condición de diferencia)</div>
       <div id="dif-h7b"></div>
@@ -5317,7 +5317,7 @@ const MEJ_HIP=[
   ['H7a','Hándicap +2 con λ total < 3.0','hcp2_des',(c,i)=>c.lt<3.0],
   ['H7b','Hándicap +3 con λ total < 3.0','hcp3_des',(c,i)=>c.lt<3.0]
 ];
-const MEJ_HIP_CUOTA_MIN=1.10;
+const MEJ_HIP_CUOTA_MIN=1.25;   // d2, 2026-12-09, a pedido (antes 1.10): la banda 1.10-1.25 dio -10u
 function _mejRenderHipotesis(D){
   const el=document.getElementById('mej-hip'); if(!el) return;
   if(!D.ctxs.length){ el.innerHTML='<p class="empty">Sin partidos cerrados todavía.</p>'; return; }
@@ -5328,7 +5328,7 @@ function _mejRenderHipotesis(D){
     const ms=Array.isArray(mk)?mk:[mk], si=[], no=[];
     D.ctxs.forEach(c=>c.pool.filter(i=>ms.includes(i.m)).forEach(i=>{
       const dof=['do1x','dox2'].includes(i.m)&&(i.m==='do1x')!==(c.sd>=0);
-      // piso de cuota (2026-11-02, a pedido): ningun PICK con cuota < 1.10; lo que cumpliria la hipotesis se mide aparte
+      // piso de cuota (2026-11-02, a pedido): ningun PICK con cuota < 1.25 (antes 1.10); lo que cumpliria la hipotesis se mide aparte
       if(i.cuota<MEJ_HIP_CUOTA_MIN){ if(!dof&&ok(c,i)) bajas.push({...i,id:c.id}); return; }
       if(dof){ no.push({...i,id:c.id}); return; }
       (ok(c,i)?si:no).push({...i,id:c.id}); }));
@@ -5722,8 +5722,8 @@ function _hipRenderRemate(B){
 function _hipRenderCuota(B){
   const el=document.getElementById('hip-cuota'); if(!el) return;
   const baj=window._hipBajas||[];
-  const bandas=[['1.10 – 1.20',x=>x.cuota<1.20],['1.20 – 1.35',x=>x.cuota>=1.20&&x.cuota<1.35],['1.35 – 1.60',x=>x.cuota>=1.35&&x.cuota<1.60],['1.60 – 2.00',x=>x.cuota>=1.60]];
-  const filas=_hipFila('Cuota &lt; 1.10 · cumplían una hipótesis pero NO se apuestan (piso)',baj,{sub:1})
+  const bandas=[['1.25 – 1.35',x=>x.cuota<1.35],['1.35 – 1.60',x=>x.cuota>=1.35&&x.cuota<1.60],['1.60 – 2.00',x=>x.cuota>=1.60]];
+  const filas=_hipFila('Cuota &lt; 1.25 · cumplían una hipótesis pero NO se apuestan (piso)',baj,{sub:1})
     +bandas.map(([l,f])=>_hipFila(l,B.pick.filter(f))).join('')+_hipFila('PICK de goles apostados',B.pick,{b:1});
   el.innerHTML=_hipTabla('Cuota',filas);
 }
@@ -5785,7 +5785,7 @@ function _hipRazon(p,w){
   if(m==='over05_local'||m==='over05_visit') return 'Over 0.5 por equipo (se estudia aparte)';
   if(m==='under45') return 'Under 4.5 (sin edge)';
   if(cu>2) return 'Cuota > 2.0';
-  if(cu<1.10) return 'Cuota < 1.10 (piso)';
+  if(cu<1.25) return 'Cuota < 1.25 (piso)';
   if(m==='over15'||m==='over25') return lt<3.0?'Over 1.5 / 2.5 con λ total < 3.0':null;
   if(m==='over35') return lt<3.4?'Over 3.5 con λ total < 3.4':null;
   if(m==='btts') return lt<3.0?'BTTS con λ total < 3.0':null;
@@ -5846,24 +5846,24 @@ function _difBloque(el,mk,cfg){
   const R=_difRows(mk);
   if(!R.length){ el.innerHTML='<p class="empty">Sin partidos cerrados con este mercado todavía.</p>'; return; }
   const bet=x=>({id:x.id,cuota:x.cuota,win:x.win});
-  const enC=R.filter(x=>x.cuota!=null&&x.cuota>=1.10&&x.cuota<=2.0);
+  const enC=R.filter(x=>x.cuota!=null&&x.cuota>=1.25&&x.cuota<=2.0);
   let h='';
   if(cfg.regla){
     const conB=enC.filter(cfg.barrera), con=enC.filter(cfg.regla), exc=conB.filter(x=>!cfg.regla(x));
     let f=_hipFila('Con la regla (se apuesta)',con.map(bet),{b:1})
       +_hipFila('Solo la barrera de λ total, sin condición de diferencia',conB.map(bet))
       +_hipFila('Excluidas por la diferencia (cumplen la barrera de λ total, no la regla)',exc.map(bet),{sub:1})
-      +_hipFila('Sin ninguna barrera (toda cuota 1.10 – 2.00)',enC.map(bet),{sub:1});
+      +_hipFila('Sin ninguna barrera (toda cuota 1.25 – 2.00)',enC.map(bet),{sub:1});
     if(ES_D2){
       const real=[]; _DATA.forEach(p=>(p.apuestas||[]).forEach(a=>{ if(a.tipo==='PICK'&&a.mercado===mk&&(a.estado==='GANADA'||a.estado==='PERDIDA')) real.push({id:+p.id,cuota:+a.cuota,win:a.estado==='GANADA'}); }));
       f+=_hipFila('Lo realmente apostado en este dashboard (PICK '+cfg.h+')',real,{b:1});
     }
-    h+=_difTt('① ¿Qué cambia la regla? (cuota 1.10 – 2.00)')+_hipTabla('Selección',f);
+    h+=_difTt('① ¿Qué cambia la regla? (cuota 1.25 – 2.00)')+_hipTabla('Selección',f);
   }
   h+=_difTt('② Acierto real frente al modelo, por diferencia de λ (todos los partidos cerrados, sin mirar la cuota)')+_difTablaCal('|λ local − λ visita|',_difCalib(R,_DIF_BANDAS)+_difCalib(R,[['Todos',x=>true]]));
   const cruce=[]; _DIF_TOT.forEach(([lt,ft])=>_DIF_BANDAS.forEach(([ld,fd])=>cruce.push([lt+' · diferencia '+ld,x=>ft(x)&&fd(x)])));
   h+=_difTt('③ Cruce λ total × diferencia (acierto real frente al modelo)')+_difTablaCal('Tramo',_difCalib(R,cruce));
-  h+=_difTt('④ ROI por diferencia de λ (cuota 1.10 – 2.00, cualquier λ total)')+_hipTabla('|λ local − λ visita|',_DIF_BANDAS.map(([l,f])=>_hipFila(l,enC.filter(f).map(bet))).join('')+_hipFila('Todas',enC.map(bet),{sub:1}));
+  h+=_difTt('④ ROI por diferencia de λ (cuota 1.25 – 2.00, cualquier λ total)')+_hipTabla('|λ local − λ visita|',_DIF_BANDAS.map(([l,f])=>_hipFila(l,enC.filter(f).map(bet))).join('')+_hipFila('Todas',enC.map(bet),{sub:1}));
   el.innerHTML=h;
 }
 function renderTabsDif(){
