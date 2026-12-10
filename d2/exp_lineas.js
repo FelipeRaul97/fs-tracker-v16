@@ -323,6 +323,7 @@ function renderExploracion(){
   }
   h+=_smRender(M);
   h+=_tkRender();
+  if(G._ctxRender) h+=G._ctxRender();
   // estilo y estadísticas
   const E=G.EXP_ESTILO||{};
   const VE={pos:'posesión propia',posR:'posesión del rival',rem:'remates propios',remR:'remates que concede el rival',xg:'xG propio',xgR:'xG que concede el rival',loc:'local'};
@@ -429,4 +430,82 @@ function _tkRender(){
   return h;
 }
 G.renderExploracion=renderExploracion; G.expOrden=expOrden; G._expResetOrden=()=>{_expSort={k:null,d:0};};
+})(typeof window!=='undefined'?window:globalThis);
+
+// ── Filtros de contexto: ¿las otras cuotas del partido promueven o evitan lo que ya se juega? (2026-12-09, a pedido; solo medición) ──
+// Salen de un barrido de 59 variables de contexto sobre todo lo cotizado del d2 (out/cuotas_contexto_build.py y _buscar.py,
+// out/INFORME_cuotas_contexto_d2.md): un filtro = una condición; pasa si dentro gana (o pierde) más que fuera en el 60 % antiguo y en el
+// 40 % nuevo de los partidos #001–#166. Globalmente lo encontrado NO se distingue del azar (264 filtros frente a 229–385 con el contexto
+// barajado); estas tres son las que tocan apuestas que se juegan. Umbrales FIJOS: no se cambian tras ver partidos nuevos.
+//   CTX-R · REMATE R1 · evitar con P(favorito) ≥ 0.6219 (1X2 sin margen; favorito = mayor λ final)
+//   CTX-C · COMBO · evitar con cuota del empate ≤ 4.452
+//   CTX-H6 · PICK H6 (DO del favorito) · promover con cuota de victoria del favorito ≥ 2.37
+(function(G){
+'use strict';
+const CTX_CORTE_ID=166, CTX_DESC=70, CTX_N=100;
+function ctxCuotas(p){
+  const cu={};
+  [...(p.apuestas||[]),...(p.watchlist||[])].forEach(w=>{ const m=w.mercado||''; if(w.cuota&&w.tipo!=='COMBINADA'&&w.tipo!=='POR_EQUIPO'&&m.indexOf('+')<0&&!(m in cu)) cu[m]=+w.cuota; });
+  return cu;
+}
+const CTX_FILTROS=[
+  {id:'CTX-R',tipo:'evita',apuesta:'REMATE R1',txt:'P(favorito) ≥ 62 % (1X2 sin margen; cuota del favorito ≈ ≤ 1.44)',
+   sel:a=>a.tipo==='REMATE', val:(cu,favL)=>{ const l=cu.victoria_local,x=cu.empate,v=cu.victoria_visit; if(!l||!x||!v) return null; const ov=1/l+1/x+1/v; return (1/(favL?l:v))/ov; }, dentro:v=>v>=0.6219},
+  {id:'CTX-C',tipo:'evita',apuesta:'COMBO',txt:'cuota del empate ≤ 4.45 (partido parejo)',
+   sel:a=>a.tipo==='COMBO', val:cu=>cu.empate||null, dentro:v=>v<=4.452},
+  {id:'CTX-H6',tipo:'promueve',apuesta:'PICK H6 · DO del favorito',txt:'cuota de victoria del favorito ≥ 2.37 (favorito débil)',
+   sel:a=>a.tipo==='PICK'&&a.hipotesis==='H6', val:(cu,favL)=>(favL?cu.victoria_local:cu.victoria_visit)||null, dentro:v=>v>=2.37}];
+function ctxFilas(DATA){
+  const out=[];
+  (DATA||[]).forEach(p=>{
+    if(p.lambda_final_l==null||p.lambda_final_v==null) return;
+    const cu=ctxCuotas(p), favL=+p.lambda_final_l>=+p.lambda_final_v, id=parseInt(p.id,10);
+    (p.apuestas||[]).forEach(a=>{
+      CTX_FILTROS.forEach(f=>{
+        if(!f.sel(a)) return; const v=f.val(cu,favL); if(v==null) return;
+        const win=a.estado==='GANADA'?true:(a.estado==='PERDIDA'?false:null);
+        out.push({f:f.id,id,partido:p.partido,fecha:p.fecha,hora:p.hora,etiqueta:a.etiqueta,cuota:+a.cuota,win,valor:v,dentro:f.dentro(v)});
+      });
+    });
+  });
+  return out;
+}
+G.ctxFilas=ctxFilas; G.CTX_FILTROS=CTX_FILTROS;
+if(typeof document==='undefined') return;
+const sg=x=>x==null?'—':(x>=0?'+':'')+x.toFixed(2);
+const pc=(x,e)=>x==null?'—':((x>=0?'+':'')+(x*100).toFixed(1)+' %'+(e!=null&&isFinite(e)?' <span style="color:var(--text3)">±'+(e*100).toFixed(0)+'</span>':''));
+const col=x=>x==null?'':(x>0?'color:var(--green,#2e9e5b)':'color:var(--red,#d0453b)');
+function veredicto(f,sIn,sOut){
+  if(sIn.p<CTX_DESC) return '<span style="color:var(--text3)">faltan '+(CTX_DESC-sIn.p)+' partidos dentro para poder descartar</span>';
+  const ok=f.tipo==='evita'?(sIn.roi+sIn.roiE<0&&sIn.roi<sOut.roi):(sIn.roi-sIn.roiE>0&&sIn.upp-sIn.uppE>0&&sIn.roi>sOut.roi);
+  const desc=f.tipo==='evita'?(sIn.roi-sIn.roiE>0):(sIn.roi+sIn.roiE<0);
+  if(desc) return '<b style="color:var(--red,#d0453b)">DESCARTADA</b>';
+  if(sIn.p<CTX_N) return '<span style="color:var(--text3)">sin veredicto hasta '+CTX_N+' partidos dentro</span>';
+  return ok?'<b style="color:var(--green,#2e9e5b)">SE SOSTIENE</b>':'<b>NO SE SOSTIENE</b>';
+}
+G._ctxRender=function(){
+  const F=ctxFilas(typeof _DATA!=='undefined'?_DATA:G._DATA), C=F.filter(x=>x.win!=null);
+  const cab='<tr><th>filtro</th><th>muestra</th><th>lado</th><th>partidos</th><th>acierto</th><th>cuota</th><th>P&amp;L</th><th>ROI ±90 %</th><th>u/partido ±90 %</th></tr>';
+  const fila=(f,mu,lado,s,b)=>'<tr'+(b?' style="background:var(--surface2);font-weight:600"':'')+'><td style="white-space:normal">'+f+'</td><td>'+mu+'</td><td>'+lado+'</td><td>'+s.p+'</td><td>'+(s.n?(100*s.w/s.n).toFixed(0)+' %':'—')+'</td><td>'+(s.cm?s.cm.toFixed(2):'—')+'</td><td style="'+col(s.n?s.pl:null)+'">'+sg(s.n?s.pl:null)+'</td><td style="'+col(s.roi)+'">'+pc(s.roi,s.roiE)+'</td><td style="'+col(s.upp)+'">'+(s.upp==null?'—':sg(s.upp)+(s.uppE!=null?' <span style="color:var(--text3)">±'+s.uppE.toFixed(2)+'</span>':''))+'</td></tr>';
+  let filas='', prog='';
+  CTX_FILTROS.forEach(f=>{
+    const L=C.filter(x=>x.f===f.id), pre=L.filter(x=>x.id<=CTX_CORTE_ID), nue=L.filter(x=>x.id>CTX_CORTE_ID);
+    const st=G.expStats, iR=st(nue.filter(x=>x.dentro)), oR=st(nue.filter(x=>!x.dentro));
+    const nom='<b>'+f.id+'</b> · '+f.apuesta+' · <b>'+f.tipo+'</b> si '+f.txt;
+    filas+=fila(nom,'PRUEBA REAL (#'+String(CTX_CORTE_ID+1).padStart(3,'0')+'+)','dentro',iR,true)+fila('','PRUEBA REAL','fuera',oR)
+      +fila('','#001–#'+CTX_CORTE_ID+' (optimista)','dentro',st(pre.filter(x=>x.dentro)))+fila('','#001–#'+CTX_CORTE_ID+' (optimista)','fuera',st(pre.filter(x=>!x.dentro)))
+      +'<tr><td colspan="9" style="font-size:11.5px;padding-bottom:10px">Veredicto: '+veredicto(f,iR,oR)+'</td></tr>';
+    prog+='<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 4px"><div style="flex:0 0 160px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+Math.min(100,iR.p/CTX_N*100)+'%;height:100%;background:var(--accent,#378add)"></div></div><span>'+f.id+': <b>'+iR.p+'</b> de '+CTX_N+' partidos dentro del filtro</span></div>';
+  });
+  const pend=F.filter(x=>x.win==null&&x.dentro);
+  let h='<div style="font-size:13px;font-weight:700;margin:22px 0 4px">Filtros de contexto — ¿las otras cuotas del partido promueven o evitan lo que ya se juega?</div>';
+  h+='<p style="font-size:12px;color:var(--text3);margin:0 0 6px">Barrido del 2026-12-09 sobre las 22.456 líneas con resultado del d2: cada línea con las 59 cuotas y estimaciones de la casa de su partido (1X2, DO, Over/Under, BTTS, hándicap, córners, remates/a puerta/córners esperados, líneas de faltas, tackles…). '
+    +'Filtro = una condición; pasa si dentro del filtro el mercado gana (o pierde) más que fuera en el 60 % antiguo <b>y</b> en el 40 % nuevo de #001–#'+CTX_CORTE_ID+'. '
+    +'<b>Globalmente no se distingue del azar</b>: pasaron 264 filtros y, con el contexto barajado entre partidos, pasan 229–385. Estas tres son las que tocan apuestas que se juegan; ninguna se pudo contrastar fuera del d2 (en el d1 de sep–nov falta el 1X2). '
+    +'Solo medición: no cambian ninguna apuesta. Umbrales fijos; prueba real = id &gt; '+CTX_CORTE_ID+'. Con '+CTX_DESC+' partidos dentro del filtro solo se descarta; con '+CTX_N+', veredicto. '
+    +'«Evita» se sostiene si dentro ROI + ±90 % &lt; 0 y rinde menos que fuera; «promueve», si dentro ROI − ±90 % &gt; 0, u/partido − ±90 % &gt; 0 y rinde más que fuera.</p>';
+  h+=prog+'<table class="hm-table" style="font-size:12px;margin-top:6px">'+cab+filas+'</table>';
+  if(pend.length) h+='<p style="font-size:12px;margin:8px 0 0">Pendientes dentro de un filtro: '+pend.map(x=>'#'+String(x.id).padStart(3,'0')+' '+x.partido+' · '+x.etiqueta+' @'+x.cuota+' ('+x.f+')').join(' · ')+'</p>';
+  return h;
+};
 })(typeof window!=='undefined'?window:globalThis);
