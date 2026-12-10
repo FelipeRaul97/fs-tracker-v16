@@ -966,6 +966,14 @@
         <div id="hip-cmb"></div>
       </div>
     </div>
+    <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Candidata RG — remates que espera Betano frente a su cuota de goles (fijada el 2026-12-09)</div>
+    <div class="grid2" style="margin-bottom:16px">
+      <div class="card card-full">
+        <div class="card-title">Over 2.5 cuando Betano espera más remates de los que van con su propia cuota de goles (A), Under 2.5 en el caso contrario (B), con contraste y referencias</div>
+        <p style="font-size:12px;color:var(--text3);margin:0 0 10px">Solo medición: no se apuesta nada. Coeficientes y cortes se fijaron con los partidos #001–#166 antes de ver partidos nuevos y solo cuenta la fila PRUEBA REAL.</p>
+        <div id="hip-rg"></div>
+      </div>
+    </div>
   </div>
 
   <!-- Confianza -->
@@ -5773,7 +5781,7 @@ function renderHipotesis(){
   if(!document.getElementById('hip-resumen')) return;
   const B=_hipBets(), D=_mejDatos();
   _mejRenderHipotesis(D); _mejRenderD2Combo();      // tarjetas que viven en este tab; la de hipotesis fija _hipBajas
-  _hipRenderResumen(B); _hipRenderRemate(B); _hipRenderPuerta(B); _hipRenderCuota(B); _hipRenderAcum(B); _hipRenderUnderEq(); _hipRenderOver05(); _hipRenderComboCand();
+  _hipRenderResumen(B); _hipRenderRemate(B); _hipRenderPuerta(B); _hipRenderCuota(B); _hipRenderAcum(B); _hipRenderUnderEq(); _hipRenderOver05(); _hipRenderComboCand(); _hipRenderRemGoles();
 }
 // Por que NO se apostó cada selección de goles del watchlist (lo contrario de una hipótesis). ROI < 0 = el descarte acertó.
 function _hipRazon(p,w){
@@ -6386,6 +6394,78 @@ function _hipRenderUnderEq(){
     +'<p style="font-size:12px;margin:0 0 10px">'+(elegibles<UEQ_N?'Faltan <b>'+(UEQ_N-elegibles)+'</b> partidos elegibles para decidir. ':'')
     +'Se sostiene solo si, en la fila PRUEBA REAL de A (y de B), ROI − ±90% &gt; 0 y u/partido − ±90% &gt; 0, <b>y además</b> C pierde y D no rinde lo mismo que A. Los umbrales (0.4, Under 2.5/3.5/4.5) salieron de mirar #001–#'+cn+': esa fila es optimista.</p>'
     +_hipTabla('Regla (todas las líneas cotizadas de goles simples)',filas);
+}
+// ── Candidata RG — remates que espera Betano frente a su propia λ de goles (solo d2, 2026-12-09, a pedido) ─────────────────
+// Regla escrita ANTES de ver partidos nuevos: no se cambian coeficientes ni cortes. Salió de mirar los #001–#166 del d2 (out/pistas_casa.py,
+// out/fijar_rem_goles.py): la muestra en la que se pensó es optimista; la prueba real son los partidos con id > RG_CORTE_ID.
+//   λ casa   = media de goles (Poisson) que reproduce el P(Over 2.5) de Betano sin margen (pareja Over/Under 2.5).
+//   remates  = media de remates de local + visita que implican TODAS las líneas «Remates Over X» por equipo de Betano (NB, k del engine 0.05,
+//              margen supuesto 6%; ≥ 2 líneas por equipo).
+//   residuo  = ln(remates) − (RG_A + RG_B·ln λ casa): cuántos más remates espera la casa de los que van con su propia cuota de goles.
+//   A · Over 2.5 en el tercio ALTO (residuo ≥ RG_ALTO).  B · espejo: Under 2.5 en el tercio BAJO (residuo ≤ RG_BAJO).
+//   Contraste: Over 2.5 fuera del tercio alto.  Referencia: todos los Over 2.5 / Under 2.5 con datos.
+// En #001–#166 (152 partidos): goles − λ casa −0.25 / −0.31 / +0.24 por tercio, pero en los partidos no usados para encontrarla (d2 antes del
+// 29-nov y d1 sep–nov) casi no aparece. Se decide con RG_N partidos con selección A posteriores al corte (con RG_N_DESC solo se descarta). No se apuesta.
+const RG_FECHA='2026-12-09', RG_CORTE_ID=166, RG_N=100, RG_N_DESC=70, RG_K=0.05, RG_MARG=1.06, RG_A=2.8716, RG_B=0.4336, RG_BAJO=-0.0209, RG_ALTO=0.0206;
+function _rgNbSf(L,mu){ const r=1/RG_K, q=mu/(r+mu); let p=Math.pow(r/(r+mu),r), c=0; const n=Math.floor(L);
+  for(let y=0;y<=n;y++){ c+=p; p=p*(y+r)/(y+1)*q; } return 1-c; }
+function _rgGolden(f,a,b){ const g=(Math.sqrt(5)-1)/2; let c=b-g*(b-a), d=a+g*(b-a);
+  for(let i=0;i<80;i++){ if(f(c)<f(d)) b=d; else a=c; c=b-g*(b-a); d=a+g*(b-a); } return (a+b)/2; }
+function _rgLam(p){ let lo=0.2,hi=8; for(let i=0;i<60;i++){ const m=(lo+hi)/2, cdf=Math.exp(-m)*(1+m+m*m/2); if(1-cdf<p) lo=m; else hi=m; } return (lo+hi)/2; }
+function _rgPartidos(){
+  const out=[];
+  _DATA.forEach(p=>{
+    const cu={};
+    [...(p.apuestas||[]),...(p.watchlist||[])].forEach(w=>{ if(w.cuota&&w.tipo!=='COMBINADA'&&(w.mercado==='over25'||w.mercado==='under25')&&!(w.mercado in cu)) cu[w.mercado]=+w.cuota; });
+    if(!cu.over25||!cu.under25) return;
+    let rem=0;
+    for(const lado of ['local','visit']){
+      const it=(p.watchlist||[]).filter(w=>w.mercado===lado+'_remates'&&w.cuota&&w.linea!=null);
+      if(it.length<2) return;
+      rem+=_rgGolden(m=>it.reduce((s,w)=>s+Math.pow(_rgNbSf(+w.linea,m)-1/(+w.cuota*RG_MARG),2),0),3,35);
+    }
+    const lam=_rgLam((1/cu.over25)/(1/cu.over25+1/cu.under25)), resid=Math.log(rem)-(RG_A+RG_B*Math.log(lam));
+    const tercio=resid>=RG_ALTO?'alto':(resid<=RG_BAJO?'bajo':'medio');
+    let G=null; if(p.resultado_partido){ const s=String(p.resultado_partido).split('-').map(Number); if(s.length===2&&!s.some(isNaN)) G=s[0]+s[1]; }
+    out.push({id:+p.id,partido:p.partido,lam,rem,resid,tercio,G,c_o25:cu.over25,c_u25:cu.under25});
+  });
+  return out;
+}
+function _hipRenderRemGoles(){
+  const el=document.getElementById('hip-rg'); if(!el) return;
+  const P=_rgPartidos(), C=P.filter(x=>x.G!=null);
+  const ov=l=>l.map(x=>({id:x.id,cuota:x.c_o25,win:x.G>=3,partido:x.partido})), un=l=>l.map(x=>({id:x.id,cuota:x.c_u25,win:x.G<=2,partido:x.partido}));
+  const alto=C.filter(x=>x.tercio==='alto'), bajo=C.filter(x=>x.tercio==='bajo'), resto=C.filter(x=>x.tercio!=='alto');
+  const pre=l=>l.filter(x=>x.id<=RG_CORTE_ID), nue=l=>l.filter(x=>x.id>RG_CORTE_ID);
+  const cn=String(RG_CORTE_ID).padStart(3,'0'), cn1=String(RG_CORTE_ID+1).padStart(3,'0');
+  const par2=(n,l,b)=>_hipFila(n+' <span style="color:var(--text3);font-size:11px">· muestra en la que se pensó (#001–#'+cn+')</span>',pre(l),{sub:1})
+    +_hipFila('<b>'+n+'</b> <span style="color:var(--text3);font-size:11px">· PRUEBA REAL (#'+cn1+' en adelante)</span>',nue(l),{b:1});
+  const filas=par2('A · Over 2.5 cuando Betano espera MÁS remates de los que van con su cuota de goles (tercio alto)',ov(alto))
+    +par2('B · espejo: Under 2.5 cuando espera MENOS remates (tercio bajo)',un(bajo))
+    +par2('Contraste · Over 2.5 fuera del tercio alto (se espera que rinda peor que A)',ov(resto))
+    +_hipFila('Referencia · todos los Over 2.5 con datos (#001–#'+cn+')',ov(pre(C)),{sub:1})+_hipFila('Referencia · todos los Over 2.5 con datos — PRUEBA REAL',ov(nue(C)),{sub:1})
+    +_hipFila('Referencia · todos los Under 2.5 con datos (#001–#'+cn+')',un(pre(C)),{sub:1})+_hipFila('Referencia · todos los Under 2.5 con datos — PRUEBA REAL',un(nue(C)),{sub:1});
+  const f2=v=>v==null||isNaN(v)?'—':v.toFixed(2), sg=v=>(v>0?'+':'')+v.toFixed(2);
+  const mec=[['bajo','Tercio bajo (menos remates)'],['medio','Tercio medio'],['alto','Tercio alto (más remates)']].map(([t,n])=>{
+    return [['#001–#'+cn,pre(C)],['PRUEBA REAL',nue(C)]].map(([lb,l])=>{
+      const q=l.filter(x=>x.tercio===t); if(!q.length) return '<tr><td style="text-align:left">'+n+' · '+lb+'</td><td class="num">0</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td></tr>';
+      const m=a=>a.reduce((s,v)=>s+v,0)/a.length, d=q.map(x=>x.G-x.lam), md=m(d);
+      const sd=q.length>1?Math.sqrt(d.reduce((s,v)=>s+(v-md)*(v-md),0)/(q.length-1)):0, e=1.645*sd/Math.sqrt(q.length);
+      return '<tr><td style="text-align:left">'+n+' · '+lb+'</td><td class="num">'+q.length+'</td><td class="num">'+m(q.map(x=>x.rem)).toFixed(1)+'</td><td class="num">'+f2(m(q.map(x=>x.lam)))+'</td><td class="num">'+f2(m(q.map(x=>x.G)))
+        +'</td><td class="num" style="color:'+(md>0?'var(--green)':'var(--red)')+'">'+sg(md)+' ±'+e.toFixed(2)+'</td><td class="num">'+(q.filter(x=>x.G>=3).length/q.length*100).toFixed(0)+'%</td></tr>';
+    }).join('');
+  }).join('');
+  const elegA=nue(alto).length, nuevos=nue(C).length, pct=Math.min(100,elegA/RG_N*100);
+  const pend=P.filter(x=>x.G==null&&x.tercio!=='medio');
+  el.innerHTML='<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 10px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+pct+'%;height:100%;background:var(--accent,#378add)"></div></div>'
+    +'<span><b>'+elegA+'</b> de '+RG_N+' partidos con selección A desde la fijación ('+RG_FECHA+', partido #'+cn1+' en adelante); '+nuevos+' partidos cerrados con datos</span></div>'
+    +'<p style="font-size:12px;margin:0 0 10px">'+(elegA<RG_N_DESC?'Con <b>'+RG_N_DESC+'</b> partidos de A solo se puede descartar (ROI + ±90% &lt; 0); con <b>'+RG_N+'</b>, veredicto. ':(elegA<RG_N?'Ya se puede descartar; el veredicto llega con '+RG_N+'. ':''))
+    +'<b>A</b> se sostiene si en su fila PRUEBA REAL ROI − ±90% &gt; 0 y u/partido − ±90% &gt; 0, <b>y</b> rinde más que el contraste; B se lee igual. Coeficientes y cortes fijados con #001–#'+cn
+    +' (152 partidos): esa fila es optimista, y aun así A dio solo +2.5% (el Over 2.5 en general perdió −11%). En los partidos que no se usaron para encontrarla (d2 antes del 29-nov y d1 sep–nov) el efecto casi no aparece.</p>'
+    +_hipTabla('Regla (Over / Under 2.5, una apuesta por partido)',filas)
+    +'<div style="font-size:12px;color:var(--text3);margin:16px 0 6px;font-weight:600">Mecanismo: goles reales frente a la λ de goles de la casa, por tercio de remates esperados</div>'
+    +'<div class="table-wrap"><table class="hm-table"><thead><tr><th style="text-align:left">Tercio · muestra</th><th class="num">Partidos</th><th class="num">Remates casa</th><th class="num">λ casa</th><th class="num">Goles reales</th><th class="num">Goles − λ casa (±90%)</th><th class="num">Over 2.5 real</th></tr></thead><tbody>'+mec+'</tbody></table></div>'
+    +(pend.length?'<p style="font-size:12px;margin:10px 0 0">Pendientes que ya eligen: '+pend.map(x=>'#'+String(x.id).padStart(3,'0')+' '+x.partido+' ('+(x.tercio==='alto'?'A · Over 2.5':'B · Under 2.5')+')').join(' · ')+'</p>':'');
 }
 // ── Candidata O05 — Over 0.5 del local por rango de cuota (solo d2, 2026-12-01, a pedido) ───────────────────────────────────
 // Regla escrita ANTES de ver partidos nuevos: no se cambian rangos. Salió de mirar el d1 (258 partidos, 222 Over 0.5 de local y 204 de visita
