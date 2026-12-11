@@ -1029,6 +1029,7 @@
   <!--D2_PAT-->
   <!--D2_STX-->
   <!--D2_EXP-->
+  <!--D2_GRAF-->
   <div class="tab-panel" id="tab-diagnostico">
     <div class="grid2" style="margin-bottom:16px">
       <div class="card card-full">
@@ -7091,6 +7092,7 @@ function renderAll(){
   if(active==='pat'){renderPatrones();}
   if(active==='stx'){renderStatsExtra();}
   if(active==='exp'&&typeof renderExploracion==='function'){renderExploracion();}
+  if(active==='graf'&&typeof renderGraficos==='function'){renderGraficos();}
   if(active==='ligas'){renderLigaTipo();renderLigaRollingROI();renderMercadoLigaHeatmap();renderLigaCards();}
   if(active==='watchlist'){renderWatchlist(); _hipRenderRazon();}
   if(active==='hipotesis'){renderHipotesis();}
