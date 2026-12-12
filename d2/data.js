@@ -580920,33 +580920,35 @@ const TRACKER_DATA = [
     "apuestas": [
       {
         "tipo": "PICK",
-        "mercado": "over15",
+        "mercado": "dox2",
         "linea": null,
-        "etiqueta": "Over 1.5",
-        "cuota": 1.32,
-        "prob": 79.3,
-        "ev_pct": 4.7,
+        "etiqueta": "DO Empate o Le Mans",
+        "cuota": 1.47,
+        "prob": 66.4,
+        "ev_pct": -2.4,
+        "cuota_justa": 1.43,
+        "cuota_segura": 1.59,
+        "acierto_hist": 70.1,
+        "n_hist": 167,
+        "hipotesis": "H6",
         "estado": "PENDIENTE",
-        "pl": null,
-        "cuota_justa": 1.29,
-        "cuota_segura": 1.35,
-        "acierto_hist": 77.7,
-        "n_hist": 556
+        "pl": null
       },
       {
         "tipo": "PICK",
-        "mercado": "over05_visit",
+        "mercado": "under35",
         "linea": null,
-        "etiqueta": "Over 0.5 Le Mans",
-        "cuota": 1.29,
-        "prob": 78.0,
-        "ev_pct": 0.6,
+        "etiqueta": "Under 3.5",
+        "cuota": 1.35,
+        "prob": 68.0,
+        "ev_pct": -8.2,
+        "cuota_justa": 1.51,
+        "cuota_segura": 1.64,
+        "acierto_hist": 66.3,
+        "n_hist": 341,
+        "hipotesis": "H5a",
         "estado": "PENDIENTE",
-        "pl": null,
-        "cuota_justa": 1.29,
-        "cuota_segura": 1.39,
-        "acierto_hist": 77.7,
-        "n_hist": 233
+        "pl": null
       },
       {
         "tipo": "COMBO",
@@ -580967,47 +580969,32 @@ const TRACKER_DATA = [
         "cuota_segura": 1.56,
         "acierto_hist": 69.9,
         "n_hist": 269
-      },
-      {
-        "tipo": "REMATE",
-        "mercado": "local_remates",
-        "linea": 15.5,
-        "etiqueta": "Le Havre Remates Over 15.5",
-        "lado": "local",
-        "cuota": 3.55,
-        "prob": 33.0,
-        "ev_pct": 17.1,
-        "estado": "PENDIENTE",
-        "pl": null,
-        "lineas_pasan": 3,
-        "cruzaron_ambos": false
       }
     ],
     "watchlist": [
       {
-        "mercado": "victoria_local",
+        "mercado": "over15",
         "linea": null,
-        "etiqueta": "Victoria Le Havre",
-        "cuota": 2.8,
-        "prob": 33.6,
-        "ev_pct": -5.9
+        "etiqueta": "Over 1.5",
+        "cuota": 1.32,
+        "prob": 79.3,
+        "ev_pct": 4.7,
+        "cuota_justa": 1.29,
+        "cuota_segura": 1.35,
+        "acierto_hist": 77.7,
+        "n_hist": 556
       },
       {
-        "mercado": "empate",
+        "mercado": "over05_visit",
         "linea": null,
-        "etiqueta": "Empate",
-        "cuota": 3.35,
-        "prob": 27.7,
-        "ev_pct": -7.2
-      },
-      {
-        "mercado": "victoria_visit",
-        "linea": null,
-        "etiqueta": "Victoria Le Mans",
-        "cuota": 2.55,
-        "prob": 41.6,
-        "ev_pct": 6.1,
-        "regla_1x2_no_pick": true
+        "etiqueta": "Over 0.5 Le Mans",
+        "cuota": 1.29,
+        "prob": 78.0,
+        "ev_pct": 0.6,
+        "cuota_justa": 1.29,
+        "cuota_segura": 1.39,
+        "acierto_hist": 77.7,
+        "n_hist": 233
       },
       {
         "mercado": "do1x",
@@ -581018,36 +581005,12 @@ const TRACKER_DATA = [
         "ev_pct": -10.6
       },
       {
-        "mercado": "dox2",
-        "linea": null,
-        "etiqueta": "DO Empate o Le Mans",
-        "cuota": 1.47,
-        "prob": 66.4,
-        "ev_pct": -2.4,
-        "cuota_justa": 1.43,
-        "cuota_segura": 1.59,
-        "acierto_hist": 70.1,
-        "n_hist": 167
-      },
-      {
         "mercado": "under25",
         "linea": null,
         "etiqueta": "Under 2.5",
         "cuota": 1.88,
         "prob": 44.9,
         "ev_pct": -15.6
-      },
-      {
-        "mercado": "under35",
-        "linea": null,
-        "etiqueta": "Under 3.5",
-        "cuota": 1.35,
-        "prob": 68.0,
-        "ev_pct": -8.2,
-        "cuota_justa": 1.51,
-        "cuota_segura": 1.64,
-        "acierto_hist": 66.3,
-        "n_hist": 341
       },
       {
         "mercado": "under45",
@@ -581084,6 +581047,63 @@ const TRACKER_DATA = [
         "cuota": 1.05,
         "prob": 92.0,
         "ev_pct": -3.4
+      },
+      {
+        "mercado": "over35",
+        "linea": null,
+        "etiqueta": "Over 3.5",
+        "cuota": 3.25,
+        "prob": 32.0,
+        "ev_pct": 4.0
+      },
+      {
+        "mercado": "over25",
+        "linea": null,
+        "etiqueta": "Over 2.5",
+        "cuota": 1.93,
+        "prob": 55.1,
+        "ev_pct": 6.3,
+        "cuota_justa": 1.82,
+        "cuota_segura": 2.0,
+        "acierto_hist": 55.1,
+        "n_hist": 354
+      },
+      {
+        "mercado": "btts",
+        "linea": null,
+        "etiqueta": "BTTS",
+        "cuota": 1.7,
+        "prob": 59.1,
+        "ev_pct": 0.5,
+        "cuota_justa": 1.7,
+        "cuota_segura": 1.83,
+        "acierto_hist": 58.7,
+        "n_hist": 606
+      },
+      {
+        "mercado": "victoria_local",
+        "linea": null,
+        "etiqueta": "Victoria Le Havre",
+        "cuota": 2.8,
+        "prob": 33.6,
+        "ev_pct": -5.9
+      },
+      {
+        "mercado": "empate",
+        "linea": null,
+        "etiqueta": "Empate",
+        "cuota": 3.35,
+        "prob": 27.7,
+        "ev_pct": -7.2
+      },
+      {
+        "mercado": "victoria_visit",
+        "linea": null,
+        "etiqueta": "Victoria Le Mans",
+        "cuota": 2.55,
+        "prob": 41.6,
+        "ev_pct": 6.1,
+        "regla_1x2_no_pick": true
       },
       {
         "mercado": "corners65",
@@ -581422,8 +581442,7 @@ const TRACKER_DATA = [
         "prob_ml": 28.8,
         "ev_ml": 2.4,
         "prob_m3": 35.5,
-        "ev_m3": 25.9,
-        "es_remate": true
+        "ev_m3": 25.9
       },
       {
         "mercado": "local_remates_puerta",
@@ -582027,41 +582046,6 @@ const TRACKER_DATA = [
         "cuota_segura": 1.97,
         "acierto_hist": 58.6,
         "n_hist": 157
-      },
-      {
-        "mercado": "over35",
-        "linea": null,
-        "etiqueta": "Over 3.5",
-        "cuota": 3.25,
-        "prob": 32.0,
-        "ev_pct": 4.0,
-        "regla_cuota_max_pick": "cuota 3.25 > tope 2.00"
-      },
-      {
-        "mercado": "over25",
-        "linea": null,
-        "etiqueta": "Over 2.5",
-        "cuota": 1.93,
-        "prob": 55.1,
-        "ev_pct": 6.3,
-        "cuota_justa": 1.82,
-        "cuota_segura": 2.0,
-        "acierto_hist": 55.1,
-        "n_hist": 354,
-        "regla_unicidad_totales": "cede ante over15 (score EV/prob 3.7)"
-      },
-      {
-        "mercado": "btts",
-        "linea": null,
-        "etiqueta": "BTTS",
-        "cuota": 1.7,
-        "prob": 59.1,
-        "ev_pct": 0.5,
-        "cuota_justa": 1.7,
-        "cuota_segura": 1.83,
-        "acierto_hist": 58.7,
-        "n_hist": 606,
-        "regla_max_picks": "3 PICKs; se quedan los 2 de mayor P% (esta tenia 59.1%)"
       }
     ],
     "mercados_snapshot": {
@@ -584445,7 +584429,9 @@ const TRACKER_DATA = [
           }
         }
       }
-    }
+    },
+    "id_origen": "345",
+    "reglas_d2": "hipotesis-2026-11-02"
   },
   {
     "id": "189",
