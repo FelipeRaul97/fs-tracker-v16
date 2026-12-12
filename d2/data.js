@@ -564108,9 +564108,9 @@ const TRACKER_DATA = [
         "mercado": "over25",
         "linea": null,
         "etiqueta": "Over 2.5",
-        "cuota": 1.47,
+        "cuota": 1.55,
         "prob": 60.4,
-        "ev_pct": -11.2,
+        "ev_pct": -6.4,
         "cuota_justa": 1.56,
         "cuota_segura": 1.74,
         "acierto_hist": 64.1,
@@ -564124,9 +564124,9 @@ const TRACKER_DATA = [
         "mercado": "btts",
         "linea": null,
         "etiqueta": "BTTS",
-        "cuota": 1.62,
+        "cuota": 1.6,
         "prob": 58.9,
-        "ev_pct": -4.6,
+        "ev_pct": -5.8,
         "cuota_justa": 1.7,
         "cuota_segura": 1.83,
         "acierto_hist": 58.7,
@@ -564141,9 +564141,9 @@ const TRACKER_DATA = [
         "linea": 10.5,
         "etiqueta": "Paris FC Remates Over 10.5",
         "lado": "visit",
-        "cuota": 2.72,
+        "cuota": 2.5,
         "prob": 51.9,
-        "ev_pct": 41.2,
+        "ev_pct": 29.8,
         "estado": "PENDIENTE",
         "pl": null,
         "gap_media": -0.54,
@@ -564161,9 +564161,9 @@ const TRACKER_DATA = [
         "linea": 4.5,
         "etiqueta": "Paris FC Remates a puerta Over 4.5",
         "lado": "visit",
-        "cuota": 3.4,
+        "cuota": 3.35,
         "prob": 41.8,
-        "ev_pct": 42.1,
+        "ev_pct": 40.0,
         "estado": "PENDIENTE",
         "pl": null,
         "gap_media": 0.25,
@@ -564176,9 +564176,9 @@ const TRACKER_DATA = [
         "linea": 7.5,
         "etiqueta": "Paris Saint Germain Remates a puerta Over 7.5",
         "lado": "local",
-        "cuota": 2.85,
+        "cuota": 2.82,
         "prob": 35.8,
-        "ev_pct": 2.0,
+        "ev_pct": 1.0,
         "estado": "PENDIENTE",
         "pl": null,
         "gap_media": 0.82,
@@ -564191,89 +564191,89 @@ const TRACKER_DATA = [
         "mercado": "do1x",
         "linea": null,
         "etiqueta": "DO Paris Saint Germain o Empate",
-        "cuota": 1.14,
+        "cuota": 1.19,
         "prob": 83.4,
-        "ev_pct": -4.9
+        "ev_pct": -0.8
       },
       {
         "mercado": "dox2",
         "linea": null,
         "etiqueta": "DO Empate o Paris FC",
-        "cuota": 2.82,
+        "cuota": 2.35,
         "prob": 40.0,
-        "ev_pct": 12.8
+        "ev_pct": -6.0
       },
       {
         "mercado": "over15",
         "linea": null,
         "etiqueta": "Over 1.5",
-        "cuota": 1.16,
+        "cuota": 1.18,
         "prob": 82.5,
-        "ev_pct": -4.3
-      },
-      {
-        "mercado": "over35",
-        "linea": null,
-        "etiqueta": "Over 3.5",
-        "cuota": 2.18,
-        "prob": 38.0,
-        "ev_pct": -17.2
-      },
-      {
-        "mercado": "over05_local",
-        "linea": null,
-        "etiqueta": "Over 0.5 Paris Saint Germain",
-        "cuota": 1.08,
-        "prob": 89.0,
-        "ev_pct": -3.9
-      },
-      {
-        "mercado": "over05_visit",
-        "linea": null,
-        "etiqueta": "Over 0.5 Paris FC",
-        "cuota": 1.5,
-        "prob": 65.7,
-        "ev_pct": -1.4
-      },
-      {
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Paris FC",
-        "cuota": 1.72,
-        "prob": 63.3,
-        "ev_pct": 8.9
-      },
-      {
-        "mercado": "hcp3_des",
-        "linea": null,
-        "etiqueta": "HCP +3 Paris FC",
-        "cuota": 1.29,
-        "prob": 81.6,
-        "ev_pct": 5.3
+        "ev_pct": -2.7
       },
       {
         "mercado": "under25",
         "linea": null,
         "etiqueta": "Under 2.5",
-        "cuota": 2.67,
+        "cuota": 2.45,
         "prob": 39.6,
-        "ev_pct": 5.7
+        "ev_pct": -3.0
+      },
+      {
+        "mercado": "over35",
+        "linea": null,
+        "etiqueta": "Over 3.5",
+        "cuota": 2.35,
+        "prob": 38.0,
+        "ev_pct": -10.7
       },
       {
         "mercado": "under45",
         "linea": null,
         "etiqueta": "Under 4.5",
-        "cuota": 1.3,
+        "cuota": 1.25,
         "prob": 79.5,
-        "ev_pct": 3.4
+        "ev_pct": -0.6
+      },
+      {
+        "mercado": "over05_local",
+        "linea": null,
+        "etiqueta": "Over 0.5 Paris Saint Germain",
+        "cuota": 1.11,
+        "prob": 89.0,
+        "ev_pct": -1.2
+      },
+      {
+        "mercado": "over05_visit",
+        "linea": null,
+        "etiqueta": "Over 0.5 Paris FC",
+        "cuota": 1.42,
+        "prob": 65.7,
+        "ev_pct": -6.7
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Paris FC",
+        "cuota": 1.5,
+        "prob": 63.3,
+        "ev_pct": -5.0
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Paris FC",
+        "cuota": 1.19,
+        "prob": 81.6,
+        "ev_pct": -2.9
       },
       {
         "mercado": "under35",
         "linea": null,
         "etiqueta": "Under 3.5",
-        "cuota": 1.7,
+        "cuota": 1.6,
         "prob": 62.0,
-        "ev_pct": 5.4,
+        "ev_pct": -0.8,
         "cuota_justa": 1.57,
         "cuota_segura": 1.73,
         "acierto_hist": 63.8,
@@ -564284,27 +564284,25 @@ const TRACKER_DATA = [
         "mercado": "victoria_local",
         "linea": null,
         "etiqueta": "Victoria Paris Saint Germain",
-        "cuota": 1.45,
+        "cuota": 1.62,
         "prob": 60.0,
-        "ev_pct": -13.0
+        "ev_pct": -2.8
       },
       {
         "mercado": "empate",
         "linea": null,
         "etiqueta": "Empate",
-        "cuota": 4.9,
+        "cuota": 4.2,
         "prob": 22.9,
-        "ev_pct": 12.2,
-        "regla_1x2_no_pick": true
+        "ev_pct": -3.8
       },
       {
         "mercado": "victoria_visit",
         "linea": null,
         "etiqueta": "Victoria Paris FC",
-        "cuota": 6.3,
+        "cuota": 5.1,
         "prob": 16.6,
-        "ev_pct": 4.6,
-        "regla_1x2_no_pick": true
+        "ev_pct": -15.3
       },
       {
         "mercado": "corners65",
@@ -564326,31 +564324,31 @@ const TRACKER_DATA = [
         "mercado": "visit_remates",
         "linea": 7.5,
         "etiqueta": "Paris FC Remates Over 7.5",
-        "cuota": 1.36,
+        "cuota": 1.31,
         "prob": 80.0,
-        "ev_pct": 8.8,
+        "ev_pct": 4.8,
         "tipo": "POR_EQUIPO",
         "cuota_justa": 1.25,
         "cuota_segura": 1.34,
         "acierto_hist": 79.9,
         "n_hist": 264,
         "prob_ml": 66.2,
-        "ev_ml": -10.0,
+        "ev_ml": -13.3,
         "prob_m3": 66.0,
-        "ev_m3": -10.3
+        "ev_m3": -13.6
       },
       {
         "mercado": "visit_remates_puerta",
         "linea": 2.5,
         "etiqueta": "Paris FC Remates a puerta Over 2.5",
-        "cuota": 1.47,
+        "cuota": 1.45,
         "prob": 78.2,
-        "ev_pct": 15.0,
+        "ev_pct": 13.4,
         "tipo": "POR_EQUIPO",
         "prob_ml": 66.6,
-        "ev_ml": -2.1,
+        "ev_ml": -3.5,
         "prob_m3": 63.5,
-        "ev_m3": -6.6
+        "ev_m3": -7.9
       },
       {
         "mercado": "local_remates_puerta",
@@ -564386,27 +564384,27 @@ const TRACKER_DATA = [
         "mercado": "visit_remates",
         "linea": 8.5,
         "etiqueta": "Paris FC Remates Over 8.5",
-        "cuota": 1.62,
+        "cuota": 1.55,
         "prob": 71.3,
-        "ev_pct": 15.5,
+        "ev_pct": 10.5,
         "tipo": "POR_EQUIPO",
         "prob_ml": 55.1,
-        "ev_ml": -10.7,
+        "ev_ml": -14.6,
         "prob_m3": 54.9,
-        "ev_m3": -11.0
+        "ev_m3": -14.9
       },
       {
         "mercado": "local_remates",
         "linea": 14.5,
         "etiqueta": "Paris Saint Germain Remates Over 14.5",
-        "cuota": 1.25,
+        "cuota": 1.28,
         "prob": 64.0,
-        "ev_pct": -20.0,
+        "ev_pct": -18.1,
         "tipo": "POR_EQUIPO",
         "prob_ml": 62.1,
-        "ev_ml": -22.4,
+        "ev_ml": -20.6,
         "prob_m3": 56.4,
-        "ev_m3": -29.5
+        "ev_m3": -27.8
       },
       {
         "mercado": "local_remates_puerta",
@@ -564438,14 +564436,14 @@ const TRACKER_DATA = [
         "mercado": "visit_remates",
         "linea": 9.5,
         "etiqueta": "Paris FC Remates Over 9.5",
-        "cuota": 2.05,
+        "cuota": 1.93,
         "prob": 61.8,
-        "ev_pct": 26.7,
+        "ev_pct": 19.3,
         "tipo": "POR_EQUIPO",
         "prob_ml": 44.2,
-        "ev_ml": -9.4,
+        "ev_ml": -14.7,
         "prob_m3": 44.0,
-        "ev_m3": -9.8
+        "ev_m3": -15.0
       },
       {
         "mercado": "visit_corners_equipo",
@@ -564468,48 +564466,48 @@ const TRACKER_DATA = [
         "mercado": "visit_remates_puerta",
         "linea": 3.5,
         "etiqueta": "Paris FC Remates a puerta Over 3.5",
-        "cuota": 2.12,
+        "cuota": 2.07,
         "prob": 60.2,
-        "ev_pct": 27.6,
+        "ev_pct": 24.6,
         "tipo": "POR_EQUIPO",
         "cuota_justa": 1.59,
         "cuota_segura": 1.81,
         "acierto_hist": 63.0,
         "n_hist": 162,
         "prob_ml": 45.7,
-        "ev_ml": -3.2,
+        "ev_ml": -5.5,
         "prob_m3": 42.3,
-        "ev_m3": -10.4
+        "ev_m3": -12.5
       },
       {
         "mercado": "local_remates",
         "linea": 15.5,
         "etiqueta": "Paris Saint Germain Remates Over 15.5",
-        "cuota": 1.39,
+        "cuota": 1.42,
         "prob": 56.7,
-        "ev_pct": -21.2,
+        "ev_pct": -19.5,
         "tipo": "POR_EQUIPO",
         "prob_ml": 54.7,
-        "ev_ml": -24.0,
+        "ev_ml": -22.4,
         "prob_m3": 48.7,
-        "ev_m3": -32.3
+        "ev_m3": -30.8
       },
       {
         "mercado": "visit_remates",
         "linea": 10.5,
         "etiqueta": "Paris FC Remates Over 10.5",
-        "cuota": 2.72,
+        "cuota": 2.5,
         "prob": 51.9,
-        "ev_pct": 41.2,
+        "ev_pct": 29.8,
         "tipo": "POR_EQUIPO",
         "cuota_justa": 1.96,
         "cuota_segura": 2.28,
         "acierto_hist": 51.1,
         "n_hist": 178,
         "prob_ml": 34.2,
-        "ev_ml": -7.0,
+        "ev_ml": -14.5,
         "prob_m3": 34.0,
-        "ev_m3": -7.5,
+        "ev_m3": -15.0,
         "es_remate": true
       },
       {
@@ -564529,66 +564527,66 @@ const TRACKER_DATA = [
         "mercado": "local_remates",
         "linea": 16.5,
         "etiqueta": "Paris Saint Germain Remates Over 16.5",
-        "cuota": 1.57,
+        "cuota": 1.65,
         "prob": 49.4,
-        "ev_pct": -22.4,
+        "ev_pct": -18.5,
         "tipo": "POR_EQUIPO",
         "prob_ml": 47.3,
-        "ev_ml": -25.7,
+        "ev_ml": -21.9,
         "prob_m3": 41.3,
-        "ev_m3": -35.1
+        "ev_m3": -31.8
       },
       {
         "mercado": "local_remates_puerta",
         "linea": 6.5,
         "etiqueta": "Paris Saint Germain Remates a puerta Over 6.5",
-        "cuota": 2.05,
+        "cuota": 2.02,
         "prob": 49.4,
-        "ev_pct": 1.3,
+        "ev_pct": -0.2,
         "tipo": "POR_EQUIPO",
         "prob_ml": 48.1,
-        "ev_ml": -1.4,
+        "ev_ml": -2.9,
         "prob_m3": 43.3,
-        "ev_m3": -11.3
+        "ev_m3": -12.6
       },
       {
         "mercado": "local_remates",
         "linea": 17.5,
         "etiqueta": "Paris Saint Germain Remates Over 17.5",
-        "cuota": 1.85,
+        "cuota": 1.93,
         "prob": 42.3,
-        "ev_pct": -21.7,
+        "ev_pct": -18.4,
         "tipo": "POR_EQUIPO",
         "prob_ml": 40.3,
-        "ev_ml": -25.5,
+        "ev_ml": -22.3,
         "prob_m3": 34.5,
-        "ev_m3": -36.2
+        "ev_m3": -33.5
       },
       {
         "mercado": "visit_remates",
         "linea": 11.5,
         "etiqueta": "Paris FC Remates Over 11.5",
-        "cuota": 3.7,
+        "cuota": 3.4,
         "prob": 42.3,
-        "ev_pct": 56.5,
+        "ev_pct": 43.8,
         "tipo": "POR_EQUIPO",
         "prob_ml": 25.5,
-        "ev_ml": -5.5,
+        "ev_ml": -13.2,
         "prob_m3": 25.4,
-        "ev_m3": -6.1
+        "ev_m3": -13.7
       },
       {
         "mercado": "visit_remates_puerta",
         "linea": 4.5,
         "etiqueta": "Paris FC Remates a puerta Over 4.5",
-        "cuota": 3.4,
+        "cuota": 3.35,
         "prob": 41.8,
-        "ev_pct": 42.1,
+        "ev_pct": 40.0,
         "tipo": "POR_EQUIPO",
         "prob_ml": 27.6,
-        "ev_ml": -6.0,
+        "ev_ml": -7.4,
         "prob_m3": 24.7,
-        "ev_m3": -16.0,
+        "ev_m3": -17.2,
         "es_puerta": true
       },
       {
@@ -564621,119 +564619,119 @@ const TRACKER_DATA = [
         "mercado": "local_remates_puerta",
         "linea": 7.5,
         "etiqueta": "Paris Saint Germain Remates a puerta Over 7.5",
-        "cuota": 2.85,
+        "cuota": 2.82,
         "prob": 35.8,
-        "ev_pct": 2.0,
+        "ev_pct": 1.0,
         "tipo": "POR_EQUIPO",
         "prob_ml": 34.5,
-        "ev_ml": -1.7,
+        "ev_ml": -2.8,
         "prob_m3": 30.0,
-        "ev_m3": -14.5,
+        "ev_m3": -15.4,
         "es_puerta": true
       },
       {
         "mercado": "local_remates",
         "linea": 18.5,
         "etiqueta": "Paris Saint Germain Remates Over 18.5",
-        "cuota": 2.22,
+        "cuota": 2.32,
         "prob": 35.7,
-        "ev_pct": -20.7,
+        "ev_pct": -17.2,
         "tipo": "POR_EQUIPO",
         "prob_ml": 33.7,
-        "ev_ml": -25.2,
+        "ev_ml": -21.8,
         "prob_m3": 28.2,
-        "ev_m3": -37.3
+        "ev_m3": -34.5
       },
       {
         "mercado": "visit_remates",
         "linea": 12.5,
         "etiqueta": "Paris FC Remates Over 12.5",
-        "cuota": 5.1,
+        "cuota": 4.65,
         "prob": 33.5,
-        "ev_pct": 70.8,
+        "ev_pct": 55.8,
         "tipo": "POR_EQUIPO",
         "prob_ml": 18.4,
-        "ev_ml": -6.0,
+        "ev_ml": -14.3,
         "prob_m3": 18.3,
-        "ev_m3": -6.7
+        "ev_m3": -14.9
       },
       {
         "mercado": "local_remates",
         "linea": 19.5,
         "etiqueta": "Paris Saint Germain Remates Over 19.5",
-        "cuota": 2.72,
+        "cuota": 2.87,
         "prob": 29.6,
-        "ev_pct": -19.5,
+        "ev_pct": -15.0,
         "tipo": "POR_EQUIPO",
         "prob_ml": 27.8,
-        "ev_ml": -24.5,
+        "ev_ml": -20.3,
         "prob_m3": 22.7,
-        "ev_m3": -38.2
+        "ev_m3": -34.8
       },
       {
         "mercado": "local_corners_equipo",
         "linea": 7.5,
         "etiqueta": "Paris Saint Germain Corners equipo Over 7.5",
-        "cuota": 2.9,
+        "cuota": 2.92,
         "prob": 26.2,
-        "ev_pct": -24.0,
+        "ev_pct": -23.5,
         "tipo": "POR_EQUIPO",
         "prob_ml": 29.0,
-        "ev_ml": -16.0,
+        "ev_ml": -15.4,
         "prob_m3": 29.0,
-        "ev_m3": -16.0
+        "ev_m3": -15.4
       },
       {
         "mercado": "visit_remates_puerta",
         "linea": 5.5,
         "etiqueta": "Paris FC Remates a puerta Over 5.5",
-        "cuota": 5.7,
+        "cuota": 5.6,
         "prob": 26.1,
-        "ev_pct": 48.8,
+        "ev_pct": 46.2,
         "tipo": "POR_EQUIPO",
         "prob_ml": 14.9,
-        "ev_ml": -15.0,
+        "ev_ml": -16.5,
         "prob_m3": 12.8,
-        "ev_m3": -26.8
+        "ev_m3": -28.1
       },
       {
         "mercado": "visit_corners_equipo",
         "linea": 4.5,
         "etiqueta": "Paris FC Corners equipo Over 4.5",
-        "cuota": 4.2,
+        "cuota": 4.25,
         "prob": 25.7,
-        "ev_pct": 7.9,
+        "ev_pct": 9.2,
         "tipo": "POR_EQUIPO",
         "prob_ml": 26.2,
-        "ev_ml": 9.9,
+        "ev_ml": 11.2,
         "prob_m3": 24.2,
-        "ev_m3": 1.5
+        "ev_m3": 2.7
       },
       {
         "mercado": "local_remates_puerta",
         "linea": 8.5,
         "etiqueta": "Paris Saint Germain Remates a puerta Over 8.5",
-        "cuota": 4.15,
+        "cuota": 4.1,
         "prob": 24.3,
-        "ev_pct": 0.8,
+        "ev_pct": -0.4,
         "tipo": "POR_EQUIPO",
         "prob_ml": 23.2,
-        "ev_ml": -3.8,
+        "ev_ml": -5.0,
         "prob_m3": 19.5,
-        "ev_m3": -19.2
+        "ev_m3": -20.2
       },
       {
         "mercado": "local_remates",
         "linea": 20.5,
         "etiqueta": "Paris Saint Germain Remates Over 20.5",
-        "cuota": 3.4,
+        "cuota": 3.65,
         "prob": 24.2,
-        "ev_pct": -17.7,
+        "ev_pct": -11.7,
         "tipo": "POR_EQUIPO",
         "prob_ml": 22.5,
-        "ev_ml": -23.5,
+        "ev_ml": -17.9,
         "prob_m3": 18.0,
-        "ev_m3": -38.8
+        "ev_m3": -34.3
       },
       {
         "mercado": "local_corners_equipo",
@@ -564752,22 +564750,22 @@ const TRACKER_DATA = [
         "mercado": "local_remates_puerta",
         "linea": 9.5,
         "etiqueta": "Paris Saint Germain Remates a puerta Over 9.5",
-        "cuota": 6.1,
+        "cuota": 6.0,
         "prob": 15.5,
-        "ev_pct": -5.5,
+        "ev_pct": -7.0,
         "tipo": "POR_EQUIPO",
         "prob_ml": 14.7,
-        "ev_ml": -10.6,
+        "ev_ml": -12.1,
         "prob_m3": 11.9,
-        "ev_m3": -27.7
+        "ev_m3": -28.9
       },
       {
         "mercado": "over15+under45",
         "linea": null,
         "etiqueta": "Over 1.5 + Under 4.5",
-        "cuota": 1.57,
+        "cuota": 1.55,
         "prob": 61.3,
-        "ev_pct": -3.8,
+        "ev_pct": -5.0,
         "tipo": "COMBINADA",
         "patas": [
           "over15",
@@ -564783,9 +564781,9 @@ const TRACKER_DATA = [
         "mercado": "over15+over05_visit",
         "linea": null,
         "etiqueta": "Over 1.5 + Over 0.5 V",
-        "cuota": 1.57,
+        "cuota": 1.52,
         "prob": 61.0,
-        "ev_pct": -4.3,
+        "ev_pct": -7.3,
         "tipo": "COMBINADA",
         "patas": [
           "over15",
@@ -564801,9 +564799,9 @@ const TRACKER_DATA = [
         "mercado": "over25+over05_local",
         "linea": null,
         "etiqueta": "Over 2.5 + Over 0.5 L",
-        "cuota": 1.47,
+        "cuota": 1.57,
         "prob": 59.1,
-        "ev_pct": -13.1,
+        "ev_pct": -7.2,
         "tipo": "COMBINADA",
         "patas": [
           "over25",
@@ -564819,9 +564817,9 @@ const TRACKER_DATA = [
         "mercado": "do1x+hcp3_visit",
         "linea": null,
         "etiqueta": "DO L o Empate + HCP +3 V",
-        "cuota": 1.55,
+        "cuota": 1.5,
         "prob": 62.5,
-        "ev_pct": -3.2,
+        "ev_pct": -6.3,
         "tipo": "COMBINADA",
         "patas": [
           "do1x",
@@ -564831,16 +564829,33 @@ const TRACKER_DATA = [
         "cuota_justa": 1.54,
         "cuota_segura": 1.65,
         "acierto_hist": 65.1,
-        "n_hist": 498,
-        "reemplazo_d2": "over15+hcp3_visit"
+        "n_hist": 498
+      },
+      {
+        "mercado": "over15+hcp3_visit",
+        "linea": null,
+        "etiqueta": "Over 1.5 + HCP +3 V",
+        "cuota": 1.47,
+        "prob": 63.4,
+        "ev_pct": -6.8,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over15",
+          "hcp3_visit"
+        ],
+        "lift": 0.962,
+        "cuota_justa": 1.55,
+        "cuota_segura": 1.68,
+        "acierto_hist": 64.5,
+        "n_hist": 375
       },
       {
         "mercado": "over15+over05_local",
         "linea": null,
         "etiqueta": "Over 1.5 + Over 0.5 L",
-        "cuota": 1.18,
+        "cuota": 1.21,
         "prob": 78.1,
-        "ev_pct": -7.9,
+        "ev_pct": -5.5,
         "tipo": "COMBINADA",
         "patas": [
           "over15",
@@ -564851,23 +564866,6 @@ const TRACKER_DATA = [
         "cuota_segura": 1.39,
         "acierto_hist": 78.6,
         "n_hist": 182
-      },
-      {
-        "mercado": "over15+hcp3_visit",
-        "etiqueta": "Over 1.5 + HCP +3 V",
-        "cuota": 1.57,
-        "prob": 63.4,
-        "ev_pct": -0.5,
-        "patas": [
-          "over15",
-          "hcp3_visit"
-        ],
-        "cuota_justa": 1.55,
-        "cuota_segura": 1.68,
-        "acierto_hist": 64.5,
-        "n_hist": 375,
-        "tipo": "COMBINADA",
-        "regla_d2": "C4: pata de handicap con lambda total >= 3.0"
       }
     ],
     "mercados_snapshot": {
@@ -565013,7 +565011,7 @@ const TRACKER_DATA = [
       {
         "mercado": "over25",
         "etiqueta": "Over 2.5",
-        "cuota": 1.47,
+        "cuota": 1.55,
         "justa": 1.56,
         "segura": 1.74,
         "hist": 64.1,
@@ -565024,7 +565022,7 @@ const TRACKER_DATA = [
       {
         "mercado": "under35",
         "etiqueta": "Under 3.5",
-        "cuota": 1.7,
+        "cuota": 1.6,
         "justa": 1.57,
         "segura": 1.73,
         "hist": 63.8,
@@ -565035,7 +565033,7 @@ const TRACKER_DATA = [
       {
         "mercado": "btts",
         "etiqueta": "BTTS",
-        "cuota": 1.62,
+        "cuota": 1.6,
         "justa": 1.7,
         "segura": 1.83,
         "hist": 58.7,
@@ -565046,13 +565044,13 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates_over7.5",
         "etiqueta": "Paris FC Remates Over 7.5",
-        "cuota": 1.36,
+        "cuota": 1.31,
         "justa": 1.25,
         "segura": 1.34,
         "hist": 79.9,
         "n": 264,
         "cruza": true,
-        "cruza_segura": true
+        "cruza_segura": false
       },
       {
         "mercado": "local_corners_equipo_over3.5",
@@ -565079,7 +565077,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates_puerta_over3.5",
         "etiqueta": "Paris FC Remates a puerta Over 3.5",
-        "cuota": 2.12,
+        "cuota": 2.07,
         "justa": 1.59,
         "segura": 1.81,
         "hist": 63.0,
@@ -565090,7 +565088,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates_over10.5",
         "etiqueta": "Paris FC Remates Over 10.5",
-        "cuota": 2.72,
+        "cuota": 2.5,
         "justa": 1.96,
         "segura": 2.28,
         "hist": 51.1,
@@ -565101,7 +565099,7 @@ const TRACKER_DATA = [
       {
         "mercado": "over15+under45",
         "etiqueta": "Over 1.5 + Under 4.5",
-        "cuota": 1.57,
+        "cuota": 1.55,
         "justa": 1.59,
         "segura": 1.64,
         "hist": 62.9,
@@ -565112,18 +565110,18 @@ const TRACKER_DATA = [
       {
         "mercado": "over15+over05_visit",
         "etiqueta": "Over 1.5 + Over 0.5 V",
-        "cuota": 1.57,
+        "cuota": 1.52,
         "justa": 1.55,
         "segura": 1.65,
         "hist": 64.5,
         "n": 794,
-        "cruza": true,
+        "cruza": false,
         "cruza_segura": false
       },
       {
         "mercado": "over25+over05_local",
         "etiqueta": "Over 2.5 + Over 0.5 L",
-        "cuota": 1.47,
+        "cuota": 1.57,
         "justa": 1.72,
         "segura": 1.86,
         "hist": 58.2,
@@ -565134,29 +565132,29 @@ const TRACKER_DATA = [
       {
         "mercado": "do1x+hcp3_visit",
         "etiqueta": "DO L o Empate + HCP +3 V",
-        "cuota": 1.55,
+        "cuota": 1.5,
         "justa": 1.54,
         "segura": 1.65,
         "hist": 65.1,
         "n": 498,
-        "cruza": true,
+        "cruza": false,
         "cruza_segura": false
       },
       {
         "mercado": "over15+hcp3_visit",
         "etiqueta": "Over 1.5 + HCP +3 V",
-        "cuota": 1.57,
+        "cuota": 1.47,
         "justa": 1.55,
         "segura": 1.68,
         "hist": 64.5,
         "n": 375,
-        "cruza": true,
+        "cruza": false,
         "cruza_segura": false
       },
       {
         "mercado": "over15+over05_local",
         "etiqueta": "Over 1.5 + Over 0.5 L",
-        "cuota": 1.18,
+        "cuota": 1.21,
         "justa": 1.27,
         "segura": 1.39,
         "hist": 78.6,
@@ -565439,8 +565437,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 83.8,
         "lift": null,
-        "cuota": 1.16,
-        "ev_pct": -2.8,
+        "cuota": 1.18,
+        "ev_pct": -1.1,
         "cotizada": true
       },
       {
@@ -565505,8 +565503,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 77.4,
         "lift": null,
-        "cuota": 1.23,
-        "ev_pct": -4.8,
+        "cuota": 1.26,
+        "ev_pct": -2.5,
         "cotizada": true
       },
       {
@@ -565516,8 +565514,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 76.5,
         "lift": null,
-        "cuota": 1.18,
-        "ev_pct": -9.8,
+        "cuota": 1.25,
+        "ev_pct": -4.4,
         "cotizada": true
       },
       {
@@ -565604,8 +565602,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 69.9,
         "lift": null,
-        "cuota": 1.52,
-        "ev_pct": 6.2,
+        "cuota": 1.39,
+        "ev_pct": -2.9,
         "cotizada": true
       },
       {
@@ -565615,8 +565613,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 69.8,
         "lift": null,
-        "cuota": 1.75,
-        "ev_pct": 22.2,
+        "cuota": 1.82,
+        "ev_pct": 27.1,
         "cotizada": true
       },
       {
@@ -565626,8 +565624,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 69.2,
         "lift": null,
-        "cuota": 1.7,
-        "ev_pct": 17.7,
+        "cuota": 1.62,
+        "ev_pct": 12.2,
         "cotizada": true
       },
       {
@@ -565637,8 +565635,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 68.7,
         "lift": null,
-        "cuota": 1.44,
-        "ev_pct": -1.0,
+        "cuota": 1.36,
+        "ev_pct": -6.5,
         "cotizada": true
       },
       {
@@ -565648,8 +565646,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 67.7,
         "lift": null,
-        "cuota": 1.38,
-        "ev_pct": -6.5,
+        "cuota": 1.4,
+        "ev_pct": -5.2,
         "cotizada": true
       },
       {
@@ -565659,8 +565657,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 67.4,
         "lift": null,
-        "cuota": 1.3,
-        "ev_pct": -12.4,
+        "cuota": 1.4,
+        "ev_pct": -5.6,
         "cotizada": true
       },
       {
@@ -565670,8 +565668,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 67.4,
         "lift": null,
-        "cuota": 1.3,
-        "ev_pct": -12.4,
+        "cuota": 1.4,
+        "ev_pct": -5.6,
         "cotizada": true
       },
       {
@@ -565703,8 +565701,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 66.7,
         "lift": null,
-        "cuota": 1.45,
-        "ev_pct": -3.3,
+        "cuota": 1.42,
+        "ev_pct": -5.3,
         "cotizada": true
       },
       {
@@ -565725,8 +565723,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 64.2,
         "lift": null,
-        "cuota": 1.65,
-        "ev_pct": 6.0,
+        "cuota": 1.55,
+        "ev_pct": -0.5,
         "cotizada": true
       },
       {
@@ -565769,8 +565767,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 61.6,
         "lift": null,
-        "cuota": 1.85,
-        "ev_pct": 13.9,
+        "cuota": 1.78,
+        "ev_pct": 9.6,
         "cotizada": true
       },
       {
@@ -565780,8 +565778,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 60.4,
         "lift": null,
-        "cuota": 1.93,
-        "ev_pct": 16.5,
+        "cuota": 1.85,
+        "ev_pct": 11.7,
         "cotizada": true
       },
       {
@@ -565813,8 +565811,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 58.8,
         "lift": null,
-        "cuota": 1.72,
-        "ev_pct": 1.2,
+        "cuota": 1.57,
+        "ev_pct": -7.6,
         "cotizada": true
       },
       {
@@ -565846,8 +565844,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 55.7,
         "lift": null,
-        "cuota": 1.93,
-        "ev_pct": 7.5,
+        "cuota": 1.75,
+        "ev_pct": -2.6,
         "cotizada": true
       },
       {
@@ -565857,8 +565855,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 55.3,
         "lift": null,
-        "cuota": 1.98,
-        "ev_pct": 9.5,
+        "cuota": 1.95,
+        "ev_pct": 7.9,
         "cotizada": true
       },
       {
@@ -565868,8 +565866,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 54.5,
         "lift": null,
-        "cuota": 2.27,
-        "ev_pct": 23.7,
+        "cuota": 2.2,
+        "ev_pct": 19.9,
         "cotizada": true
       },
       {
@@ -565879,8 +565877,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 54.1,
         "lift": null,
-        "cuota": 2.25,
-        "ev_pct": 21.7,
+        "cuota": 2.22,
+        "ev_pct": 20.1,
         "cotizada": true
       },
       {
@@ -565901,8 +565899,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 53.8,
         "lift": null,
-        "cuota": 2.05,
-        "ev_pct": 10.3,
+        "cuota": 1.78,
+        "ev_pct": -4.3,
         "cotizada": true
       },
       {
@@ -565912,8 +565910,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 52.8,
         "lift": null,
-        "cuota": 2.35,
-        "ev_pct": 24.0,
+        "cuota": 2.2,
+        "ev_pct": 16.1,
         "cotizada": true
       },
       {
@@ -565923,8 +565921,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 52.2,
         "lift": null,
-        "cuota": 2.5,
-        "ev_pct": 30.4,
+        "cuota": 2.42,
+        "ev_pct": 26.3,
         "cotizada": true
       },
       {
@@ -565934,8 +565932,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 51.8,
         "lift": null,
-        "cuota": 2.3,
-        "ev_pct": 19.0,
+        "cuota": 2.2,
+        "ev_pct": 13.9,
         "cotizada": true
       },
       {
@@ -565945,8 +565943,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 50.5,
         "lift": null,
-        "cuota": 2.02,
-        "ev_pct": 2.0,
+        "cuota": 1.78,
+        "ev_pct": -10.1,
         "cotizada": true
       },
       {
@@ -565956,8 +565954,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 50.4,
         "lift": null,
-        "cuota": 1.91,
-        "ev_pct": -3.8,
+        "cuota": 1.8,
+        "ev_pct": -9.3,
         "cotizada": true
       }
     ],
@@ -566158,9 +566156,9 @@ const TRACKER_DATA = [
           "etiqueta": "Remates a puerta totales Over 9.5",
           "prob": 64.6,
           "cuota_justa": 1.55,
-          "cuota": 1.83,
+          "cuota": 1.82,
           "cotizada": true,
-          "ev_pct": 18.2
+          "ev_pct": 17.6
         },
         {
           "mercado": "total_puerta_under",
@@ -566169,9 +566167,9 @@ const TRACKER_DATA = [
           "etiqueta": "Remates a puerta totales Under 9.5",
           "prob": 35.4,
           "cuota_justa": 2.83,
-          "cuota": 1.91,
+          "cuota": 1.93,
           "cotizada": true,
-          "ev_pct": -32.4
+          "ev_pct": -31.7
         },
         {
           "mercado": "total_puerta_over",
@@ -566180,9 +566178,9 @@ const TRACKER_DATA = [
           "etiqueta": "Remates a puerta totales Over 10.5",
           "prob": 52.9,
           "cuota_justa": 1.89,
-          "cuota": 2.35,
+          "cuota": 2.32,
           "cotizada": true,
-          "ev_pct": 24.3
+          "ev_pct": 22.7
         },
         {
           "mercado": "total_puerta_under",
@@ -566191,9 +566189,9 @@ const TRACKER_DATA = [
           "etiqueta": "Remates a puerta totales Under 10.5",
           "prob": 47.1,
           "cuota_justa": 2.12,
-          "cuota": 1.55,
+          "cuota": 1.57,
           "cotizada": true,
-          "ev_pct": -27.0
+          "ev_pct": -26.1
         },
         {
           "mercado": "total_puerta_over",
@@ -566202,9 +566200,9 @@ const TRACKER_DATA = [
           "etiqueta": "Remates a puerta totales Over 11.5",
           "prob": 41.3,
           "cuota_justa": 2.42,
-          "cuota": 3.15,
+          "cuota": 3.1,
           "cotizada": true,
-          "ev_pct": 30.1
+          "ev_pct": 28.0
         },
         {
           "mercado": "total_puerta_under",
@@ -566213,9 +566211,9 @@ const TRACKER_DATA = [
           "etiqueta": "Remates a puerta totales Under 11.5",
           "prob": 58.7,
           "cuota_justa": 1.7,
-          "cuota": 1.33,
+          "cuota": 1.34,
           "cotizada": true,
-          "ev_pct": -21.9
+          "ev_pct": -21.3
         },
         {
           "mercado": "total_puerta_over",
@@ -566224,9 +566222,9 @@ const TRACKER_DATA = [
           "etiqueta": "Remates a puerta totales Over 12.5",
           "prob": 30.7,
           "cuota_justa": 3.25,
-          "cuota": 4.3,
+          "cuota": 4.2,
           "cotizada": true,
-          "ev_pct": 32.0
+          "ev_pct": 28.9
         },
         {
           "mercado": "total_puerta_under",
@@ -566235,9 +566233,9 @@ const TRACKER_DATA = [
           "etiqueta": "Remates a puerta totales Under 12.5",
           "prob": 69.3,
           "cuota_justa": 1.44,
-          "cuota": 1.19,
+          "cuota": 1.2,
           "cotizada": true,
-          "ev_pct": -17.5
+          "ev_pct": -16.8
         }
       ]
     },
@@ -566631,6 +566629,54 @@ const TRACKER_DATA = [
           "estadistica": "tackles",
           "ambito": "total",
           "lado": "over",
+          "linea": 29.5,
+          "cuota": 1.47,
+          "prob": 58.6,
+          "cuota_justa": 1.71,
+          "ev_pct": -13.9,
+          "prob_estilo": 57.9,
+          "ev_estilo": -14.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 29.5,
+          "cuota": 2.55,
+          "prob": 41.4,
+          "cuota_justa": 2.42,
+          "ev_pct": 5.6,
+          "prob_estilo": 42.1,
+          "ev_estilo": 7.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 30.5,
+          "cuota": 1.65,
+          "prob": 52.6,
+          "cuota_justa": 1.9,
+          "ev_pct": -13.1,
+          "prob_estilo": 51.8,
+          "ev_estilo": -14.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 30.5,
+          "cuota": 2.15,
+          "prob": 47.4,
+          "cuota_justa": 2.11,
+          "ev_pct": 1.8,
+          "prob_estilo": 48.2,
+          "ev_estilo": 3.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
           "linea": 31.5,
           "cuota": 1.85,
           "prob": 46.7,
@@ -566650,6 +566696,78 @@ const TRACKER_DATA = [
           "ev_pct": 0.2,
           "prob_estilo": 54.2,
           "ev_estilo": 2.0
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 32.5,
+          "cuota": 2.12,
+          "prob": 41.0,
+          "cuota_justa": 2.44,
+          "ev_pct": -13.2,
+          "prob_estilo": 39.9,
+          "ev_estilo": -15.5
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 32.5,
+          "cuota": 1.67,
+          "prob": 59.0,
+          "cuota_justa": 1.69,
+          "ev_pct": -1.4,
+          "prob_estilo": 60.1,
+          "ev_estilo": 0.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 33.5,
+          "cuota": 2.45,
+          "prob": 35.4,
+          "cuota_justa": 2.82,
+          "ev_pct": -13.2,
+          "prob_estilo": 34.3,
+          "ev_estilo": -16.0
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 33.5,
+          "cuota": 1.5,
+          "prob": 64.6,
+          "cuota_justa": 1.55,
+          "ev_pct": -3.2,
+          "prob_estilo": 65.7,
+          "ev_estilo": -1.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 13.5,
+          "cuota": 1.62,
+          "prob": 56.1,
+          "cuota_justa": 1.78,
+          "ev_pct": -9.1,
+          "prob_estilo": 55.7,
+          "ev_estilo": -9.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 13.5,
+          "cuota": 2.22,
+          "prob": 43.9,
+          "cuota_justa": 2.28,
+          "ev_pct": -2.6,
+          "prob_estilo": 44.3,
+          "ev_estilo": -1.7
         },
         {
           "estadistica": "tackles",
@@ -566677,6 +566795,54 @@ const TRACKER_DATA = [
         },
         {
           "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 2.4,
+          "prob": 38.7,
+          "cuota_justa": 2.58,
+          "ev_pct": -7.0,
+          "prob_estilo": 38.0,
+          "ev_estilo": -8.9
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 1.53,
+          "prob": 61.3,
+          "cuota_justa": 1.63,
+          "ev_pct": -6.3,
+          "prob_estilo": 62.0,
+          "ev_estilo": -5.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 1.7,
+          "prob": 49.5,
+          "cuota_justa": 2.02,
+          "ev_pct": -15.8,
+          "prob_estilo": 49.0,
+          "ev_estilo": -16.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 2.07,
+          "prob": 50.5,
+          "cuota_justa": 1.98,
+          "ev_pct": 4.5,
+          "prob_estilo": 51.0,
+          "ev_estilo": 5.6
+        },
+        {
+          "estadistica": "tackles",
           "ambito": "visit",
           "lado": "over",
           "linea": 17.5,
@@ -566698,6 +566864,30 @@ const TRACKER_DATA = [
           "ev_pct": 2.1,
           "prob_estilo": 59.1,
           "ev_estilo": 3.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 2.45,
+          "prob": 34.3,
+          "cuota_justa": 2.91,
+          "ev_pct": -15.9,
+          "prob_estilo": 33.4,
+          "ev_estilo": -18.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 1.5,
+          "prob": 65.7,
+          "cuota_justa": 1.52,
+          "ev_pct": -1.5,
+          "prob_estilo": 66.6,
+          "ev_estilo": -0.1
         },
         {
           "estadistica": "palo",
@@ -566780,7 +566970,699 @@ const TRACKER_DATA = [
       }
     },
     "id_origen": "338",
-    "reglas_d2": "hipotesis-2026-11-02"
+    "reglas_d2": "hipotesis-2026-11-02",
+    "cierre": {
+      "capturado": "2026-12-12T10:55:51-05:00",
+      "minutos_antes": 19.1,
+      "fuente": "betano",
+      "n_ini": 147,
+      "n_fin": 163,
+      "n_comun": 147,
+      "sin_refrescar": 0,
+      "mov": {
+        "BTTS": [
+          1.62,
+          1.6
+        ],
+        "DO Empate o Paris FC": [
+          2.82,
+          2.35
+        ],
+        "DO Paris Saint Germain o Empate": [
+          1.14,
+          1.19
+        ],
+        "Empate": [
+          4.9,
+          4.2
+        ],
+        "Local Faltas Over 9.5": [
+          1.72,
+          1.72
+        ],
+        "Local Faltas Under 9.5": [
+          2.05,
+          2.05
+        ],
+        "Local Offsides Over 0.5": [
+          1.29,
+          1.29
+        ],
+        "Local Offsides Over 1.5": [
+          2.3,
+          2.3
+        ],
+        "Local Offsides Over 2.5": [
+          4.8,
+          4.8
+        ],
+        "Local Offsides Under 0.5": [
+          3.35,
+          3.35
+        ],
+        "Local Offsides Under 1.5": [
+          1.57,
+          1.57
+        ],
+        "Local Offsides Under 2.5": [
+          1.16,
+          1.16
+        ],
+        "Local Tackles Over 14.5": [
+          1.93,
+          1.93
+        ],
+        "Local Tackles Under 14.5": [
+          1.82,
+          1.82
+        ],
+        "Over 0.5 Paris FC": [
+          1.5,
+          1.42
+        ],
+        "Over 0.5 Paris Saint Germain": [
+          1.08,
+          1.11
+        ],
+        "Over 1.5": [
+          1.16,
+          1.18
+        ],
+        "Over 2.5": [
+          1.47,
+          1.55
+        ],
+        "Over 3.5": [
+          2.18,
+          2.35
+        ],
+        "Over 6.5 corners": [
+          1.17,
+          1.17
+        ],
+        "Over 7.5 corners": [
+          1.34,
+          1.34
+        ],
+        "Paris FC Corners equipo Over 2.5": [
+          1.62,
+          1.62
+        ],
+        "Paris FC Corners equipo Over 3.5": [
+          2.5,
+          2.5
+        ],
+        "Paris FC Corners equipo Over 4.5": [
+          4.2,
+          4.25
+        ],
+        "Paris FC Remates Over 10.5": [
+          2.72,
+          2.5
+        ],
+        "Paris FC Remates Over 11.5": [
+          3.7,
+          3.4
+        ],
+        "Paris FC Remates Over 12.5": [
+          5.1,
+          4.65
+        ],
+        "Paris FC Remates Over 7.5": [
+          1.36,
+          1.31
+        ],
+        "Paris FC Remates Over 8.5": [
+          1.62,
+          1.55
+        ],
+        "Paris FC Remates Over 9.5": [
+          2.05,
+          1.93
+        ],
+        "Paris FC Remates a puerta Over 2.5": [
+          1.47,
+          1.45
+        ],
+        "Paris FC Remates a puerta Over 3.5": [
+          2.12,
+          2.07
+        ],
+        "Paris FC Remates a puerta Over 4.5": [
+          3.4,
+          3.35
+        ],
+        "Paris FC Remates a puerta Over 5.5": [
+          5.7,
+          5.6
+        ],
+        "Paris Saint Germain Corners equipo Over 3.5": [
+          1.12,
+          1.12
+        ],
+        "Paris Saint Germain Corners equipo Over 4.5": [
+          1.28,
+          1.28
+        ],
+        "Paris Saint Germain Corners equipo Over 5.5": [
+          1.57,
+          1.57
+        ],
+        "Paris Saint Germain Corners equipo Over 6.5": [
+          2.07,
+          2.07
+        ],
+        "Paris Saint Germain Corners equipo Over 7.5": [
+          2.9,
+          2.92
+        ],
+        "Paris Saint Germain Corners equipo Over 8.5": [
+          4.25,
+          4.25
+        ],
+        "Paris Saint Germain Remates Over 14.5": [
+          1.25,
+          1.28
+        ],
+        "Paris Saint Germain Remates Over 15.5": [
+          1.39,
+          1.42
+        ],
+        "Paris Saint Germain Remates Over 16.5": [
+          1.57,
+          1.65
+        ],
+        "Paris Saint Germain Remates Over 17.5": [
+          1.85,
+          1.93
+        ],
+        "Paris Saint Germain Remates Over 18.5": [
+          2.22,
+          2.32
+        ],
+        "Paris Saint Germain Remates Over 19.5": [
+          2.72,
+          2.87
+        ],
+        "Paris Saint Germain Remates Over 20.5": [
+          3.4,
+          3.65
+        ],
+        "Paris Saint Germain Remates a puerta Over 4.5": [
+          1.27,
+          1.27
+        ],
+        "Paris Saint Germain Remates a puerta Over 5.5": [
+          1.55,
+          1.55
+        ],
+        "Paris Saint Germain Remates a puerta Over 6.5": [
+          2.05,
+          2.02
+        ],
+        "Paris Saint Germain Remates a puerta Over 7.5": [
+          2.85,
+          2.82
+        ],
+        "Paris Saint Germain Remates a puerta Over 8.5": [
+          4.15,
+          4.1
+        ],
+        "Paris Saint Germain Remates a puerta Over 9.5": [
+          6.1,
+          6.0
+        ],
+        "Remates a puerta totales Over 10.5": [
+          2.35,
+          2.32
+        ],
+        "Remates a puerta totales Over 11.5": [
+          3.15,
+          3.1
+        ],
+        "Remates a puerta totales Over 12.5": [
+          4.3,
+          4.2
+        ],
+        "Remates a puerta totales Over 9.5": [
+          1.83,
+          1.82
+        ],
+        "Remates a puerta totales Under 10.5": [
+          1.55,
+          1.57
+        ],
+        "Remates a puerta totales Under 11.5": [
+          1.33,
+          1.34
+        ],
+        "Remates a puerta totales Under 12.5": [
+          1.19,
+          1.2
+        ],
+        "Remates a puerta totales Under 9.5": [
+          1.91,
+          1.93
+        ],
+        "Remates totales Over 24.5": [
+          1.42,
+          1.42
+        ],
+        "Remates totales Over 25.5": [
+          1.57,
+          1.57
+        ],
+        "Remates totales Over 26.5": [
+          1.78,
+          1.78
+        ],
+        "Remates totales Over 27.5": [
+          2.05,
+          2.05
+        ],
+        "Remates totales Over 28.5": [
+          2.4,
+          2.4
+        ],
+        "Remates totales Over 29.5": [
+          2.85,
+          2.85
+        ],
+        "Remates totales Over 30.5": [
+          3.45,
+          3.45
+        ],
+        "Remates totales Under 24.5": [
+          2.75,
+          2.75
+        ],
+        "Remates totales Under 25.5": [
+          2.3,
+          2.3
+        ],
+        "Remates totales Under 26.5": [
+          1.98,
+          1.98
+        ],
+        "Remates totales Under 27.5": [
+          1.72,
+          1.72
+        ],
+        "Remates totales Under 28.5": [
+          1.53,
+          1.53
+        ],
+        "Remates totales Under 29.5": [
+          1.39,
+          1.39
+        ],
+        "Remates totales Under 30.5": [
+          1.28,
+          1.28
+        ],
+        "Total Faltas Over 21.5": [
+          1.87,
+          1.87
+        ],
+        "Total Faltas Under 21.5": [
+          1.87,
+          1.87
+        ],
+        "Total Offsides Over 1.5": [
+          1.1,
+          1.1
+        ],
+        "Total Offsides Over 2.5": [
+          1.33,
+          1.33
+        ],
+        "Total Offsides Over 3.5": [
+          1.82,
+          1.82
+        ],
+        "Total Offsides Over 4.5": [
+          2.75,
+          2.75
+        ],
+        "Total Offsides Over 5.5": [
+          4.45,
+          4.45
+        ],
+        "Total Offsides Under 1.5": [
+          6.1,
+          6.1
+        ],
+        "Total Offsides Under 2.5": [
+          3.1,
+          3.1
+        ],
+        "Total Offsides Under 3.5": [
+          1.93,
+          1.93
+        ],
+        "Total Offsides Under 4.5": [
+          1.42,
+          1.42
+        ],
+        "Total Offsides Under 5.5": [
+          1.18,
+          1.18
+        ],
+        "Total Palo Over 0.5": [
+          1.8,
+          1.8
+        ],
+        "Total Palo Over 1.5": [
+          3.65,
+          3.65
+        ],
+        "Total Palo Under 0.5": [
+          1.95,
+          1.95
+        ],
+        "Total Palo Under 1.5": [
+          1.18,
+          1.18
+        ],
+        "Total Tackles Over 31.5": [
+          1.85,
+          1.85
+        ],
+        "Total Tackles Under 31.5": [
+          1.88,
+          1.88
+        ],
+        "Under 2.5": [
+          2.67,
+          2.45
+        ],
+        "Under 3.5": [
+          1.7,
+          1.6
+        ],
+        "Under 4.5": [
+          1.3,
+          1.25
+        ],
+        "Victoria Paris FC": [
+          6.3,
+          5.1
+        ],
+        "Victoria Paris Saint Germain": [
+          1.45,
+          1.62
+        ],
+        "Visita Faltas Over 11.5": [
+          1.88,
+          1.88
+        ],
+        "Visita Faltas Under 11.5": [
+          1.85,
+          1.85
+        ],
+        "Visita Offsides Over 1.5": [
+          1.4,
+          1.4
+        ],
+        "Visita Offsides Over 2.5": [
+          2.15,
+          2.15
+        ],
+        "Visita Offsides Over 3.5": [
+          3.8,
+          3.8
+        ],
+        "Visita Offsides Under 1.5": [
+          2.82,
+          2.82
+        ],
+        "Visita Offsides Under 2.5": [
+          1.65,
+          1.65
+        ],
+        "Visita Offsides Under 3.5": [
+          1.24,
+          1.24
+        ],
+        "Visita Tackles Over 17.5": [
+          2.02,
+          2.02
+        ],
+        "Visita Tackles Under 17.5": [
+          1.75,
+          1.75
+        ],
+        "btts+hcp3_visit": [
+          1.91,
+          1.8
+        ],
+        "do1x+hcp3_visit": [
+          1.55,
+          1.5
+        ],
+        "do1x+over05_local": [
+          1.18,
+          1.25
+        ],
+        "do1x+over15": [
+          1.3,
+          1.4
+        ],
+        "do1x+under45": [
+          1.5,
+          1.5
+        ],
+        "do1x+visit_remates_puerta_over2.5": [
+          1.75,
+          1.82
+        ],
+        "hcp2_des": [
+          1.72,
+          1.5
+        ],
+        "hcp3_des": [
+          1.29,
+          1.19
+        ],
+        "local_corners_equipo_over3.5+local_remates_puerta_over3.5": [
+          1.23,
+          1.23
+        ],
+        "local_remates_puerta_over3.5+over05_local": [
+          1.16,
+          1.18
+        ],
+        "local_remates_puerta_over3.5+over15": [
+          1.23,
+          1.26
+        ],
+        "local_remates_puerta_over4.5+over15": [
+          1.38,
+          1.4
+        ],
+        "over05_local+hcp2_visit": [
+          2.02,
+          1.78
+        ],
+        "over05_local+hcp3_visit": [
+          1.44,
+          1.36
+        ],
+        "over05_visit+hcp3_visit": [
+          1.72,
+          1.57
+        ],
+        "over05_visit+local_remates_puerta_over3.5": [
+          1.65,
+          1.55
+        ],
+        "over05_visit+visit_remates_puerta_over2.5": [
+          1.85,
+          1.78
+        ],
+        "over15+do1x": [
+          1.3,
+          1.4
+        ],
+        "over15+hcp3_visit": [
+          1.57,
+          1.47
+        ],
+        "over15+over05_local": [
+          1.18,
+          1.21
+        ],
+        "over15+over05_visit": [
+          1.57,
+          1.52
+        ],
+        "over15+under45": [
+          1.57,
+          1.55
+        ],
+        "over15+visit_remates_puerta_over2.5": [
+          1.6,
+          1.6
+        ],
+        "over25+over05_local": [
+          1.47,
+          1.57
+        ],
+        "under35+hcp3_visit": [
+          1.93,
+          1.75
+        ],
+        "under45+do1x": [
+          1.5,
+          1.5
+        ],
+        "under45+hcp2_visit": [
+          2.05,
+          1.78
+        ],
+        "under45+hcp3_visit": [
+          1.52,
+          1.39
+        ],
+        "under45+over05_local": [
+          1.45,
+          1.42
+        ],
+        "visit_corners_equipo_over2.5+visit_remates_over7.5": [
+          1.98,
+          1.95
+        ],
+        "visit_corners_equipo_over2.5+visit_remates_over8.5": [
+          2.3,
+          2.2
+        ],
+        "visit_remates_over7.5+visit_remates_puerta_over2.5": [
+          1.7,
+          1.62
+        ],
+        "visit_remates_over7.5+visit_remates_puerta_over3.5": [
+          2.27,
+          2.2
+        ],
+        "visit_remates_over8.5+visit_remates_puerta_over2.5": [
+          1.93,
+          1.85
+        ],
+        "visit_remates_over8.5+visit_remates_puerta_over3.5": [
+          2.5,
+          2.42
+        ],
+        "visit_remates_over9.5+visit_remates_puerta_over2.5": [
+          2.35,
+          2.2
+        ],
+        "visit_remates_puerta_over2.5+over05_local": [
+          1.57,
+          1.57
+        ],
+        "visit_remates_puerta_over3.5+over05_local": [
+          2.22,
+          2.22
+        ],
+        "visit_remates_puerta_over3.5+over15": [
+          2.25,
+          2.22
+        ]
+      },
+      "igual": true,
+      "cambios": [
+        "PICK BTTS: cuota 1.62 -> 1.6",
+        "PICK Over 2.5: cuota 1.47 -> 1.55",
+        "PUERTA Paris Saint Germain Remates a puerta Over 7.5: cuota 2.85 -> 2.82",
+        "PUERTA Paris FC Remates a puerta Over 4.5: cuota 3.4 -> 3.35",
+        "REMATE Paris FC Remates Over 10.5: cuota 2.72 -> 2.5"
+      ],
+      "reemplazado": true,
+      "apuestas_analisis": [
+        {
+          "tipo": "PICK",
+          "mercado": "over25",
+          "linea": null,
+          "etiqueta": "Over 2.5",
+          "cuota": 1.47,
+          "prob": 60.4,
+          "ev_pct": -11.2,
+          "cuota_justa": 1.56,
+          "cuota_segura": 1.74,
+          "acierto_hist": 64.1,
+          "n_hist": 206,
+          "hipotesis": "H2",
+          "estado": "PENDIENTE",
+          "pl": null
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "btts",
+          "linea": null,
+          "etiqueta": "BTTS",
+          "cuota": 1.62,
+          "prob": 58.9,
+          "ev_pct": -4.6,
+          "cuota_justa": 1.7,
+          "cuota_segura": 1.83,
+          "acierto_hist": 58.7,
+          "n_hist": 606,
+          "hipotesis": "H4",
+          "estado": "PENDIENTE",
+          "pl": null
+        },
+        {
+          "tipo": "REMATE",
+          "mercado": "visit_remates",
+          "linea": 10.5,
+          "etiqueta": "Paris FC Remates Over 10.5",
+          "lado": "visit",
+          "cuota": 2.72,
+          "prob": 51.9,
+          "ev_pct": 41.2,
+          "estado": "PENDIENTE",
+          "pl": null,
+          "gap_media": -0.54,
+          "equipo_favorito": false,
+          "cruzaron_ambos": false,
+          "hipotesis": "R1",
+          "cuota_justa": 1.96,
+          "cuota_segura": 2.28,
+          "acierto_hist": 51.1,
+          "n_hist": 178
+        },
+        {
+          "tipo": "PUERTA",
+          "mercado": "visit_remates_puerta",
+          "linea": 4.5,
+          "etiqueta": "Paris FC Remates a puerta Over 4.5",
+          "lado": "visit",
+          "cuota": 3.4,
+          "prob": 41.8,
+          "ev_pct": 42.1,
+          "estado": "PENDIENTE",
+          "pl": null,
+          "gap_media": 0.25,
+          "equipo_favorito": false,
+          "hipotesis": "S1"
+        },
+        {
+          "tipo": "PUERTA",
+          "mercado": "local_remates_puerta",
+          "linea": 7.5,
+          "etiqueta": "Paris Saint Germain Remates a puerta Over 7.5",
+          "lado": "local",
+          "cuota": 2.85,
+          "prob": 35.8,
+          "ev_pct": 2.0,
+          "estado": "PENDIENTE",
+          "pl": null,
+          "gap_media": 0.82,
+          "equipo_favorito": true,
+          "hipotesis": "S1"
+        }
+      ]
+    }
   },
   {
     "id": "182",
