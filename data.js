@@ -886982,5 +886982,12431 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
     }
+  },
+  {
+    "id": "368",
+    "fecha": "2026-12-14",
+    "jornada": 15,
+    "hora": "15:00",
+    "liga": "E0",
+    "partido": "Hull vs Tottenham",
+    "lambda_forma_l": 0.9857,
+    "lambda_forma_v": 1.6426,
+    "lambda_reg_l": 1.2152,
+    "lambda_reg_v": 1.364,
+    "lambda_base_l": 1.1464,
+    "lambda_base_v": 1.4476,
+    "lambda_final_l": 1.1163,
+    "lambda_final_v": 1.4777,
+    "lambda_corners": 10.054,
+    "ratio": 0.7554307369560804,
+    "visit_dominante": "False",
+    "confianza": "ALTA",
+    "puesto": {
+      "local": 11,
+      "visit": 12
+    },
+    "notas": "",
+    "resultado_partido": null,
+    "goles_esperados": "2.59",
+    "apuestas": [
+      {
+        "tipo": "PICK",
+        "mercado": "over05_local",
+        "linea": null,
+        "etiqueta": "Over 0.5 Hull",
+        "cuota": 1.5,
+        "prob": 68.6,
+        "ev_pct": 2.9,
+        "estado": "PENDIENTE",
+        "pl": null,
+        "cuota_justa": 1.49,
+        "cuota_segura": 1.67,
+        "acierto_hist": 67.3,
+        "n_hist": 162
+      },
+      {
+        "tipo": "PICK",
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Hull",
+        "cuota": 1.33,
+        "prob": 77.5,
+        "ev_pct": 3.1,
+        "estado": "PENDIENTE",
+        "pl": null,
+        "cuota_justa": 1.33,
+        "cuota_segura": 1.47,
+        "acierto_hist": 75.3,
+        "n_hist": 166
+      },
+      {
+        "tipo": "COMBO",
+        "mercado": "under45+over05_local",
+        "etiqueta": "Under 4.5 + Over 0.5 L",
+        "cuota": 1.8,
+        "prob": 55.6,
+        "ev_pct": 0.2,
+        "estado": "PENDIENTE",
+        "pl": null,
+        "patas": [
+          "under45",
+          "over05_local"
+        ],
+        "promovida_combinada": true,
+        "nivel_cruce": "justa",
+        "cuota_justa": 1.71,
+        "cuota_segura": 1.91,
+        "acierto_hist": 58.4,
+        "n_hist": 269
+      },
+      {
+        "tipo": "REMATE",
+        "mercado": "visit_remates",
+        "linea": 17.5,
+        "etiqueta": "Tottenham Remates Over 17.5",
+        "lado": "visit",
+        "cuota": 4.25,
+        "prob": 27.6,
+        "ev_pct": 17.3,
+        "estado": "PENDIENTE",
+        "pl": null,
+        "lineas_pasan": 3,
+        "cruzaron_ambos": true
+      }
+    ],
+    "watchlist": [
+      {
+        "mercado": "victoria_local",
+        "linea": null,
+        "etiqueta": "Victoria Hull",
+        "cuota": 4.25,
+        "prob": 28.6,
+        "ev_pct": 21.6,
+        "regla_1x2_no_pick": true
+      },
+      {
+        "mercado": "empate",
+        "linea": null,
+        "etiqueta": "Empate",
+        "cuota": 3.6,
+        "prob": 28.9,
+        "ev_pct": 4.0,
+        "regla_1x2_no_pick": true
+      },
+      {
+        "mercado": "victoria_visit",
+        "linea": null,
+        "etiqueta": "Victoria Tottenham",
+        "cuota": 1.87,
+        "prob": 46.2,
+        "ev_pct": -13.6
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Hull o Empate",
+        "cuota": 1.98,
+        "prob": 53.8,
+        "ev_pct": 6.5,
+        "regla_no_elegible": true
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Tottenham",
+        "cuota": 1.25,
+        "prob": 71.4,
+        "ev_pct": -10.7
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.31,
+        "prob": 75.7,
+        "ev_pct": -0.8,
+        "cuota_justa": 1.29,
+        "cuota_segura": 1.35,
+        "acierto_hist": 77.7,
+        "n_hist": 556
+      },
+      {
+        "mercado": "over25",
+        "linea": null,
+        "etiqueta": "Over 2.5",
+        "cuota": 1.91,
+        "prob": 49.6,
+        "ev_pct": -5.3
+      },
+      {
+        "mercado": "under25",
+        "linea": null,
+        "etiqueta": "Under 2.5",
+        "cuota": 1.9,
+        "prob": 50.4,
+        "ev_pct": -4.2,
+        "cuota_justa": 1.92,
+        "cuota_segura": 2.15,
+        "acierto_hist": 52.1,
+        "n_hist": 307
+      },
+      {
+        "mercado": "over35",
+        "linea": null,
+        "etiqueta": "Over 3.5",
+        "cuota": 3.2,
+        "prob": 26.3,
+        "ev_pct": -15.8
+      },
+      {
+        "mercado": "under35",
+        "linea": null,
+        "etiqueta": "Under 3.5",
+        "cuota": 1.35,
+        "prob": 73.7,
+        "ev_pct": -0.5
+      },
+      {
+        "mercado": "under45",
+        "linea": null,
+        "etiqueta": "Under 4.5",
+        "cuota": 1.13,
+        "prob": 87.8,
+        "ev_pct": -0.8
+      },
+      {
+        "mercado": "btts",
+        "linea": null,
+        "etiqueta": "BTTS",
+        "cuota": 1.78,
+        "prob": 55.7,
+        "ev_pct": -0.9,
+        "cuota_justa": 1.7,
+        "cuota_segura": 1.83,
+        "acierto_hist": 58.7,
+        "n_hist": 606
+      },
+      {
+        "mercado": "over05_visit",
+        "linea": null,
+        "etiqueta": "Over 0.5 Tottenham",
+        "cuota": 1.19,
+        "prob": 77.2,
+        "ev_pct": -8.1,
+        "cuota_justa": 1.29,
+        "cuota_segura": 1.39,
+        "acierto_hist": 77.7,
+        "n_hist": 233
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Hull",
+        "cuota": 1.11,
+        "prob": 91.2,
+        "ev_pct": 1.2,
+        "filtro_edge": "EV=+1.2% < 1.5"
+      },
+      {
+        "mercado": "corners65",
+        "linea": null,
+        "etiqueta": "Over 6.5 corners",
+        "cuota": 1.14,
+        "prob": 85.6,
+        "ev_pct": -2.4
+      },
+      {
+        "mercado": "corners75",
+        "linea": null,
+        "etiqueta": "Over 7.5 corners",
+        "cuota": 1.27,
+        "prob": 75.8,
+        "ev_pct": -3.7
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 2.5,
+        "etiqueta": "Tottenham Remates a puerta Over 2.5",
+        "cuota": 1.11,
+        "prob": 84.1,
+        "ev_pct": -6.6,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 85.5,
+        "ev_ml": -5.1,
+        "prob_m3": 82.7,
+        "ev_m3": -8.2
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 3.5,
+        "etiqueta": "Tottenham Corners equipo Over 3.5",
+        "cuota": 1.18,
+        "prob": 76.0,
+        "ev_pct": -10.3,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 71.9,
+        "ev_ml": -15.1,
+        "prob_m3": 71.7,
+        "ev_m3": -15.4
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 8.5,
+        "etiqueta": "Hull Remates Over 8.5",
+        "cuota": 1.23,
+        "prob": 75.6,
+        "ev_pct": -7.0,
+        "tipo": "POR_EQUIPO",
+        "cuota_justa": 1.32,
+        "cuota_segura": 1.44,
+        "acierto_hist": 76.0,
+        "n_hist": 183,
+        "prob_ml": 74.4,
+        "ev_ml": -8.5,
+        "prob_m3": 73.0,
+        "ev_m3": -10.2
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 2.5,
+        "etiqueta": "Hull Corners equipo Over 2.5",
+        "cuota": 1.29,
+        "prob": 75.3,
+        "ev_pct": -2.9,
+        "tipo": "POR_EQUIPO",
+        "cuota_justa": 1.33,
+        "cuota_segura": 1.44,
+        "acierto_hist": 74.9,
+        "n_hist": 279,
+        "prob_ml": 75.8,
+        "ev_ml": -2.2,
+        "prob_m3": 76.1,
+        "ev_m3": -1.9
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 11.5,
+        "etiqueta": "Tottenham Remates Over 11.5",
+        "cuota": 1.28,
+        "prob": 72.6,
+        "ev_pct": -7.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 65.9,
+        "ev_ml": -15.7,
+        "prob_m3": 68.7,
+        "ev_m3": -12.0
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 2.5,
+        "etiqueta": "Hull Remates a puerta Over 2.5",
+        "cuota": 1.42,
+        "prob": 70.8,
+        "ev_pct": 0.5,
+        "tipo": "POR_EQUIPO",
+        "cuota_justa": 1.39,
+        "cuota_segura": 1.53,
+        "acierto_hist": 72.0,
+        "n_hist": 189,
+        "prob_ml": 71.7,
+        "ev_ml": 1.9,
+        "prob_m3": 75.0,
+        "ev_m3": 6.5
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 3.5,
+        "etiqueta": "Tottenham Remates a puerta Over 3.5",
+        "cuota": 1.29,
+        "prob": 68.9,
+        "ev_pct": -11.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 71.0,
+        "ev_ml": -8.4,
+        "prob_m3": 66.7,
+        "ev_m3": -13.9
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 9.5,
+        "etiqueta": "Hull Remates Over 9.5",
+        "cuota": 1.4,
+        "prob": 66.8,
+        "ev_pct": -6.5,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 65.3,
+        "ev_ml": -8.5,
+        "prob_m3": 63.7,
+        "ev_m3": -10.8
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 12.5,
+        "etiqueta": "Tottenham Remates Over 12.5",
+        "cuota": 1.44,
+        "prob": 65.0,
+        "ev_pct": -6.4,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 57.5,
+        "ev_ml": -17.2,
+        "prob_m3": 60.6,
+        "ev_m3": -12.7
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 4.5,
+        "etiqueta": "Tottenham Corners equipo Over 4.5",
+        "cuota": 1.4,
+        "prob": 62.4,
+        "ev_pct": -12.6,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 57.3,
+        "ev_ml": -19.8,
+        "prob_m3": 57.0,
+        "ev_m3": -20.2
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 3.5,
+        "etiqueta": "Hull Corners equipo Over 3.5",
+        "cuota": 1.7,
+        "prob": 58.6,
+        "ev_pct": -0.4,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 59.2,
+        "ev_ml": 0.7,
+        "prob_m3": 59.6,
+        "ev_m3": 1.2
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 10.5,
+        "etiqueta": "Hull Remates Over 10.5",
+        "cuota": 1.67,
+        "prob": 57.3,
+        "ev_pct": -4.3,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 55.7,
+        "ev_ml": -6.9,
+        "prob_m3": 54.0,
+        "ev_m3": -9.9
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 13.5,
+        "etiqueta": "Tottenham Remates Over 13.5",
+        "cuota": 1.7,
+        "prob": 57.0,
+        "ev_pct": -3.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 49.1,
+        "ev_ml": -16.6,
+        "prob_m3": 52.3,
+        "ev_m3": -11.0
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 4.5,
+        "etiqueta": "Tottenham Remates a puerta Over 4.5",
+        "cuota": 1.65,
+        "prob": 51.4,
+        "ev_pct": -15.2,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 53.9,
+        "ev_ml": -11.1,
+        "prob_m3": 48.9,
+        "ev_m3": -19.3
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 3.5,
+        "etiqueta": "Hull Remates a puerta Over 3.5",
+        "cuota": 2.02,
+        "prob": 50.7,
+        "ev_pct": 2.4,
+        "tipo": "POR_EQUIPO",
+        "cuota_justa": 1.88,
+        "cuota_segura": 2.2,
+        "acierto_hist": 53.3,
+        "n_hist": 152,
+        "prob_ml": 51.9,
+        "ev_ml": 4.7,
+        "prob_m3": 56.0,
+        "ev_m3": 13.1
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 14.5,
+        "etiqueta": "Tottenham Remates Over 14.5",
+        "cuota": 2.05,
+        "prob": 49.0,
+        "ev_pct": 0.4,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 41.0,
+        "ev_ml": -16.0,
+        "prob_m3": 44.2,
+        "ev_m3": -9.4
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 5.5,
+        "etiqueta": "Tottenham Corners equipo Over 5.5",
+        "cuota": 1.8,
+        "prob": 48.4,
+        "ev_pct": -12.9,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 43.0,
+        "ev_ml": -22.7,
+        "prob_m3": 42.7,
+        "ev_m3": -23.1
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 11.5,
+        "etiqueta": "Hull Remates Over 11.5",
+        "cuota": 2.07,
+        "prob": 47.9,
+        "ev_pct": -0.8,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 46.2,
+        "ev_ml": -4.3,
+        "prob_m3": 44.4,
+        "ev_m3": -8.1
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 4.5,
+        "etiqueta": "Hull Corners equipo Over 4.5",
+        "cuota": 2.47,
+        "prob": 42.2,
+        "ev_pct": 4.2,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 42.8,
+        "ev_ml": 5.7,
+        "prob_m3": 43.2,
+        "ev_m3": 6.6
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 15.5,
+        "etiqueta": "Tottenham Remates Over 15.5",
+        "cuota": 2.55,
+        "prob": 41.2,
+        "ev_pct": 5.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 33.5,
+        "ev_ml": -14.7,
+        "prob_m3": 36.6,
+        "ev_m3": -6.7
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 12.5,
+        "etiqueta": "Hull Remates Over 12.5",
+        "cuota": 2.65,
+        "prob": 38.9,
+        "ev_pct": 3.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 37.3,
+        "ev_ml": -1.2,
+        "prob_m3": 35.5,
+        "ev_m3": -5.9
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 6.5,
+        "etiqueta": "Tottenham Corners equipo Over 6.5",
+        "cuota": 2.47,
+        "prob": 35.7,
+        "ev_pct": -11.8,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 30.5,
+        "ev_ml": -24.6,
+        "prob_m3": 30.3,
+        "ev_m3": -25.2
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 5.5,
+        "etiqueta": "Tottenham Remates a puerta Over 5.5",
+        "cuota": 2.3,
+        "prob": 34.9,
+        "ev_pct": -19.7,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 37.3,
+        "ev_ml": -14.1,
+        "prob_m3": 32.5,
+        "ev_m3": -25.1
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 16.5,
+        "etiqueta": "Tottenham Remates Over 16.5",
+        "cuota": 3.25,
+        "prob": 34.1,
+        "ev_pct": 10.8,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 26.8,
+        "ev_ml": -13.0,
+        "prob_m3": 29.7,
+        "ev_m3": -3.6
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 4.5,
+        "etiqueta": "Hull Remates a puerta Over 4.5",
+        "cuota": 3.2,
+        "prob": 32.2,
+        "ev_pct": 3.0,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 33.3,
+        "ev_ml": 6.6,
+        "prob_m3": 37.3,
+        "ev_m3": 19.5
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 13.5,
+        "etiqueta": "Hull Remates Over 13.5",
+        "cuota": 3.5,
+        "prob": 30.7,
+        "ev_pct": 7.5,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 29.2,
+        "ev_ml": 2.3,
+        "prob_m3": 27.6,
+        "ev_m3": -3.3
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 5.5,
+        "etiqueta": "Hull Corners equipo Over 5.5",
+        "cuota": 3.95,
+        "prob": 28.3,
+        "ev_pct": 11.8,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 28.8,
+        "ev_ml": 13.9,
+        "prob_m3": 29.2,
+        "ev_m3": 15.2
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 17.5,
+        "etiqueta": "Tottenham Remates Over 17.5",
+        "cuota": 4.25,
+        "prob": 27.6,
+        "ev_pct": 17.3,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 21.0,
+        "ev_ml": -10.8,
+        "prob_m3": 23.6,
+        "ev_m3": 0.2,
+        "es_remate": true
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 7.5,
+        "etiqueta": "Tottenham Corners equipo Over 7.5",
+        "cuota": 3.55,
+        "prob": 25.1,
+        "ev_pct": -10.9,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 20.6,
+        "ev_ml": -26.8,
+        "prob_m3": 20.4,
+        "ev_m3": -27.5
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 14.5,
+        "etiqueta": "Hull Remates Over 14.5",
+        "cuota": 4.75,
+        "prob": 23.7,
+        "ev_pct": 12.6,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 22.3,
+        "ev_ml": 6.1,
+        "prob_m3": 20.9,
+        "ev_m3": -0.6
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 6.5,
+        "etiqueta": "Tottenham Remates a puerta Over 6.5",
+        "cuota": 3.4,
+        "prob": 21.7,
+        "ev_pct": -26.2,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 23.7,
+        "ev_ml": -19.4,
+        "prob_m3": 19.8,
+        "ev_m3": -32.7
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 5.5,
+        "etiqueta": "Hull Remates a puerta Over 5.5",
+        "cuota": 5.3,
+        "prob": 18.3,
+        "ev_pct": -3.0,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 19.2,
+        "ev_ml": 1.6,
+        "prob_m3": 22.4,
+        "ev_m3": 18.7
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 6.5,
+        "etiqueta": "Hull Corners equipo Over 6.5",
+        "cuota": 6.2,
+        "prob": 17.8,
+        "ev_pct": 10.4,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 18.3,
+        "ev_ml": 13.2,
+        "prob_m3": 18.5,
+        "ev_m3": 14.8
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 8.5,
+        "etiqueta": "Tottenham Corners equipo Over 8.5",
+        "cuota": 5.3,
+        "prob": 16.9,
+        "ev_pct": -10.4,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 13.3,
+        "ev_ml": -29.4,
+        "prob_m3": 13.2,
+        "ev_m3": -30.2
+      },
+      {
+        "mercado": "over15+under45",
+        "linea": null,
+        "etiqueta": "Over 1.5 + Under 4.5",
+        "cuota": 1.57,
+        "prob": 61.0,
+        "ev_pct": -4.3,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over15",
+          "under45"
+        ],
+        "lift": 0.947,
+        "cuota_justa": 1.59,
+        "cuota_segura": 1.64,
+        "acierto_hist": 62.9,
+        "n_hist": 3128
+      },
+      {
+        "mercado": "under45+over05_visit",
+        "linea": null,
+        "etiqueta": "Under 4.5 + Over 0.5 V",
+        "cuota": 1.4,
+        "prob": 65.1,
+        "ev_pct": -8.8,
+        "tipo": "COMBINADA",
+        "patas": [
+          "under45",
+          "over05_visit"
+        ],
+        "lift": 0.941,
+        "cuota_justa": 1.47,
+        "cuota_segura": 1.57,
+        "acierto_hist": 68.3,
+        "n_hist": 576
+      },
+      {
+        "mercado": "dox2+under45",
+        "linea": null,
+        "etiqueta": "DO Empate o V + Under 4.5",
+        "cuota": 1.44,
+        "prob": 63.2,
+        "ev_pct": -9.0,
+        "tipo": "COMBINADA",
+        "patas": [
+          "dox2",
+          "under45"
+        ],
+        "lift": 1.037,
+        "cuota_justa": 1.6,
+        "cuota_segura": 1.73,
+        "acierto_hist": 62.7,
+        "n_hist": 518
+      },
+      {
+        "mercado": "over05_local+hcp2_visit",
+        "linea": null,
+        "etiqueta": "Over 0.5 L + HCP +2 V",
+        "cuota": 1.62,
+        "prob": 56.0,
+        "ev_pct": -9.2,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over05_local",
+          "hcp2_visit"
+        ],
+        "lift": 0.922,
+        "cuota_justa": 1.75,
+        "cuota_segura": 1.89,
+        "acierto_hist": 57.2,
+        "n_hist": 512
+      },
+      {
+        "mercado": "over15+dox2",
+        "linea": null,
+        "etiqueta": "Over 1.5 + DO Empate o V",
+        "cuota": 1.62,
+        "prob": 52.9,
+        "ev_pct": -14.4,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over15",
+          "dox2"
+        ],
+        "lift": 0.988,
+        "cuota_justa": 1.8,
+        "cuota_segura": 2.0,
+        "acierto_hist": 55.4,
+        "n_hist": 415
+      },
+      {
+        "mercado": "under35+hcp2_local",
+        "linea": null,
+        "etiqueta": "Under 3.5 + HCP +2 L",
+        "cuota": 1.65,
+        "prob": 61.6,
+        "ev_pct": 1.6,
+        "tipo": "COMBINADA",
+        "patas": [
+          "under35",
+          "hcp2_local"
+        ],
+        "lift": 1.053,
+        "cuota_justa": 1.68,
+        "cuota_segura": 1.86,
+        "acierto_hist": 59.5,
+        "n_hist": 301
+      },
+      {
+        "mercado": "over15+hcp3_local",
+        "linea": null,
+        "etiqueta": "Over 1.5 + HCP +3 L",
+        "cuota": 1.52,
+        "prob": 64.4,
+        "ev_pct": -2.1,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over15",
+          "hcp3_local"
+        ],
+        "lift": 0.98,
+        "cuota_justa": 1.56,
+        "cuota_segura": 1.71,
+        "acierto_hist": 64.1,
+        "n_hist": 284
+      },
+      {
+        "mercado": "under35+hcp2_visit",
+        "linea": null,
+        "etiqueta": "Under 3.5 + HCP +2 V",
+        "cuota": 1.42,
+        "prob": 67.3,
+        "ev_pct": -4.4,
+        "tipo": "COMBINADA",
+        "patas": [
+          "under35",
+          "hcp2_visit"
+        ],
+        "lift": 1.106,
+        "cuota_justa": 1.48,
+        "cuota_segura": 1.62,
+        "acierto_hist": 67.7,
+        "n_hist": 269
+      },
+      {
+        "mercado": "over15+over05_visit",
+        "linea": null,
+        "etiqueta": "Over 1.5 + Over 0.5 V",
+        "cuota": 1.37,
+        "prob": 66.1,
+        "ev_pct": -9.4,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over15",
+          "over05_visit"
+        ],
+        "lift": 1.173,
+        "cuota_justa": 1.43,
+        "cuota_segura": 1.56,
+        "acierto_hist": 69.9,
+        "n_hist": 269
+      },
+      {
+        "mercado": "under35+over05_visit",
+        "linea": null,
+        "etiqueta": "Under 3.5 + Over 0.5 V",
+        "cuota": 1.75,
+        "prob": 51.5,
+        "ev_pct": -9.8,
+        "tipo": "COMBINADA",
+        "patas": [
+          "under35",
+          "over05_visit"
+        ],
+        "lift": 0.86,
+        "cuota_justa": 1.91,
+        "cuota_segura": 2.18,
+        "acierto_hist": 52.4,
+        "n_hist": 233
+      },
+      {
+        "mercado": "over05_visit+visit_remates_puerta_over3.5",
+        "linea": null,
+        "etiqueta": "Over 0.5 V + V Remates a puerta Over 3.5",
+        "cuota": 1.42,
+        "prob": 59.0,
+        "ev_pct": -16.3,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over05_visit",
+          "visit_remates_puerta_over3.5"
+        ],
+        "lift": 1.24,
+        "cuota_justa": 1.74,
+        "cuota_segura": 1.97,
+        "acierto_hist": 57.6,
+        "n_hist": 210
+      },
+      {
+        "mercado": "over15+over05_local",
+        "linea": null,
+        "etiqueta": "Over 1.5 + Over 0.5 L",
+        "cuota": 1.65,
+        "prob": 58.9,
+        "ev_pct": -2.8,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over15",
+          "over05_local"
+        ],
+        "lift": 1.158,
+        "cuota_justa": 1.75,
+        "cuota_segura": 1.98,
+        "acierto_hist": 57.1,
+        "n_hist": 210
+      },
+      {
+        "mercado": "over15+hcp2_visit",
+        "linea": null,
+        "etiqueta": "Over 1.5 + HCP +2 V",
+        "cuota": 1.42,
+        "prob": 61.9,
+        "ev_pct": -12.1,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over15",
+          "hcp2_visit"
+        ],
+        "lift": 0.893,
+        "cuota_justa": 1.58,
+        "cuota_segura": 1.79,
+        "acierto_hist": 63.1,
+        "n_hist": 179
+      }
+    ],
+    "mercados_snapshot": {
+      "victoria_local": 28.6,
+      "empate": 28.9,
+      "victoria_visit": 46.2,
+      "do1x": 53.8,
+      "dox2": 71.4,
+      "over15": 75.7,
+      "over25": 49.6,
+      "under25": 50.4,
+      "over35": 26.3,
+      "under35": 73.7,
+      "under45": 87.8,
+      "btts": 55.7,
+      "over05_local": 68.6,
+      "over05_visit": 77.2,
+      "hcp2_des": 77.5,
+      "hcp3_des": 91.2,
+      "corners65": 85.6,
+      "corners75": 75.8,
+      "local_remates_over7.5": 83.4,
+      "local_remates_over8.5": 75.6,
+      "local_remates_over9.5": 66.8,
+      "local_remates_over10.5": 57.3,
+      "local_remates_over11.5": 47.9,
+      "local_remates_over12.5": 38.9,
+      "local_remates_over13.5": 30.7,
+      "local_remates_over14.5": 23.7,
+      "local_remates_over15.5": 17.8,
+      "local_remates_over16.5": 13.1,
+      "local_remates_over17.5": 9.4,
+      "local_remates_over18.5": 6.6,
+      "local_remates_over19.5": 4.5,
+      "local_remates_over20.5": 3.1,
+      "local_remates_over21.5": 2.0,
+      "local_remates_over22.5": 1.3,
+      "local_remates_over23.5": 0.9,
+      "local_remates_over24.5": 0.5,
+      "local_remates_over25.5": 0.3,
+      "local_remates_over26.5": 0.2,
+      "local_remates_over27.5": 0.1,
+      "local_remates_puerta_over1.5": 87.6,
+      "local_remates_puerta_over2.5": 70.8,
+      "local_remates_puerta_over3.5": 50.7,
+      "local_remates_puerta_over4.5": 32.2,
+      "local_remates_puerta_over5.5": 18.3,
+      "local_remates_puerta_over6.5": 9.4,
+      "local_remates_puerta_over7.5": 4.4,
+      "local_remates_puerta_over8.5": 1.9,
+      "local_remates_puerta_over9.5": 0.8,
+      "local_remates_puerta_over10.5": 0.3,
+      "local_corners_equipo_over2.5": 75.3,
+      "local_corners_equipo_over3.5": 58.6,
+      "local_corners_equipo_over4.5": 42.2,
+      "local_corners_equipo_over5.5": 28.3,
+      "local_corners_equipo_over6.5": 17.8,
+      "local_corners_equipo_over7.5": 10.6,
+      "local_corners_equipo_over8.5": 6.0,
+      "local_corners_equipo_over9.5": 3.3,
+      "local_corners_equipo_over10.5": 1.7,
+      "visit_remates_over7.5": 94.2,
+      "visit_remates_over8.5": 90.5,
+      "visit_remates_over9.5": 85.6,
+      "visit_remates_over10.5": 79.6,
+      "visit_remates_over11.5": 72.6,
+      "visit_remates_over12.5": 65.0,
+      "visit_remates_over13.5": 57.0,
+      "visit_remates_over14.5": 49.0,
+      "visit_remates_over15.5": 41.2,
+      "visit_remates_over16.5": 34.1,
+      "visit_remates_over17.5": 27.6,
+      "visit_remates_over18.5": 22.0,
+      "visit_remates_over19.5": 17.2,
+      "visit_remates_over20.5": 13.2,
+      "visit_remates_over21.5": 10.0,
+      "visit_remates_over22.5": 7.4,
+      "visit_remates_over23.5": 5.4,
+      "visit_remates_over24.5": 3.9,
+      "visit_remates_over25.5": 2.8,
+      "visit_remates_over26.5": 2.0,
+      "visit_remates_over27.5": 1.4,
+      "visit_remates_puerta_over1.5": 94.3,
+      "visit_remates_puerta_over2.5": 84.1,
+      "visit_remates_puerta_over3.5": 68.9,
+      "visit_remates_puerta_over4.5": 51.4,
+      "visit_remates_puerta_over5.5": 34.9,
+      "visit_remates_puerta_over6.5": 21.7,
+      "visit_remates_puerta_over7.5": 12.4,
+      "visit_remates_puerta_over8.5": 6.6,
+      "visit_remates_puerta_over9.5": 3.2,
+      "visit_remates_puerta_over10.5": 1.5,
+      "visit_corners_equipo_over2.5": 87.4,
+      "visit_corners_equipo_over3.5": 76.0,
+      "visit_corners_equipo_over4.5": 62.4,
+      "visit_corners_equipo_over5.5": 48.4,
+      "visit_corners_equipo_over6.5": 35.7,
+      "visit_corners_equipo_over7.5": 25.1,
+      "visit_corners_equipo_over8.5": 16.9,
+      "visit_corners_equipo_over9.5": 10.9,
+      "visit_corners_equipo_over10.5": 6.9
+    },
+    "mu_equipo": {
+      "local": {
+        "remates": 11.63,
+        "remates_puerta": 3.74,
+        "corners_equipo": 4.32
+      },
+      "visit": {
+        "remates": 14.78,
+        "remates_puerta": 4.79,
+        "corners_equipo": 5.73
+      }
+    },
+    "mu_equipo_fuente": "engine",
+    "mu_ml": {
+      "local": {
+        "remates": 11.458,
+        "remates_puerta": 3.797,
+        "corners_equipo": 4.359
+      },
+      "visit": {
+        "remates": 13.786,
+        "remates_puerta": 4.937,
+        "corners_equipo": 5.336
+      }
+    },
+    "mu_ml_version": "M2-2026-11-10",
+    "mu_m3": {
+      "local": {
+        "remates": 11.266,
+        "remates_puerta": 4.013,
+        "corners_equipo": 4.381
+      },
+      "visit": {
+        "remates": 14.187,
+        "remates_puerta": 4.647,
+        "corners_equipo": 5.318
+      }
+    },
+    "mu_m3_version": "M3-2026-11-11",
+    "cruces_validados": [
+      {
+        "mercado": "over15",
+        "etiqueta": "Over 1.5",
+        "cuota": 1.31,
+        "justa": 1.29,
+        "segura": 1.35,
+        "hist": 77.7,
+        "n": 556,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under25",
+        "etiqueta": "Under 2.5",
+        "cuota": 1.9,
+        "justa": 1.92,
+        "segura": 2.15,
+        "hist": 52.1,
+        "n": 307,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "btts",
+        "etiqueta": "BTTS",
+        "cuota": 1.78,
+        "justa": 1.7,
+        "segura": 1.83,
+        "hist": 58.7,
+        "n": 606,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over05_local",
+        "etiqueta": "Over 0.5 L",
+        "cuota": 1.5,
+        "justa": 1.49,
+        "segura": 1.67,
+        "hist": 67.3,
+        "n": 162,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over05_visit",
+        "etiqueta": "Over 0.5 V",
+        "cuota": 1.19,
+        "justa": 1.29,
+        "segura": 1.39,
+        "hist": 77.7,
+        "n": 233,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "hcp2_local",
+        "etiqueta": "HCP +2 L",
+        "cuota": 1.33,
+        "justa": 1.33,
+        "segura": 1.47,
+        "hist": 75.3,
+        "n": 166,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "local_remates_over8.5",
+        "etiqueta": "Hull Remates Over 8.5",
+        "cuota": 1.23,
+        "justa": 1.32,
+        "segura": 1.44,
+        "hist": 76.0,
+        "n": 183,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5",
+        "etiqueta": "Hull Corners Over 2.5",
+        "cuota": 1.29,
+        "justa": 1.33,
+        "segura": 1.44,
+        "hist": 74.9,
+        "n": 279,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "local_remates_puerta_over2.5",
+        "etiqueta": "Hull Remates a puerta Over 2.5",
+        "cuota": 1.42,
+        "justa": 1.39,
+        "segura": 1.53,
+        "hist": 72.0,
+        "n": 189,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "local_remates_puerta_over3.5",
+        "etiqueta": "Hull Remates a puerta Over 3.5",
+        "cuota": 2.02,
+        "justa": 1.88,
+        "segura": 2.2,
+        "hist": 53.3,
+        "n": 152,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over15+under45",
+        "etiqueta": "Over 1.5 + Under 4.5",
+        "cuota": 1.57,
+        "justa": 1.59,
+        "segura": 1.64,
+        "hist": 62.9,
+        "n": 3128,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under45+over05_visit",
+        "etiqueta": "Under 4.5 + Over 0.5 V",
+        "cuota": 1.4,
+        "justa": 1.47,
+        "segura": 1.57,
+        "hist": 68.3,
+        "n": 576,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "dox2+under45",
+        "etiqueta": "DO Empate o V + Under 4.5",
+        "cuota": 1.44,
+        "justa": 1.6,
+        "segura": 1.73,
+        "hist": 62.7,
+        "n": 518,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over05_local+hcp2_visit",
+        "etiqueta": "Over 0.5 L + HCP +2 V",
+        "cuota": 1.62,
+        "justa": 1.75,
+        "segura": 1.89,
+        "hist": 57.2,
+        "n": 512,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over15+dox2",
+        "etiqueta": "Over 1.5 + DO Empate o V",
+        "cuota": 1.62,
+        "justa": 1.8,
+        "segura": 2.0,
+        "hist": 55.4,
+        "n": 415,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under35+hcp2_local",
+        "etiqueta": "Under 3.5 + HCP +2 L",
+        "cuota": 1.65,
+        "justa": 1.68,
+        "segura": 1.86,
+        "hist": 59.5,
+        "n": 301,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over15+hcp3_local",
+        "etiqueta": "Over 1.5 + HCP +3 L",
+        "cuota": 1.52,
+        "justa": 1.56,
+        "segura": 1.71,
+        "hist": 64.1,
+        "n": 284,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under35+hcp2_visit",
+        "etiqueta": "Under 3.5 + HCP +2 V",
+        "cuota": 1.42,
+        "justa": 1.48,
+        "segura": 1.62,
+        "hist": 67.7,
+        "n": 269,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under45+over05_local",
+        "etiqueta": "Under 4.5 + Over 0.5 L",
+        "cuota": 1.8,
+        "justa": 1.71,
+        "segura": 1.91,
+        "hist": 58.4,
+        "n": 269,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over15+over05_visit",
+        "etiqueta": "Over 1.5 + Over 0.5 V",
+        "cuota": 1.37,
+        "justa": 1.43,
+        "segura": 1.56,
+        "hist": 69.9,
+        "n": 269,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under35+over05_visit",
+        "etiqueta": "Under 3.5 + Over 0.5 V",
+        "cuota": 1.75,
+        "justa": 1.91,
+        "segura": 2.18,
+        "hist": 52.4,
+        "n": 233,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over05_visit+visit_remates_puerta_over3.5",
+        "etiqueta": "Over 0.5 V + V Remates a puerta Over 3.5",
+        "cuota": 1.42,
+        "justa": 1.74,
+        "segura": 1.97,
+        "hist": 57.6,
+        "n": 210,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over15+over05_local",
+        "etiqueta": "Over 1.5 + Over 0.5 L",
+        "cuota": 1.65,
+        "justa": 1.75,
+        "segura": 1.98,
+        "hist": 57.1,
+        "n": 210,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over15+hcp2_visit",
+        "etiqueta": "Over 1.5 + HCP +2 V",
+        "cuota": 1.42,
+        "justa": 1.58,
+        "segura": 1.79,
+        "hist": 63.1,
+        "n": 179,
+        "cruza": false,
+        "cruza_segura": false
+      }
+    ],
+    "validadas": [
+      {
+        "mercado": "over15+under45",
+        "etiqueta": "Over 1.5 + Under 4.5",
+        "tipo": "COMBINADA",
+        "p": 0.6097,
+        "cuota_justa": 1.59,
+        "cuota_segura": 1.64,
+        "acierto_hist": 62.9,
+        "n_hist": 3128,
+        "cotizada": true
+      },
+      {
+        "mercado": "btts",
+        "etiqueta": "BTTS",
+        "tipo": "simple",
+        "p": 0.557,
+        "cuota_justa": 1.7,
+        "cuota_segura": 1.83,
+        "acierto_hist": 58.7,
+        "n_hist": 606,
+        "cotizada": true
+      },
+      {
+        "mercado": "under45+over05_visit",
+        "etiqueta": "Under 4.5 + Over 0.5 V",
+        "tipo": "COMBINADA",
+        "p": 0.6514,
+        "cuota_justa": 1.47,
+        "cuota_segura": 1.57,
+        "acierto_hist": 68.3,
+        "n_hist": 576,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15",
+        "etiqueta": "Over 1.5",
+        "tipo": "simple",
+        "p": 0.7573,
+        "cuota_justa": 1.29,
+        "cuota_segura": 1.35,
+        "acierto_hist": 77.7,
+        "n_hist": 556,
+        "cotizada": true
+      },
+      {
+        "mercado": "dox2+under45",
+        "etiqueta": "DO Empate o V + Under 4.5",
+        "tipo": "COMBINADA",
+        "p": 0.6318,
+        "cuota_justa": 1.6,
+        "cuota_segura": 1.73,
+        "acierto_hist": 62.7,
+        "n_hist": 518,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_local+hcp2_visit",
+        "etiqueta": "Over 0.5 L + HCP +2 V",
+        "tipo": "COMBINADA",
+        "p": 0.5603,
+        "cuota_justa": 1.75,
+        "cuota_segura": 1.89,
+        "acierto_hist": 57.2,
+        "n_hist": 512,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+dox2",
+        "etiqueta": "Over 1.5 + DO Empate o V",
+        "tipo": "COMBINADA",
+        "p": 0.5287,
+        "cuota_justa": 1.8,
+        "cuota_segura": 2.0,
+        "acierto_hist": 55.4,
+        "n_hist": 415,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+hcp3_visit",
+        "etiqueta": "Over 1.5 + HCP +3 V",
+        "tipo": "COMBINADA",
+        "p": 0.6973,
+        "cuota_justa": 1.42,
+        "cuota_segura": 1.54,
+        "acierto_hist": 70.2,
+        "n_hist": 332,
+        "cotizada": false
+      },
+      {
+        "mercado": "under25",
+        "etiqueta": "Under 2.5",
+        "tipo": "simple",
+        "p": 0.5043,
+        "cuota_justa": 1.92,
+        "cuota_segura": 2.15,
+        "acierto_hist": 52.1,
+        "n_hist": 307,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35+hcp2_local",
+        "etiqueta": "Under 3.5 + HCP +2 L",
+        "tipo": "COMBINADA",
+        "p": 0.6155,
+        "cuota_justa": 1.68,
+        "cuota_segura": 1.86,
+        "acierto_hist": 59.5,
+        "n_hist": 301,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+hcp3_local",
+        "etiqueta": "Over 1.5 + HCP +3 L",
+        "tipo": "COMBINADA",
+        "p": 0.6438,
+        "cuota_justa": 1.56,
+        "cuota_segura": 1.71,
+        "acierto_hist": 64.1,
+        "n_hist": 284,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5",
+        "etiqueta": "Hull Corners Over 2.5",
+        "tipo": "por equipo",
+        "p": 0.7535,
+        "cuota_justa": 1.33,
+        "cuota_segura": 1.44,
+        "acierto_hist": 74.9,
+        "n_hist": 279,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35+hcp2_visit",
+        "etiqueta": "Under 3.5 + HCP +2 V",
+        "tipo": "COMBINADA",
+        "p": 0.6734,
+        "cuota_justa": 1.48,
+        "cuota_segura": 1.62,
+        "acierto_hist": 67.7,
+        "n_hist": 269,
+        "cotizada": true
+      },
+      {
+        "mercado": "under45+over05_local",
+        "etiqueta": "Under 4.5 + Over 0.5 L",
+        "tipo": "COMBINADA",
+        "p": 0.5565,
+        "cuota_justa": 1.71,
+        "cuota_segura": 1.91,
+        "acierto_hist": 58.4,
+        "n_hist": 269,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+over05_visit",
+        "etiqueta": "Over 1.5 + Over 0.5 V",
+        "tipo": "COMBINADA",
+        "p": 0.6614,
+        "cuota_justa": 1.43,
+        "cuota_segura": 1.56,
+        "acierto_hist": 69.9,
+        "n_hist": 269,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35+over05_visit",
+        "etiqueta": "Under 3.5 + Over 0.5 V",
+        "tipo": "COMBINADA",
+        "p": 0.5153,
+        "cuota_justa": 1.91,
+        "cuota_segura": 2.18,
+        "acierto_hist": 52.4,
+        "n_hist": 233,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_visit",
+        "etiqueta": "Over 0.5 V",
+        "tipo": "simple",
+        "p": 0.7718,
+        "cuota_justa": 1.29,
+        "cuota_segura": 1.39,
+        "acierto_hist": 77.7,
+        "n_hist": 233,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_visit+visit_remates_puerta_over3.5",
+        "etiqueta": "Over 0.5 V + V Remates a puerta Over 3.5",
+        "tipo": "COMBINADA",
+        "p": 0.5895,
+        "cuota_justa": 1.74,
+        "cuota_segura": 1.97,
+        "acierto_hist": 57.6,
+        "n_hist": 210,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+over05_local",
+        "etiqueta": "Over 1.5 + Over 0.5 L",
+        "tipo": "COMBINADA",
+        "p": 0.5891,
+        "cuota_justa": 1.75,
+        "cuota_segura": 1.98,
+        "acierto_hist": 57.1,
+        "n_hist": 210,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_puerta_over2.5",
+        "etiqueta": "Hull Remates a puerta Over 2.5",
+        "tipo": "por equipo",
+        "p": 0.7078,
+        "cuota_justa": 1.39,
+        "cuota_segura": 1.53,
+        "acierto_hist": 72.0,
+        "n_hist": 189,
+        "cotizada": true
+      },
+      {
+        "mercado": "do1x+hcp3_visit",
+        "etiqueta": "DO L o Empate + HCP +3 V",
+        "tipo": "COMBINADA",
+        "p": 0.5111,
+        "cuota_justa": 1.92,
+        "cuota_segura": 2.22,
+        "acierto_hist": 52.1,
+        "n_hist": 188,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_over8.5",
+        "etiqueta": "Hull Remates Over 8.5",
+        "tipo": "por equipo",
+        "p": 0.7563,
+        "cuota_justa": 1.32,
+        "cuota_segura": 1.44,
+        "acierto_hist": 76.0,
+        "n_hist": 183,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+hcp2_visit",
+        "etiqueta": "Over 1.5 + HCP +2 V",
+        "tipo": "COMBINADA",
+        "p": 0.6193,
+        "cuota_justa": 1.58,
+        "cuota_segura": 1.79,
+        "acierto_hist": 63.1,
+        "n_hist": 179,
+        "cotizada": true
+      },
+      {
+        "mercado": "hcp2_local",
+        "etiqueta": "HCP +2 L",
+        "tipo": "simple",
+        "p": 0.7755,
+        "cuota_justa": 1.33,
+        "cuota_segura": 1.47,
+        "acierto_hist": 75.3,
+        "n_hist": 166,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_local",
+        "etiqueta": "Over 0.5 L",
+        "tipo": "simple",
+        "p": 0.6862,
+        "cuota_justa": 1.49,
+        "cuota_segura": 1.67,
+        "acierto_hist": 67.3,
+        "n_hist": 162,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_puerta_over3.5",
+        "etiqueta": "Hull Remates a puerta Over 3.5",
+        "tipo": "por equipo",
+        "p": 0.5066,
+        "cuota_justa": 1.88,
+        "cuota_segura": 2.2,
+        "acierto_hist": 53.3,
+        "n_hist": 152,
+        "cotizada": true
+      }
+    ],
+    "combinadas_extra": [
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over8.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 8.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 83.2,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_remates_over8.5+visit_remates_puerta_over2.5",
+        "etiqueta": "V Remates Over 8.5 + V Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 82.7,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_remates_over7.5+visit_remates_puerta_over2.5",
+        "etiqueta": "V Remates Over 7.5 + V Remates a puerta Over 2.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 82.5,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "under45+hcp3_local",
+        "etiqueta": "Under 4.5 + HCP +3 L",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 82.3,
+        "lift": null,
+        "cuota": 1.22,
+        "ev_pct": 0.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over9.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 9.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 79.8,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_remates_over9.5+visit_remates_puerta_over2.5",
+        "etiqueta": "V Remates Over 9.5 + V Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 79.2,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_corners_equipo_over3.5+visit_remates_over8.5",
+        "etiqueta": "V Corners Over 3.5 + V Remates Over 8.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 76.1,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over10.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 10.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 75.0,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_remates_over10.5+visit_remates_puerta_over2.5",
+        "etiqueta": "V Remates Over 10.5 + V Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 74.3,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_corners_equipo_over3.5+visit_remates_over9.5",
+        "etiqueta": "V Corners Over 3.5 + V Remates Over 9.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 73.2,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_corners_equipo_over3.5+visit_remates_over7.5",
+        "etiqueta": "V Corners Over 3.5 + V Remates Over 7.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 72.6,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_remates_over7.5+visit_remates_puerta_over3.5",
+        "etiqueta": "V Remates Over 7.5 + V Remates a puerta Over 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 70.1,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "under35+hcp3_local",
+        "etiqueta": "Under 3.5 + HCP +3 L",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 69.7,
+        "lift": null,
+        "cuota": 1.44,
+        "ev_pct": 0.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "under45+hcp2_local",
+        "etiqueta": "Under 4.5 + HCP +2 L",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 69.7,
+        "lift": null,
+        "cuota": 1.47,
+        "ev_pct": 2.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_visit+visit_remates_puerta_over2.5",
+        "etiqueta": "Over 0.5 V + V Remates a puerta Over 2.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 69.7,
+        "lift": null,
+        "cuota": 1.26,
+        "ev_pct": -12.2,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_over8.5+visit_remates_puerta_over3.5",
+        "etiqueta": "V Remates Over 8.5 + V Remates a puerta Over 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 69.1,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over11.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 11.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 68.8,
+        "lift": null,
+        "cuota": 1.32,
+        "ev_pct": -9.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_visit+hcp3_local",
+        "etiqueta": "Over 0.5 V + HCP +3 L",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 68.4,
+        "lift": null,
+        "cuota": 1.35,
+        "ev_pct": -7.6,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over3.5+visit_remates_over10.5",
+        "etiqueta": "V Corners Over 3.5 + V Remates Over 10.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 68.4,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "over15+visit_remates_puerta_over2.5",
+        "etiqueta": "Over 1.5 + V Remates a puerta Over 2.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 67.5,
+        "lift": null,
+        "cuota": 1.39,
+        "ev_pct": -6.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over7.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 7.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 67.3,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_remates_over9.5+visit_remates_puerta_over3.5",
+        "etiqueta": "V Remates Over 9.5 + V Remates a puerta Over 3.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 67.2,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "over05_visit+local_remates_puerta_over2.5",
+        "etiqueta": "Over 0.5 V + L Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 65.5,
+        "lift": null,
+        "cuota": 1.65,
+        "ev_pct": 8.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_over7.5+local_remates_puerta_over2.5",
+        "etiqueta": "L Remates Over 7.5 + L Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 65.4,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "over05_local+hcp3_local",
+        "etiqueta": "Over 0.5 L + HCP +3 L",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 64.6,
+        "lift": null,
+        "cuota": 1.55,
+        "ev_pct": 0.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_over10.5+visit_remates_puerta_over3.5",
+        "etiqueta": "V Remates Over 10.5 + V Remates a puerta Over 3.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 64.1,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "dox2+over05_visit",
+        "etiqueta": "DO Empate o V + Over 0.5 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 63.9,
+        "lift": null,
+        "cuota": 1.37,
+        "ev_pct": -12.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "under45+dox2",
+        "etiqueta": "Under 4.5 + DO Empate o V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 63.2,
+        "lift": null,
+        "cuota": 1.44,
+        "ev_pct": -9.0,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over3.5+visit_remates_over11.5",
+        "etiqueta": "V Corners Over 3.5 + V Remates Over 11.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 63.0,
+        "lift": null,
+        "cuota": 1.44,
+        "ev_pct": -9.3,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_puerta_over2.5+over05_local",
+        "etiqueta": "V Remates a puerta Over 2.5 + Over 0.5 L",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 62.7,
+        "lift": null,
+        "cuota": 1.62,
+        "ev_pct": 1.5,
+        "cotizada": true
+      },
+      {
+        "mercado": "dox2+hcp3_local",
+        "etiqueta": "DO Empate o V + HCP +3 L",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 62.6,
+        "lift": null,
+        "cuota": 1.44,
+        "ev_pct": -9.8,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over8.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 8.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 61.6,
+        "lift": null,
+        "cuota": 1.5,
+        "ev_pct": -7.7,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over12.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 12.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 60.9,
+        "lift": null,
+        "cuota": 1.47,
+        "ev_pct": -10.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over4.5+visit_remates_over9.5",
+        "etiqueta": "V Corners Over 4.5 + V Remates Over 9.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 59.7,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_remates_over11.5+visit_remates_puerta_over3.5",
+        "etiqueta": "V Remates Over 11.5 + V Remates a puerta Over 3.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 59.5,
+        "lift": null,
+        "cuota": 1.47,
+        "ev_pct": -12.5,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+local_remates_puerta_over2.5",
+        "etiqueta": "Over 1.5 + L Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 59.3,
+        "lift": null,
+        "cuota": 1.72,
+        "ev_pct": 2.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_local+hcp2_local",
+        "etiqueta": "Over 0.5 L + HCP +2 L",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 59.0,
+        "lift": null,
+        "cuota": 1.75,
+        "ev_pct": 3.3,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_over8.5+local_remates_puerta_over2.5",
+        "etiqueta": "L Remates Over 8.5 + L Remates a puerta Over 2.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 58.0,
+        "lift": null,
+        "cuota": 1.57,
+        "ev_pct": -9.0,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over3.5+visit_remates_puerta_over3.5",
+        "etiqueta": "V Corners Over 3.5 + V Remates a puerta Over 3.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 57.3,
+        "lift": null,
+        "cuota": 1.47,
+        "ev_pct": -15.8,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_puerta_over3.5+over15",
+        "etiqueta": "V Remates a puerta Over 3.5 + Over 1.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 56.8,
+        "lift": null,
+        "cuota": 1.55,
+        "ev_pct": -12.0,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over4.5+visit_remates_over10.5",
+        "etiqueta": "V Corners Over 4.5 + V Remates Over 10.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 56.6,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_corners_equipo_over3.5+visit_remates_over12.5",
+        "etiqueta": "V Corners Over 3.5 + V Remates Over 12.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 56.4,
+        "lift": null,
+        "cuota": 1.6,
+        "ev_pct": -9.7,
+        "cotizada": true
+      },
+      {
+        "mercado": "hcp2_local+visit_remates_puerta_over3.5",
+        "etiqueta": "HCP +2 L + V Remates a puerta Over 3.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 56.3,
+        "lift": null,
+        "cuota": 1.83,
+        "ev_pct": 3.0,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_visit+hcp2_local",
+        "etiqueta": "Over 0.5 V + HCP +2 L",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 54.7,
+        "lift": null,
+        "cuota": 1.7,
+        "ev_pct": -6.9,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_puerta_over2.5+over05_local",
+        "etiqueta": "L Remates a puerta Over 2.5 + Over 0.5 L",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 54.5,
+        "lift": null,
+        "cuota": 1.82,
+        "ev_pct": -0.8,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over7.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 7.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 54.5,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_remates_puerta_over3.5+over05_local",
+        "etiqueta": "V Remates a puerta Over 3.5 + Over 0.5 L",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 53.9,
+        "lift": null,
+        "cuota": 1.87,
+        "ev_pct": 0.7,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over4.5+visit_remates_over11.5",
+        "etiqueta": "V Corners Over 4.5 + V Remates Over 11.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 53.7,
+        "lift": null,
+        "cuota": 1.65,
+        "ev_pct": -11.3,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_over12.5+visit_remates_puerta_over3.5",
+        "etiqueta": "V Remates Over 12.5 + V Remates a puerta Over 3.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 53.0,
+        "lift": null,
+        "cuota": 1.6,
+        "ev_pct": -15.2,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over9.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 9.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 52.1,
+        "lift": null,
+        "cuota": 1.67,
+        "ev_pct": -12.9,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35+dox2",
+        "etiqueta": "Under 3.5 + DO Empate o V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 52.1,
+        "lift": null,
+        "cuota": 1.75,
+        "ev_pct": -8.8,
+        "cotizada": true
+      },
+      {
+        "mercado": "btts+visit_remates_puerta_over2.5",
+        "etiqueta": "BTTS + V Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 51.8,
+        "lift": null,
+        "cuota": 1.87,
+        "ev_pct": -3.2,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_over9.5+local_remates_puerta_over2.5",
+        "etiqueta": "L Remates Over 9.5 + L Remates a puerta Over 2.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 51.7,
+        "lift": null,
+        "cuota": 1.72,
+        "ev_pct": -11.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over3.5+visit_remates_over13.5",
+        "etiqueta": "V Corners Over 3.5 + V Remates Over 13.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 50.8,
+        "lift": null,
+        "cuota": 1.87,
+        "ev_pct": -5.0,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+hcp2_local",
+        "etiqueta": "Over 1.5 + HCP +2 L",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 50.7,
+        "lift": null,
+        "cuota": 1.98,
+        "ev_pct": 0.4,
+        "cotizada": true
+      }
+    ],
+    "remates_total": {
+      "mu_local": 11.634,
+      "mu_visit": 14.784,
+      "mu_total": 26.418,
+      "k_total": 0.0116,
+      "items": [
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 22.5,
+          "etiqueta": "Remates totales Over 22.5",
+          "prob": 74.0,
+          "cuota_justa": 1.35,
+          "cuota": 1.35,
+          "cotizada": true,
+          "ev_pct": -0.1
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 22.5,
+          "etiqueta": "Remates totales Under 22.5",
+          "prob": 26.0,
+          "cuota_justa": 3.84,
+          "cuota": 3.05,
+          "cotizada": true,
+          "ev_pct": -20.7
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 23.5,
+          "etiqueta": "Remates totales Over 23.5",
+          "prob": 67.8,
+          "cuota_justa": 1.48,
+          "cuota": 1.5,
+          "cotizada": true,
+          "ev_pct": 1.7
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 23.5,
+          "etiqueta": "Remates totales Under 23.5",
+          "prob": 32.2,
+          "cuota_justa": 3.11,
+          "cuota": 2.5,
+          "cotizada": true,
+          "ev_pct": -19.5
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 24.5,
+          "etiqueta": "Remates totales Over 24.5",
+          "prob": 61.2,
+          "cuota_justa": 1.63,
+          "cuota": 1.67,
+          "cotizada": true,
+          "ev_pct": 2.2
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 24.5,
+          "etiqueta": "Remates totales Under 24.5",
+          "prob": 38.8,
+          "cuota_justa": 2.58,
+          "cuota": 2.1,
+          "cotizada": true,
+          "ev_pct": -18.5
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 25.5,
+          "etiqueta": "Remates totales Over 25.5",
+          "prob": 54.4,
+          "cuota_justa": 1.84,
+          "cuota": 1.93,
+          "cotizada": true,
+          "ev_pct": 5.0
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 25.5,
+          "etiqueta": "Remates totales Under 25.5",
+          "prob": 45.6,
+          "cuota_justa": 2.19,
+          "cuota": 1.82,
+          "cotizada": true,
+          "ev_pct": -17.0
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 26.5,
+          "etiqueta": "Remates totales Over 26.5",
+          "prob": 47.6,
+          "cuota_justa": 2.1,
+          "cuota": 2.25,
+          "cotizada": true,
+          "ev_pct": 7.1
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 26.5,
+          "etiqueta": "Remates totales Under 26.5",
+          "prob": 52.4,
+          "cuota_justa": 1.91,
+          "cuota": 1.6,
+          "cotizada": true,
+          "ev_pct": -16.2
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 27.5,
+          "etiqueta": "Remates totales Over 27.5",
+          "prob": 41.0,
+          "cuota_justa": 2.44,
+          "cuota": 2.67,
+          "cotizada": true,
+          "ev_pct": 9.5
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 27.5,
+          "etiqueta": "Remates totales Under 27.5",
+          "prob": 59.0,
+          "cuota_justa": 1.69,
+          "cuota": 1.44,
+          "cotizada": true,
+          "ev_pct": -15.0
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 28.5,
+          "etiqueta": "Remates totales Over 28.5",
+          "prob": 34.7,
+          "cuota_justa": 2.88,
+          "cuota": 3.25,
+          "cotizada": true,
+          "ev_pct": 12.8
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 28.5,
+          "etiqueta": "Remates totales Under 28.5",
+          "prob": 65.3,
+          "cuota_justa": 1.53,
+          "cuota": 1.31,
+          "cotizada": true,
+          "ev_pct": -14.5
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 29.5,
+          "etiqueta": "Remates totales Over 29.5",
+          "prob": 28.8,
+          "cuota_justa": 3.47,
+          "cuota": 3.95,
+          "cotizada": true,
+          "ev_pct": 13.8
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 29.5,
+          "etiqueta": "Remates totales Under 29.5",
+          "prob": 71.2,
+          "cuota_justa": 1.41,
+          "cuota": 1.22,
+          "cotizada": true,
+          "ev_pct": -13.1
+        }
+      ]
+    },
+    "puerta_total": {
+      "mu_local": 3.737,
+      "mu_visit": 4.789,
+      "mu_total": 8.526,
+      "k_total": 0.0054,
+      "items": [
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 6.5,
+          "etiqueta": "Remates a puerta totales Over 6.5",
+          "prob": 74.1,
+          "cuota_justa": 1.35,
+          "cuota": 1.29,
+          "cotizada": true,
+          "ev_pct": -4.4
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 6.5,
+          "etiqueta": "Remates a puerta totales Under 6.5",
+          "prob": 25.9,
+          "cuota_justa": 3.85,
+          "cuota": 3.4,
+          "cotizada": true,
+          "ev_pct": -11.9
+        },
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 7.5,
+          "etiqueta": "Remates a puerta totales Over 7.5",
+          "prob": 61.3,
+          "cuota_justa": 1.63,
+          "cuota": 1.53,
+          "cotizada": true,
+          "ev_pct": -6.2
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 7.5,
+          "etiqueta": "Remates a puerta totales Under 7.5",
+          "prob": 38.7,
+          "cuota_justa": 2.59,
+          "cuota": 2.4,
+          "cotizada": true,
+          "ev_pct": -7.1
+        },
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 8.5,
+          "etiqueta": "Remates a puerta totales Over 8.5",
+          "prob": 47.9,
+          "cuota_justa": 2.09,
+          "cuota": 1.91,
+          "cotizada": true,
+          "ev_pct": -8.5
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 8.5,
+          "etiqueta": "Remates a puerta totales Under 8.5",
+          "prob": 52.1,
+          "cuota_justa": 1.92,
+          "cuota": 1.82,
+          "cotizada": true,
+          "ev_pct": -5.2
+        },
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 9.5,
+          "etiqueta": "Remates a puerta totales Over 9.5",
+          "prob": 35.2,
+          "cuota_justa": 2.84,
+          "cuota": 2.55,
+          "cotizada": true,
+          "ev_pct": -10.2
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 9.5,
+          "etiqueta": "Remates a puerta totales Under 9.5",
+          "prob": 64.8,
+          "cuota_justa": 1.54,
+          "cuota": 1.47,
+          "cotizada": true,
+          "ev_pct": -4.7
+        }
+      ]
+    },
+    "stats_extra": {
+      "fuente": "sofascore",
+      "datos_hasta": "2026-12-13",
+      "n_local": 12,
+      "n_visit": 12,
+      "mu": {
+        "faltas": {
+          "local": {
+            "mu": 11.889,
+            "k": 0.005
+          },
+          "visit": {
+            "mu": 11.197,
+            "k": 0.005
+          },
+          "total": {
+            "mu": 23.086,
+            "k": 0.0025
+          }
+        },
+        "offsides": {
+          "local": {
+            "mu": 1.779,
+            "k": 0.098
+          },
+          "visit": {
+            "mu": 2.372,
+            "k": 0.098
+          },
+          "total": {
+            "mu": 4.15,
+            "k": 0.05
+          }
+        },
+        "saques_meta": {
+          "local": {
+            "mu": 8.207,
+            "k": 0.048
+          },
+          "visit": {
+            "mu": 5.821,
+            "k": 0.048
+          },
+          "total": {
+            "mu": 14.028,
+            "k": 0.02469
+          }
+        },
+        "saques_banda": {
+          "local": {
+            "mu": 15.734,
+            "k": 0.023
+          },
+          "visit": {
+            "mu": 20.557,
+            "k": 0.023
+          },
+          "total": {
+            "mu": 36.292,
+            "k": 0.0117
+          }
+        },
+        "tackles": {
+          "local": {
+            "mu": 20.7,
+            "k": 0.029
+          },
+          "visit": {
+            "mu": 15.581,
+            "k": 0.029
+          },
+          "total": {
+            "mu": 36.281,
+            "k": 0.01479
+          }
+        },
+        "pases": {
+          "local": {
+            "mu": 237.302,
+            "k": 0.037
+          },
+          "visit": {
+            "mu": 748.191,
+            "k": 0.037
+          },
+          "total": {
+            "mu": 985.493,
+            "k": 0.02347
+          }
+        },
+        "palo": {
+          "local": {
+            "mu": 0.332,
+            "k": 0.001
+          },
+          "visit": {
+            "mu": 0.332,
+            "k": 0.001
+          },
+          "total": {
+            "mu": 0.664,
+            "k": 0.0005
+          }
+        }
+      },
+      "items": [
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 23.5,
+          "cuota": 1.95,
+          "prob": 45.2,
+          "cuota_justa": 2.21,
+          "ev_pct": -11.9
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 23.5,
+          "cuota": 1.8,
+          "prob": 54.8,
+          "cuota_justa": 1.82,
+          "ev_pct": -1.3
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 11.5,
+          "cuota": 1.9,
+          "prob": 52.3,
+          "cuota_justa": 1.91,
+          "ev_pct": -0.7
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 11.5,
+          "cuota": 1.85,
+          "prob": 47.7,
+          "cuota_justa": 2.1,
+          "ev_pct": -11.7
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 11.5,
+          "cuota": 1.82,
+          "prob": 44.4,
+          "cuota_justa": 2.25,
+          "ev_pct": -19.3
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 11.5,
+          "cuota": 1.91,
+          "prob": 55.6,
+          "cuota_justa": 1.8,
+          "ev_pct": 6.3
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 2.5,
+          "cuota": 1.23,
+          "prob": 75.5,
+          "cuota_justa": 1.32,
+          "ev_pct": -7.1
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 2.5,
+          "cuota": 3.85,
+          "prob": 24.5,
+          "cuota_justa": 4.08,
+          "ev_pct": -5.7
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 3.5,
+          "cuota": 1.57,
+          "prob": 57.5,
+          "cuota_justa": 1.74,
+          "ev_pct": -9.7
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 3.5,
+          "cuota": 2.3,
+          "prob": 42.5,
+          "cuota_justa": 2.35,
+          "ev_pct": -2.3
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 4.5,
+          "cuota": 2.25,
+          "prob": 39.7,
+          "cuota_justa": 2.52,
+          "ev_pct": -10.6
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 4.5,
+          "cuota": 1.6,
+          "prob": 60.3,
+          "cuota_justa": 1.66,
+          "ev_pct": -3.6
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 5.5,
+          "cuota": 3.45,
+          "prob": 25.1,
+          "cuota_justa": 3.99,
+          "ev_pct": -13.5
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 5.5,
+          "cuota": 1.28,
+          "prob": 74.9,
+          "cuota_justa": 1.33,
+          "ev_pct": -4.1
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 6.5,
+          "cuota": 5.5,
+          "prob": 14.6,
+          "cuota_justa": 6.87,
+          "ev_pct": -19.9
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 6.5,
+          "cuota": 1.12,
+          "prob": 85.4,
+          "cuota_justa": 1.17,
+          "ev_pct": -4.3
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 0.5,
+          "cuota": 1.15,
+          "prob": 80.6,
+          "cuota_justa": 1.24,
+          "ev_pct": -7.3
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 0.5,
+          "cuota": 5.0,
+          "prob": 19.4,
+          "cuota_justa": 5.15,
+          "ev_pct": -3.0
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 1.5,
+          "cuota": 1.67,
+          "prob": 51.2,
+          "cuota_justa": 1.95,
+          "ev_pct": -14.5
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 1.5,
+          "cuota": 2.12,
+          "prob": 48.8,
+          "cuota_justa": 2.05,
+          "ev_pct": 3.4
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 2.5,
+          "cuota": 3.0,
+          "prob": 26.8,
+          "cuota_justa": 3.74,
+          "ev_pct": -19.7
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 2.5,
+          "cuota": 1.36,
+          "prob": 73.2,
+          "cuota_justa": 1.37,
+          "ev_pct": -0.4
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 1.5,
+          "cuota": 1.44,
+          "prob": 65.3,
+          "cuota_justa": 1.53,
+          "ev_pct": -5.9
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 1.5,
+          "cuota": 2.67,
+          "prob": 34.7,
+          "cuota_justa": 2.89,
+          "ev_pct": -7.5
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 2.5,
+          "cuota": 2.27,
+          "prob": 41.2,
+          "cuota_justa": 2.42,
+          "ev_pct": -6.4
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 2.5,
+          "cuota": 1.6,
+          "prob": 58.8,
+          "cuota_justa": 1.7,
+          "ev_pct": -6.0
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 3.5,
+          "cuota": 4.1,
+          "prob": 22.7,
+          "cuota_justa": 4.4,
+          "ev_pct": -6.7
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 3.5,
+          "cuota": 1.21,
+          "prob": 77.3,
+          "cuota_justa": 1.29,
+          "ev_pct": -6.5
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 10.5,
+          "cuota": 1.15,
+          "prob": 78.6,
+          "cuota_justa": 1.27,
+          "ev_pct": -9.6,
+          "prob_estilo": 79.0,
+          "ev_estilo": -9.2
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 10.5,
+          "cuota": 5.0,
+          "prob": 21.4,
+          "cuota_justa": 4.67,
+          "ev_pct": 7.0,
+          "prob_estilo": 21.0,
+          "ev_estilo": 5.1
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 11.5,
+          "cuota": 1.25,
+          "prob": 70.5,
+          "cuota_justa": 1.42,
+          "ev_pct": -11.9,
+          "prob_estilo": 70.8,
+          "ev_estilo": -11.5
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 11.5,
+          "cuota": 3.65,
+          "prob": 29.5,
+          "cuota_justa": 3.39,
+          "ev_pct": 7.7,
+          "prob_estilo": 29.2,
+          "ev_estilo": 6.5
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 12.5,
+          "cuota": 1.42,
+          "prob": 61.6,
+          "cuota_justa": 1.62,
+          "ev_pct": -12.6,
+          "prob_estilo": 61.8,
+          "ev_estilo": -12.3
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 12.5,
+          "cuota": 2.77,
+          "prob": 38.4,
+          "cuota_justa": 2.6,
+          "ev_pct": 6.5,
+          "prob_estilo": 38.2,
+          "ev_estilo": 5.9
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 13.5,
+          "cuota": 1.65,
+          "prob": 52.3,
+          "cuota_justa": 1.91,
+          "ev_pct": -13.8,
+          "prob_estilo": 52.3,
+          "ev_estilo": -13.6
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 13.5,
+          "cuota": 2.15,
+          "prob": 47.7,
+          "cuota_justa": 2.09,
+          "ev_pct": 2.6,
+          "prob_estilo": 47.7,
+          "ev_estilo": 2.5
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.98,
+          "prob": 43.1,
+          "cuota_justa": 2.32,
+          "ev_pct": -14.6,
+          "prob_estilo": 43.1,
+          "ev_estilo": -14.8
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 1.78,
+          "prob": 56.9,
+          "cuota_justa": 1.76,
+          "ev_pct": 1.2,
+          "prob_estilo": 56.9,
+          "ev_estilo": 1.4
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 2.45,
+          "prob": 34.6,
+          "cuota_justa": 2.89,
+          "ev_pct": -15.2,
+          "prob_estilo": 34.4,
+          "ev_estilo": -15.8
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 1.52,
+          "prob": 65.4,
+          "cuota_justa": 1.53,
+          "ev_pct": -0.6,
+          "prob_estilo": 65.6,
+          "ev_estilo": -0.3
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 3.1,
+          "prob": 27.0,
+          "cuota_justa": 3.71,
+          "ev_pct": -16.4,
+          "prob_estilo": 26.7,
+          "ev_estilo": -17.4
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 1.34,
+          "prob": 73.0,
+          "cuota_justa": 1.37,
+          "ev_pct": -2.2,
+          "prob_estilo": 73.3,
+          "ev_estilo": -1.7
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 4.0,
+          "prob": 20.5,
+          "cuota_justa": 4.89,
+          "ev_pct": -18.1,
+          "prob_estilo": 20.1,
+          "ev_estilo": -19.7
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 1.22,
+          "prob": 79.5,
+          "cuota_justa": 1.26,
+          "ev_pct": -3.0,
+          "prob_estilo": 79.9,
+          "ev_estilo": -2.5
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 5.3,
+          "prob": 15.1,
+          "cuota_justa": 6.62,
+          "ev_pct": -19.9,
+          "prob_estilo": 14.7,
+          "ev_estilo": -22.1
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 1.14,
+          "prob": 84.9,
+          "cuota_justa": 1.18,
+          "ev_pct": -3.2,
+          "prob_estilo": 85.3,
+          "ev_estilo": -2.8
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 5.5,
+          "cuota": 1.17,
+          "prob": 78.0,
+          "cuota_justa": 1.28,
+          "ev_pct": -8.7,
+          "prob_estilo": 81.6,
+          "ev_estilo": -4.5
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 5.5,
+          "cuota": 4.7,
+          "prob": 22.0,
+          "cuota_justa": 4.55,
+          "ev_pct": 3.2,
+          "prob_estilo": 18.4,
+          "ev_estilo": -13.5
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 6.5,
+          "cuota": 1.34,
+          "prob": 66.9,
+          "cuota_justa": 1.49,
+          "ev_pct": -10.3,
+          "prob_estilo": 71.3,
+          "ev_estilo": -4.5
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 6.5,
+          "cuota": 3.1,
+          "prob": 33.1,
+          "cuota_justa": 3.02,
+          "ev_pct": 2.5,
+          "prob_estilo": 28.7,
+          "ev_estilo": -11.0
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 7.5,
+          "cuota": 1.62,
+          "prob": 54.9,
+          "cuota_justa": 1.82,
+          "ev_pct": -11.1,
+          "prob_estilo": 59.6,
+          "ev_estilo": -3.4
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 7.5,
+          "cuota": 2.22,
+          "prob": 45.1,
+          "cuota_justa": 2.22,
+          "ev_pct": 0.1,
+          "prob_estilo": 40.4,
+          "ev_estilo": -10.4
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 8.5,
+          "cuota": 2.05,
+          "prob": 43.1,
+          "cuota_justa": 2.32,
+          "ev_pct": -11.7,
+          "prob_estilo": 47.7,
+          "ev_estilo": -2.2
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 8.5,
+          "cuota": 1.72,
+          "prob": 56.9,
+          "cuota_justa": 1.76,
+          "ev_pct": -2.1,
+          "prob_estilo": 52.3,
+          "ev_estilo": -10.1
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 9.5,
+          "cuota": 2.75,
+          "prob": 32.4,
+          "cuota_justa": 3.09,
+          "ev_pct": -11.0,
+          "prob_estilo": 36.5,
+          "ev_estilo": 0.5
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 9.5,
+          "cuota": 1.42,
+          "prob": 67.6,
+          "cuota_justa": 1.48,
+          "ev_pct": -3.9,
+          "prob_estilo": 63.5,
+          "ev_estilo": -9.9
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 10.5,
+          "cuota": 3.85,
+          "prob": 23.3,
+          "cuota_justa": 4.29,
+          "ev_pct": -10.2,
+          "prob_estilo": 26.8,
+          "ev_estilo": 3.3
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 10.5,
+          "cuota": 1.24,
+          "prob": 76.7,
+          "cuota_justa": 1.3,
+          "ev_pct": -4.9,
+          "prob_estilo": 73.2,
+          "ev_estilo": -9.3
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 11.5,
+          "cuota": 5.4,
+          "prob": 16.2,
+          "cuota_justa": 6.18,
+          "ev_pct": -12.7,
+          "prob_estilo": 18.9,
+          "ev_estilo": 2.1
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 11.5,
+          "cuota": 1.13,
+          "prob": 83.8,
+          "cuota_justa": 1.19,
+          "ev_pct": -5.3,
+          "prob_estilo": 81.1,
+          "ev_estilo": -8.4
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 3.5,
+          "cuota": 1.14,
+          "prob": 79.7,
+          "cuota_justa": 1.25,
+          "ev_pct": -9.1,
+          "prob_estilo": 76.1,
+          "ev_estilo": -13.3
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 3.5,
+          "cuota": 5.2,
+          "prob": 20.3,
+          "cuota_justa": 4.93,
+          "ev_pct": 5.6,
+          "prob_estilo": 23.9,
+          "ev_estilo": 24.5
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 4.5,
+          "cuota": 1.32,
+          "prob": 65.9,
+          "cuota_justa": 1.52,
+          "ev_pct": -13.1,
+          "prob_estilo": 60.8,
+          "ev_estilo": -19.7
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 4.5,
+          "cuota": 3.2,
+          "prob": 34.1,
+          "cuota_justa": 2.93,
+          "ev_pct": 9.2,
+          "prob_estilo": 39.2,
+          "ev_estilo": 25.4
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 5.5,
+          "cuota": 1.65,
+          "prob": 50.9,
+          "cuota_justa": 1.97,
+          "ev_pct": -16.1,
+          "prob_estilo": 45.1,
+          "ev_estilo": -25.6
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 5.5,
+          "cuota": 2.15,
+          "prob": 49.1,
+          "cuota_justa": 2.03,
+          "ev_pct": 5.7,
+          "prob_estilo": 54.9,
+          "ev_estilo": 18.1
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 6.5,
+          "cuota": 2.25,
+          "prob": 36.7,
+          "cuota_justa": 2.72,
+          "ev_pct": -17.3,
+          "prob_estilo": 31.0,
+          "ev_estilo": -30.2
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 6.5,
+          "cuota": 1.6,
+          "prob": 63.3,
+          "cuota_justa": 1.58,
+          "ev_pct": 1.2,
+          "prob_estilo": 69.0,
+          "ev_estilo": 10.4
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 7.5,
+          "cuota": 3.2,
+          "prob": 24.9,
+          "cuota_justa": 4.01,
+          "ev_pct": -20.2,
+          "prob_estilo": 19.9,
+          "ev_estilo": -36.2
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 7.5,
+          "cuota": 1.32,
+          "prob": 75.1,
+          "cuota_justa": 1.33,
+          "ev_pct": -0.9,
+          "prob_estilo": 80.1,
+          "ev_estilo": 5.7
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 8.5,
+          "cuota": 4.75,
+          "prob": 16.0,
+          "cuota_justa": 6.27,
+          "ev_pct": -24.2,
+          "prob_estilo": 12.0,
+          "ev_estilo": -42.9
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 8.5,
+          "cuota": 1.17,
+          "prob": 84.0,
+          "cuota_justa": 1.19,
+          "ev_pct": -1.7,
+          "prob_estilo": 88.0,
+          "ev_estilo": 2.9
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 9.5,
+          "cuota": 6.9,
+          "prob": 9.7,
+          "cuota_justa": 10.33,
+          "ev_pct": -33.2,
+          "prob_estilo": 6.8,
+          "ev_estilo": -52.9
+        },
+        {
+          "estadistica": "saques_meta",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 9.5,
+          "cuota": 1.08,
+          "prob": 90.3,
+          "cuota_justa": 1.11,
+          "ev_pct": -2.5,
+          "prob_estilo": 93.2,
+          "ev_estilo": 0.6
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 37.5,
+          "cuota": 1.8,
+          "prob": 41.7,
+          "cuota_justa": 2.4,
+          "ev_pct": -24.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 37.5,
+          "cuota": 1.95,
+          "prob": 58.3,
+          "cuota_justa": 1.72,
+          "ev_pct": 13.7
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 15.5,
+          "cuota": 1.75,
+          "prob": 49.5,
+          "cuota_justa": 2.02,
+          "ev_pct": -13.3
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 15.5,
+          "cuota": 2.0,
+          "prob": 50.5,
+          "cuota_justa": 1.98,
+          "ev_pct": 0.9
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 21.5,
+          "cuota": 1.78,
+          "prob": 41.0,
+          "cuota_justa": 2.44,
+          "ev_pct": -27.1
+        },
+        {
+          "estadistica": "saques_banda",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 21.5,
+          "cuota": 1.98,
+          "prob": 59.0,
+          "cuota_justa": 1.69,
+          "ev_pct": 16.9
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 35.5,
+          "cuota": 1.83,
+          "prob": 52.3,
+          "cuota_justa": 1.91,
+          "ev_pct": -4.2,
+          "prob_estilo": 57.8,
+          "ev_estilo": 5.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 35.5,
+          "cuota": 1.9,
+          "prob": 47.7,
+          "cuota_justa": 2.1,
+          "ev_pct": -9.4,
+          "prob_estilo": 42.2,
+          "ev_estilo": -19.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 20.5,
+          "cuota": 1.78,
+          "prob": 48.8,
+          "cuota_justa": 2.05,
+          "ev_pct": -13.1,
+          "prob_estilo": 52.9,
+          "ev_estilo": -5.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 20.5,
+          "cuota": 1.98,
+          "prob": 51.2,
+          "cuota_justa": 1.95,
+          "ev_pct": 1.3,
+          "prob_estilo": 47.1,
+          "ev_estilo": -6.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.82,
+          "prob": 56.5,
+          "cuota_justa": 1.77,
+          "ev_pct": 2.8,
+          "prob_estilo": 60.3,
+          "ev_estilo": 9.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 1.91,
+          "prob": 43.5,
+          "cuota_justa": 2.3,
+          "ev_pct": -16.9,
+          "prob_estilo": 39.7,
+          "ev_estilo": -24.1
+        },
+        {
+          "estadistica": "pases",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 964.5,
+          "cuota": 1.87,
+          "prob": 53.4,
+          "cuota_justa": 1.87,
+          "ev_pct": -0.1
+        },
+        {
+          "estadistica": "pases",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 314.5,
+          "cuota": 1.88,
+          "prob": 6.4,
+          "cuota_justa": 15.71,
+          "ev_pct": -88.0
+        },
+        {
+          "estadistica": "pases",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 639.5,
+          "cuota": 1.87,
+          "prob": 76.3,
+          "cuota_justa": 1.31,
+          "ev_pct": 42.7
+        },
+        {
+          "estadistica": "palo",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 0.5,
+          "cuota": 1.9,
+          "prob": 48.5,
+          "cuota_justa": 2.06,
+          "ev_pct": -7.8
+        },
+        {
+          "estadistica": "palo",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 0.5,
+          "cuota": 1.85,
+          "prob": 51.5,
+          "cuota_justa": 1.94,
+          "ev_pct": -4.8
+        },
+        {
+          "estadistica": "palo",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 1.5,
+          "cuota": 4.0,
+          "prob": 14.3,
+          "cuota_justa": 6.97,
+          "ev_pct": -42.6
+        },
+        {
+          "estadistica": "palo",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 1.5,
+          "cuota": 1.15,
+          "prob": 85.7,
+          "cuota_justa": 1.17,
+          "ev_pct": -1.5
+        }
+      ],
+      "estilo": {
+        "tackles": {
+          "local": {
+            "mu": 21.258,
+            "k": 0.02481
+          },
+          "visit": {
+            "mu": 16.002,
+            "k": 0.02481
+          },
+          "total": {
+            "mu": 37.26,
+            "k": 0.01265
+          },
+          "factor": {
+            "local": 1.027,
+            "visit": 1.027
+          }
+        },
+        "saques_meta": {
+          "local": {
+            "mu": 8.592,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 5.425,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 14.017,
+            "k": 0.02157
+          },
+          "factor": {
+            "local": 1.0469,
+            "visit": 0.932
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "369",
+    "fecha": "2026-12-14",
+    "jornada": 16,
+    "hora": "15:00",
+    "liga": "SP1",
+    "partido": "Espanyol vs Celta",
+    "lambda_forma_l": 1.162,
+    "lambda_forma_v": 1.1981,
+    "lambda_reg_l": 1.2227,
+    "lambda_reg_v": 1.1316,
+    "lambda_base_l": 1.2045,
+    "lambda_base_v": 1.1515,
+    "lambda_final_l": 1.2098,
+    "lambda_final_v": 1.1462,
+    "lambda_corners": 9.133,
+    "ratio": 1.0554876984819401,
+    "visit_dominante": "False",
+    "confianza": "MEDIA",
+    "puesto": {
+      "local": 14,
+      "visit": 16
+    },
+    "notas": "",
+    "resultado_partido": null,
+    "goles_esperados": "2.36",
+    "apuestas": [
+      {
+        "tipo": "COMBO",
+        "mercado": "under35+hcp2_local",
+        "etiqueta": "Under 3.5 + HCP +2 L",
+        "cuota": 1.39,
+        "prob": 70.2,
+        "ev_pct": -2.4,
+        "estado": "PENDIENTE",
+        "pl": null,
+        "patas": [
+          "under35",
+          "hcp2_local"
+        ],
+        "promovida_combinada": true,
+        "nivel_cruce": "justa",
+        "cuota_justa": 1.37,
+        "cuota_segura": 1.5,
+        "acierto_hist": 73.2,
+        "n_hist": 205
+      }
+    ],
+    "watchlist": [
+      {
+        "mercado": "victoria_local",
+        "linea": null,
+        "etiqueta": "Victoria Espanyol",
+        "cuota": 2.55,
+        "prob": 37.6,
+        "ev_pct": -4.1
+      },
+      {
+        "mercado": "empate",
+        "linea": null,
+        "etiqueta": "Empate",
+        "cuota": 3.25,
+        "prob": 31.3,
+        "ev_pct": 1.7,
+        "regla_1x2_no_pick": true
+      },
+      {
+        "mercado": "victoria_visit",
+        "linea": null,
+        "etiqueta": "Victoria Celta",
+        "cuota": 2.87,
+        "prob": 33.5,
+        "ev_pct": -3.9
+      },
+      {
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Espanyol o Empate",
+        "cuota": 1.44,
+        "prob": 66.5,
+        "ev_pct": -4.2
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Celta",
+        "cuota": 1.55,
+        "prob": 62.4,
+        "ev_pct": -3.3,
+        "cuota_justa": 1.64,
+        "cuota_segura": 1.87,
+        "acierto_hist": 61.1,
+        "n_hist": 167
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.39,
+        "prob": 71.9,
+        "ev_pct": -0.1
+      },
+      {
+        "mercado": "over25",
+        "linea": null,
+        "etiqueta": "Over 2.5",
+        "cuota": 2.15,
+        "prob": 44.1,
+        "ev_pct": -5.2
+      },
+      {
+        "mercado": "under25",
+        "linea": null,
+        "etiqueta": "Under 2.5",
+        "cuota": 1.72,
+        "prob": 55.9,
+        "ev_pct": -3.9
+      },
+      {
+        "mercado": "over35",
+        "linea": null,
+        "etiqueta": "Over 3.5",
+        "cuota": 3.8,
+        "prob": 21.2,
+        "ev_pct": -19.4
+      },
+      {
+        "mercado": "under35",
+        "linea": null,
+        "etiqueta": "Under 3.5",
+        "cuota": 1.27,
+        "prob": 78.8,
+        "ev_pct": 0.1,
+        "filtro_edge": "no cruza validada (justa 1.28)",
+        "cuota_justa": 1.28,
+        "cuota_segura": 1.37,
+        "acierto_hist": 77.9,
+        "n_hist": 308
+      },
+      {
+        "mercado": "under45",
+        "linea": null,
+        "etiqueta": "Under 4.5",
+        "cuota": 1.1,
+        "prob": 91.0,
+        "ev_pct": 0.1,
+        "filtro_edge": "EV=+0.1% < 1.5"
+      },
+      {
+        "mercado": "btts",
+        "linea": null,
+        "etiqueta": "BTTS",
+        "cuota": 1.83,
+        "prob": 53.2,
+        "ev_pct": -2.6
+      },
+      {
+        "mercado": "over05_local",
+        "linea": null,
+        "etiqueta": "Over 0.5 Espanyol",
+        "cuota": 1.33,
+        "prob": 71.7,
+        "ev_pct": -4.6,
+        "cuota_justa": 1.38,
+        "cuota_segura": 1.51,
+        "acierto_hist": 72.3,
+        "n_hist": 238
+      },
+      {
+        "mercado": "over05_visit",
+        "linea": null,
+        "etiqueta": "Over 0.5 Celta",
+        "cuota": 1.38,
+        "prob": 68.2,
+        "ev_pct": -5.9
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Celta",
+        "cuota": 1.16,
+        "prob": 83.9,
+        "ev_pct": -2.7
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Celta",
+        "cuota": 1.04,
+        "prob": 94.7,
+        "ev_pct": -1.5
+      },
+      {
+        "mercado": "corners65",
+        "linea": null,
+        "etiqueta": "Over 6.5 corners",
+        "cuota": 1.25,
+        "prob": 78.6,
+        "ev_pct": -1.8
+      },
+      {
+        "mercado": "corners75",
+        "linea": null,
+        "etiqueta": "Over 7.5 corners",
+        "cuota": 1.45,
+        "prob": 67.8,
+        "ev_pct": -1.7
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 2.5,
+        "etiqueta": "Espanyol Remates a puerta Over 2.5",
+        "cuota": 1.27,
+        "prob": 81.8,
+        "ev_pct": 3.9,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 79.2,
+        "ev_ml": 0.6,
+        "prob_m3": 78.1,
+        "ev_m3": -0.8
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 2.5,
+        "etiqueta": "Espanyol Corners equipo Over 2.5",
+        "cuota": 1.18,
+        "prob": 81.3,
+        "ev_pct": -4.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 82.6,
+        "ev_ml": -2.5,
+        "prob_m3": 81.0,
+        "ev_m3": -4.4
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 10.5,
+        "etiqueta": "Espanyol Remates Over 10.5",
+        "cuota": 1.2,
+        "prob": 74.6,
+        "ev_pct": -10.5,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 70.4,
+        "ev_ml": -15.5,
+        "prob_m3": 72.7,
+        "ev_m3": -12.8
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 2.5,
+        "etiqueta": "Celta Corners equipo Over 2.5",
+        "cuota": 1.23,
+        "prob": 74.3,
+        "ev_pct": -8.6,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 74.8,
+        "ev_ml": -8.0,
+        "prob_m3": 74.8,
+        "ev_m3": -8.0
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 8.5,
+        "etiqueta": "Celta Remates Over 8.5",
+        "cuota": 1.22,
+        "prob": 73.9,
+        "ev_pct": -9.8,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 71.7,
+        "ev_ml": -12.5,
+        "prob_m3": 73.1,
+        "ev_m3": -10.8
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 2.5,
+        "etiqueta": "Celta Remates a puerta Over 2.5",
+        "cuota": 1.27,
+        "prob": 73.8,
+        "ev_pct": -6.3,
+        "tipo": "POR_EQUIPO",
+        "cuota_justa": 1.37,
+        "cuota_segura": 1.49,
+        "acierto_hist": 72.8,
+        "n_hist": 257,
+        "prob_ml": 73.4,
+        "ev_ml": -6.8,
+        "prob_m3": 70.9,
+        "ev_m3": -9.9
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 3.5,
+        "etiqueta": "Espanyol Corners equipo Over 3.5",
+        "cuota": 1.45,
+        "prob": 66.8,
+        "ev_pct": -3.1,
+        "tipo": "POR_EQUIPO",
+        "cuota_justa": 1.44,
+        "cuota_segura": 1.56,
+        "acierto_hist": 69.2,
+        "n_hist": 325,
+        "prob_ml": 68.7,
+        "ev_ml": -0.4,
+        "prob_m3": 66.4,
+        "ev_m3": -3.8
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 11.5,
+        "etiqueta": "Espanyol Remates Over 11.5",
+        "cuota": 1.33,
+        "prob": 66.7,
+        "ev_pct": -11.3,
+        "tipo": "POR_EQUIPO",
+        "cuota_justa": 1.47,
+        "cuota_segura": 1.64,
+        "acierto_hist": 68.1,
+        "n_hist": 185,
+        "prob_ml": 62.0,
+        "ev_ml": -17.6,
+        "prob_m3": 64.5,
+        "ev_m3": -14.2
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 3.5,
+        "etiqueta": "Espanyol Remates a puerta Over 3.5",
+        "cuota": 1.67,
+        "prob": 65.4,
+        "ev_pct": 9.2,
+        "tipo": "POR_EQUIPO",
+        "cuota_justa": 1.52,
+        "cuota_segura": 1.68,
+        "acierto_hist": 65.7,
+        "n_hist": 236,
+        "prob_ml": 61.7,
+        "ev_ml": 3.0,
+        "prob_m3": 60.2,
+        "ev_m3": 0.5
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 9.5,
+        "etiqueta": "Celta Remates Over 9.5",
+        "cuota": 1.39,
+        "prob": 64.8,
+        "ev_pct": -9.9,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 62.2,
+        "ev_ml": -13.6,
+        "prob_m3": 63.8,
+        "ev_m3": -11.3
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 12.5,
+        "etiqueta": "Espanyol Remates Over 12.5",
+        "cuota": 1.53,
+        "prob": 58.4,
+        "ev_pct": -10.6,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 53.3,
+        "ev_ml": -18.5,
+        "prob_m3": 56.0,
+        "ev_m3": -14.3
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 3.5,
+        "etiqueta": "Celta Corners equipo Over 3.5",
+        "cuota": 1.55,
+        "prob": 57.2,
+        "ev_pct": -11.3,
+        "tipo": "POR_EQUIPO",
+        "cuota_justa": 1.74,
+        "cuota_segura": 1.93,
+        "acierto_hist": 57.6,
+        "n_hist": 290,
+        "prob_ml": 57.9,
+        "ev_ml": -10.3,
+        "prob_m3": 57.9,
+        "ev_m3": -10.2
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 10.5,
+        "etiqueta": "Celta Remates Over 10.5",
+        "cuota": 1.65,
+        "prob": 55.1,
+        "ev_pct": -9.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 52.3,
+        "ev_ml": -13.6,
+        "prob_m3": 54.1,
+        "ev_m3": -10.7
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 3.5,
+        "etiqueta": "Celta Remates a puerta Over 3.5",
+        "cuota": 1.67,
+        "prob": 54.4,
+        "ev_pct": -9.2,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 54.0,
+        "ev_ml": -9.9,
+        "prob_m3": 50.9,
+        "ev_m3": -15.0
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 4.5,
+        "etiqueta": "Espanyol Corners equipo Over 4.5",
+        "cuota": 1.95,
+        "prob": 51.2,
+        "ev_pct": -0.2,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 53.4,
+        "ev_ml": 4.1,
+        "prob_m3": 50.7,
+        "ev_m3": -1.1
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 13.5,
+        "etiqueta": "Espanyol Remates Over 13.5",
+        "cuota": 1.82,
+        "prob": 50.0,
+        "ev_pct": -9.0,
+        "tipo": "POR_EQUIPO",
+        "cuota_justa": 1.98,
+        "cuota_segura": 2.32,
+        "acierto_hist": 50.6,
+        "n_hist": 166,
+        "prob_ml": 44.7,
+        "ev_ml": -18.6,
+        "prob_m3": 47.5,
+        "ev_m3": -13.5
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 4.5,
+        "etiqueta": "Espanyol Remates a puerta Over 4.5",
+        "cuota": 2.45,
+        "prob": 47.4,
+        "ev_pct": 16.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 43.3,
+        "ev_ml": 6.1,
+        "prob_m3": 41.7,
+        "ev_m3": 2.2
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 11.5,
+        "etiqueta": "Celta Remates Over 11.5",
+        "cuota": 2.05,
+        "prob": 45.6,
+        "ev_pct": -6.5,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 42.8,
+        "ev_ml": -12.3,
+        "prob_m3": 44.6,
+        "ev_m3": -8.6
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 14.5,
+        "etiqueta": "Espanyol Remates Over 14.5",
+        "cuota": 2.25,
+        "prob": 41.9,
+        "ev_pct": -5.7,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 36.7,
+        "ev_ml": -17.4,
+        "prob_m3": 39.5,
+        "ev_m3": -11.2
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 4.5,
+        "etiqueta": "Celta Corners equipo Over 4.5",
+        "cuota": 2.15,
+        "prob": 40.7,
+        "ev_pct": -12.5,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 41.4,
+        "ev_ml": -11.0,
+        "prob_m3": 41.5,
+        "ev_m3": -10.9
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 5.5,
+        "etiqueta": "Espanyol Corners equipo Over 5.5",
+        "cuota": 2.87,
+        "prob": 36.8,
+        "ev_pct": 5.6,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 39.0,
+        "ev_ml": 11.9,
+        "prob_m3": 36.3,
+        "ev_m3": 4.2
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 12.5,
+        "etiqueta": "Celta Remates Over 12.5",
+        "cuota": 2.6,
+        "prob": 36.7,
+        "ev_pct": -4.6,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 33.9,
+        "ev_ml": -11.7,
+        "prob_m3": 35.7,
+        "ev_m3": -7.2
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 4.5,
+        "etiqueta": "Celta Remates a puerta Over 4.5",
+        "cuota": 2.45,
+        "prob": 35.8,
+        "ev_pct": -12.3,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 35.4,
+        "ev_ml": -13.3,
+        "prob_m3": 32.4,
+        "ev_m3": -20.6
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 15.5,
+        "etiqueta": "Espanyol Remates Over 15.5",
+        "cuota": 2.82,
+        "prob": 34.4,
+        "ev_pct": -3.0,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 29.5,
+        "ev_ml": -16.9,
+        "prob_m3": 32.0,
+        "ev_m3": -9.6
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 5.5,
+        "etiqueta": "Espanyol Remates a puerta Over 5.5",
+        "cuota": 3.85,
+        "prob": 31.2,
+        "ev_pct": 20.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 27.5,
+        "ev_ml": 5.7,
+        "prob_m3": 26.1,
+        "ev_m3": 0.4
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 13.5,
+        "etiqueta": "Celta Remates Over 13.5",
+        "cuota": 3.45,
+        "prob": 28.7,
+        "ev_pct": -1.0,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 26.2,
+        "ev_ml": -9.6,
+        "prob_m3": 27.8,
+        "ev_m3": -4.2
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 16.5,
+        "etiqueta": "Espanyol Remates Over 16.5",
+        "cuota": 3.65,
+        "prob": 27.6,
+        "ev_pct": 0.7,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 23.1,
+        "ev_ml": -15.5,
+        "prob_m3": 25.5,
+        "ev_m3": -7.0
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 5.5,
+        "etiqueta": "Celta Corners equipo Over 5.5",
+        "cuota": 3.3,
+        "prob": 27.0,
+        "ev_pct": -10.9,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 27.6,
+        "ev_ml": -9.0,
+        "prob_m3": 27.6,
+        "ev_m3": -8.8
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 6.5,
+        "etiqueta": "Espanyol Corners equipo Over 6.5",
+        "cuota": 4.45,
+        "prob": 24.9,
+        "ev_pct": 10.8,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 26.9,
+        "ev_ml": 19.7,
+        "prob_m3": 24.5,
+        "ev_m3": 9.1
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 14.5,
+        "etiqueta": "Celta Remates Over 14.5",
+        "cuota": 4.6,
+        "prob": 21.9,
+        "ev_pct": 0.7,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 19.7,
+        "ev_ml": -9.4,
+        "prob_m3": 21.1,
+        "ev_m3": -3.1
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 5.5,
+        "etiqueta": "Celta Remates a puerta Over 5.5",
+        "cuota": 3.85,
+        "prob": 21.2,
+        "ev_pct": -18.4,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 20.8,
+        "ev_ml": -19.9,
+        "prob_m3": 18.5,
+        "ev_m3": -28.9
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 6.5,
+        "etiqueta": "Espanyol Remates a puerta Over 6.5",
+        "cuota": 6.2,
+        "prob": 18.7,
+        "ev_pct": 15.9,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 15.8,
+        "ev_ml": -1.7,
+        "prob_m3": 14.8,
+        "ev_m3": -8.2
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 6.5,
+        "etiqueta": "Celta Corners equipo Over 6.5",
+        "cuota": 5.2,
+        "prob": 16.8,
+        "ev_pct": -12.6,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 17.2,
+        "ev_ml": -10.4,
+        "prob_m3": 17.3,
+        "ev_m3": -10.1
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 7.5,
+        "etiqueta": "Espanyol Corners equipo Over 7.5",
+        "cuota": 6.8,
+        "prob": 16.1,
+        "ev_pct": 9.5,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 17.6,
+        "ev_ml": 19.8,
+        "prob_m3": 15.7,
+        "ev_m3": 6.9
+      },
+      {
+        "mercado": "do1x+hcp3_visit",
+        "linea": null,
+        "etiqueta": "DO L o Empate + HCP +3 V",
+        "cuota": 1.53,
+        "prob": 60.2,
+        "ev_pct": -7.9,
+        "tipo": "COMBINADA",
+        "patas": [
+          "do1x",
+          "hcp3_visit"
+        ],
+        "lift": 0.962,
+        "cuota_justa": 1.54,
+        "cuota_segura": 1.65,
+        "acierto_hist": 65.1,
+        "n_hist": 498
+      },
+      {
+        "mercado": "over15+hcp3_visit",
+        "linea": null,
+        "etiqueta": "Over 1.5 + HCP +3 V",
+        "cuota": 1.47,
+        "prob": 62.8,
+        "ev_pct": -7.6,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over15",
+          "hcp3_visit"
+        ],
+        "lift": 0.962,
+        "cuota_justa": 1.55,
+        "cuota_segura": 1.68,
+        "acierto_hist": 64.5,
+        "n_hist": 375
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over9.5",
+        "linea": null,
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 9.5",
+        "cuota": 1.6,
+        "prob": 52.7,
+        "ev_pct": -15.7,
+        "tipo": "COMBINADA",
+        "patas": [
+          "visit_corners_equipo_over2.5",
+          "visit_remates_over9.5"
+        ],
+        "lift": 1.169,
+        "cuota_justa": 1.99,
+        "cuota_segura": 2.23,
+        "acierto_hist": 50.3,
+        "n_hist": 324
+      },
+      {
+        "mercado": "over15+visit_remates_puerta_over2.5",
+        "linea": null,
+        "etiqueta": "Over 1.5 + V Remates a puerta Over 2.5",
+        "cuota": 1.62,
+        "prob": 58.8,
+        "ev_pct": -4.8,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over15",
+          "visit_remates_puerta_over2.5"
+        ],
+        "lift": 1.075,
+        "cuota_justa": 1.73,
+        "cuota_segura": 1.92,
+        "acierto_hist": 57.7,
+        "n_hist": 310
+      },
+      {
+        "mercado": "under45+over05_visit",
+        "linea": null,
+        "etiqueta": "Under 4.5 + Over 0.5 V",
+        "cuota": 1.6,
+        "prob": 59.4,
+        "ev_pct": -4.9,
+        "tipo": "COMBINADA",
+        "patas": [
+          "under45",
+          "over05_visit"
+        ],
+        "lift": 0.934,
+        "cuota_justa": 1.66,
+        "cuota_segura": 1.83,
+        "acierto_hist": 60.1,
+        "n_hist": 308
+      },
+      {
+        "mercado": "do1x+under35",
+        "linea": null,
+        "etiqueta": "DO L o Empate + Under 3.5",
+        "cuota": 1.83,
+        "prob": 51.8,
+        "ev_pct": -5.2,
+        "tipo": "COMBINADA",
+        "patas": [
+          "do1x",
+          "under35"
+        ],
+        "lift": 1.009,
+        "cuota_justa": 1.98,
+        "cuota_segura": 2.24,
+        "acierto_hist": 50.5,
+        "n_hist": 277
+      },
+      {
+        "mercado": "under35+hcp2_visit",
+        "linea": null,
+        "etiqueta": "Under 3.5 + HCP +2 V",
+        "cuota": 1.42,
+        "prob": 69.0,
+        "ev_pct": -1.9,
+        "tipo": "COMBINADA",
+        "patas": [
+          "under35",
+          "hcp2_visit"
+        ],
+        "lift": 1.106,
+        "cuota_justa": 1.48,
+        "cuota_segura": 1.62,
+        "acierto_hist": 67.7,
+        "n_hist": 269
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over8.5",
+        "linea": null,
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 8.5",
+        "cuota": 1.44,
+        "prob": 59.3,
+        "ev_pct": -14.6,
+        "tipo": "COMBINADA",
+        "patas": [
+          "visit_corners_equipo_over2.5",
+          "visit_remates_over8.5"
+        ],
+        "lift": 1.134,
+        "cuota_justa": 1.71,
+        "cuota_segura": 1.91,
+        "acierto_hist": 58.4,
+        "n_hist": 269
+      },
+      {
+        "mercado": "local_remates_puerta_over3.5+over15",
+        "linea": null,
+        "etiqueta": "L Remates a puerta Over 3.5 + Over 1.5",
+        "cuota": 2.02,
+        "prob": 51.2,
+        "ev_pct": 3.5,
+        "tipo": "COMBINADA",
+        "patas": [
+          "local_remates_puerta_over3.5",
+          "over15"
+        ],
+        "lift": 1.079,
+        "cuota_justa": 1.94,
+        "cuota_segura": 2.2,
+        "acierto_hist": 51.7,
+        "n_hist": 242
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over10.5",
+        "linea": null,
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 10.5",
+        "cuota": 1.36,
+        "prob": 67.1,
+        "ev_pct": -8.8,
+        "tipo": "COMBINADA",
+        "patas": [
+          "local_corners_equipo_over2.5",
+          "local_remates_over10.5"
+        ],
+        "lift": 1.071,
+        "cuota_justa": 1.42,
+        "cuota_segura": 1.56,
+        "acierto_hist": 70.5,
+        "n_hist": 227
+      },
+      {
+        "mercado": "dox2+under45",
+        "linea": null,
+        "etiqueta": "DO Empate o V + Under 4.5",
+        "cuota": 1.67,
+        "prob": 57.8,
+        "ev_pct": -3.6,
+        "tipo": "COMBINADA",
+        "patas": [
+          "dox2",
+          "under45"
+        ],
+        "lift": 1.05,
+        "cuota_justa": 1.67,
+        "cuota_segura": 1.88,
+        "acierto_hist": 59.7,
+        "n_hist": 226
+      },
+      {
+        "mercado": "under25+hcp2_local",
+        "linea": null,
+        "etiqueta": "Under 2.5 + HCP +2 L",
+        "cuota": 1.88,
+        "prob": 51.9,
+        "ev_pct": -2.4,
+        "tipo": "COMBINADA",
+        "patas": [
+          "under25",
+          "hcp2_local"
+        ],
+        "lift": 1.056,
+        "cuota_justa": 1.97,
+        "cuota_segura": 2.26,
+        "acierto_hist": 50.7,
+        "n_hist": 225
+      },
+      {
+        "mercado": "over05_visit+hcp2_visit",
+        "linea": null,
+        "etiqueta": "Over 0.5 V + HCP +2 V",
+        "cuota": 1.47,
+        "prob": 63.0,
+        "ev_pct": -7.4,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over05_visit",
+          "hcp2_visit"
+        ],
+        "lift": 1.142,
+        "cuota_justa": 1.64,
+        "cuota_segura": 1.85,
+        "acierto_hist": 60.8,
+        "n_hist": 212
+      },
+      {
+        "mercado": "over15+over05_local",
+        "linea": null,
+        "etiqueta": "Over 1.5 + Over 0.5 L",
+        "cuota": 1.53,
+        "prob": 58.7,
+        "ev_pct": -10.2,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over15",
+          "over05_local"
+        ],
+        "lift": 1.158,
+        "cuota_justa": 1.75,
+        "cuota_segura": 1.98,
+        "acierto_hist": 57.1,
+        "n_hist": 210
+      },
+      {
+        "mercado": "local_remates_puerta_over2.5+over05_local",
+        "linea": null,
+        "etiqueta": "L Remates a puerta Over 2.5 + Over 0.5 L",
+        "cuota": 1.52,
+        "prob": 63.7,
+        "ev_pct": -3.1,
+        "tipo": "COMBINADA",
+        "patas": [
+          "local_remates_puerta_over2.5",
+          "over05_local"
+        ],
+        "lift": 1.081,
+        "cuota_justa": 1.55,
+        "cuota_segura": 1.74,
+        "acierto_hist": 64.4,
+        "n_hist": 205
+      },
+      {
+        "mercado": "local_remates_over11.5+local_remates_puerta_over3.5",
+        "linea": null,
+        "etiqueta": "L Remates Over 11.5 + L Remates a puerta Over 3.5",
+        "cuota": 1.88,
+        "prob": 56.2,
+        "ev_pct": 5.6,
+        "tipo": "COMBINADA",
+        "patas": [
+          "local_remates_over11.5",
+          "local_remates_puerta_over3.5"
+        ],
+        "lift": 1.213,
+        "cuota_justa": 1.75,
+        "cuota_segura": 2.0,
+        "acierto_hist": 57.1,
+        "n_hist": 189
+      },
+      {
+        "mercado": "do1x+over05_local",
+        "linea": null,
+        "etiqueta": "DO L o Empate + Over 0.5 L",
+        "cuota": 1.62,
+        "prob": 56.0,
+        "ev_pct": -9.2,
+        "tipo": "COMBINADA",
+        "patas": [
+          "do1x",
+          "over05_local"
+        ],
+        "lift": 1.189,
+        "cuota_justa": 1.69,
+        "cuota_segura": 1.93,
+        "acierto_hist": 59.3,
+        "n_hist": 172
+      },
+      {
+        "mercado": "under25+hcp2_visit",
+        "linea": null,
+        "etiqueta": "Under 2.5 + HCP +2 V",
+        "cuota": 1.93,
+        "prob": 51.2,
+        "ev_pct": -1.2,
+        "tipo": "COMBINADA",
+        "patas": [
+          "under25",
+          "hcp2_visit"
+        ],
+        "lift": 1.126,
+        "cuota_justa": 1.99,
+        "cuota_segura": 2.34,
+        "acierto_hist": 50.3,
+        "n_hist": 163
+      },
+      {
+        "mercado": "hcp2_local+local_remates_puerta_over3.5",
+        "linea": null,
+        "etiqueta": "HCP +2 L + L Remates a puerta Over 3.5",
+        "cuota": 1.8,
+        "prob": 59.2,
+        "ev_pct": 6.6,
+        "tipo": "COMBINADA",
+        "patas": [
+          "hcp2_local",
+          "local_remates_puerta_over3.5"
+        ],
+        "lift": 1.051,
+        "cuota_justa": 1.71,
+        "cuota_segura": 1.97,
+        "acierto_hist": 58.6,
+        "n_hist": 157
+      },
+      {
+        "mercado": "local_remates_puerta_over3.5+over05_local",
+        "linea": null,
+        "etiqueta": "L Remates a puerta Over 3.5 + Over 0.5 L",
+        "cuota": 1.9,
+        "prob": 53.5,
+        "ev_pct": 1.7,
+        "tipo": "COMBINADA",
+        "patas": [
+          "local_remates_puerta_over3.5",
+          "over05_local"
+        ],
+        "lift": 1.112,
+        "cuota_justa": 1.87,
+        "cuota_segura": 2.19,
+        "acierto_hist": 53.5,
+        "n_hist": 155
+      },
+      {
+        "mercado": "local_remates_over12.5+local_remates_puerta_over3.5",
+        "linea": null,
+        "etiqueta": "L Remates Over 12.5 + L Remates a puerta Over 3.5",
+        "cuota": 2.07,
+        "prob": 50.3,
+        "ev_pct": 4.1,
+        "tipo": "COMBINADA",
+        "patas": [
+          "local_remates_over12.5",
+          "local_remates_puerta_over3.5"
+        ],
+        "lift": 1.23,
+        "cuota_justa": 1.97,
+        "cuota_segura": 2.33,
+        "acierto_hist": 50.6,
+        "n_hist": 154
+      }
+    ],
+    "mercados_snapshot": {
+      "victoria_local": 37.6,
+      "empate": 31.3,
+      "victoria_visit": 33.5,
+      "do1x": 66.5,
+      "dox2": 62.4,
+      "over15": 71.9,
+      "over25": 44.1,
+      "under25": 55.9,
+      "over35": 21.2,
+      "under35": 78.8,
+      "under45": 91.0,
+      "btts": 53.2,
+      "over05_local": 71.7,
+      "over05_visit": 68.2,
+      "hcp2_des": 83.9,
+      "hcp3_des": 94.7,
+      "corners65": 78.6,
+      "corners75": 67.8,
+      "local_remates_over7.5": 92.1,
+      "local_remates_over8.5": 87.5,
+      "local_remates_over9.5": 81.6,
+      "local_remates_over10.5": 74.6,
+      "local_remates_over11.5": 66.7,
+      "local_remates_over12.5": 58.4,
+      "local_remates_over13.5": 50.0,
+      "local_remates_over14.5": 41.9,
+      "local_remates_over15.5": 34.4,
+      "local_remates_over16.5": 27.6,
+      "local_remates_over17.5": 21.7,
+      "local_remates_over18.5": 16.8,
+      "local_remates_over19.5": 12.7,
+      "local_remates_over20.5": 9.5,
+      "local_remates_over21.5": 6.9,
+      "local_remates_over22.5": 5.0,
+      "local_remates_over23.5": 3.5,
+      "local_remates_over24.5": 2.5,
+      "local_remates_over25.5": 1.7,
+      "local_remates_over26.5": 1.2,
+      "local_remates_over27.5": 0.8,
+      "local_remates_puerta_over1.5": 93.2,
+      "local_remates_puerta_over2.5": 81.8,
+      "local_remates_puerta_over3.5": 65.4,
+      "local_remates_puerta_over4.5": 47.4,
+      "local_remates_puerta_over5.5": 31.2,
+      "local_remates_puerta_over6.5": 18.7,
+      "local_remates_puerta_over7.5": 10.3,
+      "local_remates_puerta_over8.5": 5.2,
+      "local_remates_puerta_over9.5": 2.5,
+      "local_remates_puerta_over10.5": 1.1,
+      "local_corners_equipo_over2.5": 81.3,
+      "local_corners_equipo_over3.5": 66.8,
+      "local_corners_equipo_over4.5": 51.2,
+      "local_corners_equipo_over5.5": 36.8,
+      "local_corners_equipo_over6.5": 24.9,
+      "local_corners_equipo_over7.5": 16.1,
+      "local_corners_equipo_over8.5": 9.9,
+      "local_corners_equipo_over9.5": 5.8,
+      "local_corners_equipo_over10.5": 3.3,
+      "visit_remates_over7.5": 82.0,
+      "visit_remates_over8.5": 73.9,
+      "visit_remates_over9.5": 64.8,
+      "visit_remates_over10.5": 55.1,
+      "visit_remates_over11.5": 45.6,
+      "visit_remates_over12.5": 36.7,
+      "visit_remates_over13.5": 28.7,
+      "visit_remates_over14.5": 21.9,
+      "visit_remates_over15.5": 16.2,
+      "visit_remates_over16.5": 11.8,
+      "visit_remates_over17.5": 8.4,
+      "visit_remates_over18.5": 5.8,
+      "visit_remates_over19.5": 4.0,
+      "visit_remates_over20.5": 2.6,
+      "visit_remates_over21.5": 1.7,
+      "visit_remates_over22.5": 1.1,
+      "visit_remates_over23.5": 0.7,
+      "visit_remates_over24.5": 0.4,
+      "visit_remates_over25.5": 0.3,
+      "visit_remates_over26.5": 0.2,
+      "visit_remates_over27.5": 0.1,
+      "visit_remates_puerta_over1.5": 89.2,
+      "visit_remates_puerta_over2.5": 73.8,
+      "visit_remates_puerta_over3.5": 54.4,
+      "visit_remates_puerta_over4.5": 35.8,
+      "visit_remates_puerta_over5.5": 21.2,
+      "visit_remates_puerta_over6.5": 11.3,
+      "visit_remates_puerta_over7.5": 5.5,
+      "visit_remates_puerta_over8.5": 2.5,
+      "visit_remates_puerta_over9.5": 1.1,
+      "visit_remates_puerta_over10.5": 0.4,
+      "visit_corners_equipo_over2.5": 74.3,
+      "visit_corners_equipo_over3.5": 57.2,
+      "visit_corners_equipo_over4.5": 40.7,
+      "visit_corners_equipo_over5.5": 27.0,
+      "visit_corners_equipo_over6.5": 16.8,
+      "visit_corners_equipo_over7.5": 9.9,
+      "visit_corners_equipo_over8.5": 5.5,
+      "visit_corners_equipo_over9.5": 3.0,
+      "visit_corners_equipo_over10.5": 1.5
+    },
+    "mu_equipo": {
+      "local": {
+        "remates": 13.9,
+        "remates_puerta": 4.56,
+        "corners_equipo": 4.9
+      },
+      "visit": {
+        "remates": 11.39,
+        "remates_puerta": 3.93,
+        "corners_equipo": 4.23
+      }
+    },
+    "mu_equipo_fuente": "engine",
+    "mu_ml": {
+      "local": {
+        "remates": 13.267,
+        "remates_puerta": 4.335,
+        "corners_equipo": 5.056
+      },
+      "visit": {
+        "remates": 11.093,
+        "remates_puerta": 3.907,
+        "corners_equipo": 4.271
+      }
+    },
+    "mu_ml_version": "M2-2026-11-10",
+    "mu_m3": {
+      "local": {
+        "remates": 13.602,
+        "remates_puerta": 4.248,
+        "corners_equipo": 4.87
+      },
+      "visit": {
+        "remates": 11.283,
+        "remates_puerta": 3.747,
+        "corners_equipo": 4.275
+      }
+    },
+    "mu_m3_version": "M3-2026-11-11",
+    "cruces_validados": [
+      {
+        "mercado": "dox2",
+        "etiqueta": "DO Empate o V",
+        "cuota": 1.55,
+        "justa": 1.64,
+        "segura": 1.87,
+        "hist": 61.1,
+        "n": 167,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under35",
+        "etiqueta": "Under 3.5",
+        "cuota": 1.27,
+        "justa": 1.28,
+        "segura": 1.37,
+        "hist": 77.9,
+        "n": 308,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over05_local",
+        "etiqueta": "Over 0.5 L",
+        "cuota": 1.33,
+        "justa": 1.38,
+        "segura": 1.51,
+        "hist": 72.3,
+        "n": 238,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "visit_remates_puerta_over2.5",
+        "etiqueta": "Celta Remates a puerta Over 2.5",
+        "cuota": 1.27,
+        "justa": 1.37,
+        "segura": 1.49,
+        "hist": 72.8,
+        "n": 257,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5",
+        "etiqueta": "Espanyol Corners Over 3.5",
+        "cuota": 1.45,
+        "justa": 1.44,
+        "segura": 1.56,
+        "hist": 69.2,
+        "n": 325,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "local_remates_over11.5",
+        "etiqueta": "Espanyol Remates Over 11.5",
+        "cuota": 1.33,
+        "justa": 1.47,
+        "segura": 1.64,
+        "hist": 68.1,
+        "n": 185,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "local_remates_puerta_over3.5",
+        "etiqueta": "Espanyol Remates a puerta Over 3.5",
+        "cuota": 1.67,
+        "justa": 1.52,
+        "segura": 1.68,
+        "hist": 65.7,
+        "n": 236,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "visit_corners_equipo_over3.5",
+        "etiqueta": "Celta Corners Over 3.5",
+        "cuota": 1.55,
+        "justa": 1.74,
+        "segura": 1.93,
+        "hist": 57.6,
+        "n": 290,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "local_remates_over13.5",
+        "etiqueta": "Espanyol Remates Over 13.5",
+        "cuota": 1.82,
+        "justa": 1.98,
+        "segura": 2.32,
+        "hist": 50.6,
+        "n": 166,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "do1x+hcp3_visit",
+        "etiqueta": "DO L o Empate + HCP +3 V",
+        "cuota": 1.53,
+        "justa": 1.54,
+        "segura": 1.65,
+        "hist": 65.1,
+        "n": 498,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over15+hcp3_visit",
+        "etiqueta": "Over 1.5 + HCP +3 V",
+        "cuota": 1.47,
+        "justa": 1.55,
+        "segura": 1.68,
+        "hist": 64.5,
+        "n": 375,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over9.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 9.5",
+        "cuota": 1.6,
+        "justa": 1.99,
+        "segura": 2.23,
+        "hist": 50.3,
+        "n": 324,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over15+visit_remates_puerta_over2.5",
+        "etiqueta": "Over 1.5 + V Remates a puerta Over 2.5",
+        "cuota": 1.62,
+        "justa": 1.73,
+        "segura": 1.92,
+        "hist": 57.7,
+        "n": 310,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under45+over05_visit",
+        "etiqueta": "Under 4.5 + Over 0.5 V",
+        "cuota": 1.6,
+        "justa": 1.66,
+        "segura": 1.83,
+        "hist": 60.1,
+        "n": 308,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "do1x+under35",
+        "etiqueta": "DO L o Empate + Under 3.5",
+        "cuota": 1.83,
+        "justa": 1.98,
+        "segura": 2.24,
+        "hist": 50.5,
+        "n": 277,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under35+hcp2_visit",
+        "etiqueta": "Under 3.5 + HCP +2 V",
+        "cuota": 1.42,
+        "justa": 1.48,
+        "segura": 1.62,
+        "hist": 67.7,
+        "n": 269,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over8.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 8.5",
+        "cuota": 1.44,
+        "justa": 1.71,
+        "segura": 1.91,
+        "hist": 58.4,
+        "n": 269,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "local_remates_puerta_over3.5+over15",
+        "etiqueta": "L Remates a puerta Over 3.5 + Over 1.5",
+        "cuota": 2.02,
+        "justa": 1.94,
+        "segura": 2.2,
+        "hist": 51.7,
+        "n": 242,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over10.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 10.5",
+        "cuota": 1.36,
+        "justa": 1.42,
+        "segura": 1.56,
+        "hist": 70.5,
+        "n": 227,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "dox2+under45",
+        "etiqueta": "DO Empate o V + Under 4.5",
+        "cuota": 1.67,
+        "justa": 1.67,
+        "segura": 1.88,
+        "hist": 59.7,
+        "n": 226,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under25+hcp2_local",
+        "etiqueta": "Under 2.5 + HCP +2 L",
+        "cuota": 1.88,
+        "justa": 1.97,
+        "segura": 2.26,
+        "hist": 50.7,
+        "n": 225,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over05_visit+hcp2_visit",
+        "etiqueta": "Over 0.5 V + HCP +2 V",
+        "cuota": 1.47,
+        "justa": 1.64,
+        "segura": 1.85,
+        "hist": 60.8,
+        "n": 212,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over15+over05_local",
+        "etiqueta": "Over 1.5 + Over 0.5 L",
+        "cuota": 1.53,
+        "justa": 1.75,
+        "segura": 1.98,
+        "hist": 57.1,
+        "n": 210,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under35+hcp2_local",
+        "etiqueta": "Under 3.5 + HCP +2 L",
+        "cuota": 1.39,
+        "justa": 1.37,
+        "segura": 1.5,
+        "hist": 73.2,
+        "n": 205,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "local_remates_puerta_over2.5+over05_local",
+        "etiqueta": "L Remates a puerta Over 2.5 + Over 0.5 L",
+        "cuota": 1.52,
+        "justa": 1.55,
+        "segura": 1.74,
+        "hist": 64.4,
+        "n": 205,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "local_remates_over11.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Remates Over 11.5 + L Remates a puerta Over 3.5",
+        "cuota": 1.88,
+        "justa": 1.75,
+        "segura": 2.0,
+        "hist": 57.1,
+        "n": 189,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "do1x+over05_local",
+        "etiqueta": "DO L o Empate + Over 0.5 L",
+        "cuota": 1.62,
+        "justa": 1.69,
+        "segura": 1.93,
+        "hist": 59.3,
+        "n": 172,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under25+hcp2_visit",
+        "etiqueta": "Under 2.5 + HCP +2 V",
+        "cuota": 1.93,
+        "justa": 1.99,
+        "segura": 2.34,
+        "hist": 50.3,
+        "n": 163,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "hcp2_local+local_remates_puerta_over3.5",
+        "etiqueta": "HCP +2 L + L Remates a puerta Over 3.5",
+        "cuota": 1.8,
+        "justa": 1.71,
+        "segura": 1.97,
+        "hist": 58.6,
+        "n": 157,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "local_remates_puerta_over3.5+over05_local",
+        "etiqueta": "L Remates a puerta Over 3.5 + Over 0.5 L",
+        "cuota": 1.9,
+        "justa": 1.87,
+        "segura": 2.19,
+        "hist": 53.5,
+        "n": 155,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "local_remates_over12.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Remates Over 12.5 + L Remates a puerta Over 3.5",
+        "cuota": 2.07,
+        "justa": 1.97,
+        "segura": 2.33,
+        "hist": 50.6,
+        "n": 154,
+        "cruza": true,
+        "cruza_segura": false
+      }
+    ],
+    "validadas": [
+      {
+        "mercado": "do1x+hcp3_visit",
+        "etiqueta": "DO L o Empate + HCP +3 V",
+        "tipo": "COMBINADA",
+        "p": 0.6019,
+        "cuota_justa": 1.54,
+        "cuota_segura": 1.65,
+        "acierto_hist": 65.1,
+        "n_hist": 498,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+hcp3_visit",
+        "etiqueta": "Over 1.5 + HCP +3 V",
+        "tipo": "COMBINADA",
+        "p": 0.6285,
+        "cuota_justa": 1.55,
+        "cuota_segura": 1.68,
+        "acierto_hist": 64.5,
+        "n_hist": 375,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5",
+        "etiqueta": "Espanyol Corners Over 3.5",
+        "tipo": "por equipo",
+        "p": 0.6678,
+        "cuota_justa": 1.44,
+        "cuota_segura": 1.56,
+        "acierto_hist": 69.2,
+        "n_hist": 325,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over9.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 9.5",
+        "tipo": "COMBINADA",
+        "p": 0.5269,
+        "cuota_justa": 1.99,
+        "cuota_segura": 2.23,
+        "acierto_hist": 50.3,
+        "n_hist": 324,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+visit_remates_puerta_over2.5",
+        "etiqueta": "Over 1.5 + V Remates a puerta Over 2.5",
+        "tipo": "COMBINADA",
+        "p": 0.5876,
+        "cuota_justa": 1.73,
+        "cuota_segura": 1.92,
+        "acierto_hist": 57.7,
+        "n_hist": 310,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35",
+        "etiqueta": "Under 3.5",
+        "tipo": "simple",
+        "p": 0.7879,
+        "cuota_justa": 1.28,
+        "cuota_segura": 1.37,
+        "acierto_hist": 77.9,
+        "n_hist": 308,
+        "cotizada": true
+      },
+      {
+        "mercado": "under45+over05_visit",
+        "etiqueta": "Under 4.5 + Over 0.5 V",
+        "tipo": "COMBINADA",
+        "p": 0.5943,
+        "cuota_justa": 1.66,
+        "cuota_segura": 1.83,
+        "acierto_hist": 60.1,
+        "n_hist": 308,
+        "cotizada": true
+      },
+      {
+        "mercado": "dox2+hcp3_local",
+        "etiqueta": "DO Empate o V + HCP +3 L",
+        "tipo": "COMBINADA",
+        "p": 0.5796,
+        "cuota_justa": 1.72,
+        "cuota_segura": 1.91,
+        "acierto_hist": 58.1,
+        "n_hist": 296,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_corners_equipo_over3.5",
+        "etiqueta": "Celta Corners Over 3.5",
+        "tipo": "por equipo",
+        "p": 0.5725,
+        "cuota_justa": 1.74,
+        "cuota_segura": 1.93,
+        "acierto_hist": 57.6,
+        "n_hist": 290,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+hcp3_local",
+        "etiqueta": "Over 1.5 + HCP +3 L",
+        "tipo": "COMBINADA",
+        "p": 0.6372,
+        "cuota_justa": 1.56,
+        "cuota_segura": 1.71,
+        "acierto_hist": 64.1,
+        "n_hist": 284,
+        "cotizada": false
+      },
+      {
+        "mercado": "do1x+under35",
+        "etiqueta": "DO L o Empate + Under 3.5",
+        "tipo": "COMBINADA",
+        "p": 0.5178,
+        "cuota_justa": 1.98,
+        "cuota_segura": 2.24,
+        "acierto_hist": 50.5,
+        "n_hist": 277,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35+hcp2_visit",
+        "etiqueta": "Under 3.5 + HCP +2 V",
+        "tipo": "COMBINADA",
+        "p": 0.6905,
+        "cuota_justa": 1.48,
+        "cuota_segura": 1.62,
+        "acierto_hist": 67.7,
+        "n_hist": 269,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over8.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 8.5",
+        "tipo": "COMBINADA",
+        "p": 0.5933,
+        "cuota_justa": 1.71,
+        "cuota_segura": 1.91,
+        "acierto_hist": 58.4,
+        "n_hist": 269,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_puerta_over2.5",
+        "etiqueta": "Celta Remates a puerta Over 2.5",
+        "tipo": "por equipo",
+        "p": 0.7379,
+        "cuota_justa": 1.37,
+        "cuota_segura": 1.49,
+        "acierto_hist": 72.8,
+        "n_hist": 257,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_puerta_over3.5+over15",
+        "etiqueta": "L Remates a puerta Over 3.5 + Over 1.5",
+        "tipo": "COMBINADA",
+        "p": 0.5124,
+        "cuota_justa": 1.94,
+        "cuota_segura": 2.2,
+        "acierto_hist": 51.7,
+        "n_hist": 242,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_local",
+        "etiqueta": "Over 0.5 L",
+        "tipo": "simple",
+        "p": 0.7174,
+        "cuota_justa": 1.38,
+        "cuota_segura": 1.51,
+        "acierto_hist": 72.3,
+        "n_hist": 238,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_puerta_over3.5",
+        "etiqueta": "Espanyol Remates a puerta Over 3.5",
+        "tipo": "por equipo",
+        "p": 0.6543,
+        "cuota_justa": 1.52,
+        "cuota_segura": 1.68,
+        "acierto_hist": 65.7,
+        "n_hist": 236,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over10.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 10.5",
+        "tipo": "COMBINADA",
+        "p": 0.6708,
+        "cuota_justa": 1.42,
+        "cuota_segura": 1.56,
+        "acierto_hist": 70.5,
+        "n_hist": 227,
+        "cotizada": true
+      },
+      {
+        "mercado": "dox2+under45",
+        "etiqueta": "DO Empate o V + Under 4.5",
+        "tipo": "COMBINADA",
+        "p": 0.5775,
+        "cuota_justa": 1.67,
+        "cuota_segura": 1.88,
+        "acierto_hist": 59.7,
+        "n_hist": 226,
+        "cotizada": true
+      },
+      {
+        "mercado": "under25+hcp2_local",
+        "etiqueta": "Under 2.5 + HCP +2 L",
+        "tipo": "COMBINADA",
+        "p": 0.519,
+        "cuota_justa": 1.97,
+        "cuota_segura": 2.26,
+        "acierto_hist": 50.7,
+        "n_hist": 225,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over9.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 9.5",
+        "tipo": "COMBINADA",
+        "p": 0.7138,
+        "cuota_justa": 1.34,
+        "cuota_segura": 1.46,
+        "acierto_hist": 74.6,
+        "n_hist": 213,
+        "cotizada": false
+      },
+      {
+        "mercado": "over05_visit+hcp2_visit",
+        "etiqueta": "Over 0.5 V + HCP +2 V",
+        "tipo": "COMBINADA",
+        "p": 0.6296,
+        "cuota_justa": 1.64,
+        "cuota_segura": 1.85,
+        "acierto_hist": 60.8,
+        "n_hist": 212,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+over05_local",
+        "etiqueta": "Over 1.5 + Over 0.5 L",
+        "tipo": "COMBINADA",
+        "p": 0.5871,
+        "cuota_justa": 1.75,
+        "cuota_segura": 1.98,
+        "acierto_hist": 57.1,
+        "n_hist": 210,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35+hcp2_local",
+        "etiqueta": "Under 3.5 + HCP +2 L",
+        "tipo": "COMBINADA",
+        "p": 0.7018,
+        "cuota_justa": 1.37,
+        "cuota_segura": 1.5,
+        "acierto_hist": 73.2,
+        "n_hist": 205,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_puerta_over2.5+over05_local",
+        "etiqueta": "L Remates a puerta Over 2.5 + Over 0.5 L",
+        "tipo": "COMBINADA",
+        "p": 0.6373,
+        "cuota_justa": 1.55,
+        "cuota_segura": 1.74,
+        "acierto_hist": 64.4,
+        "n_hist": 205,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_over8.5+local_remates_puerta_over2.5",
+        "etiqueta": "L Remates Over 8.5 + L Remates a puerta Over 2.5",
+        "tipo": "COMBINADA",
+        "p": 0.7813,
+        "cuota_justa": 1.33,
+        "cuota_segura": 1.45,
+        "acierto_hist": 75.2,
+        "n_hist": 202,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_over9.5+local_remates_puerta_over2.5",
+        "etiqueta": "L Remates Over 9.5 + L Remates a puerta Over 2.5",
+        "tipo": "COMBINADA",
+        "p": 0.7396,
+        "cuota_justa": 1.35,
+        "cuota_segura": 1.48,
+        "acierto_hist": 74.3,
+        "n_hist": 191,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_over11.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Remates Over 11.5 + L Remates a puerta Over 3.5",
+        "tipo": "COMBINADA",
+        "p": 0.5618,
+        "cuota_justa": 1.75,
+        "cuota_segura": 2.0,
+        "acierto_hist": 57.1,
+        "n_hist": 189,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_over11.5",
+        "etiqueta": "Espanyol Remates Over 11.5",
+        "tipo": "por equipo",
+        "p": 0.6673,
+        "cuota_justa": 1.47,
+        "cuota_segura": 1.64,
+        "acierto_hist": 68.1,
+        "n_hist": 185,
+        "cotizada": true
+      },
+      {
+        "mercado": "do1x+over05_local",
+        "etiqueta": "DO L o Empate + Over 0.5 L",
+        "tipo": "COMBINADA",
+        "p": 0.5605,
+        "cuota_justa": 1.69,
+        "cuota_segura": 1.93,
+        "acierto_hist": 59.3,
+        "n_hist": 172,
+        "cotizada": true
+      },
+      {
+        "mercado": "dox2",
+        "etiqueta": "DO Empate o V",
+        "tipo": "simple",
+        "p": 0.6242,
+        "cuota_justa": 1.64,
+        "cuota_segura": 1.87,
+        "acierto_hist": 61.1,
+        "n_hist": 167,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_over13.5",
+        "etiqueta": "Espanyol Remates Over 13.5",
+        "tipo": "por equipo",
+        "p": 0.5002,
+        "cuota_justa": 1.98,
+        "cuota_segura": 2.32,
+        "acierto_hist": 50.6,
+        "n_hist": 166,
+        "cotizada": true
+      },
+      {
+        "mercado": "under25+hcp2_visit",
+        "etiqueta": "Under 2.5 + HCP +2 V",
+        "tipo": "COMBINADA",
+        "p": 0.5119,
+        "cuota_justa": 1.99,
+        "cuota_segura": 2.34,
+        "acierto_hist": 50.3,
+        "n_hist": 163,
+        "cotizada": true
+      },
+      {
+        "mercado": "hcp2_local+local_remates_puerta_over3.5",
+        "etiqueta": "HCP +2 L + L Remates a puerta Over 3.5",
+        "tipo": "COMBINADA",
+        "p": 0.5922,
+        "cuota_justa": 1.71,
+        "cuota_segura": 1.97,
+        "acierto_hist": 58.6,
+        "n_hist": 157,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_puerta_over3.5+over05_local",
+        "etiqueta": "L Remates a puerta Over 3.5 + Over 0.5 L",
+        "tipo": "COMBINADA",
+        "p": 0.5351,
+        "cuota_justa": 1.87,
+        "cuota_segura": 2.19,
+        "acierto_hist": 53.5,
+        "n_hist": 155,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_over12.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Remates Over 12.5 + L Remates a puerta Over 3.5",
+        "tipo": "COMBINADA",
+        "p": 0.503,
+        "cuota_justa": 1.97,
+        "cuota_segura": 2.33,
+        "acierto_hist": 50.6,
+        "n_hist": 154,
+        "cotizada": true
+      }
+    ],
+    "combinadas_extra": [
+      {
+        "mercado": "local_remates_over7.5+local_remates_puerta_over2.5",
+        "etiqueta": "L Remates Over 7.5 + L Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 78.5,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over7.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 7.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 77.4,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "under45+hcp2_visit",
+        "etiqueta": "Under 4.5 + HCP +2 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 77.2,
+        "lift": null,
+        "cuota": 1.27,
+        "ev_pct": -2.0,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35+hcp3_visit",
+        "etiqueta": "Under 3.5 + HCP +3 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 76.0,
+        "lift": null,
+        "cuota": 1.31,
+        "ev_pct": -0.5,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over8.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 8.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 74.8,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_over10.5+local_remates_puerta_over2.5",
+        "etiqueta": "L Remates Over 10.5 + L Remates a puerta Over 2.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 69.0,
+        "lift": null,
+        "cuota": 1.4,
+        "ev_pct": -3.5,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_over7.5+visit_remates_puerta_over2.5",
+        "etiqueta": "V Remates Over 7.5 + V Remates a puerta Over 2.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 67.1,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "over05_visit+local_remates_puerta_over2.5",
+        "etiqueta": "Over 0.5 V + L Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 66.9,
+        "lift": null,
+        "cuota": 1.72,
+        "ev_pct": 15.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over7.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 7.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 65.3,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_over7.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Remates Over 7.5 + L Remates a puerta Over 3.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 65.1,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "over05_local+hcp3_visit",
+        "etiqueta": "Over 0.5 L + HCP +3 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 64.8,
+        "lift": null,
+        "cuota": 1.4,
+        "ev_pct": -9.2,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_over9.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Remates Over 9.5 + L Remates a puerta Over 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 64.4,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_over8.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Remates Over 8.5 + L Remates a puerta Over 3.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 63.5,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over8.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 8.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 62.7,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over7.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 7.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 62.5,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "over15+local_remates_puerta_over2.5",
+        "etiqueta": "Over 1.5 + L Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 62.4,
+        "lift": null,
+        "cuota": 1.62,
+        "ev_pct": 1.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "under45+over05_local",
+        "etiqueta": "Under 4.5 + Over 0.5 L",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 61.3,
+        "lift": null,
+        "cuota": 1.5,
+        "ev_pct": -8.0,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_over10.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Remates Over 10.5 + L Remates a puerta Over 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 60.7,
+        "lift": null,
+        "cuota": 1.78,
+        "ev_pct": 8.0,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_visit+visit_remates_puerta_over2.5",
+        "etiqueta": "Over 0.5 V + V Remates a puerta Over 2.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 60.5,
+        "lift": null,
+        "cuota": 1.6,
+        "ev_pct": -3.3,
+        "cotizada": true
+      },
+      {
+        "mercado": "under45+do1x",
+        "etiqueta": "Under 4.5 + DO L o Empate",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 60.4,
+        "lift": null,
+        "cuota": 1.57,
+        "ev_pct": -5.2,
+        "cotizada": true
+      },
+      {
+        "mercado": "do1x+under45",
+        "etiqueta": "DO L o Empate + Under 4.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 60.4,
+        "lift": null,
+        "cuota": 1.57,
+        "ev_pct": -5.2,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over9.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 9.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 60.2,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_remates_puerta_over2.5+over05_local",
+        "etiqueta": "V Remates a puerta Over 2.5 + Over 0.5 L",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 59.4,
+        "lift": null,
+        "cuota": 1.65,
+        "ev_pct": -1.9,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+under45",
+        "etiqueta": "Over 1.5 + Under 4.5",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 59.1,
+        "lift": null,
+        "cuota": 1.6,
+        "ev_pct": -5.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_over8.5+visit_remates_puerta_over2.5",
+        "etiqueta": "V Remates Over 8.5 + V Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 59.1,
+        "lift": null,
+        "cuota": 1.42,
+        "ev_pct": -16.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over11.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 11.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 59.1,
+        "lift": null,
+        "cuota": 1.5,
+        "ev_pct": -11.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "under45+dox2",
+        "etiqueta": "Under 4.5 + DO Empate o V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 57.8,
+        "lift": null,
+        "cuota": 1.67,
+        "ev_pct": -3.6,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+over05_visit",
+        "etiqueta": "Over 1.5 + Over 0.5 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 57.4,
+        "lift": null,
+        "cuota": 1.6,
+        "ev_pct": -8.2,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over10.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 10.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 57.1,
+        "lift": null,
+        "cuota": 1.62,
+        "ev_pct": -7.5,
+        "cotizada": true
+      },
+      {
+        "mercado": "do1x+local_remates_puerta_over2.5",
+        "etiqueta": "DO L o Empate + L Remates a puerta Over 2.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 54.4,
+        "lift": null,
+        "cuota": 1.72,
+        "ev_pct": -6.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_local+hcp2_visit",
+        "etiqueta": "Over 0.5 L + HCP +2 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 54.1,
+        "lift": null,
+        "cuota": 1.65,
+        "ev_pct": -10.8,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_visit+local_remates_puerta_over3.5",
+        "etiqueta": "Over 0.5 V + L Remates a puerta Over 3.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 53.7,
+        "lift": null,
+        "cuota": 2.25,
+        "ev_pct": 20.8,
+        "cotizada": true
+      },
+      {
+        "mercado": "dox2+over05_visit",
+        "etiqueta": "DO Empate o V + Over 0.5 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 52.9,
+        "lift": null,
+        "cuota": 1.78,
+        "ev_pct": -5.8,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over3.5+visit_remates_over7.5",
+        "etiqueta": "V Corners Over 3.5 + V Remates Over 7.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 52.4,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_remates_over9.5+visit_remates_puerta_over2.5",
+        "etiqueta": "V Remates Over 9.5 + V Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 52.3,
+        "lift": null,
+        "cuota": 1.57,
+        "ev_pct": -18.0,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over12.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 12.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 52.1,
+        "lift": null,
+        "cuota": 1.7,
+        "ev_pct": -11.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+hcp2_visit",
+        "etiqueta": "Over 1.5 + HCP +2 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 52.1,
+        "lift": null,
+        "cuota": 1.75,
+        "ev_pct": -8.8,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35+do1x",
+        "etiqueta": "Under 3.5 + DO L o Empate",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 51.8,
+        "lift": null,
+        "cuota": 1.83,
+        "ev_pct": -5.2,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over11.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 11.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 51.2,
+        "lift": null,
+        "cuota": 1.75,
+        "ev_pct": -10.5,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_over7.5+visit_remates_puerta_over3.5",
+        "etiqueta": "V Remates Over 7.5 + V Remates a puerta Over 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 50.5,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      }
+    ],
+    "remates_total": {
+      "mu_local": 13.902,
+      "mu_visit": 11.393,
+      "mu_total": 25.295,
+      "k_total": 0.0116,
+      "items": [
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 21.5,
+          "etiqueta": "Remates totales Over 21.5",
+          "prob": 73.8,
+          "cuota_justa": 1.35,
+          "cuota": 1.28,
+          "cotizada": true,
+          "ev_pct": -5.5
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 21.5,
+          "etiqueta": "Remates totales Under 21.5",
+          "prob": 26.2,
+          "cuota_justa": 3.82,
+          "cuota": 3.5,
+          "cotizada": true,
+          "ev_pct": -8.3
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 22.5,
+          "etiqueta": "Remates totales Over 22.5",
+          "prob": 67.5,
+          "cuota_justa": 1.48,
+          "cuota": 1.39,
+          "cotizada": true,
+          "ev_pct": -6.2
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 22.5,
+          "etiqueta": "Remates totales Under 22.5",
+          "prob": 32.5,
+          "cuota_justa": 3.07,
+          "cuota": 2.85,
+          "cotizada": true,
+          "ev_pct": -7.4
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 23.5,
+          "etiqueta": "Remates totales Over 23.5",
+          "prob": 60.7,
+          "cuota_justa": 1.65,
+          "cuota": 1.55,
+          "cotizada": true,
+          "ev_pct": -5.9
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 23.5,
+          "etiqueta": "Remates totales Under 23.5",
+          "prob": 39.3,
+          "cuota_justa": 2.55,
+          "cuota": 2.35,
+          "cotizada": true,
+          "ev_pct": -7.6
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 24.5,
+          "etiqueta": "Remates totales Over 24.5",
+          "prob": 53.7,
+          "cuota_justa": 1.86,
+          "cuota": 1.75,
+          "cotizada": true,
+          "ev_pct": -6.0
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 24.5,
+          "etiqueta": "Remates totales Under 24.5",
+          "prob": 46.3,
+          "cuota_justa": 2.16,
+          "cuota": 2.0,
+          "cotizada": true,
+          "ev_pct": -7.4
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 25.5,
+          "etiqueta": "Remates totales Over 25.5",
+          "prob": 46.7,
+          "cuota_justa": 2.14,
+          "cuota": 2.05,
+          "cotizada": true,
+          "ev_pct": -4.3
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 25.5,
+          "etiqueta": "Remates totales Under 25.5",
+          "prob": 53.3,
+          "cuota_justa": 1.88,
+          "cuota": 1.72,
+          "cotizada": true,
+          "ev_pct": -8.3
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 26.5,
+          "etiqueta": "Remates totales Over 26.5",
+          "prob": 39.9,
+          "cuota_justa": 2.5,
+          "cuota": 2.4,
+          "cotizada": true,
+          "ev_pct": -4.2
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 26.5,
+          "etiqueta": "Remates totales Under 26.5",
+          "prob": 60.1,
+          "cuota_justa": 1.67,
+          "cuota": 1.53,
+          "cotizada": true,
+          "ev_pct": -8.0
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 27.5,
+          "etiqueta": "Remates totales Over 27.5",
+          "prob": 33.5,
+          "cuota_justa": 2.98,
+          "cuota": 2.87,
+          "cotizada": true,
+          "ev_pct": -3.9
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 27.5,
+          "etiqueta": "Remates totales Under 27.5",
+          "prob": 66.5,
+          "cuota_justa": 1.5,
+          "cuota": 1.39,
+          "cotizada": true,
+          "ev_pct": -7.6
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 28.5,
+          "etiqueta": "Remates totales Over 28.5",
+          "prob": 27.7,
+          "cuota_justa": 3.61,
+          "cuota": 3.5,
+          "cotizada": true,
+          "ev_pct": -3.1
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 28.5,
+          "etiqueta": "Remates totales Under 28.5",
+          "prob": 72.3,
+          "cuota_justa": 1.38,
+          "cuota": 1.28,
+          "cotizada": true,
+          "ev_pct": -7.5
+        }
+      ]
+    },
+    "puerta_total": {
+      "mu_local": 4.563,
+      "mu_visit": 3.932,
+      "mu_total": 8.495,
+      "k_total": 0.0054,
+      "items": [
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 6.5,
+          "etiqueta": "Remates a puerta totales Over 6.5",
+          "prob": 73.7,
+          "cuota_justa": 1.36,
+          "cuota": 1.4,
+          "cotizada": true,
+          "ev_pct": 3.2
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 6.5,
+          "etiqueta": "Remates a puerta totales Under 6.5",
+          "prob": 26.3,
+          "cuota_justa": 3.81,
+          "cuota": 2.82,
+          "cotizada": true,
+          "ev_pct": -25.8
+        },
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 7.5,
+          "etiqueta": "Remates a puerta totales Over 7.5",
+          "prob": 60.9,
+          "cuota_justa": 1.64,
+          "cuota": 1.72,
+          "cotizada": true,
+          "ev_pct": 4.7
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 7.5,
+          "etiqueta": "Remates a puerta totales Under 7.5",
+          "prob": 39.1,
+          "cuota_justa": 2.56,
+          "cuota": 2.05,
+          "cotizada": true,
+          "ev_pct": -19.8
+        },
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 8.5,
+          "etiqueta": "Remates a puerta totales Over 8.5",
+          "prob": 47.5,
+          "cuota_justa": 2.11,
+          "cuota": 2.25,
+          "cotizada": true,
+          "ev_pct": 6.9
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 8.5,
+          "etiqueta": "Remates a puerta totales Under 8.5",
+          "prob": 52.5,
+          "cuota_justa": 1.9,
+          "cuota": 1.6,
+          "cotizada": true,
+          "ev_pct": -16.0
+        },
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 9.5,
+          "etiqueta": "Remates a puerta totales Over 9.5",
+          "prob": 34.8,
+          "cuota_justa": 2.88,
+          "cuota": 3.05,
+          "cotizada": true,
+          "ev_pct": 6.1
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 9.5,
+          "etiqueta": "Remates a puerta totales Under 9.5",
+          "prob": 65.2,
+          "cuota_justa": 1.53,
+          "cuota": 1.34,
+          "cotizada": true,
+          "ev_pct": -12.6
+        }
+      ]
+    },
+    "stats_extra": {
+      "fuente": "sofascore",
+      "datos_hasta": "2026-12-13",
+      "n_local": 12,
+      "n_visit": 12,
+      "mu": {
+        "faltas": {
+          "local": {
+            "mu": 13.769,
+            "k": 0.005
+          },
+          "visit": {
+            "mu": 12.481,
+            "k": 0.005
+          },
+          "total": {
+            "mu": 26.25,
+            "k": 0.00251
+          }
+        },
+        "offsides": {
+          "local": {
+            "mu": 1.423,
+            "k": 0.098
+          },
+          "visit": {
+            "mu": 2.741,
+            "k": 0.098
+          },
+          "total": {
+            "mu": 4.164,
+            "k": 0.05391
+          }
+        },
+        "saques_meta": {
+          "local": {
+            "mu": 7.75,
+            "k": 0.048
+          },
+          "visit": {
+            "mu": 7.677,
+            "k": 0.048
+          },
+          "total": {
+            "mu": 15.427,
+            "k": 0.024
+          }
+        },
+        "saques_banda": {
+          "local": {
+            "mu": 16.681,
+            "k": 0.023
+          },
+          "visit": {
+            "mu": 17.402,
+            "k": 0.023
+          },
+          "total": {
+            "mu": 34.083,
+            "k": 0.01151
+          }
+        },
+        "tackles": {
+          "local": {
+            "mu": 14.236,
+            "k": 0.029
+          },
+          "visit": {
+            "mu": 15.144,
+            "k": 0.029
+          },
+          "total": {
+            "mu": 29.38,
+            "k": 0.01451
+          }
+        },
+        "pases": {
+          "local": {
+            "mu": 466.303,
+            "k": 0.037
+          },
+          "visit": {
+            "mu": 441.099,
+            "k": 0.037
+          },
+          "total": {
+            "mu": 907.402,
+            "k": 0.01851
+          }
+        },
+        "palo": {
+          "local": {
+            "mu": 0.323,
+            "k": 0.001
+          },
+          "visit": {
+            "mu": 0.323,
+            "k": 0.001
+          },
+          "total": {
+            "mu": 0.646,
+            "k": 0.0005
+          }
+        }
+      },
+      "items": [
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 26.5,
+          "cuota": 1.93,
+          "prob": 46.7,
+          "cuota_justa": 2.14,
+          "ev_pct": -9.9
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 26.5,
+          "cuota": 1.82,
+          "prob": 53.3,
+          "cuota_justa": 1.88,
+          "ev_pct": -3.0
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.85,
+          "prob": 40.6,
+          "cuota_justa": 2.46,
+          "ev_pct": -24.9
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 1.9,
+          "prob": 59.4,
+          "cuota_justa": 1.68,
+          "ev_pct": 12.9
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 11.5,
+          "cuota": 1.83,
+          "prob": 58.7,
+          "cuota_justa": 1.7,
+          "ev_pct": 7.5
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 11.5,
+          "cuota": 1.9,
+          "prob": 41.3,
+          "cuota_justa": 2.42,
+          "ev_pct": -21.6
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 1.5,
+          "cuota": 1.12,
+          "prob": 89.7,
+          "cuota_justa": 1.11,
+          "ev_pct": 0.5
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 1.5,
+          "cuota": 5.7,
+          "prob": 10.3,
+          "cuota_justa": 9.73,
+          "ev_pct": -41.4
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 2.5,
+          "cuota": 1.38,
+          "prob": 75.5,
+          "cuota_justa": 1.32,
+          "ev_pct": 4.2
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 2.5,
+          "cuota": 2.9,
+          "prob": 24.5,
+          "cuota_justa": 4.08,
+          "ev_pct": -28.9
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 3.5,
+          "cuota": 1.93,
+          "prob": 57.6,
+          "cuota_justa": 1.74,
+          "ev_pct": 11.2
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 3.5,
+          "cuota": 1.82,
+          "prob": 42.4,
+          "cuota_justa": 2.36,
+          "ev_pct": -22.8
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 4.5,
+          "cuota": 3.0,
+          "prob": 39.9,
+          "cuota_justa": 2.5,
+          "ev_pct": 19.8
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 4.5,
+          "cuota": 1.36,
+          "prob": 60.1,
+          "cuota_justa": 1.67,
+          "ev_pct": -18.3
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 5.5,
+          "cuota": 4.9,
+          "prob": 25.3,
+          "cuota_justa": 3.95,
+          "ev_pct": 24.2
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 5.5,
+          "cuota": 1.16,
+          "prob": 74.7,
+          "cuota_justa": 1.34,
+          "ev_pct": -13.4
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 0.5,
+          "cuota": 1.23,
+          "prob": 73.6,
+          "cuota_justa": 1.36,
+          "ev_pct": -9.5
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 0.5,
+          "cuota": 3.85,
+          "prob": 26.4,
+          "cuota_justa": 3.79,
+          "ev_pct": 1.6
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 1.5,
+          "cuota": 2.02,
+          "prob": 40.7,
+          "cuota_justa": 2.46,
+          "ev_pct": -17.9
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 1.5,
+          "cuota": 1.75,
+          "prob": 59.3,
+          "cuota_justa": 1.68,
+          "ev_pct": 3.9
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 2.5,
+          "cuota": 4.0,
+          "prob": 18.1,
+          "cuota_justa": 5.54,
+          "ev_pct": -27.8
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 2.5,
+          "cuota": 1.22,
+          "prob": 81.9,
+          "cuota_justa": 1.22,
+          "ev_pct": -0.0
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 1.5,
+          "cuota": 1.57,
+          "prob": 72.1,
+          "cuota_justa": 1.39,
+          "ev_pct": 13.2
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 1.5,
+          "cuota": 2.32,
+          "prob": 27.9,
+          "cuota_justa": 3.59,
+          "ev_pct": -35.3
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 2.5,
+          "cuota": 2.65,
+          "prob": 49.5,
+          "cuota_justa": 2.02,
+          "ev_pct": 31.2
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 2.5,
+          "cuota": 1.44,
+          "prob": 50.5,
+          "cuota_justa": 1.98,
+          "ev_pct": -27.3
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 3.5,
+          "cuota": 5.0,
+          "prob": 30.0,
+          "cuota_justa": 3.33,
+          "ev_pct": 50.1
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 3.5,
+          "cuota": 1.15,
+          "prob": 70.0,
+          "cuota_justa": 1.43,
+          "ev_pct": -19.5
+        },
+        {
+          "estadistica": "palo",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 0.5,
+          "cuota": 2.1,
+          "prob": 47.6,
+          "cuota_justa": 2.1,
+          "ev_pct": -0.1
+        },
+        {
+          "estadistica": "palo",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 0.5,
+          "cuota": 1.7,
+          "prob": 52.4,
+          "cuota_justa": 1.91,
+          "ev_pct": -10.9
+        },
+        {
+          "estadistica": "palo",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 1.5,
+          "cuota": 4.75,
+          "prob": 13.7,
+          "cuota_justa": 7.28,
+          "ev_pct": -34.8
+        },
+        {
+          "estadistica": "palo",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 1.5,
+          "cuota": 1.1,
+          "prob": 86.3,
+          "cuota_justa": 1.16,
+          "ev_pct": -5.1
+        }
+      ],
+      "estilo": {
+        "tackles": {
+          "local": {
+            "mu": 14.543,
+            "k": 0.02481
+          },
+          "visit": {
+            "mu": 15.471,
+            "k": 0.02481
+          },
+          "total": {
+            "mu": 30.014,
+            "k": 0.01242
+          },
+          "factor": {
+            "local": 1.0216,
+            "visit": 1.0216
+          }
+        },
+        "saques_meta": {
+          "local": {
+            "mu": 7.343,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 8.466,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.809,
+            "k": 0.02062
+          },
+          "factor": {
+            "local": 0.9474,
+            "visit": 1.1027
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "370",
+    "fecha": "2026-12-14",
+    "jornada": 15,
+    "hora": "12:30",
+    "liga": "I1",
+    "partido": "Atalanta vs Genoa",
+    "lambda_forma_l": 1.7581,
+    "lambda_forma_v": 1.3844,
+    "lambda_reg_l": 1.8061,
+    "lambda_reg_v": 0.9494,
+    "lambda_base_l": 1.7917,
+    "lambda_base_v": 1.0799,
+    "lambda_final_l": 1.8629,
+    "lambda_final_v": 1.0087,
+    "lambda_corners": 10.842,
+    "ratio": 1.846832556756221,
+    "visit_dominante": "False",
+    "confianza": "MEDIA",
+    "puesto": {
+      "local": 10,
+      "visit": 11
+    },
+    "notas": "",
+    "resultado_partido": null,
+    "goles_esperados": "2.87",
+    "apuestas": [
+      {
+        "tipo": "PICK",
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Atalanta o Empate",
+        "cuota": 1.26,
+        "prob": 82.3,
+        "ev_pct": 3.7,
+        "estado": "PENDIENTE",
+        "pl": null
+      },
+      {
+        "tipo": "COMBO",
+        "mercado": "over15+hcp2_local",
+        "etiqueta": "Over 1.5 + HCP +2 L",
+        "cuota": 1.36,
+        "prob": 71.0,
+        "ev_pct": -3.5,
+        "estado": "PENDIENTE",
+        "pl": null,
+        "patas": [
+          "over15",
+          "hcp2_local"
+        ],
+        "promovida_combinada": true,
+        "nivel_cruce": "justa",
+        "cuota_justa": 1.34,
+        "cuota_segura": 1.47,
+        "acierto_hist": 74.9,
+        "n_hist": 171
+      },
+      {
+        "tipo": "REMATE",
+        "mercado": "visit_remates",
+        "linea": 15.5,
+        "etiqueta": "Genoa Remates Over 15.5",
+        "lado": "visit",
+        "cuota": 3.85,
+        "prob": 27.9,
+        "ev_pct": 7.4,
+        "estado": "PENDIENTE",
+        "pl": null,
+        "lineas_pasan": 2,
+        "cruzaron_ambos": false
+      }
+    ],
+    "watchlist": [
+      {
+        "mercado": "victoria_local",
+        "linea": null,
+        "etiqueta": "Victoria Atalanta",
+        "cuota": 1.82,
+        "prob": 57.4,
+        "ev_pct": 4.5,
+        "regla_1x2_no_pick": true
+      },
+      {
+        "mercado": "empate",
+        "linea": null,
+        "etiqueta": "Empate",
+        "cuota": 3.9,
+        "prob": 24.8,
+        "ev_pct": -3.3
+      },
+      {
+        "mercado": "victoria_visit",
+        "linea": null,
+        "etiqueta": "Victoria Genoa",
+        "cuota": 4.1,
+        "prob": 17.7,
+        "ev_pct": -27.4
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Genoa",
+        "cuota": 2.02,
+        "prob": 42.6,
+        "ev_pct": -13.9
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.24,
+        "prob": 79.5,
+        "ev_pct": -1.4,
+        "cuota_justa": 1.29,
+        "cuota_segura": 1.35,
+        "acierto_hist": 77.7,
+        "n_hist": 556
+      },
+      {
+        "mercado": "over25",
+        "linea": null,
+        "etiqueta": "Over 2.5",
+        "cuota": 1.7,
+        "prob": 55.5,
+        "ev_pct": -5.6,
+        "cuota_justa": 1.82,
+        "cuota_segura": 2.0,
+        "acierto_hist": 55.1,
+        "n_hist": 354
+      },
+      {
+        "mercado": "under25",
+        "linea": null,
+        "etiqueta": "Under 2.5",
+        "cuota": 2.15,
+        "prob": 44.5,
+        "ev_pct": -4.3
+      },
+      {
+        "mercado": "over35",
+        "linea": null,
+        "etiqueta": "Over 3.5",
+        "cuota": 2.72,
+        "prob": 32.4,
+        "ev_pct": -11.9
+      },
+      {
+        "mercado": "under35",
+        "linea": null,
+        "etiqueta": "Under 3.5",
+        "cuota": 1.47,
+        "prob": 67.6,
+        "ev_pct": -0.6,
+        "cuota_justa": 1.51,
+        "cuota_segura": 1.64,
+        "acierto_hist": 66.3,
+        "n_hist": 341
+      },
+      {
+        "mercado": "under45",
+        "linea": null,
+        "etiqueta": "Under 4.5",
+        "cuota": 1.19,
+        "prob": 83.6,
+        "ev_pct": -0.5
+      },
+      {
+        "mercado": "btts",
+        "linea": null,
+        "etiqueta": "BTTS",
+        "cuota": 1.65,
+        "prob": 56.8,
+        "ev_pct": -6.3,
+        "cuota_justa": 1.7,
+        "cuota_segura": 1.83,
+        "acierto_hist": 58.7,
+        "n_hist": 606
+      },
+      {
+        "mercado": "over05_local",
+        "linea": null,
+        "etiqueta": "Over 0.5 Atalanta",
+        "cuota": 1.16,
+        "prob": 86.4,
+        "ev_pct": 0.2,
+        "filtro_edge": "EV=+0.2% < 1.5"
+      },
+      {
+        "mercado": "over05_visit",
+        "linea": null,
+        "etiqueta": "Over 0.5 Genoa",
+        "cuota": 1.42,
+        "prob": 63.5,
+        "ev_pct": -9.8,
+        "cuota_justa": 1.59,
+        "cuota_segura": 1.77,
+        "acierto_hist": 62.9,
+        "n_hist": 224
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Genoa",
+        "cuota": 1.38,
+        "prob": 66.7,
+        "ev_pct": -8.0
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Genoa",
+        "cuota": 1.13,
+        "prob": 84.3,
+        "ev_pct": -4.7
+      },
+      {
+        "mercado": "corners65",
+        "linea": null,
+        "etiqueta": "Over 6.5 corners",
+        "cuota": 1.13,
+        "prob": 89.8,
+        "ev_pct": 1.5
+      },
+      {
+        "mercado": "corners75",
+        "linea": null,
+        "etiqueta": "Over 7.5 corners",
+        "cuota": 1.26,
+        "prob": 81.2,
+        "ev_pct": 2.3
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 3.5,
+        "etiqueta": "Atalanta Remates a puerta Over 3.5",
+        "cuota": 1.2,
+        "prob": 82.4,
+        "ev_pct": -1.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 80.7,
+        "ev_ml": -3.2,
+        "prob_m3": 79.4,
+        "ev_m3": -4.7
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 3.5,
+        "etiqueta": "Atalanta Corners equipo Over 3.5",
+        "cuota": 1.18,
+        "prob": 81.5,
+        "ev_pct": -3.8,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 79.9,
+        "ev_ml": -5.7,
+        "prob_m3": 80.8,
+        "ev_m3": -4.6
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 2.5,
+        "etiqueta": "Genoa Remates a puerta Over 2.5",
+        "cuota": 1.3,
+        "prob": 78.1,
+        "ev_pct": 1.5,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 69.6,
+        "ev_ml": -9.5,
+        "prob_m3": 68.6,
+        "ev_m3": -10.8
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 9.5,
+        "etiqueta": "Genoa Remates Over 9.5",
+        "cuota": 1.19,
+        "prob": 76.9,
+        "ev_pct": -8.5,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 65.8,
+        "ev_ml": -21.6,
+        "prob_m3": 69.2,
+        "ev_m3": -17.6
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 2.5,
+        "etiqueta": "Genoa Corners equipo Over 2.5",
+        "cuota": 1.28,
+        "prob": 76.8,
+        "ev_pct": -1.7,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 74.1,
+        "ev_ml": -5.1,
+        "prob_m3": 74.0,
+        "ev_m3": -5.3
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 4.5,
+        "etiqueta": "Atalanta Corners equipo Over 4.5",
+        "cuota": 1.39,
+        "prob": 69.7,
+        "ev_pct": -3.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 67.5,
+        "ev_ml": -6.1,
+        "prob_m3": 68.7,
+        "ev_m3": -4.4
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 4.5,
+        "etiqueta": "Atalanta Remates a puerta Over 4.5",
+        "cuota": 1.45,
+        "prob": 68.9,
+        "ev_pct": -0.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 66.4,
+        "ev_ml": -3.7,
+        "prob_m3": 64.7,
+        "ev_m3": -6.2
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 10.5,
+        "etiqueta": "Genoa Remates Over 10.5",
+        "cuota": 1.33,
+        "prob": 68.9,
+        "ev_pct": -8.4,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 56.3,
+        "ev_ml": -25.1,
+        "prob_m3": 60.1,
+        "ev_m3": -20.1
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 14.5,
+        "etiqueta": "Atalanta Remates Over 14.5",
+        "cuota": 1.31,
+        "prob": 66.1,
+        "ev_pct": -13.4,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 65.9,
+        "ev_ml": -13.7,
+        "prob_m3": 58.5,
+        "ev_m3": -23.4
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 3.5,
+        "etiqueta": "Genoa Corners equipo Over 3.5",
+        "cuota": 1.67,
+        "prob": 60.5,
+        "ev_pct": 1.0,
+        "tipo": "POR_EQUIPO",
+        "cuota_justa": 1.64,
+        "cuota_segura": 1.84,
+        "acierto_hist": 60.9,
+        "n_hist": 225,
+        "prob_ml": 57.0,
+        "ev_ml": -4.7,
+        "prob_m3": 56.8,
+        "ev_m3": -5.1
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 11.5,
+        "etiqueta": "Genoa Remates Over 11.5",
+        "cuota": 1.53,
+        "prob": 60.3,
+        "ev_pct": -7.7,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 46.8,
+        "ev_ml": -28.4,
+        "prob_m3": 50.7,
+        "ev_m3": -22.4
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 3.5,
+        "etiqueta": "Genoa Remates a puerta Over 3.5",
+        "cuota": 1.75,
+        "prob": 60.2,
+        "ev_pct": 5.3,
+        "tipo": "POR_EQUIPO",
+        "cuota_justa": 1.59,
+        "cuota_segura": 1.81,
+        "acierto_hist": 63.0,
+        "n_hist": 162,
+        "prob_ml": 49.3,
+        "ev_ml": -13.8,
+        "prob_m3": 48.0,
+        "ev_m3": -15.9
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 15.5,
+        "etiqueta": "Atalanta Remates Over 15.5",
+        "cuota": 1.47,
+        "prob": 58.9,
+        "ev_pct": -13.4,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 58.7,
+        "ev_ml": -13.7,
+        "prob_m3": 50.9,
+        "ev_m3": -25.2
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 5.5,
+        "etiqueta": "Atalanta Corners equipo Over 5.5",
+        "cuota": 1.78,
+        "prob": 56.8,
+        "ev_pct": 1.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 54.2,
+        "ev_ml": -3.5,
+        "prob_m3": 55.6,
+        "ev_m3": -1.0
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 5.5,
+        "etiqueta": "Atalanta Remates a puerta Over 5.5",
+        "cuota": 1.9,
+        "prob": 53.5,
+        "ev_pct": 1.6,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 50.6,
+        "ev_ml": -3.8,
+        "prob_m3": 48.7,
+        "ev_m3": -7.5
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 16.5,
+        "etiqueta": "Atalanta Remates Over 16.5",
+        "cuota": 1.7,
+        "prob": 51.7,
+        "ev_pct": -12.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 51.5,
+        "ev_ml": -12.4,
+        "prob_m3": 43.5,
+        "ev_m3": -26.0
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 12.5,
+        "etiqueta": "Genoa Remates Over 12.5",
+        "cuota": 1.83,
+        "prob": 51.5,
+        "ev_pct": -5.8,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 37.8,
+        "ev_ml": -30.8,
+        "prob_m3": 41.7,
+        "ev_m3": -23.7
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 17.5,
+        "etiqueta": "Atalanta Remates Over 17.5",
+        "cuota": 2.02,
+        "prob": 44.7,
+        "ev_pct": -9.7,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 44.4,
+        "ev_ml": -10.2,
+        "prob_m3": 36.6,
+        "ev_m3": -26.1
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 4.5,
+        "etiqueta": "Genoa Corners equipo Over 4.5",
+        "cuota": 2.45,
+        "prob": 44.2,
+        "ev_pct": 8.3,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 40.5,
+        "ev_ml": -0.7,
+        "prob_m3": 40.3,
+        "ev_m3": -1.3
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 6.5,
+        "etiqueta": "Atalanta Corners equipo Over 6.5",
+        "cuota": 2.45,
+        "prob": 44.1,
+        "ev_pct": 8.0,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 41.5,
+        "ev_ml": 1.6,
+        "prob_m3": 42.9,
+        "ev_m3": 5.1
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 13.5,
+        "etiqueta": "Genoa Remates Over 13.5",
+        "cuota": 2.3,
+        "prob": 42.9,
+        "ev_pct": -1.3,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 29.8,
+        "ev_ml": -31.5,
+        "prob_m3": 33.4,
+        "ev_m3": -23.2
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 4.5,
+        "etiqueta": "Genoa Remates a puerta Over 4.5",
+        "cuota": 2.57,
+        "prob": 41.7,
+        "ev_pct": 7.2,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 30.9,
+        "ev_ml": -20.6,
+        "prob_m3": 29.8,
+        "ev_m3": -23.5
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 6.5,
+        "etiqueta": "Atalanta Remates a puerta Over 6.5",
+        "cuota": 2.67,
+        "prob": 38.5,
+        "ev_pct": 2.8,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 35.7,
+        "ev_ml": -4.6,
+        "prob_m3": 33.9,
+        "ev_m3": -9.6
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 18.5,
+        "etiqueta": "Atalanta Remates Over 18.5",
+        "cuota": 2.45,
+        "prob": 38.0,
+        "ev_pct": -6.9,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 37.7,
+        "ev_ml": -7.5,
+        "prob_m3": 30.2,
+        "ev_m3": -26.0
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 14.5,
+        "etiqueta": "Genoa Remates Over 14.5",
+        "cuota": 2.92,
+        "prob": 35.0,
+        "ev_pct": 2.2,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 22.8,
+        "ev_ml": -33.4,
+        "prob_m3": 26.1,
+        "ev_m3": -23.8
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 7.5,
+        "etiqueta": "Atalanta Corners equipo Over 7.5",
+        "cuota": 3.6,
+        "prob": 32.8,
+        "ev_pct": 18.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 30.3,
+        "ev_ml": 9.1,
+        "prob_m3": 31.6,
+        "ev_m3": 13.9
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 19.5,
+        "etiqueta": "Atalanta Remates Over 19.5",
+        "cuota": 3.05,
+        "prob": 31.8,
+        "ev_pct": -3.0,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 31.5,
+        "ev_ml": -3.8,
+        "prob_m3": 24.5,
+        "ev_m3": -25.2
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 5.5,
+        "etiqueta": "Genoa Corners equipo Over 5.5",
+        "cuota": 3.8,
+        "prob": 30.1,
+        "ev_pct": 14.4,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 26.8,
+        "ev_ml": 1.8,
+        "prob_m3": 26.6,
+        "ev_m3": 1.1
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 15.5,
+        "etiqueta": "Genoa Remates Over 15.5",
+        "cuota": 3.85,
+        "prob": 27.9,
+        "ev_pct": 7.4,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 17.1,
+        "ev_ml": -34.4,
+        "prob_m3": 19.9,
+        "ev_m3": -23.5,
+        "es_remate": true
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 20.5,
+        "etiqueta": "Atalanta Remates Over 20.5",
+        "cuota": 3.85,
+        "prob": 26.2,
+        "ev_pct": 0.9,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 26.0,
+        "ev_ml": -0.0,
+        "prob_m3": 19.6,
+        "ev_m3": -24.6
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 5.5,
+        "etiqueta": "Genoa Remates a puerta Over 5.5",
+        "cuota": 4.15,
+        "prob": 26.0,
+        "ev_pct": 7.9,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 17.3,
+        "ev_ml": -28.2,
+        "prob_m3": 16.5,
+        "ev_m3": -31.6
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 7.5,
+        "etiqueta": "Atalanta Remates a puerta Over 7.5",
+        "cuota": 3.95,
+        "prob": 25.8,
+        "ev_pct": 1.9,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 23.4,
+        "ev_ml": -7.6,
+        "prob_m3": 21.8,
+        "ev_m3": -13.7
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 8.5,
+        "etiqueta": "Atalanta Corners equipo Over 8.5",
+        "cuota": 5.2,
+        "prob": 23.4,
+        "ev_pct": 21.7,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 21.3,
+        "ev_ml": 10.6,
+        "prob_m3": 22.4,
+        "ev_m3": 16.6
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 6.5,
+        "etiqueta": "Genoa Corners equipo Over 6.5",
+        "cuota": 6.1,
+        "prob": 19.3,
+        "ev_pct": 17.7,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 16.6,
+        "ev_ml": 1.4,
+        "prob_m3": 16.5,
+        "ev_m3": 0.5
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 8.5,
+        "etiqueta": "Atalanta Remates a puerta Over 8.5",
+        "cuota": 6.0,
+        "prob": 16.1,
+        "ev_pct": -3.4,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 14.3,
+        "ev_ml": -14.4,
+        "prob_m3": 13.1,
+        "ev_m3": -21.3
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 9.5,
+        "etiqueta": "Atalanta Corners equipo Over 9.5",
+        "cuota": 7.6,
+        "prob": 16.1,
+        "ev_pct": 22.4,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 14.4,
+        "ev_ml": 9.3,
+        "prob_m3": 15.3,
+        "ev_m3": 16.3
+      },
+      {
+        "mercado": "over15+under45",
+        "linea": null,
+        "etiqueta": "Over 1.5 + Under 4.5",
+        "cuota": 1.55,
+        "prob": 61.7,
+        "ev_pct": -4.3,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over15",
+          "under45"
+        ],
+        "lift": 0.947,
+        "cuota_justa": 1.59,
+        "cuota_segura": 1.64,
+        "acierto_hist": 62.9,
+        "n_hist": 3128
+      },
+      {
+        "mercado": "over25+over05_local",
+        "linea": null,
+        "etiqueta": "Over 2.5 + Over 0.5 L",
+        "cuota": 1.72,
+        "prob": 53.5,
+        "ev_pct": -8.0,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over25",
+          "over05_local"
+        ],
+        "lift": 1.192,
+        "cuota_justa": 1.95,
+        "cuota_segura": 2.1,
+        "acierto_hist": 51.4,
+        "n_hist": 802
+      },
+      {
+        "mercado": "over05_visit+hcp2_local",
+        "linea": null,
+        "etiqueta": "Over 0.5 V + HCP +2 L",
+        "cuota": 1.6,
+        "prob": 56.4,
+        "ev_pct": -9.7,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over05_visit",
+          "hcp2_local"
+        ],
+        "lift": 0.938,
+        "cuota_justa": 1.68,
+        "cuota_segura": 1.8,
+        "acierto_hist": 59.6,
+        "n_hist": 582
+      },
+      {
+        "mercado": "do1x+hcp3_visit",
+        "linea": null,
+        "etiqueta": "DO L o Empate + HCP +3 V",
+        "cuota": 1.5,
+        "prob": 64.2,
+        "ev_pct": -3.7,
+        "tipo": "COMBINADA",
+        "patas": [
+          "do1x",
+          "hcp3_visit"
+        ],
+        "lift": 0.962,
+        "cuota_justa": 1.54,
+        "cuota_segura": 1.65,
+        "acierto_hist": 65.1,
+        "n_hist": 498
+      },
+      {
+        "mercado": "do1x+over05_local",
+        "linea": null,
+        "etiqueta": "DO L o Empate + Over 0.5 L",
+        "cuota": 1.33,
+        "prob": 74.2,
+        "ev_pct": -1.3,
+        "tipo": "COMBINADA",
+        "patas": [
+          "do1x",
+          "over05_local"
+        ],
+        "lift": 1.176,
+        "cuota_justa": 1.37,
+        "cuota_segura": 1.47,
+        "acierto_hist": 72.8,
+        "n_hist": 468
+      },
+      {
+        "mercado": "over15+hcp3_visit",
+        "linea": null,
+        "etiqueta": "Over 1.5 + HCP +3 V",
+        "cuota": 1.45,
+        "prob": 62.4,
+        "ev_pct": -9.5,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over15",
+          "hcp3_visit"
+        ],
+        "lift": 0.962,
+        "cuota_justa": 1.55,
+        "cuota_segura": 1.68,
+        "acierto_hist": 64.5,
+        "n_hist": 375
+      },
+      {
+        "mercado": "btts+local_remates_puerta_over2.5",
+        "linea": null,
+        "etiqueta": "BTTS + L Remates a puerta Over 2.5",
+        "cuota": 1.7,
+        "prob": 56.1,
+        "ev_pct": -4.6,
+        "tipo": "COMBINADA",
+        "patas": [
+          "btts",
+          "local_remates_puerta_over2.5"
+        ],
+        "lift": 1.085,
+        "cuota_justa": 1.77,
+        "cuota_segura": 1.94,
+        "acierto_hist": 56.6,
+        "n_hist": 362
+      },
+      {
+        "mercado": "btts+hcp2_local",
+        "linea": null,
+        "etiqueta": "BTTS + HCP +2 L",
+        "cuota": 1.75,
+        "prob": 50.7,
+        "ev_pct": -11.3,
+        "tipo": "COMBINADA",
+        "patas": [
+          "btts",
+          "hcp2_local"
+        ],
+        "lift": 1.053,
+        "cuota_justa": 1.85,
+        "cuota_segura": 2.05,
+        "acierto_hist": 54.1,
+        "n_hist": 338
+      },
+      {
+        "mercado": "under35+hcp2_local",
+        "linea": null,
+        "etiqueta": "Under 3.5 + HCP +2 L",
+        "cuota": 1.55,
+        "prob": 63.7,
+        "ev_pct": -1.2,
+        "tipo": "COMBINADA",
+        "patas": [
+          "under35",
+          "hcp2_local"
+        ],
+        "lift": 1.053,
+        "cuota_justa": 1.68,
+        "cuota_segura": 1.86,
+        "acierto_hist": 59.5,
+        "n_hist": 301
+      },
+      {
+        "mercado": "over15+over05_local",
+        "linea": null,
+        "etiqueta": "Over 1.5 + Over 0.5 L",
+        "cuota": 1.3,
+        "prob": 73.9,
+        "ev_pct": -3.9,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over15",
+          "over05_local"
+        ],
+        "lift": 1.158,
+        "cuota_justa": 1.37,
+        "cuota_segura": 1.48,
+        "acierto_hist": 73.0,
+        "n_hist": 289
+      },
+      {
+        "mercado": "do1x+under35",
+        "linea": null,
+        "etiqueta": "DO L o Empate + Under 3.5",
+        "cuota": 1.88,
+        "prob": 52.7,
+        "ev_pct": -1.0,
+        "tipo": "COMBINADA",
+        "patas": [
+          "do1x",
+          "under35"
+        ],
+        "lift": 1.009,
+        "cuota_justa": 1.98,
+        "cuota_segura": 2.24,
+        "acierto_hist": 50.5,
+        "n_hist": 277
+      },
+      {
+        "mercado": "under35+hcp2_visit",
+        "linea": null,
+        "etiqueta": "Under 3.5 + HCP +2 V",
+        "cuota": 1.83,
+        "prob": 51.7,
+        "ev_pct": -5.4,
+        "tipo": "COMBINADA",
+        "patas": [
+          "under35",
+          "hcp2_visit"
+        ],
+        "lift": 1.106,
+        "cuota_justa": 1.87,
+        "cuota_segura": 2.12,
+        "acierto_hist": 53.5,
+        "n_hist": 243
+      },
+      {
+        "mercado": "local_remates_puerta_over3.5+over15",
+        "linea": null,
+        "etiqueta": "L Remates a puerta Over 3.5 + Over 1.5",
+        "cuota": 1.4,
+        "prob": 69.8,
+        "ev_pct": -2.3,
+        "tipo": "COMBINADA",
+        "patas": [
+          "local_remates_puerta_over3.5",
+          "over15"
+        ],
+        "lift": 1.079,
+        "cuota_justa": 1.49,
+        "cuota_segura": 1.66,
+        "acierto_hist": 67.2,
+        "n_hist": 180
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over9.5",
+        "linea": null,
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 9.5",
+        "cuota": 1.44,
+        "prob": 62.3,
+        "ev_pct": -10.3,
+        "tipo": "COMBINADA",
+        "patas": [
+          "visit_corners_equipo_over2.5",
+          "visit_remates_over9.5"
+        ],
+        "lift": 1.169,
+        "cuota_justa": 1.65,
+        "cuota_segura": 1.88,
+        "acierto_hist": 60.6,
+        "n_hist": 175
+      },
+      {
+        "mercado": "do1x+over15",
+        "linea": null,
+        "etiqueta": "DO L o Empate + Over 1.5",
+        "cuota": 1.55,
+        "prob": 63.6,
+        "ev_pct": -1.4,
+        "tipo": "COMBINADA",
+        "patas": [
+          "do1x",
+          "over15"
+        ],
+        "lift": 0.995,
+        "cuota_justa": 1.63,
+        "cuota_segura": 1.86,
+        "acierto_hist": 61.3,
+        "n_hist": 173
+      },
+      {
+        "mercado": "over05_visit+visit_remates_puerta_over2.5",
+        "linea": null,
+        "etiqueta": "Over 0.5 V + V Remates a puerta Over 2.5",
+        "cuota": 1.62,
+        "prob": 59.6,
+        "ev_pct": -3.5,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over05_visit",
+          "visit_remates_puerta_over2.5"
+        ],
+        "lift": 1.177,
+        "cuota_justa": 1.78,
+        "cuota_segura": 2.06,
+        "acierto_hist": 56.1,
+        "n_hist": 173
+      },
+      {
+        "mercado": "visit_remates_over9.5+visit_remates_puerta_over3.5",
+        "linea": null,
+        "etiqueta": "V Remates Over 9.5 + V Remates a puerta Over 3.5",
+        "cuota": 1.82,
+        "prob": 51.8,
+        "ev_pct": -5.8,
+        "tipo": "COMBINADA",
+        "patas": [
+          "visit_remates_over9.5",
+          "visit_remates_puerta_over3.5"
+        ],
+        "lift": 1.374,
+        "cuota_justa": 1.93,
+        "cuota_segura": 2.26,
+        "acierto_hist": 51.8,
+        "n_hist": 164
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over10.5",
+        "linea": null,
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 10.5",
+        "cuota": 1.57,
+        "prob": 56.7,
+        "ev_pct": -11.0,
+        "tipo": "COMBINADA",
+        "patas": [
+          "visit_corners_equipo_over2.5",
+          "visit_remates_over10.5"
+        ],
+        "lift": 1.198,
+        "cuota_justa": 1.77,
+        "cuota_segura": 2.05,
+        "acierto_hist": 56.5,
+        "n_hist": 161
+      }
+    ],
+    "mercados_snapshot": {
+      "victoria_local": 57.4,
+      "empate": 24.8,
+      "victoria_visit": 17.7,
+      "do1x": 82.3,
+      "dox2": 42.6,
+      "over15": 79.5,
+      "over25": 55.5,
+      "under25": 44.5,
+      "over35": 32.4,
+      "under35": 67.6,
+      "under45": 83.6,
+      "btts": 56.8,
+      "over05_local": 86.4,
+      "over05_visit": 63.5,
+      "hcp2_des": 66.7,
+      "hcp3_des": 84.3,
+      "corners65": 89.8,
+      "corners75": 81.2,
+      "local_remates_over7.5": 97.5,
+      "local_remates_over8.5": 95.6,
+      "local_remates_over9.5": 92.9,
+      "local_remates_over10.5": 89.2,
+      "local_remates_over11.5": 84.6,
+      "local_remates_over12.5": 79.1,
+      "local_remates_over13.5": 72.9,
+      "local_remates_over14.5": 66.1,
+      "local_remates_over15.5": 58.9,
+      "local_remates_over16.5": 51.7,
+      "local_remates_over17.5": 44.7,
+      "local_remates_over18.5": 38.0,
+      "local_remates_over19.5": 31.8,
+      "local_remates_over20.5": 26.2,
+      "local_remates_over21.5": 21.2,
+      "local_remates_over22.5": 17.0,
+      "local_remates_over23.5": 13.4,
+      "local_remates_over24.5": 10.4,
+      "local_remates_over25.5": 8.0,
+      "local_remates_over26.5": 6.1,
+      "local_remates_over27.5": 4.6,
+      "local_remates_puerta_over1.5": 97.6,
+      "local_remates_puerta_over2.5": 92.2,
+      "local_remates_puerta_over3.5": 82.4,
+      "local_remates_puerta_over4.5": 68.9,
+      "local_remates_puerta_over5.5": 53.5,
+      "local_remates_puerta_over6.5": 38.5,
+      "local_remates_puerta_over7.5": 25.8,
+      "local_remates_puerta_over8.5": 16.1,
+      "local_remates_puerta_over9.5": 9.4,
+      "local_remates_puerta_over10.5": 5.2,
+      "local_corners_equipo_over2.5": 90.8,
+      "local_corners_equipo_over3.5": 81.5,
+      "local_corners_equipo_over4.5": 69.7,
+      "local_corners_equipo_over5.5": 56.8,
+      "local_corners_equipo_over6.5": 44.1,
+      "local_corners_equipo_over7.5": 32.8,
+      "local_corners_equipo_over8.5": 23.4,
+      "local_corners_equipo_over9.5": 16.1,
+      "local_corners_equipo_over10.5": 10.7,
+      "visit_remates_over7.5": 89.5,
+      "visit_remates_over8.5": 83.9,
+      "visit_remates_over9.5": 76.9,
+      "visit_remates_over10.5": 68.9,
+      "visit_remates_over11.5": 60.3,
+      "visit_remates_over12.5": 51.5,
+      "visit_remates_over13.5": 42.9,
+      "visit_remates_over14.5": 35.0,
+      "visit_remates_over15.5": 27.9,
+      "visit_remates_over16.5": 21.7,
+      "visit_remates_over17.5": 16.6,
+      "visit_remates_over18.5": 12.4,
+      "visit_remates_over19.5": 9.1,
+      "visit_remates_over20.5": 6.5,
+      "visit_remates_over21.5": 4.6,
+      "visit_remates_over22.5": 3.2,
+      "visit_remates_over23.5": 2.2,
+      "visit_remates_over24.5": 1.5,
+      "visit_remates_over25.5": 1.0,
+      "visit_remates_over26.5": 0.7,
+      "visit_remates_over27.5": 0.4,
+      "visit_remates_puerta_over1.5": 91.5,
+      "visit_remates_puerta_over2.5": 78.1,
+      "visit_remates_puerta_over3.5": 60.2,
+      "visit_remates_puerta_over4.5": 41.7,
+      "visit_remates_puerta_over5.5": 26.0,
+      "visit_remates_puerta_over6.5": 14.8,
+      "visit_remates_puerta_over7.5": 7.7,
+      "visit_remates_puerta_over8.5": 3.7,
+      "visit_remates_puerta_over9.5": 1.7,
+      "visit_remates_puerta_over10.5": 0.7,
+      "visit_corners_equipo_over2.5": 76.8,
+      "visit_corners_equipo_over3.5": 60.5,
+      "visit_corners_equipo_over4.5": 44.2,
+      "visit_corners_equipo_over5.5": 30.1,
+      "visit_corners_equipo_over6.5": 19.3,
+      "visit_corners_equipo_over7.5": 11.7,
+      "visit_corners_equipo_over8.5": 6.8,
+      "visit_corners_equipo_over9.5": 3.8,
+      "visit_corners_equipo_over10.5": 2.0
+    },
+    "mu_equipo": {
+      "local": {
+        "remates": 17.2,
+        "remates_puerta": 5.94,
+        "corners_equipo": 6.4
+      },
+      "visit": {
+        "remates": 13.05,
+        "remates_puerta": 4.25,
+        "corners_equipo": 4.45
+      }
+    },
+    "mu_equipo_fuente": "engine",
+    "mu_ml": {
+      "local": {
+        "remates": 17.163,
+        "remates_puerta": 5.758,
+        "corners_equipo": 6.186
+      },
+      "visit": {
+        "remates": 11.52,
+        "remates_puerta": 3.666,
+        "corners_equipo": 4.217
+      }
+    },
+    "mu_ml_version": "M2-2026-11-10",
+    "mu_m3": {
+      "local": {
+        "remates": 16.056,
+        "remates_puerta": 5.635,
+        "corners_equipo": 6.3
+      },
+      "visit": {
+        "remates": 11.947,
+        "remates_puerta": 3.606,
+        "corners_equipo": 4.204
+      }
+    },
+    "mu_m3_version": "M3-2026-11-11",
+    "cruces_validados": [
+      {
+        "mercado": "over15",
+        "etiqueta": "Over 1.5",
+        "cuota": 1.24,
+        "justa": 1.29,
+        "segura": 1.35,
+        "hist": 77.7,
+        "n": 556,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over25",
+        "etiqueta": "Over 2.5",
+        "cuota": 1.7,
+        "justa": 1.82,
+        "segura": 2.0,
+        "hist": 55.1,
+        "n": 354,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under35",
+        "etiqueta": "Under 3.5",
+        "cuota": 1.47,
+        "justa": 1.51,
+        "segura": 1.64,
+        "hist": 66.3,
+        "n": 341,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "btts",
+        "etiqueta": "BTTS",
+        "cuota": 1.65,
+        "justa": 1.7,
+        "segura": 1.83,
+        "hist": 58.7,
+        "n": 606,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over05_visit",
+        "etiqueta": "Over 0.5 V",
+        "cuota": 1.42,
+        "justa": 1.59,
+        "segura": 1.77,
+        "hist": 62.9,
+        "n": 224,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "visit_corners_equipo_over3.5",
+        "etiqueta": "Genoa Corners Over 3.5",
+        "cuota": 1.67,
+        "justa": 1.64,
+        "segura": 1.84,
+        "hist": 60.9,
+        "n": 225,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "visit_remates_puerta_over3.5",
+        "etiqueta": "Genoa Remates a puerta Over 3.5",
+        "cuota": 1.75,
+        "justa": 1.59,
+        "segura": 1.81,
+        "hist": 63.0,
+        "n": 162,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over15+under45",
+        "etiqueta": "Over 1.5 + Under 4.5",
+        "cuota": 1.55,
+        "justa": 1.59,
+        "segura": 1.64,
+        "hist": 62.9,
+        "n": 3128,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over25+over05_local",
+        "etiqueta": "Over 2.5 + Over 0.5 L",
+        "cuota": 1.72,
+        "justa": 1.95,
+        "segura": 2.1,
+        "hist": 51.4,
+        "n": 802,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over05_visit+hcp2_local",
+        "etiqueta": "Over 0.5 V + HCP +2 L",
+        "cuota": 1.6,
+        "justa": 1.68,
+        "segura": 1.8,
+        "hist": 59.6,
+        "n": 582,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "do1x+hcp3_visit",
+        "etiqueta": "DO L o Empate + HCP +3 V",
+        "cuota": 1.5,
+        "justa": 1.54,
+        "segura": 1.65,
+        "hist": 65.1,
+        "n": 498,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "do1x+over05_local",
+        "etiqueta": "DO L o Empate + Over 0.5 L",
+        "cuota": 1.33,
+        "justa": 1.37,
+        "segura": 1.47,
+        "hist": 72.8,
+        "n": 468,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over15+hcp3_visit",
+        "etiqueta": "Over 1.5 + HCP +3 V",
+        "cuota": 1.45,
+        "justa": 1.55,
+        "segura": 1.68,
+        "hist": 64.5,
+        "n": 375,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "btts+local_remates_puerta_over2.5",
+        "etiqueta": "BTTS + L Remates a puerta Over 2.5",
+        "cuota": 1.7,
+        "justa": 1.77,
+        "segura": 1.94,
+        "hist": 56.6,
+        "n": 362,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "btts+hcp2_local",
+        "etiqueta": "BTTS + HCP +2 L",
+        "cuota": 1.75,
+        "justa": 1.85,
+        "segura": 2.05,
+        "hist": 54.1,
+        "n": 338,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under35+hcp2_local",
+        "etiqueta": "Under 3.5 + HCP +2 L",
+        "cuota": 1.55,
+        "justa": 1.68,
+        "segura": 1.86,
+        "hist": 59.5,
+        "n": 301,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over15+over05_local",
+        "etiqueta": "Over 1.5 + Over 0.5 L",
+        "cuota": 1.3,
+        "justa": 1.37,
+        "segura": 1.48,
+        "hist": 73.0,
+        "n": 289,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "do1x+under35",
+        "etiqueta": "DO L o Empate + Under 3.5",
+        "cuota": 1.88,
+        "justa": 1.98,
+        "segura": 2.24,
+        "hist": 50.5,
+        "n": 277,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under35+hcp2_visit",
+        "etiqueta": "Under 3.5 + HCP +2 V",
+        "cuota": 1.83,
+        "justa": 1.87,
+        "segura": 2.12,
+        "hist": 53.5,
+        "n": 243,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "local_remates_puerta_over3.5+over15",
+        "etiqueta": "L Remates a puerta Over 3.5 + Over 1.5",
+        "cuota": 1.4,
+        "justa": 1.49,
+        "segura": 1.66,
+        "hist": 67.2,
+        "n": 180,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over9.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 9.5",
+        "cuota": 1.44,
+        "justa": 1.65,
+        "segura": 1.88,
+        "hist": 60.6,
+        "n": 175,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "do1x+over15",
+        "etiqueta": "DO L o Empate + Over 1.5",
+        "cuota": 1.55,
+        "justa": 1.63,
+        "segura": 1.86,
+        "hist": 61.3,
+        "n": 173,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over05_visit+visit_remates_puerta_over2.5",
+        "etiqueta": "Over 0.5 V + V Remates a puerta Over 2.5",
+        "cuota": 1.62,
+        "justa": 1.78,
+        "segura": 2.06,
+        "hist": 56.1,
+        "n": 173,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over15+hcp2_local",
+        "etiqueta": "Over 1.5 + HCP +2 L",
+        "cuota": 1.36,
+        "justa": 1.34,
+        "segura": 1.47,
+        "hist": 74.9,
+        "n": 171,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "visit_remates_over9.5+visit_remates_puerta_over3.5",
+        "etiqueta": "V Remates Over 9.5 + V Remates a puerta Over 3.5",
+        "cuota": 1.82,
+        "justa": 1.93,
+        "segura": 2.26,
+        "hist": 51.8,
+        "n": 164,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over10.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 10.5",
+        "cuota": 1.57,
+        "justa": 1.77,
+        "segura": 2.05,
+        "hist": 56.5,
+        "n": 161,
+        "cruza": false,
+        "cruza_segura": false
+      }
+    ],
+    "validadas": [
+      {
+        "mercado": "over15+under45",
+        "etiqueta": "Over 1.5 + Under 4.5",
+        "tipo": "COMBINADA",
+        "p": 0.6172,
+        "cuota_justa": 1.59,
+        "cuota_segura": 1.64,
+        "acierto_hist": 62.9,
+        "n_hist": 3128,
+        "cotizada": true
+      },
+      {
+        "mercado": "over25+over05_local",
+        "etiqueta": "Over 2.5 + Over 0.5 L",
+        "tipo": "COMBINADA",
+        "p": 0.5347,
+        "cuota_justa": 1.95,
+        "cuota_segura": 2.1,
+        "acierto_hist": 51.4,
+        "n_hist": 802,
+        "cotizada": true
+      },
+      {
+        "mercado": "btts",
+        "etiqueta": "BTTS",
+        "tipo": "simple",
+        "p": 0.5677,
+        "cuota_justa": 1.7,
+        "cuota_segura": 1.83,
+        "acierto_hist": 58.7,
+        "n_hist": 606,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_visit+hcp2_local",
+        "etiqueta": "Over 0.5 V + HCP +2 L",
+        "tipo": "COMBINADA",
+        "p": 0.5641,
+        "cuota_justa": 1.68,
+        "cuota_segura": 1.8,
+        "acierto_hist": 59.6,
+        "n_hist": 582,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15",
+        "etiqueta": "Over 1.5",
+        "tipo": "simple",
+        "p": 0.7955,
+        "cuota_justa": 1.29,
+        "cuota_segura": 1.35,
+        "acierto_hist": 77.7,
+        "n_hist": 556,
+        "cotizada": true
+      },
+      {
+        "mercado": "do1x+hcp3_visit",
+        "etiqueta": "DO L o Empate + HCP +3 V",
+        "tipo": "COMBINADA",
+        "p": 0.6418,
+        "cuota_justa": 1.54,
+        "cuota_segura": 1.65,
+        "acierto_hist": 65.1,
+        "n_hist": 498,
+        "cotizada": true
+      },
+      {
+        "mercado": "do1x+over05_local",
+        "etiqueta": "DO L o Empate + Over 0.5 L",
+        "tipo": "COMBINADA",
+        "p": 0.7418,
+        "cuota_justa": 1.37,
+        "cuota_segura": 1.47,
+        "acierto_hist": 72.8,
+        "n_hist": 468,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+hcp3_visit",
+        "etiqueta": "Over 1.5 + HCP +3 V",
+        "tipo": "COMBINADA",
+        "p": 0.6242,
+        "cuota_justa": 1.55,
+        "cuota_segura": 1.68,
+        "acierto_hist": 64.5,
+        "n_hist": 375,
+        "cotizada": true
+      },
+      {
+        "mercado": "btts+local_remates_puerta_over2.5",
+        "etiqueta": "BTTS + L Remates a puerta Over 2.5",
+        "tipo": "COMBINADA",
+        "p": 0.5612,
+        "cuota_justa": 1.77,
+        "cuota_segura": 1.94,
+        "acierto_hist": 56.6,
+        "n_hist": 362,
+        "cotizada": true
+      },
+      {
+        "mercado": "over25",
+        "etiqueta": "Over 2.5",
+        "tipo": "simple",
+        "p": 0.555,
+        "cuota_justa": 1.82,
+        "cuota_segura": 2.0,
+        "acierto_hist": 55.1,
+        "n_hist": 354,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35",
+        "etiqueta": "Under 3.5",
+        "tipo": "simple",
+        "p": 0.676,
+        "cuota_justa": 1.51,
+        "cuota_segura": 1.64,
+        "acierto_hist": 66.3,
+        "n_hist": 341,
+        "cotizada": true
+      },
+      {
+        "mercado": "btts+hcp2_local",
+        "etiqueta": "BTTS + HCP +2 L",
+        "tipo": "COMBINADA",
+        "p": 0.507,
+        "cuota_justa": 1.85,
+        "cuota_segura": 2.05,
+        "acierto_hist": 54.1,
+        "n_hist": 338,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35+hcp2_local",
+        "etiqueta": "Under 3.5 + HCP +2 L",
+        "tipo": "COMBINADA",
+        "p": 0.6375,
+        "cuota_justa": 1.68,
+        "cuota_segura": 1.86,
+        "acierto_hist": 59.5,
+        "n_hist": 301,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+over05_local",
+        "etiqueta": "Over 1.5 + Over 0.5 L",
+        "tipo": "COMBINADA",
+        "p": 0.7393,
+        "cuota_justa": 1.37,
+        "cuota_segura": 1.48,
+        "acierto_hist": 73.0,
+        "n_hist": 289,
+        "cotizada": true
+      },
+      {
+        "mercado": "do1x+under35",
+        "etiqueta": "DO L o Empate + Under 3.5",
+        "tipo": "COMBINADA",
+        "p": 0.5267,
+        "cuota_justa": 1.98,
+        "cuota_segura": 2.24,
+        "acierto_hist": 50.5,
+        "n_hist": 277,
+        "cotizada": true
+      },
+      {
+        "mercado": "over25+hcp3_local",
+        "etiqueta": "Over 2.5 + HCP +3 L",
+        "tipo": "COMBINADA",
+        "p": 0.5279,
+        "cuota_justa": 1.89,
+        "cuota_segura": 2.14,
+        "acierto_hist": 52.9,
+        "n_hist": 261,
+        "cotizada": false
+      },
+      {
+        "mercado": "under35+hcp2_visit",
+        "etiqueta": "Under 3.5 + HCP +2 V",
+        "tipo": "COMBINADA",
+        "p": 0.5167,
+        "cuota_justa": 1.87,
+        "cuota_segura": 2.12,
+        "acierto_hist": 53.5,
+        "n_hist": 243,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over3.5",
+        "etiqueta": "Genoa Corners Over 3.5",
+        "tipo": "por equipo",
+        "p": 0.6051,
+        "cuota_justa": 1.64,
+        "cuota_segura": 1.84,
+        "acierto_hist": 60.9,
+        "n_hist": 225,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_visit",
+        "etiqueta": "Over 0.5 V",
+        "tipo": "simple",
+        "p": 0.6353,
+        "cuota_justa": 1.59,
+        "cuota_segura": 1.77,
+        "acierto_hist": 62.9,
+        "n_hist": 224,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_over7.5+visit_remates_puerta_over2.5",
+        "etiqueta": "V Remates Over 7.5 + V Remates a puerta Over 2.5",
+        "tipo": "COMBINADA",
+        "p": 0.7748,
+        "cuota_justa": 1.35,
+        "cuota_segura": 1.49,
+        "acierto_hist": 74.1,
+        "n_hist": 185,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over9.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 9.5",
+        "tipo": "COMBINADA",
+        "p": 0.7879,
+        "cuota_justa": 1.27,
+        "cuota_segura": 1.39,
+        "acierto_hist": 78.5,
+        "n_hist": 181,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_puerta_over3.5+over15",
+        "etiqueta": "L Remates a puerta Over 3.5 + Over 1.5",
+        "tipo": "COMBINADA",
+        "p": 0.6976,
+        "cuota_justa": 1.49,
+        "cuota_segura": 1.66,
+        "acierto_hist": 67.2,
+        "n_hist": 180,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over9.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 9.5",
+        "tipo": "COMBINADA",
+        "p": 0.6227,
+        "cuota_justa": 1.65,
+        "cuota_segura": 1.88,
+        "acierto_hist": 60.6,
+        "n_hist": 175,
+        "cotizada": true
+      },
+      {
+        "mercado": "do1x+over15",
+        "etiqueta": "DO L o Empate + Over 1.5",
+        "tipo": "COMBINADA",
+        "p": 0.6363,
+        "cuota_justa": 1.63,
+        "cuota_segura": 1.86,
+        "acierto_hist": 61.3,
+        "n_hist": 173,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_visit+visit_remates_puerta_over2.5",
+        "etiqueta": "Over 0.5 V + V Remates a puerta Over 2.5",
+        "tipo": "COMBINADA",
+        "p": 0.5959,
+        "cuota_justa": 1.78,
+        "cuota_segura": 2.06,
+        "acierto_hist": 56.1,
+        "n_hist": 173,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+hcp2_local",
+        "etiqueta": "Over 1.5 + HCP +2 L",
+        "tipo": "COMBINADA",
+        "p": 0.7097,
+        "cuota_justa": 1.34,
+        "cuota_segura": 1.47,
+        "acierto_hist": 74.9,
+        "n_hist": 171,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_over9.5+visit_remates_puerta_over3.5",
+        "etiqueta": "V Remates Over 9.5 + V Remates a puerta Over 3.5",
+        "tipo": "COMBINADA",
+        "p": 0.5176,
+        "cuota_justa": 1.93,
+        "cuota_segura": 2.26,
+        "acierto_hist": 51.8,
+        "n_hist": 164,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_puerta_over3.5",
+        "etiqueta": "Genoa Remates a puerta Over 3.5",
+        "tipo": "por equipo",
+        "p": 0.6017,
+        "cuota_justa": 1.59,
+        "cuota_segura": 1.81,
+        "acierto_hist": 63.0,
+        "n_hist": 162,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over10.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 10.5",
+        "tipo": "COMBINADA",
+        "p": 0.5667,
+        "cuota_justa": 1.77,
+        "cuota_segura": 2.05,
+        "acierto_hist": 56.5,
+        "n_hist": 161,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over3.5+visit_remates_over7.5",
+        "etiqueta": "V Corners Over 3.5 + V Remates Over 7.5",
+        "tipo": "COMBINADA",
+        "p": 0.6042,
+        "cuota_justa": 1.62,
+        "cuota_segura": 1.85,
+        "acierto_hist": 61.9,
+        "n_hist": 160,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_remates_over7.5+visit_remates_puerta_over3.5",
+        "etiqueta": "V Remates Over 7.5 + V Remates a puerta Over 3.5",
+        "tipo": "COMBINADA",
+        "p": 0.6096,
+        "cuota_justa": 1.59,
+        "cuota_segura": 1.81,
+        "acierto_hist": 63.1,
+        "n_hist": 157,
+        "cotizada": false
+      }
+    ],
+    "combinadas_extra": [
+      {
+        "mercado": "local_remates_over10.5+local_remates_puerta_over2.5",
+        "etiqueta": "L Remates Over 10.5 + L Remates a puerta Over 2.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 84.5,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_puerta_over2.5+over05_local",
+        "etiqueta": "L Remates a puerta Over 2.5 + Over 0.5 L",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 84.1,
+        "lift": null,
+        "cuota": 1.2,
+        "ev_pct": 0.9,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over10.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 10.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 82.7,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over8.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 8.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 80.8,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over7.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 7.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 80.7,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_over9.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Remates Over 9.5 + L Remates a puerta Over 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 80.5,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "do1x+local_remates_puerta_over2.5",
+        "etiqueta": "DO L o Empate + L Remates a puerta Over 2.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 79.8,
+        "lift": null,
+        "cuota": 1.32,
+        "ev_pct": 5.3,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over11.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 11.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 79.6,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_over10.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Remates Over 10.5 + L Remates a puerta Over 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 76.9,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_puerta_over3.5+over05_local",
+        "etiqueta": "L Remates a puerta Over 3.5 + Over 0.5 L",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 76.1,
+        "lift": null,
+        "cuota": 1.32,
+        "ev_pct": 0.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over10.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 10.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 75.6,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "over15+local_remates_puerta_over2.5",
+        "etiqueta": "Over 1.5 + L Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 75.5,
+        "lift": null,
+        "cuota": 1.28,
+        "ev_pct": -3.3,
+        "cotizada": true
+      },
+      {
+        "mercado": "under45+hcp3_visit",
+        "etiqueta": "Under 4.5 + HCP +3 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 74.7,
+        "lift": null,
+        "cuota": 1.29,
+        "ev_pct": -3.6,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over12.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 12.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 74.7,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_over11.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Remates Over 11.5 + L Remates a puerta Over 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 73.7,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over7.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 7.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 73.6,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over11.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 11.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 72.4,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates a puerta Over 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 71.6,
+        "lift": null,
+        "cuota": 1.4,
+        "ev_pct": 0.3,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_over8.5+visit_remates_puerta_over2.5",
+        "etiqueta": "V Remates Over 8.5 + V Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 71.5,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_remates_puerta_over2.5+over05_local",
+        "etiqueta": "V Remates a puerta Over 2.5 + Over 0.5 L",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 71.5,
+        "lift": null,
+        "cuota": 1.47,
+        "ev_pct": 5.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_visit+local_remates_puerta_over2.5",
+        "etiqueta": "Over 0.5 V + L Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 70.2,
+        "lift": null,
+        "cuota": 1.5,
+        "ev_pct": 5.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_over12.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Remates Over 12.5 + L Remates a puerta Over 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 69.4,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over12.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 12.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 69.2,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "do1x+visit_remates_puerta_over2.5",
+        "etiqueta": "DO L o Empate + V Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 68.9,
+        "lift": null,
+        "cuota": 1.7,
+        "ev_pct": 17.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_local+hcp3_visit",
+        "etiqueta": "Over 0.5 L + HCP +3 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 68.8,
+        "lift": null,
+        "cuota": 1.34,
+        "ev_pct": -7.8,
+        "cotizada": true
+      },
+      {
+        "mercado": "under45+over05_local",
+        "etiqueta": "Under 4.5 + Over 0.5 L",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 68.2,
+        "lift": null,
+        "cuota": 1.42,
+        "ev_pct": -3.2,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over8.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 8.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 67.7,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "under45+do1x",
+        "etiqueta": "Under 4.5 + DO L o Empate",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 66.7,
+        "lift": null,
+        "cuota": 1.5,
+        "ev_pct": -0.0,
+        "cotizada": true
+      },
+      {
+        "mercado": "do1x+under45",
+        "etiqueta": "DO L o Empate + Under 4.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 66.7,
+        "lift": null,
+        "cuota": 1.5,
+        "ev_pct": -0.0,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_over9.5+visit_remates_puerta_over2.5",
+        "etiqueta": "V Remates Over 9.5 + V Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 66.5,
+        "lift": null,
+        "cuota": 1.42,
+        "ev_pct": -5.5,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+visit_remates_puerta_over2.5",
+        "etiqueta": "Over 1.5 + V Remates a puerta Over 2.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 65.9,
+        "lift": null,
+        "cuota": 1.5,
+        "ev_pct": -1.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over4.5+local_remates_over9.5",
+        "etiqueta": "L Corners Over 4.5 + L Remates Over 9.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 65.6,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_over10.5+local_remates_puerta_over4.5",
+        "etiqueta": "L Remates Over 10.5 + L Remates a puerta Over 4.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 64.5,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over13.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 13.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 63.9,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "over15+do1x",
+        "etiqueta": "Over 1.5 + DO L o Empate",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 63.6,
+        "lift": null,
+        "cuota": 1.55,
+        "ev_pct": -1.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over4.5+local_remates_over10.5",
+        "etiqueta": "L Corners Over 4.5 + L Remates Over 10.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 62.7,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "under35+hcp3_visit",
+        "etiqueta": "Under 3.5 + HCP +3 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 61.5,
+        "lift": null,
+        "cuota": 1.57,
+        "ev_pct": -3.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_over8.5+visit_remates_puerta_over3.5",
+        "etiqueta": "V Remates Over 8.5 + V Remates a puerta Over 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 61.3,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_remates_over10.5+visit_remates_puerta_over2.5",
+        "etiqueta": "V Remates Over 10.5 + V Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 60.8,
+        "lift": null,
+        "cuota": 1.55,
+        "ev_pct": -5.8,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over4.5+local_remates_over11.5",
+        "etiqueta": "L Corners Over 4.5 + L Remates Over 11.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 60.3,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_remates_puerta_over3.5+over05_local",
+        "etiqueta": "V Remates a puerta Over 3.5 + Over 0.5 L",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 59.3,
+        "lift": null,
+        "cuota": 1.95,
+        "ev_pct": 15.6,
+        "cotizada": true
+      },
+      {
+        "mercado": "under45+hcp2_visit",
+        "etiqueta": "Under 4.5 + HCP +2 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 58.7,
+        "lift": null,
+        "cuota": 1.6,
+        "ev_pct": -6.0,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_visit+hcp3_visit",
+        "etiqueta": "Over 0.5 V + HCP +3 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 58.3,
+        "lift": null,
+        "cuota": 1.52,
+        "ev_pct": -11.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over4.5+local_remates_over12.5",
+        "etiqueta": "L Corners Over 4.5 + L Remates Over 12.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 58.3,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_puerta_over4.5+over15",
+        "etiqueta": "L Remates a puerta Over 4.5 + Over 1.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 58.1,
+        "lift": null,
+        "cuota": 1.65,
+        "ev_pct": -4.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_visit+local_remates_puerta_over3.5",
+        "etiqueta": "Over 0.5 V + L Remates a puerta Over 3.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 58.1,
+        "lift": null,
+        "cuota": 1.67,
+        "ev_pct": -3.0,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+over05_visit",
+        "etiqueta": "Over 1.5 + Over 0.5 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 57.8,
+        "lift": null,
+        "cuota": 1.53,
+        "ev_pct": -11.5,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over3.5+visit_remates_over8.5",
+        "etiqueta": "V Corners Over 3.5 + V Remates Over 8.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 53.8,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "over25+local_remates_puerta_over2.5",
+        "etiqueta": "Over 2.5 + L Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 53.5,
+        "lift": null,
+        "cuota": 1.72,
+        "ev_pct": -8.0,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35+do1x",
+        "etiqueta": "Under 3.5 + DO L o Empate",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 52.7,
+        "lift": null,
+        "cuota": 1.88,
+        "ev_pct": -1.0,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35+over05_local",
+        "etiqueta": "Under 3.5 + Over 0.5 L",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 52.4,
+        "lift": null,
+        "cuota": 1.85,
+        "ev_pct": -3.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_puerta_over3.5+over15",
+        "etiqueta": "V Remates a puerta Over 3.5 + Over 1.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 52.1,
+        "lift": null,
+        "cuota": 1.95,
+        "ev_pct": 1.6,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_over10.5+visit_remates_puerta_over3.5",
+        "etiqueta": "V Remates Over 10.5 + V Remates a puerta Over 3.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 51.5,
+        "lift": null,
+        "cuota": 1.95,
+        "ev_pct": 0.5,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_local+hcp2_visit",
+        "etiqueta": "Over 0.5 L + HCP +2 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 51.2,
+        "lift": null,
+        "cuota": 1.72,
+        "ev_pct": -11.9,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over3.5+visit_remates_over9.5",
+        "etiqueta": "V Corners Over 3.5 + V Remates Over 9.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 51.1,
+        "lift": null,
+        "cuota": 1.85,
+        "ev_pct": -5.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_visit+hcp2_visit",
+        "etiqueta": "Over 0.5 V + HCP +2 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 50.5,
+        "lift": null,
+        "cuota": 1.72,
+        "ev_pct": -13.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over11.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 11.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 50.3,
+        "lift": null,
+        "cuota": 1.78,
+        "ev_pct": -10.4,
+        "cotizada": true
+      }
+    ],
+    "remates_total": {
+      "mu_local": 17.195,
+      "mu_visit": 13.055,
+      "mu_total": 30.25,
+      "k_total": 0.0116,
+      "items": [
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 26.5,
+          "etiqueta": "Remates totales Over 26.5",
+          "prob": 71.1,
+          "cuota_justa": 1.41,
+          "cuota": 1.32,
+          "cotizada": true,
+          "ev_pct": -6.1
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 26.5,
+          "etiqueta": "Remates totales Under 26.5",
+          "prob": 28.9,
+          "cuota_justa": 3.47,
+          "cuota": 3.2,
+          "cotizada": true,
+          "ev_pct": -7.5
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 27.5,
+          "etiqueta": "Remates totales Over 27.5",
+          "prob": 65.3,
+          "cuota_justa": 1.53,
+          "cuota": 1.44,
+          "cotizada": true,
+          "ev_pct": -6.0
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 27.5,
+          "etiqueta": "Remates totales Under 27.5",
+          "prob": 34.7,
+          "cuota_justa": 2.88,
+          "cuota": 2.67,
+          "cotizada": true,
+          "ev_pct": -7.4
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 28.5,
+          "etiqueta": "Remates totales Over 28.5",
+          "prob": 59.2,
+          "cuota_justa": 1.69,
+          "cuota": 1.6,
+          "cotizada": true,
+          "ev_pct": -5.3
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 28.5,
+          "etiqueta": "Remates totales Under 28.5",
+          "prob": 40.8,
+          "cuota_justa": 2.45,
+          "cuota": 2.27,
+          "cotizada": true,
+          "ev_pct": -7.4
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 29.5,
+          "etiqueta": "Remates totales Over 29.5",
+          "prob": 52.9,
+          "cuota_justa": 1.89,
+          "cuota": 1.8,
+          "cotizada": true,
+          "ev_pct": -4.8
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 29.5,
+          "etiqueta": "Remates totales Under 29.5",
+          "prob": 47.1,
+          "cuota_justa": 2.12,
+          "cuota": 1.95,
+          "cotizada": true,
+          "ev_pct": -8.2
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 30.5,
+          "etiqueta": "Remates totales Over 30.5",
+          "prob": 46.7,
+          "cuota_justa": 2.14,
+          "cuota": 2.05,
+          "cotizada": true,
+          "ev_pct": -4.3
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 30.5,
+          "etiqueta": "Remates totales Under 30.5",
+          "prob": 53.3,
+          "cuota_justa": 1.88,
+          "cuota": 1.72,
+          "cotizada": true,
+          "ev_pct": -8.3
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 31.5,
+          "etiqueta": "Remates totales Over 31.5",
+          "prob": 40.6,
+          "cuota_justa": 2.46,
+          "cuota": 2.4,
+          "cotizada": true,
+          "ev_pct": -2.6
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 31.5,
+          "etiqueta": "Remates totales Under 31.5",
+          "prob": 59.4,
+          "cuota_justa": 1.68,
+          "cuota": 1.53,
+          "cotizada": true,
+          "ev_pct": -9.1
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 32.5,
+          "etiqueta": "Remates totales Over 32.5",
+          "prob": 34.8,
+          "cuota_justa": 2.87,
+          "cuota": 2.8,
+          "cotizada": true,
+          "ev_pct": -2.6
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 32.5,
+          "etiqueta": "Remates totales Under 32.5",
+          "prob": 65.2,
+          "cuota_justa": 1.53,
+          "cuota": 1.4,
+          "cotizada": true,
+          "ev_pct": -8.7
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 33.5,
+          "etiqueta": "Remates totales Over 33.5",
+          "prob": 29.4,
+          "cuota_justa": 3.4,
+          "cuota": 3.35,
+          "cotizada": true,
+          "ev_pct": -1.5
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 33.5,
+          "etiqueta": "Remates totales Under 33.5",
+          "prob": 70.6,
+          "cuota_justa": 1.42,
+          "cuota": 1.3,
+          "cotizada": true,
+          "ev_pct": -8.2
+        }
+      ]
+    },
+    "puerta_total": {
+      "mu_local": 5.943,
+      "mu_visit": 4.246,
+      "mu_total": 10.189,
+      "k_total": 0.0054,
+      "items": [
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 8.5,
+          "etiqueta": "Remates a puerta totales Over 8.5",
+          "prob": 68.2,
+          "cuota_justa": 1.47,
+          "cuota": 1.57,
+          "cotizada": true,
+          "ev_pct": 7.1
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 8.5,
+          "etiqueta": "Remates a puerta totales Under 8.5",
+          "prob": 31.8,
+          "cuota_justa": 3.14,
+          "cuota": 2.32,
+          "cotizada": true,
+          "ev_pct": -26.2
+        },
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 9.5,
+          "etiqueta": "Remates a puerta totales Over 9.5",
+          "prob": 56.2,
+          "cuota_justa": 1.78,
+          "cuota": 1.95,
+          "cotizada": true,
+          "ev_pct": 9.6
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 9.5,
+          "etiqueta": "Remates a puerta totales Under 9.5",
+          "prob": 43.8,
+          "cuota_justa": 2.28,
+          "cuota": 1.8,
+          "cotizada": true,
+          "ev_pct": -21.2
+        },
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 10.5,
+          "etiqueta": "Remates a puerta totales Over 10.5",
+          "prob": 44.0,
+          "cuota_justa": 2.27,
+          "cuota": 2.55,
+          "cotizada": true,
+          "ev_pct": 12.2
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 10.5,
+          "etiqueta": "Remates a puerta totales Under 10.5",
+          "prob": 56.0,
+          "cuota_justa": 1.79,
+          "cuota": 1.47,
+          "cotizada": true,
+          "ev_pct": -17.7
+        },
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 11.5,
+          "etiqueta": "Remates a puerta totales Over 11.5",
+          "prob": 32.7,
+          "cuota_justa": 3.05,
+          "cuota": 3.4,
+          "cotizada": true,
+          "ev_pct": 11.2
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 11.5,
+          "etiqueta": "Remates a puerta totales Under 11.5",
+          "prob": 67.3,
+          "cuota_justa": 1.49,
+          "cuota": 1.29,
+          "cotizada": true,
+          "ev_pct": -13.2
+        }
+      ]
+    },
+    "stats_extra": {
+      "fuente": "sofascore",
+      "datos_hasta": "2026-12-13",
+      "n_local": 12,
+      "n_visit": 12,
+      "mu": {
+        "faltas": {
+          "local": {
+            "mu": 10.491,
+            "k": 0.005
+          },
+          "visit": {
+            "mu": 9.242,
+            "k": 0.005
+          },
+          "total": {
+            "mu": 19.733,
+            "k": 0.00251
+          }
+        },
+        "offsides": {
+          "local": {
+            "mu": 1.691,
+            "k": 0.098
+          },
+          "visit": {
+            "mu": 1.954,
+            "k": 0.098
+          },
+          "total": {
+            "mu": 3.646,
+            "k": 0.04925
+          }
+        },
+        "saques_meta": {
+          "local": {
+            "mu": 8.607,
+            "k": 0.048
+          },
+          "visit": {
+            "mu": 8.14,
+            "k": 0.048
+          },
+          "total": {
+            "mu": 16.747,
+            "k": 0.02402
+          }
+        },
+        "saques_banda": {
+          "local": {
+            "mu": 18.98,
+            "k": 0.023
+          },
+          "visit": {
+            "mu": 18.402,
+            "k": 0.023
+          },
+          "total": {
+            "mu": 37.382,
+            "k": 0.0115
+          }
+        },
+        "tackles": {
+          "local": {
+            "mu": 15.291,
+            "k": 0.029
+          },
+          "visit": {
+            "mu": 17.646,
+            "k": 0.029
+          },
+          "total": {
+            "mu": 32.936,
+            "k": 0.01457
+          }
+        },
+        "pases": {
+          "local": {
+            "mu": 528.32,
+            "k": 0.037
+          },
+          "visit": {
+            "mu": 378.523,
+            "k": 0.037
+          },
+          "total": {
+            "mu": 906.843,
+            "k": 0.019
+          }
+        },
+        "palo": {
+          "local": {
+            "mu": 0.368,
+            "k": 0.001
+          },
+          "visit": {
+            "mu": 0.368,
+            "k": 0.001
+          },
+          "total": {
+            "mu": 0.736,
+            "k": 0.0005
+          }
+        }
+      },
+      "items": [
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 21.5,
+          "cuota": 1.8,
+          "prob": 33.6,
+          "cuota_justa": 2.97,
+          "ev_pct": -39.5
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 21.5,
+          "cuota": 1.95,
+          "prob": 66.4,
+          "cuota_justa": 1.51,
+          "ev_pct": 29.4
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 11.5,
+          "cuota": 1.93,
+          "prob": 36.2,
+          "cuota_justa": 2.76,
+          "ev_pct": -30.2
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 11.5,
+          "cuota": 1.8,
+          "prob": 63.8,
+          "cuota_justa": 1.57,
+          "ev_pct": 14.9
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 10.5,
+          "cuota": 1.95,
+          "prob": 32.5,
+          "cuota_justa": 3.08,
+          "ev_pct": -36.6
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 10.5,
+          "cuota": 1.8,
+          "prob": 67.5,
+          "cuota_justa": 1.48,
+          "ev_pct": 21.5
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 1.5,
+          "cuota": 1.13,
+          "prob": 85.7,
+          "cuota_justa": 1.17,
+          "ev_pct": -3.2
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 1.5,
+          "cuota": 5.4,
+          "prob": 14.3,
+          "cuota_justa": 6.99,
+          "ev_pct": -22.7
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 2.5,
+          "cuota": 1.42,
+          "prob": 68.2,
+          "cuota_justa": 1.47,
+          "ev_pct": -3.2
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 2.5,
+          "cuota": 2.77,
+          "prob": 31.8,
+          "cuota_justa": 3.14,
+          "ev_pct": -11.8
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 3.5,
+          "cuota": 2.0,
+          "prob": 48.3,
+          "cuota_justa": 2.07,
+          "ev_pct": -3.3
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 3.5,
+          "cuota": 1.75,
+          "prob": 51.7,
+          "cuota_justa": 1.94,
+          "ev_pct": -9.6
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 4.5,
+          "cuota": 3.15,
+          "prob": 30.7,
+          "cuota_justa": 3.25,
+          "ev_pct": -3.2
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 4.5,
+          "cuota": 1.33,
+          "prob": 69.3,
+          "cuota_justa": 1.44,
+          "ev_pct": -7.9
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 5.5,
+          "cuota": 5.2,
+          "prob": 17.7,
+          "cuota_justa": 5.65,
+          "ev_pct": -7.9
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 5.5,
+          "cuota": 1.14,
+          "prob": 82.3,
+          "cuota_justa": 1.22,
+          "ev_pct": -6.2
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 0.5,
+          "cuota": 1.18,
+          "prob": 79.1,
+          "cuota_justa": 1.26,
+          "ev_pct": -6.7
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 0.5,
+          "cuota": 4.5,
+          "prob": 20.9,
+          "cuota_justa": 4.78,
+          "ev_pct": -5.9
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 1.5,
+          "cuota": 1.8,
+          "prob": 48.7,
+          "cuota_justa": 2.05,
+          "ev_pct": -12.3
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 1.5,
+          "cuota": 1.95,
+          "prob": 51.3,
+          "cuota_justa": 1.95,
+          "ev_pct": -0.0
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 2.5,
+          "cuota": 3.35,
+          "prob": 24.6,
+          "cuota_justa": 4.07,
+          "ev_pct": -17.7
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 2.5,
+          "cuota": 1.3,
+          "prob": 75.4,
+          "cuota_justa": 1.33,
+          "ev_pct": -2.0
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 0.5,
+          "cuota": 1.18,
+          "prob": 83.3,
+          "cuota_justa": 1.2,
+          "ev_pct": -1.7
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 0.5,
+          "cuota": 4.5,
+          "prob": 16.7,
+          "cuota_justa": 5.98,
+          "ev_pct": -24.7
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 1.5,
+          "cuota": 1.8,
+          "prob": 55.8,
+          "cuota_justa": 1.79,
+          "ev_pct": 0.5
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 1.5,
+          "cuota": 1.95,
+          "prob": 44.2,
+          "cuota_justa": 2.26,
+          "ev_pct": -13.9
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 2.5,
+          "cuota": 3.35,
+          "prob": 31.1,
+          "cuota_justa": 3.21,
+          "ev_pct": 4.3
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 2.5,
+          "cuota": 1.3,
+          "prob": 68.9,
+          "cuota_justa": 1.45,
+          "ev_pct": -10.5
+        },
+        {
+          "estadistica": "palo",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 0.5,
+          "cuota": 1.9,
+          "prob": 52.1,
+          "cuota_justa": 1.92,
+          "ev_pct": -1.0
+        },
+        {
+          "estadistica": "palo",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 0.5,
+          "cuota": 1.85,
+          "prob": 47.9,
+          "cuota_justa": 2.09,
+          "ev_pct": -11.4
+        },
+        {
+          "estadistica": "palo",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 1.5,
+          "cuota": 4.0,
+          "prob": 16.8,
+          "cuota_justa": 5.94,
+          "ev_pct": -32.6
+        },
+        {
+          "estadistica": "palo",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 1.5,
+          "cuota": 1.15,
+          "prob": 83.2,
+          "cuota_justa": 1.2,
+          "ev_pct": -4.4
+        }
+      ],
+      "estilo": {
+        "tackles": {
+          "local": {
+            "mu": 15.747,
+            "k": 0.02481
+          },
+          "visit": {
+            "mu": 18.173,
+            "k": 0.02481
+          },
+          "total": {
+            "mu": 33.92,
+            "k": 0.01247
+          },
+          "factor": {
+            "local": 1.0299,
+            "visit": 1.0299
+          }
+        },
+        "saques_meta": {
+          "local": {
+            "mu": 7.157,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 9.742,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 16.899,
+            "k": 0.021
+          },
+          "factor": {
+            "local": 0.8316,
+            "visit": 1.1968
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "371",
+    "fecha": "2026-12-14",
+    "jornada": 15,
+    "hora": "14:45",
+    "liga": "I1",
+    "partido": "Juventus vs Monza",
+    "lambda_forma_l": 1.985,
+    "lambda_forma_v": 1.0976,
+    "lambda_reg_l": 2.1232,
+    "lambda_reg_v": 0.6729,
+    "lambda_base_l": 2.0817,
+    "lambda_base_v": 0.8003,
+    "lambda_final_l": 2.2098,
+    "lambda_final_v": 0.6722,
+    "lambda_corners": 9.693,
+    "ratio": 3.287414459982148,
+    "visit_dominante": "False",
+    "confianza": "MEDIA",
+    "puesto": {
+      "local": 7,
+      "visit": 14
+    },
+    "notas": "",
+    "resultado_partido": null,
+    "goles_esperados": "2.88",
+    "apuestas": [
+      {
+        "tipo": "PICK",
+        "mercado": "do1x",
+        "linea": null,
+        "etiqueta": "DO Juventus o Empate",
+        "cuota": 1.11,
+        "prob": 92.5,
+        "ev_pct": 2.7,
+        "estado": "PENDIENTE",
+        "pl": null
+      },
+      {
+        "tipo": "COMBO",
+        "mercado": "under45+over05_local",
+        "etiqueta": "Under 4.5 + Over 0.5 L",
+        "cuota": 1.34,
+        "prob": 72.5,
+        "ev_pct": -2.8,
+        "estado": "PENDIENTE",
+        "pl": null,
+        "patas": [
+          "under45",
+          "over05_local"
+        ],
+        "promovida_combinada": true,
+        "nivel_cruce": "justa",
+        "cuota_justa": 1.34,
+        "cuota_segura": 1.49,
+        "acierto_hist": 74.5,
+        "n_hist": 157
+      }
+    ],
+    "watchlist": [
+      {
+        "mercado": "victoria_local",
+        "linea": null,
+        "etiqueta": "Victoria Juventus",
+        "cuota": 1.4,
+        "prob": 72.6,
+        "ev_pct": 1.6,
+        "regla_1x2_no_pick": true
+      },
+      {
+        "mercado": "empate",
+        "linea": null,
+        "etiqueta": "Empate",
+        "cuota": 4.8,
+        "prob": 18.9,
+        "ev_pct": -9.3
+      },
+      {
+        "mercado": "victoria_visit",
+        "linea": null,
+        "etiqueta": "Victoria Monza",
+        "cuota": 7.6,
+        "prob": 7.5,
+        "ev_pct": -43.0
+      },
+      {
+        "mercado": "dox2",
+        "linea": null,
+        "etiqueta": "DO Empate o Monza",
+        "cuota": 3.0,
+        "prob": 27.4,
+        "ev_pct": -17.8
+      },
+      {
+        "mercado": "over15",
+        "linea": null,
+        "etiqueta": "Over 1.5",
+        "cuota": 1.24,
+        "prob": 79.7,
+        "ev_pct": -1.2,
+        "cuota_justa": 1.29,
+        "cuota_segura": 1.35,
+        "acierto_hist": 77.7,
+        "n_hist": 556
+      },
+      {
+        "mercado": "over25",
+        "linea": null,
+        "etiqueta": "Over 2.5",
+        "cuota": 1.7,
+        "prob": 55.7,
+        "ev_pct": -5.3,
+        "cuota_justa": 1.82,
+        "cuota_segura": 2.0,
+        "acierto_hist": 55.1,
+        "n_hist": 354
+      },
+      {
+        "mercado": "under25",
+        "linea": null,
+        "etiqueta": "Under 2.5",
+        "cuota": 2.15,
+        "prob": 44.3,
+        "ev_pct": -4.8
+      },
+      {
+        "mercado": "over35",
+        "linea": null,
+        "etiqueta": "Over 3.5",
+        "cuota": 2.72,
+        "prob": 32.6,
+        "ev_pct": -11.3
+      },
+      {
+        "mercado": "under35",
+        "linea": null,
+        "etiqueta": "Under 3.5",
+        "cuota": 1.47,
+        "prob": 67.4,
+        "ev_pct": -0.9,
+        "cuota_justa": 1.51,
+        "cuota_segura": 1.64,
+        "acierto_hist": 66.3,
+        "n_hist": 341
+      },
+      {
+        "mercado": "under45",
+        "linea": null,
+        "etiqueta": "Under 4.5",
+        "cuota": 1.19,
+        "prob": 83.5,
+        "ev_pct": -0.6
+      },
+      {
+        "mercado": "btts",
+        "linea": null,
+        "etiqueta": "BTTS",
+        "cuota": 1.93,
+        "prob": 50.6,
+        "ev_pct": -2.3
+      },
+      {
+        "mercado": "over05_local",
+        "linea": null,
+        "etiqueta": "Over 0.5 Juventus",
+        "cuota": 1.1,
+        "prob": 90.8,
+        "ev_pct": -0.1
+      },
+      {
+        "mercado": "over05_visit",
+        "linea": null,
+        "etiqueta": "Over 0.5 Monza",
+        "cuota": 1.75,
+        "prob": 48.9,
+        "ev_pct": -14.4
+      },
+      {
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Monza",
+        "cuota": 1.75,
+        "prob": 51.6,
+        "ev_pct": -9.7
+      },
+      {
+        "mercado": "hcp3_des",
+        "linea": null,
+        "etiqueta": "HCP +3 Monza",
+        "cuota": 1.28,
+        "prob": 73.4,
+        "ev_pct": -6.0
+      },
+      {
+        "mercado": "corners65",
+        "linea": null,
+        "etiqueta": "Over 6.5 corners",
+        "cuota": 1.11,
+        "prob": 82.8,
+        "ev_pct": -8.1
+      },
+      {
+        "mercado": "corners75",
+        "linea": null,
+        "etiqueta": "Over 7.5 corners",
+        "cuota": 1.22,
+        "prob": 72.6,
+        "ev_pct": -11.4
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 3.5,
+        "etiqueta": "Juventus Remates a puerta Over 3.5",
+        "cuota": 1.12,
+        "prob": 84.3,
+        "ev_pct": -5.6,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 84.5,
+        "ev_ml": -5.3,
+        "prob_m3": 87.8,
+        "ev_m3": -1.7
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 1.5,
+        "etiqueta": "Monza Remates a puerta Over 1.5",
+        "cuota": 1.25,
+        "prob": 83.7,
+        "ev_pct": 4.6,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 76.5,
+        "ev_ml": -4.4,
+        "prob_m3": 77.5,
+        "ev_m3": -3.1
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 3.5,
+        "etiqueta": "Juventus Corners equipo Over 3.5",
+        "cuota": 1.07,
+        "prob": 80.2,
+        "ev_pct": -14.2,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 84.0,
+        "ev_ml": -10.2,
+        "prob_m3": 84.3,
+        "ev_m3": -9.8
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 4.5,
+        "etiqueta": "Juventus Remates a puerta Over 4.5",
+        "cuota": 1.27,
+        "prob": 71.6,
+        "ev_pct": -9.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 71.9,
+        "ev_ml": -8.7,
+        "prob_m3": 76.9,
+        "ev_m3": -2.4
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 7.5,
+        "etiqueta": "Monza Remates Over 7.5",
+        "cuota": 1.29,
+        "prob": 69.4,
+        "ev_pct": -10.5,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 62.0,
+        "ev_ml": -20.1,
+        "prob_m3": 64.2,
+        "ev_m3": -17.2
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 4.5,
+        "etiqueta": "Juventus Corners equipo Over 4.5",
+        "cuota": 1.18,
+        "prob": 67.9,
+        "ev_pct": -19.9,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 73.1,
+        "ev_ml": -13.7,
+        "prob_m3": 73.5,
+        "ev_m3": -13.2
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 2.5,
+        "etiqueta": "Monza Remates a puerta Over 2.5",
+        "cuota": 1.75,
+        "prob": 64.2,
+        "ev_pct": 12.3,
+        "tipo": "POR_EQUIPO",
+        "cuota_justa": 1.55,
+        "cuota_segura": 1.73,
+        "acierto_hist": 64.3,
+        "n_hist": 227,
+        "prob_ml": 53.3,
+        "ev_ml": -6.8,
+        "prob_m3": 54.7,
+        "ev_m3": -4.2
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 2.5,
+        "etiqueta": "Monza Corners equipo Over 2.5",
+        "cuota": 1.57,
+        "prob": 63.5,
+        "ev_pct": -0.3,
+        "tipo": "POR_EQUIPO",
+        "cuota_justa": 1.61,
+        "cuota_segura": 1.84,
+        "acierto_hist": 62.1,
+        "n_hist": 161,
+        "prob_ml": 59.8,
+        "ev_ml": -6.2,
+        "prob_m3": 60.4,
+        "ev_m3": -5.2
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 8.5,
+        "etiqueta": "Monza Remates Over 8.5",
+        "cuota": 1.52,
+        "prob": 58.7,
+        "ev_pct": -10.8,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 50.5,
+        "ev_ml": -23.2,
+        "prob_m3": 52.9,
+        "ev_m3": -19.5
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 5.5,
+        "etiqueta": "Juventus Remates a puerta Over 5.5",
+        "cuota": 1.57,
+        "prob": 56.7,
+        "ev_pct": -11.0,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 57.0,
+        "ev_ml": -10.4,
+        "prob_m3": 63.2,
+        "ev_m3": -0.8
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 5.5,
+        "etiqueta": "Juventus Corners equipo Over 5.5",
+        "cuota": 1.37,
+        "prob": 54.7,
+        "ev_pct": -25.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 60.8,
+        "ev_ml": -16.7,
+        "prob_m3": 61.3,
+        "ev_m3": -16.0
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 15.5,
+        "etiqueta": "Juventus Remates Over 15.5",
+        "cuota": 1.33,
+        "prob": 51.0,
+        "ev_pct": -32.2,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 60.7,
+        "ev_ml": -19.3,
+        "prob_m3": 60.8,
+        "ev_m3": -19.2
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 9.5,
+        "etiqueta": "Monza Remates Over 9.5",
+        "cuota": 1.88,
+        "prob": 48.0,
+        "ev_pct": -9.8,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 39.6,
+        "ev_ml": -25.5,
+        "prob_m3": 42.0,
+        "ev_m3": -21.0
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 3.5,
+        "etiqueta": "Monza Corners equipo Over 3.5",
+        "cuota": 2.4,
+        "prob": 44.2,
+        "ev_pct": 6.1,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 40.2,
+        "ev_ml": -3.5,
+        "prob_m3": 40.8,
+        "ev_m3": -2.0
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 16.5,
+        "etiqueta": "Juventus Remates Over 16.5",
+        "cuota": 1.5,
+        "prob": 43.6,
+        "ev_pct": -34.6,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 53.5,
+        "ev_ml": -19.7,
+        "prob_m3": 53.6,
+        "ev_m3": -19.6
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 3.5,
+        "etiqueta": "Monza Remates a puerta Over 3.5",
+        "cuota": 2.8,
+        "prob": 43.0,
+        "ev_pct": 20.4,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 31.8,
+        "ev_ml": -11.1,
+        "prob_m3": 33.1,
+        "ev_m3": -7.2
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 6.5,
+        "etiqueta": "Juventus Corners equipo Over 6.5",
+        "cuota": 1.7,
+        "prob": 41.9,
+        "ev_pct": -28.8,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 48.4,
+        "ev_ml": -17.8,
+        "prob_m3": 48.9,
+        "ev_m3": -16.9
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 6.5,
+        "etiqueta": "Juventus Remates a puerta Over 6.5",
+        "cuota": 2.05,
+        "prob": 41.7,
+        "ev_pct": -14.5,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 42.1,
+        "ev_ml": -13.7,
+        "prob_m3": 48.6,
+        "ev_m3": -0.4
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 10.5,
+        "etiqueta": "Monza Remates Over 10.5",
+        "cuota": 2.42,
+        "prob": 37.8,
+        "ev_pct": -8.5,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 29.9,
+        "ev_ml": -27.7,
+        "prob_m3": 32.1,
+        "ev_m3": -22.3
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 17.5,
+        "etiqueta": "Juventus Remates Over 17.5",
+        "cuota": 1.72,
+        "prob": 36.7,
+        "ev_pct": -36.9,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 46.5,
+        "ev_ml": -20.0,
+        "prob_m3": 46.6,
+        "ev_m3": -19.9
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 7.5,
+        "etiqueta": "Juventus Corners equipo Over 7.5",
+        "cuota": 2.27,
+        "prob": 30.7,
+        "ev_pct": -30.3,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 36.9,
+        "ev_ml": -16.3,
+        "prob_m3": 37.4,
+        "ev_m3": -15.1
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 18.5,
+        "etiqueta": "Juventus Remates Over 18.5",
+        "cuota": 2.05,
+        "prob": 30.3,
+        "ev_pct": -37.9,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 39.8,
+        "ev_ml": -18.5,
+        "prob_m3": 39.8,
+        "ev_m3": -18.3
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 11.5,
+        "etiqueta": "Monza Remates Over 11.5",
+        "cuota": 3.25,
+        "prob": 28.8,
+        "ev_pct": -6.4,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 21.7,
+        "ev_ml": -29.3,
+        "prob_m3": 23.7,
+        "ev_m3": -23.0
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 7.5,
+        "etiqueta": "Juventus Remates a puerta Over 7.5",
+        "cuota": 2.87,
+        "prob": 28.6,
+        "ev_pct": -17.9,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 29.0,
+        "ev_ml": -16.9,
+        "prob_m3": 35.0,
+        "ev_m3": 0.4
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 4.5,
+        "etiqueta": "Monza Corners equipo Over 4.5",
+        "cuota": 3.95,
+        "prob": 28.1,
+        "ev_pct": 11.0,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 24.6,
+        "ev_ml": -3.0,
+        "prob_m3": 25.1,
+        "ev_m3": -0.8
+      },
+      {
+        "mercado": "visit_remates_puerta",
+        "linea": 4.5,
+        "etiqueta": "Monza Remates a puerta Over 4.5",
+        "cuota": 4.8,
+        "prob": 25.3,
+        "ev_pct": 21.4,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 16.4,
+        "ev_ml": -21.1,
+        "prob_m3": 17.5,
+        "ev_m3": -16.2
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 19.5,
+        "etiqueta": "Juventus Remates Over 19.5",
+        "cuota": 2.5,
+        "prob": 24.6,
+        "ev_pct": -38.5,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 33.5,
+        "ev_ml": -16.3,
+        "prob_m3": 33.5,
+        "ev_m3": -16.1
+      },
+      {
+        "mercado": "local_corners_equipo",
+        "linea": 8.5,
+        "etiqueta": "Juventus Corners equipo Over 8.5",
+        "cuota": 3.15,
+        "prob": 21.6,
+        "ev_pct": -32.0,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 27.1,
+        "ev_ml": -14.8,
+        "prob_m3": 27.5,
+        "ev_m3": -13.2
+      },
+      {
+        "mercado": "visit_remates",
+        "linea": 12.5,
+        "etiqueta": "Monza Remates Over 12.5",
+        "cuota": 4.45,
+        "prob": 21.2,
+        "ev_pct": -5.7,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 15.3,
+        "ev_ml": -32.0,
+        "prob_m3": 16.9,
+        "ev_m3": -24.8
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 20.5,
+        "etiqueta": "Juventus Remates Over 20.5",
+        "cuota": 3.1,
+        "prob": 19.7,
+        "ev_pct": -38.9,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 27.8,
+        "ev_ml": -14.0,
+        "prob_m3": 27.8,
+        "ev_m3": -13.7
+      },
+      {
+        "mercado": "local_remates_puerta",
+        "linea": 8.5,
+        "etiqueta": "Juventus Remates a puerta Over 8.5",
+        "cuota": 4.2,
+        "prob": 18.4,
+        "ev_pct": -22.7,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 18.6,
+        "ev_ml": -21.8,
+        "prob_m3": 23.6,
+        "ev_m3": -0.9
+      },
+      {
+        "mercado": "visit_corners_equipo",
+        "linea": 5.5,
+        "etiqueta": "Monza Corners equipo Over 5.5",
+        "cuota": 6.7,
+        "prob": 16.5,
+        "ev_pct": 10.6,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 13.8,
+        "ev_ml": -7.4,
+        "prob_m3": 14.2,
+        "ev_m3": -4.7
+      },
+      {
+        "mercado": "local_remates",
+        "linea": 21.5,
+        "etiqueta": "Juventus Remates Over 21.5",
+        "cuota": 3.9,
+        "prob": 15.5,
+        "ev_pct": -39.5,
+        "tipo": "POR_EQUIPO",
+        "prob_ml": 22.7,
+        "ev_ml": -11.6,
+        "prob_m3": 22.7,
+        "ev_m3": -11.3
+      },
+      {
+        "mercado": "over15+under45",
+        "linea": null,
+        "etiqueta": "Over 1.5 + Under 4.5",
+        "cuota": 1.55,
+        "prob": 61.7,
+        "ev_pct": -4.3,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over15",
+          "under45"
+        ],
+        "lift": 0.947,
+        "cuota_justa": 1.59,
+        "cuota_segura": 1.64,
+        "acierto_hist": 62.9,
+        "n_hist": 3128
+      },
+      {
+        "mercado": "over25+over05_local",
+        "linea": null,
+        "etiqueta": "Over 2.5 + Over 0.5 L",
+        "cuota": 1.7,
+        "prob": 54.6,
+        "ev_pct": -7.1,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over25",
+          "over05_local"
+        ],
+        "lift": 1.192,
+        "cuota_justa": 1.95,
+        "cuota_segura": 2.1,
+        "acierto_hist": 51.4,
+        "n_hist": 802
+      },
+      {
+        "mercado": "do1x+hcp3_visit",
+        "linea": null,
+        "etiqueta": "DO L o Empate + HCP +3 V",
+        "cuota": 1.47,
+        "prob": 63.6,
+        "ev_pct": -6.6,
+        "tipo": "COMBINADA",
+        "patas": [
+          "do1x",
+          "hcp3_visit"
+        ],
+        "lift": 0.962,
+        "cuota_justa": 1.54,
+        "cuota_segura": 1.65,
+        "acierto_hist": 65.1,
+        "n_hist": 498
+      },
+      {
+        "mercado": "over15+visit_remates_puerta_over2.5",
+        "linea": null,
+        "etiqueta": "Over 1.5 + V Remates a puerta Over 2.5",
+        "cuota": 1.98,
+        "prob": 56.6,
+        "ev_pct": 12.1,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over15",
+          "visit_remates_puerta_over2.5"
+        ],
+        "lift": 1.075,
+        "cuota_justa": 1.73,
+        "cuota_segura": 1.92,
+        "acierto_hist": 57.7,
+        "n_hist": 310
+      },
+      {
+        "mercado": "over15+over05_local",
+        "linea": null,
+        "etiqueta": "Over 1.5 + Over 0.5 L",
+        "cuota": 1.26,
+        "prob": 76.6,
+        "ev_pct": -3.4,
+        "tipo": "COMBINADA",
+        "patas": [
+          "over15",
+          "over05_local"
+        ],
+        "lift": 1.158,
+        "cuota_justa": 1.27,
+        "cuota_segura": 1.39,
+        "acierto_hist": 78.6,
+        "n_hist": 182
+      },
+      {
+        "mercado": "do1x+under45",
+        "linea": null,
+        "etiqueta": "DO L o Empate + Under 4.5",
+        "cuota": 1.33,
+        "prob": 74.7,
+        "ev_pct": -0.7,
+        "tipo": "COMBINADA",
+        "patas": [
+          "do1x",
+          "under45"
+        ],
+        "lift": 1.021,
+        "cuota_justa": 1.4,
+        "cuota_segura": 1.57,
+        "acierto_hist": 71.2,
+        "n_hist": 153
+      }
+    ],
+    "mercados_snapshot": {
+      "victoria_local": 72.6,
+      "empate": 18.9,
+      "victoria_visit": 7.5,
+      "do1x": 92.5,
+      "dox2": 27.4,
+      "over15": 79.7,
+      "over25": 55.7,
+      "under25": 44.3,
+      "over35": 32.6,
+      "under35": 67.4,
+      "under45": 83.5,
+      "btts": 50.6,
+      "over05_local": 90.8,
+      "over05_visit": 48.9,
+      "hcp2_des": 51.6,
+      "hcp3_des": 73.4,
+      "corners65": 82.8,
+      "corners75": 72.6,
+      "local_remates_over7.5": 96.3,
+      "local_remates_over8.5": 93.7,
+      "local_remates_over9.5": 90.1,
+      "local_remates_over10.5": 85.4,
+      "local_remates_over11.5": 79.7,
+      "local_remates_over12.5": 73.2,
+      "local_remates_over13.5": 66.1,
+      "local_remates_over14.5": 58.6,
+      "local_remates_over15.5": 51.0,
+      "local_remates_over16.5": 43.6,
+      "local_remates_over17.5": 36.7,
+      "local_remates_over18.5": 30.3,
+      "local_remates_over19.5": 24.6,
+      "local_remates_over20.5": 19.7,
+      "local_remates_over21.5": 15.5,
+      "local_remates_over22.5": 12.0,
+      "local_remates_over23.5": 9.2,
+      "local_remates_over24.5": 6.9,
+      "local_remates_over25.5": 5.1,
+      "local_remates_over26.5": 3.8,
+      "local_remates_over27.5": 2.7,
+      "local_remates_puerta_over1.5": 97.9,
+      "local_remates_puerta_over2.5": 93.2,
+      "local_remates_puerta_over3.5": 84.3,
+      "local_remates_puerta_over4.5": 71.6,
+      "local_remates_puerta_over5.5": 56.7,
+      "local_remates_puerta_over6.5": 41.7,
+      "local_remates_puerta_over7.5": 28.6,
+      "local_remates_puerta_over8.5": 18.4,
+      "local_remates_puerta_over9.5": 11.0,
+      "local_remates_puerta_over10.5": 6.3,
+      "local_corners_equipo_over2.5": 90.0,
+      "local_corners_equipo_over3.5": 80.2,
+      "local_corners_equipo_over4.5": 67.9,
+      "local_corners_equipo_over5.5": 54.7,
+      "local_corners_equipo_over6.5": 41.9,
+      "local_corners_equipo_over7.5": 30.7,
+      "local_corners_equipo_over8.5": 21.6,
+      "local_corners_equipo_over9.5": 14.7,
+      "local_corners_equipo_over10.5": 9.6,
+      "visit_remates_over7.5": 69.4,
+      "visit_remates_over8.5": 58.7,
+      "visit_remates_over9.5": 48.0,
+      "visit_remates_over10.5": 37.8,
+      "visit_remates_over11.5": 28.8,
+      "visit_remates_over12.5": 21.2,
+      "visit_remates_over13.5": 15.2,
+      "visit_remates_over14.5": 10.5,
+      "visit_remates_over15.5": 7.1,
+      "visit_remates_over16.5": 4.7,
+      "visit_remates_over17.5": 3.0,
+      "visit_remates_over18.5": 1.9,
+      "visit_remates_over19.5": 1.2,
+      "visit_remates_over20.5": 0.7,
+      "visit_remates_over21.5": 0.4,
+      "visit_remates_over22.5": 0.2,
+      "visit_remates_over23.5": 0.1,
+      "visit_remates_over24.5": 0.1,
+      "visit_remates_over25.5": 0.0,
+      "visit_remates_over26.5": 0.0,
+      "visit_remates_over27.5": 0.0,
+      "visit_remates_puerta_over1.5": 83.7,
+      "visit_remates_puerta_over2.5": 64.2,
+      "visit_remates_puerta_over3.5": 43.0,
+      "visit_remates_puerta_over4.5": 25.3,
+      "visit_remates_puerta_over5.5": 13.2,
+      "visit_remates_puerta_over6.5": 6.2,
+      "visit_remates_puerta_over7.5": 2.7,
+      "visit_remates_puerta_over8.5": 1.1,
+      "visit_remates_puerta_over9.5": 0.4,
+      "visit_remates_puerta_over10.5": 0.1,
+      "visit_corners_equipo_over2.5": 63.5,
+      "visit_corners_equipo_over3.5": 44.2,
+      "visit_corners_equipo_over4.5": 28.1,
+      "visit_corners_equipo_over5.5": 16.5,
+      "visit_corners_equipo_over6.5": 9.0,
+      "visit_corners_equipo_over7.5": 4.7,
+      "visit_corners_equipo_over8.5": 2.3,
+      "visit_corners_equipo_over9.5": 1.1,
+      "visit_corners_equipo_over10.5": 0.5
+    },
+    "mu_equipo": {
+      "local": {
+        "remates": 16.07,
+        "remates_puerta": 6.16,
+        "corners_equipo": 6.22
+      },
+      "visit": {
+        "remates": 9.64,
+        "remates_puerta": 3.36,
+        "corners_equipo": 3.47
+      }
+    },
+    "mu_equipo_fuente": "engine",
+    "mu_ml": {
+      "local": {
+        "remates": 17.458,
+        "remates_puerta": 6.185,
+        "corners_equipo": 6.747
+      },
+      "visit": {
+        "remates": 8.864,
+        "remates_puerta": 2.838,
+        "corners_equipo": 3.259
+      }
+    },
+    "mu_ml_version": "M2-2026-11-10",
+    "mu_m3": {
+      "local": {
+        "remates": 17.47,
+        "remates_puerta": 6.627,
+        "corners_equipo": 6.794
+      },
+      "visit": {
+        "remates": 9.083,
+        "remates_puerta": 2.902,
+        "corners_equipo": 3.292
+      }
+    },
+    "mu_m3_version": "M3-2026-11-11",
+    "cruces_validados": [
+      {
+        "mercado": "over15",
+        "etiqueta": "Over 1.5",
+        "cuota": 1.24,
+        "justa": 1.29,
+        "segura": 1.35,
+        "hist": 77.7,
+        "n": 556,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over25",
+        "etiqueta": "Over 2.5",
+        "cuota": 1.7,
+        "justa": 1.82,
+        "segura": 2.0,
+        "hist": 55.1,
+        "n": 354,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under35",
+        "etiqueta": "Under 3.5",
+        "cuota": 1.47,
+        "justa": 1.51,
+        "segura": 1.64,
+        "hist": 66.3,
+        "n": 341,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "visit_remates_puerta_over2.5",
+        "etiqueta": "Monza Remates a puerta Over 2.5",
+        "cuota": 1.75,
+        "justa": 1.55,
+        "segura": 1.73,
+        "hist": 64.3,
+        "n": 227,
+        "cruza": true,
+        "cruza_segura": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5",
+        "etiqueta": "Monza Corners Over 2.5",
+        "cuota": 1.57,
+        "justa": 1.61,
+        "segura": 1.84,
+        "hist": 62.1,
+        "n": 161,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over15+under45",
+        "etiqueta": "Over 1.5 + Under 4.5",
+        "cuota": 1.55,
+        "justa": 1.59,
+        "segura": 1.64,
+        "hist": 62.9,
+        "n": 3128,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over25+over05_local",
+        "etiqueta": "Over 2.5 + Over 0.5 L",
+        "cuota": 1.7,
+        "justa": 1.95,
+        "segura": 2.1,
+        "hist": 51.4,
+        "n": 802,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "do1x+hcp3_visit",
+        "etiqueta": "DO L o Empate + HCP +3 V",
+        "cuota": 1.47,
+        "justa": 1.54,
+        "segura": 1.65,
+        "hist": 65.1,
+        "n": 498,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "over15+visit_remates_puerta_over2.5",
+        "etiqueta": "Over 1.5 + V Remates a puerta Over 2.5",
+        "cuota": 1.98,
+        "justa": 1.73,
+        "segura": 1.92,
+        "hist": 57.7,
+        "n": 310,
+        "cruza": true,
+        "cruza_segura": true
+      },
+      {
+        "mercado": "over15+over05_local",
+        "etiqueta": "Over 1.5 + Over 0.5 L",
+        "cuota": 1.26,
+        "justa": 1.27,
+        "segura": 1.39,
+        "hist": 78.6,
+        "n": 182,
+        "cruza": false,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "under45+over05_local",
+        "etiqueta": "Under 4.5 + Over 0.5 L",
+        "cuota": 1.34,
+        "justa": 1.34,
+        "segura": 1.49,
+        "hist": 74.5,
+        "n": 157,
+        "cruza": true,
+        "cruza_segura": false
+      },
+      {
+        "mercado": "do1x+under45",
+        "etiqueta": "DO L o Empate + Under 4.5",
+        "cuota": 1.33,
+        "justa": 1.4,
+        "segura": 1.57,
+        "hist": 71.2,
+        "n": 153,
+        "cruza": false,
+        "cruza_segura": false
+      }
+    ],
+    "validadas": [
+      {
+        "mercado": "over15+under45",
+        "etiqueta": "Over 1.5 + Under 4.5",
+        "tipo": "COMBINADA",
+        "p": 0.6172,
+        "cuota_justa": 1.59,
+        "cuota_segura": 1.64,
+        "acierto_hist": 62.9,
+        "n_hist": 3128,
+        "cotizada": true
+      },
+      {
+        "mercado": "over25+over05_local",
+        "etiqueta": "Over 2.5 + Over 0.5 L",
+        "tipo": "COMBINADA",
+        "p": 0.5464,
+        "cuota_justa": 1.95,
+        "cuota_segura": 2.1,
+        "acierto_hist": 51.4,
+        "n_hist": 802,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15",
+        "etiqueta": "Over 1.5",
+        "tipo": "simple",
+        "p": 0.7967,
+        "cuota_justa": 1.29,
+        "cuota_segura": 1.35,
+        "acierto_hist": 77.7,
+        "n_hist": 556,
+        "cotizada": true
+      },
+      {
+        "mercado": "do1x+hcp3_visit",
+        "etiqueta": "DO L o Empate + HCP +3 V",
+        "tipo": "COMBINADA",
+        "p": 0.6357,
+        "cuota_justa": 1.54,
+        "cuota_segura": 1.65,
+        "acierto_hist": 65.1,
+        "n_hist": 498,
+        "cotizada": true
+      },
+      {
+        "mercado": "over25",
+        "etiqueta": "Over 2.5",
+        "tipo": "simple",
+        "p": 0.5571,
+        "cuota_justa": 1.82,
+        "cuota_segura": 2.0,
+        "acierto_hist": 55.1,
+        "n_hist": 354,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35",
+        "etiqueta": "Under 3.5",
+        "tipo": "simple",
+        "p": 0.6736,
+        "cuota_justa": 1.51,
+        "cuota_segura": 1.64,
+        "acierto_hist": 66.3,
+        "n_hist": 341,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35+hcp2_local",
+        "etiqueta": "Under 3.5 + HCP +2 L",
+        "tipo": "COMBINADA",
+        "p": 0.6582,
+        "cuota_justa": 1.46,
+        "cuota_segura": 1.58,
+        "acierto_hist": 68.3,
+        "n_hist": 338,
+        "cotizada": false
+      },
+      {
+        "mercado": "over15+visit_remates_puerta_over2.5",
+        "etiqueta": "Over 1.5 + V Remates a puerta Over 2.5",
+        "tipo": "COMBINADA",
+        "p": 0.566,
+        "cuota_justa": 1.73,
+        "cuota_segura": 1.92,
+        "acierto_hist": 57.7,
+        "n_hist": 310,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over8.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 8.5",
+        "tipo": "COMBINADA",
+        "p": 0.7787,
+        "cuota_justa": 1.31,
+        "cuota_segura": 1.41,
+        "acierto_hist": 76.2,
+        "n_hist": 303,
+        "cotizada": false
+      },
+      {
+        "mercado": "btts+local_remates_puerta_over2.5",
+        "etiqueta": "BTTS + L Remates a puerta Over 2.5",
+        "tipo": "COMBINADA",
+        "p": 0.5211,
+        "cuota_justa": 1.86,
+        "cuota_segura": 2.08,
+        "acierto_hist": 53.9,
+        "n_hist": 297,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over10.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 10.5",
+        "tipo": "COMBINADA",
+        "p": 0.7851,
+        "cuota_justa": 1.34,
+        "cuota_segura": 1.44,
+        "acierto_hist": 74.9,
+        "n_hist": 267,
+        "cotizada": false
+      },
+      {
+        "mercado": "over25+hcp3_local",
+        "etiqueta": "Over 2.5 + HCP +3 L",
+        "tipo": "COMBINADA",
+        "p": 0.545,
+        "cuota_justa": 1.89,
+        "cuota_segura": 2.14,
+        "acierto_hist": 52.9,
+        "n_hist": 261,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over4.5+local_remates_over10.5",
+        "etiqueta": "L Corners Over 4.5 + L Remates Over 10.5",
+        "tipo": "COMBINADA",
+        "p": 0.5842,
+        "cuota_justa": 1.72,
+        "cuota_segura": 1.92,
+        "acierto_hist": 58.2,
+        "n_hist": 256,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_remates_puerta_over2.5",
+        "etiqueta": "Monza Remates a puerta Over 2.5",
+        "tipo": "por equipo",
+        "p": 0.6417,
+        "cuota_justa": 1.55,
+        "cuota_segura": 1.73,
+        "acierto_hist": 64.3,
+        "n_hist": 227,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over4.5+local_remates_over9.5",
+        "etiqueta": "L Corners Over 4.5 + L Remates Over 9.5",
+        "tipo": "COMBINADA",
+        "p": 0.6192,
+        "cuota_justa": 1.55,
+        "cuota_segura": 1.73,
+        "acierto_hist": 64.3,
+        "n_hist": 227,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over11.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 11.5",
+        "tipo": "COMBINADA",
+        "p": 0.7432,
+        "cuota_justa": 1.35,
+        "cuota_segura": 1.47,
+        "acierto_hist": 74.3,
+        "n_hist": 202,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over10.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 10.5",
+        "tipo": "COMBINADA",
+        "p": 0.7117,
+        "cuota_justa": 1.36,
+        "cuota_segura": 1.5,
+        "acierto_hist": 73.5,
+        "n_hist": 185,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over4.5+local_remates_over11.5",
+        "etiqueta": "L Corners Over 4.5 + L Remates Over 11.5",
+        "tipo": "COMBINADA",
+        "p": 0.5535,
+        "cuota_justa": 1.71,
+        "cuota_segura": 1.95,
+        "acierto_hist": 58.5,
+        "n_hist": 183,
+        "cotizada": false
+      },
+      {
+        "mercado": "over15+over05_local",
+        "etiqueta": "Over 1.5 + Over 0.5 L",
+        "tipo": "COMBINADA",
+        "p": 0.7664,
+        "cuota_justa": 1.27,
+        "cuota_segura": 1.39,
+        "acierto_hist": 78.6,
+        "n_hist": 182,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over9.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 9.5",
+        "tipo": "COMBINADA",
+        "p": 0.7516,
+        "cuota_justa": 1.27,
+        "cuota_segura": 1.39,
+        "acierto_hist": 78.5,
+        "n_hist": 181,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over4.5+local_remates_over12.5",
+        "etiqueta": "L Corners Over 4.5 + L Remates Over 12.5",
+        "tipo": "COMBINADA",
+        "p": 0.5251,
+        "cuota_justa": 1.88,
+        "cuota_segura": 2.18,
+        "acierto_hist": 53.1,
+        "n_hist": 177,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5",
+        "etiqueta": "Monza Corners Over 2.5",
+        "tipo": "por equipo",
+        "p": 0.6346,
+        "cuota_justa": 1.61,
+        "cuota_segura": 1.84,
+        "acierto_hist": 62.1,
+        "n_hist": 161,
+        "cotizada": true
+      },
+      {
+        "mercado": "under45+over05_local",
+        "etiqueta": "Under 4.5 + Over 0.5 L",
+        "tipo": "COMBINADA",
+        "p": 0.725,
+        "cuota_justa": 1.34,
+        "cuota_segura": 1.49,
+        "acierto_hist": 74.5,
+        "n_hist": 157,
+        "cotizada": true
+      },
+      {
+        "mercado": "do1x+under45",
+        "etiqueta": "DO L o Empate + Under 4.5",
+        "tipo": "COMBINADA",
+        "p": 0.7468,
+        "cuota_justa": 1.4,
+        "cuota_segura": 1.57,
+        "acierto_hist": 71.2,
+        "n_hist": 153,
+        "cotizada": true
+      }
+    ],
+    "combinadas_extra": [
+      {
+        "mercado": "do1x+over05_local",
+        "etiqueta": "DO L o Empate + Over 0.5 L",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 84.5,
+        "lift": null,
+        "cuota": 1.16,
+        "ev_pct": -1.9,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over9.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 9.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 83.5,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_over10.5+local_remates_puerta_over2.5",
+        "etiqueta": "L Remates Over 10.5 + L Remates a puerta Over 2.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 81.8,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_puerta_over3.5+over05_local",
+        "etiqueta": "L Remates a puerta Over 3.5 + Over 0.5 L",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 81.8,
+        "lift": null,
+        "cuota": 1.19,
+        "ev_pct": -2.7,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_over9.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Remates Over 9.5 + L Remates a puerta Over 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 79.9,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over7.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 7.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 78.4,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "over15+local_remates_puerta_over2.5",
+        "etiqueta": "Over 1.5 + L Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 76.5,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_over10.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Remates Over 10.5 + L Remates a puerta Over 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 75.3,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "under45+do1x",
+        "etiqueta": "Under 4.5 + DO L o Empate",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 74.7,
+        "lift": null,
+        "cuota": 1.33,
+        "ev_pct": -0.7,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+do1x",
+        "etiqueta": "Over 1.5 + DO L o Empate",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 72.2,
+        "lift": null,
+        "cuota": 1.35,
+        "ev_pct": -2.6,
+        "cotizada": true
+      },
+      {
+        "mercado": "do1x+over15",
+        "etiqueta": "DO L o Empate + Over 1.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 72.2,
+        "lift": null,
+        "cuota": 1.35,
+        "ev_pct": -2.6,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates a puerta Over 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 72.1,
+        "lift": null,
+        "cuota": 1.18,
+        "ev_pct": -15.0,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_puerta_over3.5+over15",
+        "etiqueta": "L Remates a puerta Over 3.5 + Over 1.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 71.5,
+        "lift": null,
+        "cuota": 1.31,
+        "ev_pct": -6.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_over11.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Remates Over 11.5 + L Remates a puerta Over 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 71.0,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_corners_equipo_over2.5+local_remates_over12.5",
+        "etiqueta": "L Corners Over 2.5 + L Remates Over 12.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 68.5,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "under45+hcp3_visit",
+        "etiqueta": "Under 4.5 + HCP +3 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 67.8,
+        "lift": null,
+        "cuota": 1.42,
+        "ev_pct": -3.7,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over11.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 11.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 67.2,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_over12.5+local_remates_puerta_over3.5",
+        "etiqueta": "L Remates Over 12.5 + L Remates a puerta Over 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 65.8,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "local_remates_over10.5+local_remates_puerta_over4.5",
+        "etiqueta": "L Remates Over 10.5 + L Remates a puerta Over 4.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 64.2,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "do1x+visit_remates_puerta_over2.5",
+        "etiqueta": "DO L o Empate + V Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 63.6,
+        "lift": null,
+        "cuota": 2.02,
+        "ev_pct": 28.4,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_remates_puerta_over2.5+over05_local",
+        "etiqueta": "V Remates a puerta Over 2.5 + Over 0.5 L",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 63.3,
+        "lift": null,
+        "cuota": 1.88,
+        "ev_pct": 18.9,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over12.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 12.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 63.0,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "over05_local+hcp3_visit",
+        "etiqueta": "Over 0.5 L + HCP +3 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 62.5,
+        "lift": null,
+        "cuota": 1.47,
+        "ev_pct": -8.2,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_remates_puerta_over4.5+over15",
+        "etiqueta": "L Remates a puerta Over 4.5 + Over 1.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 60.5,
+        "lift": null,
+        "cuota": 1.45,
+        "ev_pct": -12.3,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35+do1x",
+        "etiqueta": "Under 3.5 + DO L o Empate",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 59.2,
+        "lift": null,
+        "cuota": 1.67,
+        "ev_pct": -1.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "do1x+under35",
+        "etiqueta": "DO L o Empate + Under 3.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 59.2,
+        "lift": null,
+        "cuota": 1.67,
+        "ev_pct": -1.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "under35+hcp3_visit",
+        "etiqueta": "Under 3.5 + HCP +3 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 57.3,
+        "lift": null,
+        "cuota": 1.67,
+        "ev_pct": -4.3,
+        "cotizada": true
+      },
+      {
+        "mercado": "local_corners_equipo_over3.5+local_remates_over13.5",
+        "etiqueta": "L Corners Over 3.5 + L Remates Over 13.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 57.0,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "under35+over05_local",
+        "etiqueta": "Under 3.5 + Over 0.5 L",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 56.5,
+        "lift": null,
+        "cuota": 1.72,
+        "ev_pct": -2.9,
+        "cotizada": true
+      },
+      {
+        "mercado": "over05_visit+local_remates_puerta_over2.5",
+        "etiqueta": "Over 0.5 V + L Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 54.8,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "over25+local_remates_puerta_over2.5",
+        "etiqueta": "Over 2.5 + L Remates a puerta Over 2.5",
+        "motivo": "espejo",
+        "validada": false,
+        "prob": 54.3,
+        "lift": null,
+        "cuota": null,
+        "ev_pct": null,
+        "cotizada": false
+      },
+      {
+        "mercado": "visit_remates_over7.5+visit_remates_puerta_over2.5",
+        "etiqueta": "V Remates Over 7.5 + V Remates a puerta Over 2.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 53.7,
+        "lift": null,
+        "cuota": 1.91,
+        "ev_pct": 2.6,
+        "cotizada": true
+      },
+      {
+        "mercado": "over15+hcp3_visit",
+        "etiqueta": "Over 1.5 + HCP +3 V",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 51.7,
+        "lift": null,
+        "cuota": 1.72,
+        "ev_pct": -11.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "visit_corners_equipo_over2.5+visit_remates_over7.5",
+        "etiqueta": "V Corners Over 2.5 + V Remates Over 7.5",
+        "motivo": "fuera_de_banda",
+        "validada": false,
+        "prob": 50.2,
+        "lift": null,
+        "cuota": 1.83,
+        "ev_pct": -8.1,
+        "cotizada": true
+      },
+      {
+        "mercado": "over25+do1x",
+        "etiqueta": "Over 2.5 + DO L o Empate",
+        "motivo": "goles",
+        "validada": false,
+        "prob": 50.2,
+        "lift": null,
+        "cuota": 1.85,
+        "ev_pct": -7.2,
+        "cotizada": true
+      }
+    ],
+    "remates_total": {
+      "mu_local": 16.071,
+      "mu_visit": 9.639,
+      "mu_total": 25.71,
+      "k_total": 0.0116,
+      "items": [
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 22.5,
+          "etiqueta": "Remates totales Over 22.5",
+          "prob": 70.0,
+          "cuota_justa": 1.43,
+          "cuota": null,
+          "cotizada": false,
+          "ev_pct": null
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 22.5,
+          "etiqueta": "Remates totales Under 22.5",
+          "prob": 30.0,
+          "cuota_justa": 3.33,
+          "cuota": null,
+          "cotizada": false,
+          "ev_pct": null
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 23.5,
+          "etiqueta": "Remates totales Over 23.5",
+          "prob": 63.4,
+          "cuota_justa": 1.58,
+          "cuota": 1.23,
+          "cotizada": true,
+          "ev_pct": -22.0
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 23.5,
+          "etiqueta": "Remates totales Under 23.5",
+          "prob": 36.6,
+          "cuota_justa": 2.73,
+          "cuota": 3.9,
+          "cotizada": true,
+          "ev_pct": 42.7
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 24.5,
+          "etiqueta": "Remates totales Over 24.5",
+          "prob": 56.6,
+          "cuota_justa": 1.77,
+          "cuota": 1.33,
+          "cotizada": true,
+          "ev_pct": -24.7
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 24.5,
+          "etiqueta": "Remates totales Under 24.5",
+          "prob": 43.4,
+          "cuota_justa": 2.3,
+          "cuota": 3.15,
+          "cotizada": true,
+          "ev_pct": 36.7
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 25.5,
+          "etiqueta": "Remates totales Over 25.5",
+          "prob": 49.6,
+          "cuota_justa": 2.02,
+          "cuota": 1.45,
+          "cotizada": true,
+          "ev_pct": -28.1
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 25.5,
+          "etiqueta": "Remates totales Under 25.5",
+          "prob": 50.4,
+          "cuota_justa": 1.98,
+          "cuota": 2.62,
+          "cotizada": true,
+          "ev_pct": 32.0
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 26.5,
+          "etiqueta": "Remates totales Over 26.5",
+          "prob": 42.8,
+          "cuota_justa": 2.34,
+          "cuota": 1.62,
+          "cotizada": true,
+          "ev_pct": -30.7
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 26.5,
+          "etiqueta": "Remates totales Under 26.5",
+          "prob": 57.2,
+          "cuota_justa": 1.75,
+          "cuota": 2.22,
+          "cotizada": true,
+          "ev_pct": 27.0
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 27.5,
+          "etiqueta": "Remates totales Over 27.5",
+          "prob": 36.3,
+          "cuota_justa": 2.76,
+          "cuota": 1.83,
+          "cotizada": true,
+          "ev_pct": -33.6
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 27.5,
+          "etiqueta": "Remates totales Under 27.5",
+          "prob": 63.7,
+          "cuota_justa": 1.57,
+          "cuota": 1.9,
+          "cotizada": true,
+          "ev_pct": 21.0
+        },
+        {
+          "mercado": "total_remates_over",
+          "lado": "over",
+          "linea": 28.5,
+          "etiqueta": "Remates totales Over 28.5",
+          "prob": 30.2,
+          "cuota_justa": 3.31,
+          "cuota": 2.12,
+          "cotizada": true,
+          "ev_pct": -36.0
+        },
+        {
+          "mercado": "total_remates_under",
+          "lado": "under",
+          "linea": 28.5,
+          "etiqueta": "Remates totales Under 28.5",
+          "prob": 69.8,
+          "cuota_justa": 1.43,
+          "cuota": 1.67,
+          "cotizada": true,
+          "ev_pct": 16.6
+        }
+      ]
+    },
+    "puerta_total": {
+      "mu_local": 6.161,
+      "mu_visit": 3.36,
+      "mu_total": 9.521,
+      "k_total": 0.0054,
+      "items": [
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 7.5,
+          "etiqueta": "Remates a puerta totales Over 7.5",
+          "prob": 72.7,
+          "cuota_justa": 1.38,
+          "cuota": 1.38,
+          "cotizada": true,
+          "ev_pct": 0.3
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 7.5,
+          "etiqueta": "Remates a puerta totales Under 7.5",
+          "prob": 27.3,
+          "cuota_justa": 3.66,
+          "cuota": 2.92,
+          "cotizada": true,
+          "ev_pct": -20.3
+        },
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 8.5,
+          "etiqueta": "Remates a puerta totales Over 8.5",
+          "prob": 60.6,
+          "cuota_justa": 1.65,
+          "cuota": 1.65,
+          "cotizada": true,
+          "ev_pct": -0.0
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 8.5,
+          "etiqueta": "Remates a puerta totales Under 8.5",
+          "prob": 39.4,
+          "cuota_justa": 2.54,
+          "cuota": 2.15,
+          "cotizada": true,
+          "ev_pct": -15.3
+        },
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 9.5,
+          "etiqueta": "Remates a puerta totales Over 9.5",
+          "prob": 47.9,
+          "cuota_justa": 2.09,
+          "cuota": 2.1,
+          "cotizada": true,
+          "ev_pct": 0.6
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 9.5,
+          "etiqueta": "Remates a puerta totales Under 9.5",
+          "prob": 52.1,
+          "cuota_justa": 1.92,
+          "cuota": 1.67,
+          "cotizada": true,
+          "ev_pct": -13.0
+        },
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 10.5,
+          "etiqueta": "Remates a puerta totales Over 10.5",
+          "prob": 35.9,
+          "cuota_justa": 2.79,
+          "cuota": 2.8,
+          "cotizada": true,
+          "ev_pct": 0.5
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 10.5,
+          "etiqueta": "Remates a puerta totales Under 10.5",
+          "prob": 64.1,
+          "cuota_justa": 1.56,
+          "cuota": 1.4,
+          "cotizada": true,
+          "ev_pct": -10.3
+        },
+        {
+          "mercado": "total_puerta_over",
+          "lado": "over",
+          "linea": 11.5,
+          "etiqueta": "Remates a puerta totales Over 11.5",
+          "prob": 25.4,
+          "cuota_justa": 3.93,
+          "cuota": 3.8,
+          "cotizada": true,
+          "ev_pct": -3.5
+        },
+        {
+          "mercado": "total_puerta_under",
+          "lado": "under",
+          "linea": 11.5,
+          "etiqueta": "Remates a puerta totales Under 11.5",
+          "prob": 74.6,
+          "cuota_justa": 1.34,
+          "cuota": 1.24,
+          "cotizada": true,
+          "ev_pct": -7.5
+        }
+      ]
+    },
+    "stats_extra": {
+      "fuente": "sofascore",
+      "datos_hasta": "2026-12-13",
+      "n_local": 12,
+      "n_visit": 12,
+      "mu": {
+        "faltas": {
+          "local": {
+            "mu": 10.202,
+            "k": 0.005
+          },
+          "visit": {
+            "mu": 10.147,
+            "k": 0.005
+          },
+          "total": {
+            "mu": 20.349,
+            "k": 0.0025
+          }
+        },
+        "offsides": {
+          "local": {
+            "mu": 1.89,
+            "k": 0.098
+          },
+          "visit": {
+            "mu": 1.411,
+            "k": 0.098
+          },
+          "total": {
+            "mu": 3.301,
+            "k": 0.05003
+          }
+        },
+        "saques_meta": {
+          "local": {
+            "mu": 6.969,
+            "k": 0.048
+          },
+          "visit": {
+            "mu": 8.606,
+            "k": 0.048
+          },
+          "total": {
+            "mu": 15.575,
+            "k": 0.02427
+          }
+        },
+        "saques_banda": {
+          "local": {
+            "mu": 19.172,
+            "k": 0.023
+          },
+          "visit": {
+            "mu": 18.997,
+            "k": 0.023
+          },
+          "total": {
+            "mu": 38.169,
+            "k": 0.0115
+          }
+        },
+        "tackles": {
+          "local": {
+            "mu": 17.585,
+            "k": 0.029
+          },
+          "visit": {
+            "mu": 16.422,
+            "k": 0.029
+          },
+          "total": {
+            "mu": 34.007,
+            "k": 0.01452
+          }
+        },
+        "pases": {
+          "local": {
+            "mu": 566.088,
+            "k": 0.037
+          },
+          "visit": {
+            "mu": 366.762,
+            "k": 0.037
+          },
+          "total": {
+            "mu": 932.85,
+            "k": 0.01934
+          }
+        },
+        "palo": {
+          "local": {
+            "mu": 0.368,
+            "k": 0.001
+          },
+          "visit": {
+            "mu": 0.368,
+            "k": 0.001
+          },
+          "total": {
+            "mu": 0.736,
+            "k": 0.0005
+          }
+        }
+      },
+      "items": [
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 21.5,
+          "cuota": 1.8,
+          "prob": 38.7,
+          "cuota_justa": 2.58,
+          "ev_pct": -30.3
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 21.5,
+          "cuota": 1.95,
+          "prob": 61.3,
+          "cuota_justa": 1.63,
+          "ev_pct": 19.5
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 10.5,
+          "cuota": 1.75,
+          "prob": 44.2,
+          "cuota_justa": 2.26,
+          "ev_pct": -22.7
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 10.5,
+          "cuota": 2.02,
+          "prob": 55.8,
+          "cuota_justa": 1.79,
+          "ev_pct": 12.8
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 10.5,
+          "cuota": 1.75,
+          "prob": 43.5,
+          "cuota_justa": 2.3,
+          "ev_pct": -23.9
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 10.5,
+          "cuota": 2.02,
+          "prob": 56.5,
+          "cuota_justa": 1.77,
+          "ev_pct": 14.2
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 1.5,
+          "cuota": 1.19,
+          "prob": 81.9,
+          "cuota_justa": 1.22,
+          "ev_pct": -2.5
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 1.5,
+          "cuota": 4.3,
+          "prob": 18.1,
+          "cuota_justa": 5.54,
+          "ev_pct": -22.3
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 2.5,
+          "cuota": 1.6,
+          "prob": 62.1,
+          "cuota_justa": 1.61,
+          "ev_pct": -0.7
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 2.5,
+          "cuota": 2.27,
+          "prob": 37.9,
+          "cuota_justa": 2.64,
+          "ev_pct": -13.9
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 3.5,
+          "cuota": 2.42,
+          "prob": 41.5,
+          "cuota_justa": 2.41,
+          "ev_pct": 0.3
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 3.5,
+          "cuota": 1.53,
+          "prob": 58.5,
+          "cuota_justa": 1.71,
+          "ev_pct": -10.4
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 4.5,
+          "cuota": 4.05,
+          "prob": 24.7,
+          "cuota_justa": 4.06,
+          "ev_pct": -0.1
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 4.5,
+          "cuota": 1.22,
+          "prob": 75.3,
+          "cuota_justa": 1.33,
+          "ev_pct": -8.1
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 5.5,
+          "cuota": 6.8,
+          "prob": 13.2,
+          "cuota_justa": 7.56,
+          "ev_pct": -10.0
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 5.5,
+          "cuota": 1.08,
+          "prob": 86.8,
+          "cuota_justa": 1.15,
+          "ev_pct": -6.3
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 0.5,
+          "cuota": 1.2,
+          "prob": 82.3,
+          "cuota_justa": 1.21,
+          "ev_pct": -1.2
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 0.5,
+          "cuota": 4.2,
+          "prob": 17.7,
+          "cuota_justa": 5.66,
+          "ev_pct": -25.8
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 1.5,
+          "cuota": 1.9,
+          "prob": 54.2,
+          "cuota_justa": 1.85,
+          "ev_pct": 2.9
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 1.5,
+          "cuota": 1.83,
+          "prob": 45.8,
+          "cuota_justa": 2.18,
+          "ev_pct": -16.2
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 2.5,
+          "cuota": 3.65,
+          "prob": 29.5,
+          "cuota_justa": 3.39,
+          "ev_pct": 7.8
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 2.5,
+          "cuota": 1.26,
+          "prob": 70.5,
+          "cuota_justa": 1.42,
+          "ev_pct": -11.2
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 0.5,
+          "cuota": 1.26,
+          "prob": 73.3,
+          "cuota_justa": 1.36,
+          "ev_pct": -7.6
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 0.5,
+          "cuota": 3.6,
+          "prob": 26.7,
+          "cuota_justa": 3.75,
+          "ev_pct": -4.0
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 1.5,
+          "cuota": 2.15,
+          "prob": 40.3,
+          "cuota_justa": 2.48,
+          "ev_pct": -13.4
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 1.5,
+          "cuota": 1.65,
+          "prob": 59.7,
+          "cuota_justa": 1.67,
+          "ev_pct": -1.4
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 2.5,
+          "cuota": 4.4,
+          "prob": 17.8,
+          "cuota_justa": 5.63,
+          "ev_pct": -21.8
+        },
+        {
+          "estadistica": "offsides",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 2.5,
+          "cuota": 1.19,
+          "prob": 82.2,
+          "cuota_justa": 1.22,
+          "ev_pct": -2.1
+        },
+        {
+          "estadistica": "palo",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 0.5,
+          "cuota": 1.8,
+          "prob": 52.1,
+          "cuota_justa": 1.92,
+          "ev_pct": -6.2
+        },
+        {
+          "estadistica": "palo",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 0.5,
+          "cuota": 1.95,
+          "prob": 47.9,
+          "cuota_justa": 2.09,
+          "ev_pct": -6.6
+        },
+        {
+          "estadistica": "palo",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 1.5,
+          "cuota": 3.65,
+          "prob": 16.8,
+          "cuota_justa": 5.94,
+          "ev_pct": -38.5
+        },
+        {
+          "estadistica": "palo",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 1.5,
+          "cuota": 1.18,
+          "prob": 83.2,
+          "cuota_justa": 1.2,
+          "ev_pct": -1.9
+        }
+      ],
+      "estilo": {
+        "tackles": {
+          "local": {
+            "mu": 18.11,
+            "k": 0.02481
+          },
+          "visit": {
+            "mu": 16.912,
+            "k": 0.02481
+          },
+          "total": {
+            "mu": 35.022,
+            "k": 0.01242
+          },
+          "factor": {
+            "local": 1.0299,
+            "visit": 1.0299
+          }
+        },
+        "saques_meta": {
+          "local": {
+            "mu": 6.106,
+            "k": 0.04104
+          },
+          "visit": {
+            "mu": 9.27,
+            "k": 0.04104
+          },
+          "total": {
+            "mu": 15.376,
+            "k": 0.02139
+          },
+          "factor": {
+            "local": 0.8761,
+            "visit": 1.0771
+          }
+        }
+      }
+    }
   }
 ];
