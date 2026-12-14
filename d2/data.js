@@ -718337,6 +718337,22 @@ const TRACKER_DATA = [
     "apuestas": [
       {
         "tipo": "PICK",
+        "mercado": "hcp2_des",
+        "linea": null,
+        "etiqueta": "HCP +2 Hull",
+        "cuota": 1.33,
+        "prob": 77.5,
+        "ev_pct": 3.1,
+        "cuota_justa": 1.33,
+        "cuota_segura": 1.47,
+        "acierto_hist": 75.3,
+        "n_hist": 166,
+        "hipotesis": "H7",
+        "estado": "PENDIENTE",
+        "pl": null
+      },
+      {
+        "tipo": "PICK",
         "mercado": "under35",
         "linea": null,
         "etiqueta": "Under 3.5",
@@ -718344,22 +718360,6 @@ const TRACKER_DATA = [
         "prob": 73.7,
         "ev_pct": -2.7,
         "hipotesis": "H5a",
-        "estado": "PENDIENTE",
-        "pl": null
-      },
-      {
-        "tipo": "PICK",
-        "mercado": "hcp2_des",
-        "linea": null,
-        "etiqueta": "HCP +2 Hull",
-        "cuota": 1.32,
-        "prob": 77.5,
-        "ev_pct": 2.3,
-        "cuota_justa": 1.33,
-        "cuota_segura": 1.47,
-        "acierto_hist": 75.3,
-        "n_hist": 166,
-        "hipotesis": "H7",
         "estado": "PENDIENTE",
         "pl": null
       },
@@ -718417,24 +718417,12 @@ const TRACKER_DATA = [
         "n_hist": 556
       },
       {
-        "mercado": "over05_local",
-        "linea": null,
-        "etiqueta": "Over 0.5 Hull",
-        "cuota": 1.52,
-        "prob": 68.6,
-        "ev_pct": 4.3,
-        "cuota_justa": 1.49,
-        "cuota_segura": 1.67,
-        "acierto_hist": 67.3,
-        "n_hist": 162
-      },
-      {
         "mercado": "do1x",
         "linea": null,
         "etiqueta": "DO Hull o Empate",
-        "cuota": 1.95,
+        "cuota": 1.98,
         "prob": 53.8,
-        "ev_pct": 4.9
+        "ev_pct": 6.5
       },
       {
         "mercado": "dox2",
@@ -718501,6 +718489,18 @@ const TRACKER_DATA = [
         "ev_pct": 0.3
       },
       {
+        "mercado": "over05_local",
+        "linea": null,
+        "etiqueta": "Over 0.5 Hull",
+        "cuota": 1.52,
+        "prob": 68.6,
+        "ev_pct": 4.3,
+        "cuota_justa": 1.49,
+        "cuota_segura": 1.67,
+        "acierto_hist": 67.3,
+        "n_hist": 162
+      },
+      {
         "mercado": "btts",
         "linea": null,
         "etiqueta": "BTTS",
@@ -718516,9 +718516,9 @@ const TRACKER_DATA = [
         "mercado": "victoria_local",
         "linea": null,
         "etiqueta": "Victoria Hull",
-        "cuota": 4.25,
+        "cuota": 4.3,
         "prob": 28.6,
-        "ev_pct": 21.6,
+        "ev_pct": 23.0,
         "regla_1x2_no_pick": true
       },
       {
@@ -718534,9 +718534,9 @@ const TRACKER_DATA = [
         "mercado": "victoria_visit",
         "linea": null,
         "etiqueta": "Victoria Tottenham",
-        "cuota": 1.88,
+        "cuota": 1.87,
         "prob": 46.2,
-        "ev_pct": -13.1
+        "ev_pct": -13.6
       },
       {
         "mercado": "corners65",
@@ -719035,9 +719035,9 @@ const TRACKER_DATA = [
         "mercado": "under45+over05_visit",
         "linea": null,
         "etiqueta": "Under 4.5 + Over 0.5 V",
-        "cuota": 1.4,
+        "cuota": 1.38,
         "prob": 65.1,
-        "ev_pct": -8.8,
+        "ev_pct": -10.1,
         "tipo": "COMBINADA",
         "patas": [
           "under45",
@@ -719053,9 +719053,9 @@ const TRACKER_DATA = [
         "mercado": "dox2+under45",
         "linea": null,
         "etiqueta": "DO Empate o V + Under 4.5",
-        "cuota": 1.4,
+        "cuota": 1.39,
         "prob": 63.2,
-        "ev_pct": -11.5,
+        "ev_pct": -12.2,
         "tipo": "COMBINADA",
         "patas": [
           "dox2",
@@ -719125,9 +719125,9 @@ const TRACKER_DATA = [
         "mercado": "over15+hcp3_local",
         "linea": null,
         "etiqueta": "Over 1.5 + HCP +3 L",
-        "cuota": 1.52,
+        "cuota": 1.53,
         "prob": 64.4,
-        "ev_pct": -2.1,
+        "ev_pct": -1.5,
         "tipo": "COMBINADA",
         "patas": [
           "over15",
@@ -719233,9 +719233,9 @@ const TRACKER_DATA = [
         "mercado": "over15+hcp2_visit",
         "linea": null,
         "etiqueta": "Over 1.5 + HCP +2 V",
-        "cuota": 1.45,
+        "cuota": 1.44,
         "prob": 61.9,
-        "ev_pct": -10.2,
+        "ev_pct": -10.8,
         "tipo": "COMBINADA",
         "patas": [
           "over15",
@@ -719446,12 +719446,12 @@ const TRACKER_DATA = [
       {
         "mercado": "hcp2_local",
         "etiqueta": "HCP +2 L",
-        "cuota": 1.32,
+        "cuota": 1.33,
         "justa": 1.33,
         "segura": 1.47,
         "hist": 75.3,
         "n": 166,
-        "cruza": false,
+        "cruza": true,
         "cruza_segura": false
       },
       {
@@ -719512,7 +719512,7 @@ const TRACKER_DATA = [
       {
         "mercado": "under45+over05_visit",
         "etiqueta": "Under 4.5 + Over 0.5 V",
-        "cuota": 1.4,
+        "cuota": 1.38,
         "justa": 1.47,
         "segura": 1.57,
         "hist": 68.3,
@@ -719523,7 +719523,7 @@ const TRACKER_DATA = [
       {
         "mercado": "dox2+under45",
         "etiqueta": "DO Empate o V + Under 4.5",
-        "cuota": 1.4,
+        "cuota": 1.39,
         "justa": 1.6,
         "segura": 1.73,
         "hist": 62.7,
@@ -719567,7 +719567,7 @@ const TRACKER_DATA = [
       {
         "mercado": "over15+hcp3_local",
         "etiqueta": "Over 1.5 + HCP +3 L",
-        "cuota": 1.52,
+        "cuota": 1.53,
         "justa": 1.56,
         "segura": 1.71,
         "hist": 64.1,
@@ -719644,7 +719644,7 @@ const TRACKER_DATA = [
       {
         "mercado": "over15+hcp2_visit",
         "etiqueta": "Over 1.5 + HCP +2 V",
-        "cuota": 1.45,
+        "cuota": 1.44,
         "justa": 1.58,
         "segura": 1.79,
         "hist": 63.1,
@@ -720092,8 +720092,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 69.7,
         "lift": null,
-        "cuota": 1.45,
-        "ev_pct": 1.0,
+        "cuota": 1.44,
+        "ev_pct": 0.3,
         "cotizada": true
       },
       {
@@ -720103,8 +720103,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 69.7,
         "lift": null,
-        "cuota": 1.27,
-        "ev_pct": -11.5,
+        "cuota": 1.26,
+        "ev_pct": -12.2,
         "cotizada": true
       },
       {
@@ -720136,8 +720136,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 68.4,
         "lift": null,
-        "cuota": 1.35,
-        "ev_pct": -7.6,
+        "cuota": 1.36,
+        "ev_pct": -6.9,
         "cotizada": true
       },
       {
@@ -720191,8 +720191,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 65.5,
         "lift": null,
-        "cuota": 1.67,
-        "ev_pct": 9.4,
+        "cuota": 1.65,
+        "ev_pct": 8.1,
         "cotizada": true
       },
       {
@@ -720213,8 +720213,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 64.6,
         "lift": null,
-        "cuota": 1.57,
-        "ev_pct": 1.4,
+        "cuota": 1.6,
+        "ev_pct": 3.3,
         "cotizada": true
       },
       {
@@ -720246,8 +720246,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 63.2,
         "lift": null,
-        "cuota": 1.4,
-        "ev_pct": -11.5,
+        "cuota": 1.39,
+        "ev_pct": -12.2,
         "cotizada": true
       },
       {
@@ -720257,8 +720257,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 63.0,
         "lift": null,
-        "cuota": 1.44,
-        "ev_pct": -9.3,
+        "cuota": 1.42,
+        "ev_pct": -10.6,
         "cotizada": true
       },
       {
@@ -720279,8 +720279,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 62.6,
         "lift": null,
-        "cuota": 1.4,
-        "ev_pct": -12.3,
+        "cuota": 1.42,
+        "ev_pct": -11.1,
         "cotizada": true
       },
       {
@@ -720323,8 +720323,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 59.5,
         "lift": null,
-        "cuota": 1.47,
-        "ev_pct": -12.5,
+        "cuota": 1.45,
+        "ev_pct": -13.7,
         "cotizada": true
       },
       {
@@ -720345,8 +720345,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 59.0,
         "lift": null,
-        "cuota": 1.75,
-        "ev_pct": 3.3,
+        "cuota": 1.78,
+        "ev_pct": 5.1,
         "cotizada": true
       },
       {
@@ -720367,8 +720367,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 57.3,
         "lift": null,
-        "cuota": 1.5,
-        "ev_pct": -14.1,
+        "cuota": 1.47,
+        "ev_pct": -15.8,
         "cotizada": true
       },
       {
@@ -720378,8 +720378,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 56.8,
         "lift": null,
-        "cuota": 1.55,
-        "ev_pct": -12.0,
+        "cuota": 1.57,
+        "ev_pct": -10.8,
         "cotizada": true
       },
       {
@@ -720400,8 +720400,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 56.4,
         "lift": null,
-        "cuota": 1.6,
-        "ev_pct": -9.7,
+        "cuota": 1.57,
+        "ev_pct": -11.4,
         "cotizada": true
       },
       {
@@ -720422,8 +720422,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 54.7,
         "lift": null,
-        "cuota": 1.7,
-        "ev_pct": -6.9,
+        "cuota": 1.72,
+        "ev_pct": -5.8,
         "cotizada": true
       },
       {
@@ -720433,8 +720433,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 54.5,
         "lift": null,
-        "cuota": 1.83,
-        "ev_pct": -0.2,
+        "cuota": 1.85,
+        "ev_pct": 0.9,
         "cotizada": true
       },
       {
@@ -720455,8 +720455,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 53.9,
         "lift": null,
-        "cuota": 1.88,
-        "ev_pct": 1.3,
+        "cuota": 1.91,
+        "ev_pct": 2.9,
         "cotizada": true
       },
       {
@@ -720466,8 +720466,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 53.7,
         "lift": null,
-        "cuota": 1.65,
-        "ev_pct": -11.3,
+        "cuota": 1.62,
+        "ev_pct": -12.9,
         "cotizada": true
       },
       {
@@ -720510,8 +720510,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 51.8,
         "lift": null,
-        "cuota": 1.9,
-        "ev_pct": -1.6,
+        "cuota": 1.91,
+        "ev_pct": -1.1,
         "cotizada": true
       },
       {
@@ -720532,8 +720532,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 50.8,
         "lift": null,
-        "cuota": 1.85,
-        "ev_pct": -6.0,
+        "cuota": 1.83,
+        "ev_pct": -7.1,
         "cotizada": true
       },
       {
@@ -720543,8 +720543,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 50.7,
         "lift": null,
-        "cuota": 1.98,
-        "ev_pct": 0.4,
+        "cuota": 2.0,
+        "ev_pct": 1.4,
         "cotizada": true
       }
     ],
@@ -722843,8 +722843,8 @@ const TRACKER_DATA = [
     "id_origen": "368",
     "reglas_d2": "hipotesis-2026-11-02",
     "cierre": {
-      "capturado": "2026-12-14T14:20:05-05:00",
-      "minutos_antes": 39.9,
+      "capturado": "2026-12-14T14:27:37-05:00",
+      "minutos_antes": 32.4,
       "fuente": "betano",
       "n_ini": 218,
       "n_fin": 298,
@@ -722861,7 +722861,7 @@ const TRACKER_DATA = [
         ],
         "DO Hull o Empate": [
           1.98,
-          1.95
+          1.98
         ],
         "Empate": [
           3.6,
@@ -723405,11 +723405,11 @@ const TRACKER_DATA = [
         ],
         "Victoria Hull": [
           4.25,
-          4.25
+          4.3
         ],
         "Victoria Tottenham": [
           1.87,
-          1.88
+          1.87
         ],
         "Visita Faltas Over 11.5": [
           1.82,
@@ -723521,11 +723521,11 @@ const TRACKER_DATA = [
         ],
         "btts+visit_remates_puerta_over2.5": [
           1.87,
-          1.9
+          1.91
         ],
         "dox2+hcp3_local": [
           1.44,
-          1.4
+          1.42
         ],
         "dox2+over05_visit": [
           1.37,
@@ -723533,11 +723533,11 @@ const TRACKER_DATA = [
         ],
         "dox2+under45": [
           1.44,
-          1.4
+          1.39
         ],
         "hcp2_des": [
           1.33,
-          1.32
+          1.33
         ],
         "hcp2_local+visit_remates_puerta_over3.5": [
           1.83,
@@ -723565,11 +723565,11 @@ const TRACKER_DATA = [
         ],
         "local_remates_puerta_over2.5+over05_local": [
           1.82,
-          1.83
+          1.85
         ],
         "over05_local+hcp2_local": [
           1.75,
-          1.75
+          1.78
         ],
         "over05_local+hcp2_visit": [
           1.62,
@@ -723577,23 +723577,23 @@ const TRACKER_DATA = [
         ],
         "over05_local+hcp3_local": [
           1.55,
-          1.57
+          1.6
         ],
         "over05_visit+hcp2_local": [
           1.7,
-          1.7
+          1.72
         ],
         "over05_visit+hcp3_local": [
           1.35,
-          1.35
+          1.36
         ],
         "over05_visit+local_remates_puerta_over2.5": [
           1.65,
-          1.67
+          1.65
         ],
         "over05_visit+visit_remates_puerta_over2.5": [
           1.26,
-          1.27
+          1.26
         ],
         "over05_visit+visit_remates_puerta_over3.5": [
           1.42,
@@ -723605,15 +723605,15 @@ const TRACKER_DATA = [
         ],
         "over15+hcp2_local": [
           1.98,
-          1.98
+          2.0
         ],
         "over15+hcp2_visit": [
           1.42,
-          1.45
+          1.44
         ],
         "over15+hcp3_local": [
           1.52,
-          1.52
+          1.53
         ],
         "over15+local_remates_puerta_over2.5": [
           1.72,
@@ -723657,11 +723657,11 @@ const TRACKER_DATA = [
         ],
         "under45+dox2": [
           1.44,
-          1.4
+          1.39
         ],
         "under45+hcp2_local": [
           1.47,
-          1.45
+          1.44
         ],
         "under45+hcp3_local": [
           1.22,
@@ -723673,7 +723673,7 @@ const TRACKER_DATA = [
         ],
         "under45+over05_visit": [
           1.4,
-          1.4
+          1.38
         ],
         "visit_corners_equipo_over2.5+visit_remates_over11.5": [
           1.32,
@@ -723685,27 +723685,27 @@ const TRACKER_DATA = [
         ],
         "visit_corners_equipo_over3.5+visit_remates_over11.5": [
           1.44,
-          1.44
+          1.42
         ],
         "visit_corners_equipo_over3.5+visit_remates_over12.5": [
           1.6,
-          1.6
+          1.57
         ],
         "visit_corners_equipo_over3.5+visit_remates_over13.5": [
           1.87,
-          1.85
+          1.83
         ],
         "visit_corners_equipo_over3.5+visit_remates_puerta_over3.5": [
           1.47,
-          1.5
+          1.47
         ],
         "visit_corners_equipo_over4.5+visit_remates_over11.5": [
           1.65,
-          1.65
+          1.62
         ],
         "visit_remates_over11.5+visit_remates_puerta_over3.5": [
           1.47,
-          1.47
+          1.45
         ],
         "visit_remates_over12.5+visit_remates_puerta_over3.5": [
           1.6,
@@ -723717,18 +723717,17 @@ const TRACKER_DATA = [
         ],
         "visit_remates_puerta_over3.5+over05_local": [
           1.87,
-          1.88
+          1.91
         ],
         "visit_remates_puerta_over3.5+over15": [
           1.55,
-          1.55
+          1.57
         ]
       },
       "igual": false,
       "cambios": [
         "COMBO Under 4.5 + Over 0.5 L: cuota 1.8 -> 1.82",
         "SALE PICK DO Empate o Tottenham (cuota 1.25)",
-        "PICK HCP +2 Hull: cuota 1.33 -> 1.32",
         "PICK Under 3.5: cuota 1.35 -> 1.32"
       ],
       "reemplazado": true,
