@@ -252,6 +252,8 @@ function _expOrdenar(lista){ const k=_expSort.k; if(!k||!EXP_SORT[k]) return; co
 function _expTh(lbl,k,st,at){ const on=_expSort.k===k;
   return '<th'+(at||'')+' style="cursor:pointer;user-select:none;'+(st||'')+'" onclick="expOrden(&quot;'+k+'&quot;)" title="Clic: ordenar (mayor a menor → menor a mayor → orden normal)">'+lbl
     +' <span style="font-size:10px;'+(on?'color:var(--accent,#378add)':'color:var(--text3);opacity:.6')+'">'+(on?(_expSort.d<0?'▼':'▲'):'↕')+'</span></th>'; }
+function _expEtq(r){ const m=/^SX\|([^|]+)\|([^|]+)\|([^|]+)\|(.+)$/.exec(r.key||''); if(!m)return r.etiqueta;
+  const amb={total:'Total',local:'Local',visit:'Visita'}[m[2]]||m[2]; return amb+' '+(EST[m[1]]||m[1])+' '+(m[3]==='over'?'Más de':'Menos de')+' '+m[4]; }
 function renderExploracion(){
   const out=document.getElementById('exp-out'); if(!out)return;
   if(!G.EXP_CAND||!G.EXP_META){out.innerHTML='<p>No se cargó exp_candidatas.js.</p>';return;}
@@ -311,16 +313,29 @@ function renderExploracion(){
       +'<td style="'+SP+col(s.n?s.pl:null)+';font-weight:600">'+sg(s.n?s.pl:null)+'</td><td style="'+SP+col(s.roi)+'">'+pc(s.roi,s.roiE)+'</td><td style="'+SP+col(s.upp)+'">'+(s.upp==null?'—':sg(s.upp)+(s.uppE!=null?' <span style="color:var(--text3)">±'+s.uppE.toFixed(2)+'</span>':''))+'</td>'
       +'<td style="'+BL+'color:'+x.ec+';font-weight:600">'+x.est+'</td></tr>'; }
   h+='</table></div>';
-  // partidos pendientes: qué elige cada candidata
-  const pidx=[...new Set(pend.map(r=>r.id))].sort((a,b)=>a-b);
-  if(pidx.length){
-    h+='<details style="margin-top:14px"><summary style="cursor:pointer;font-size:12px;font-weight:600">Partidos pendientes: qué líneas eligen las candidatas ('+pidx.length+' partidos)</summary>';
-    for(const id of pidx){ const e=_DATA.find(z=>parseInt(z.id,10)===id); const rs=pend.filter(r=>r.id===id);
-      const m=new Map(); for(const c of C) for(const r of rs) if(expCumple(c,r)){ const o=m.get(r.key)||{r,ids:[]}; o.ids.push(c.id); m.set(r.key,o); }
-      h+='<div style="font-size:12px;margin:8px 0 2px"><b>#'+id+' '+(e?e.partido:'')+'</b> <span style="color:var(--text3)">'+(e?(e.fecha||'')+' '+(e.hora||''):'')+' · '+m.size+' líneas</span></div>';
-      h+='<div style="font-size:11.5px;color:var(--text2);line-height:1.6">'+([...m.values()].sort((a,b)=>b.ids.length-a.ids.length).map(o=>o.r.etiqueta+' @'+o.r.cuota+' <span style="color:var(--text3)">('+o.ids.join(', ')+')</span>').join(' · ')||'ninguna')+'</div>'; }
-    h+='</details>';
+  // PARTIDOS A JUGAR (2026-12-13, a pedido): tabla visible bajo la primera tabla con las apuestas que habrían hecho las candidatas en cada partido analizado y aún sin resultado.
+  // Cuando el partido se cierra (tiene resultado_partido) sale de esta tabla y pasa a contar en la PRUEBA REAL de arriba. Solo medición: 1u por línea, cada línea una sola vez.
+  const fPn=(document.getElementById('exp-pnv')||{}).value||'todos';
+  const NV={A:1,B:2,C:3}, nvOk=n=>fPn==='todos'||(fPn==='AB'?n!=='C':n===fPn);
+  const abiertos=_DATA.filter(e=>{ const id=parseInt(e.id,10); return isFinite(id)&&id>M.corte_id&&!e.resultado_partido; }).sort((a,b)=>parseInt(a.id,10)-parseInt(b.id,10));
+  const cNv=new Map(C.map(c=>[c.id,c.nivel]));
+  h+='<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:22px 0 4px"><span style="font-size:13px;font-weight:700">Partidos a jugar — apuestas que habrían hecho las candidatas ('+abiertos.length+' partido'+(abiertos.length===1?'':'s')+' sin resultado)</span>'
+    +'<label style="font-size:12px"><b>Niveles</b> <select id="exp-pnv" onchange="renderExploracion()" style="font-size:12px">'+[['todos','A, B y C'],['AB','A y B'],['A','solo A'],['B','solo B'],['C','solo C']].map(([k,v])=>'<option value="'+k+'"'+(k===fPn?' selected':'')+'>'+v+'</option>').join('')+'</select></label></div>';
+  h+='<p style="font-size:12px;color:var(--text3);margin:0 0 6px">Cada línea cotizada del partido que cumple alguna regla fijada (columna «reglas»; entre paréntesis su nivel). Se cuenta una vez aunque la elijan varias, 1u por línea. Al cerrar el partido sale de esta tabla y entra en la PRUEBA REAL de arriba. Nada de esto se apuesta.</p>';
+  if(!abiertos.length) h+='<p style="font-size:12px;color:var(--text3);border:1px dashed var(--border);border-radius:8px;padding:10px 12px">No hay partidos pendientes: todos los analizados ya tienen resultado. Aparecen aquí al cargar el próximo análisis.</p>';
+  let tLin=0;
+  for(const e of abiertos){ const id=parseInt(e.id,10); const rs=rows.filter(r=>r.id===id);
+    const m=new Map(); for(const c of C){ if(!nvOk(c.nivel))continue; for(const r of rs) if(expCumple(c,r)){ const o=m.get(r.key)||{r,ids:[]}; o.ids.push(c.id); m.set(r.key,o); } }
+    const L=[...m.values()].sort((a,b)=>{ const na=Math.min(...a.ids.map(i=>NV[cNv.get(i)])), nb=Math.min(...b.ids.map(i=>NV[cNv.get(i)])); return na-nb||b.ids.length-a.ids.length||a.r.etiqueta.localeCompare(b.r.etiqueta); });
+    tLin+=L.length;
+    h+='<details open style="margin:10px 0"><summary style="cursor:pointer;font-size:12.5px"><b>#'+id+' '+e.partido+'</b> <span style="color:var(--text3)">'+(e.liga||'')+' · '+(e.fecha||'')+' '+(e.hora||'')+' · '+L.length+' línea'+(L.length===1?'':'s')+' de '+rs.length+' cotizadas</span></summary>';
+    if(!L.length){ h+='<div style="font-size:11.5px;color:var(--text3)">ninguna regla elige líneas de este partido</div></details>'; continue; }
+    h+='<div style="overflow-x:auto"><table class="hm-table" style="font-size:11.5px"><tr><th>línea</th><th>cuota</th><th>nivel</th><th>reglas</th></tr>';
+    for(const o of L){ const nv=['A','B','C'][Math.min(...o.ids.map(i=>NV[cNv.get(i)]))-1];
+      h+='<tr><td style="white-space:normal">'+_expEtq(o.r)+'</td><td>'+(+o.r.cuota).toFixed(2)+'</td><td style="font-weight:600">'+nv+'</td><td style="white-space:normal;color:var(--text2)">'+o.ids.length+' · '+o.ids.map(i=>i+' <span style="color:var(--text3)">('+cNv.get(i)+')</span>').join(', ')+'</td></tr>'; }
+    h+='</table></div></details>';
   }
+  if(abiertos.length) h+='<div style="font-size:12px;margin:8px 0 0"><b>Total a jugar:</b> '+tLin+' líneas en '+abiertos.length+' partido'+(abiertos.length===1?'':'s')+' (1u cada una = '+tLin+'u en juego)</div>';
   h+=_smRender(M);
   h+=_tkRender();
   if(G._ctxRender) h+=G._ctxRender();
