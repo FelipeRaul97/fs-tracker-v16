@@ -914957,7 +914957,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 26
     },
     "puerta_total": {
       "mu_local": 4.13,
@@ -915062,7 +915062,7 @@ const TRACKER_DATA = [
           "acerto": false
         }
       ],
-      "real": null
+      "real": 15
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -916563,7 +916563,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 18,
+      "local_ST": 8,
+      "local_C": 8,
+      "local_GF": 1,
+      "visit_S": 8,
+      "visit_ST": 7,
+      "visit_C": 1,
+      "visit_GF": 5
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": false,
