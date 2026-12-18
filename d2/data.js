@@ -737406,24 +737406,12 @@ const TRACKER_DATA = [
     "apuestas": [
       {
         "tipo": "PICK",
-        "mercado": "over25",
-        "linea": null,
-        "etiqueta": "Over 2.5",
-        "cuota": 1.3,
-        "prob": 73.6,
-        "ev_pct": -4.3,
-        "hipotesis": "H2",
-        "estado": "PENDIENTE",
-        "pl": null
-      },
-      {
-        "tipo": "PICK",
         "mercado": "over35",
         "linea": null,
         "etiqueta": "Over 3.5",
-        "cuota": 1.75,
+        "cuota": 1.52,
         "prob": 55.2,
-        "ev_pct": -3.4,
+        "ev_pct": -16.1,
         "hipotesis": "H3",
         "estado": "PENDIENTE",
         "pl": null
@@ -737433,9 +737421,9 @@ const TRACKER_DATA = [
         "mercado": "btts",
         "linea": null,
         "etiqueta": "BTTS",
-        "cuota": 1.47,
+        "cuota": 1.45,
         "prob": 58.7,
-        "ev_pct": -13.7,
+        "ev_pct": -14.9,
         "cuota_justa": 1.7,
         "cuota_segura": 1.83,
         "acierto_hist": 58.7,
@@ -737445,14 +737433,34 @@ const TRACKER_DATA = [
         "pl": null
       },
       {
+        "tipo": "COMBO",
+        "mercado": "under45+over05_local",
+        "etiqueta": "Under 4.5 + Over 0.5 L",
+        "cuota": 1.85,
+        "prob": 59.3,
+        "ev_pct": 9.7,
+        "estado": "PENDIENTE",
+        "pl": null,
+        "patas": [
+          "under45",
+          "over05_local"
+        ],
+        "promovida_combinada": true,
+        "nivel_cruce": "justa",
+        "cuota_justa": 1.71,
+        "cuota_segura": 1.91,
+        "acierto_hist": 58.4,
+        "n_hist": 269
+      },
+      {
         "tipo": "REMATE",
         "mercado": "local_remates",
         "linea": 24.5,
         "etiqueta": "Bayern Munich Remates Over 24.5",
         "lado": "local",
-        "cuota": 3.4,
+        "cuota": 3.2,
         "prob": 52.1,
-        "ev_pct": 77.1,
+        "ev_pct": 66.7,
         "estado": "PENDIENTE",
         "pl": null,
         "gap_media": -0.98,
@@ -737481,135 +737489,143 @@ const TRACKER_DATA = [
         "mercado": "do1x",
         "linea": null,
         "etiqueta": "DO Bayern Munich o Empate",
-        "cuota": 1.12,
+        "cuota": 1.09,
         "prob": 93.9,
-        "ev_pct": 5.2
+        "ev_pct": 2.4
       },
       {
         "mercado": "dox2",
         "linea": null,
         "etiqueta": "DO Empate o Werder Bremen",
-        "cuota": 3.2,
+        "cuota": 3.9,
         "prob": 20.5,
-        "ev_pct": -34.4
+        "ev_pct": -20.1
       },
       {
         "mercado": "over15",
         "linea": null,
         "etiqueta": "Over 1.5",
-        "cuota": 1.09,
+        "cuota": 1.06,
         "prob": 89.5,
-        "ev_pct": -2.4
+        "ev_pct": -5.1
+      },
+      {
+        "mercado": "over25",
+        "linea": null,
+        "etiqueta": "Over 2.5",
+        "cuota": 1.21,
+        "prob": 73.6,
+        "ev_pct": -10.9
       },
       {
         "mercado": "under25",
         "linea": null,
         "etiqueta": "Under 2.5",
-        "cuota": 3.55,
+        "cuota": 4.5,
         "prob": 26.3,
-        "ev_pct": -6.6
+        "ev_pct": 18.4
       },
       {
         "mercado": "under35",
         "linea": null,
         "etiqueta": "Under 3.5",
-        "cuota": 2.1,
+        "cuota": 2.55,
         "prob": 44.6,
-        "ev_pct": -6.3
+        "ev_pct": 13.7
       },
       {
         "mercado": "under45",
         "linea": null,
         "etiqueta": "Under 4.5",
-        "cuota": 1.5,
+        "cuota": 1.72,
         "prob": 64.2,
-        "ev_pct": -3.7
+        "ev_pct": 10.4
       },
       {
         "mercado": "over05_local",
         "linea": null,
         "etiqueta": "Over 0.5 Bayern Munich",
-        "cuota": 1.05,
+        "cuota": 1.03,
         "prob": 96.3,
-        "ev_pct": 1.1
+        "ev_pct": -0.8
       },
       {
         "mercado": "over05_visit",
         "linea": null,
         "etiqueta": "Over 0.5 Werder Bremen",
-        "cuota": 1.39,
+        "cuota": 1.4,
         "prob": 59.8,
-        "ev_pct": -16.9
+        "ev_pct": -16.3
       },
       {
         "mercado": "hcp2_des",
         "linea": null,
         "etiqueta": "HCP +2 Werder Bremen",
-        "cuota": 1.91,
+        "cuota": 2.27,
         "prob": 39.3,
-        "ev_pct": -24.9
+        "ev_pct": -10.8
       },
       {
         "mercado": "hcp3_des",
         "linea": null,
         "etiqueta": "HCP +3 Werder Bremen",
-        "cuota": 1.4,
+        "cuota": 1.57,
         "prob": 59.9,
-        "ev_pct": -16.1
+        "ev_pct": -6.0
       },
       {
         "mercado": "victoria_local",
         "linea": null,
         "etiqueta": "Victoria Bayern Munich",
-        "cuota": 1.37,
+        "cuota": 1.29,
         "prob": 79.4,
-        "ev_pct": 8.8,
+        "ev_pct": 2.4,
         "regla_1x2_no_pick": true
       },
       {
         "mercado": "empate",
         "linea": null,
         "etiqueta": "Empate",
-        "cuota": 5.5,
+        "cuota": 6.5,
         "prob": 12.9,
-        "ev_pct": -29.0
+        "ev_pct": -16.1
       },
       {
         "mercado": "victoria_visit",
         "linea": null,
         "etiqueta": "Victoria Werder Bremen",
-        "cuota": 7.1,
+        "cuota": 8.25,
         "prob": 6.0,
-        "ev_pct": -57.4
+        "ev_pct": -50.5
       },
       {
         "mercado": "corners65",
         "linea": null,
         "etiqueta": "Over 6.5 corners",
-        "cuota": 1.07,
+        "cuota": 1.1,
         "prob": 93.0,
-        "ev_pct": -0.5
+        "ev_pct": 2.3
       },
       {
         "mercado": "corners75",
         "linea": null,
         "etiqueta": "Over 7.5 corners",
-        "cuota": 1.14,
+        "cuota": 1.2,
         "prob": 86.0,
-        "ev_pct": -2.0
+        "ev_pct": 3.2
       },
       {
         "mercado": "local_remates",
         "linea": 18.5,
         "etiqueta": "Bayern Munich Remates Over 18.5",
-        "cuota": 1.31,
+        "cuota": 1.29,
         "prob": 81.9,
-        "ev_pct": 7.3,
+        "ev_pct": 5.7,
         "tipo": "POR_EQUIPO",
         "prob_ml": 73.1,
-        "ev_ml": -4.2,
+        "ev_ml": -5.7,
         "prob_m3": 57.7,
-        "ev_m3": -24.4
+        "ev_m3": -25.6
       },
       {
         "mercado": "local_remates_puerta",
@@ -737628,27 +737644,27 @@ const TRACKER_DATA = [
         "mercado": "local_corners_equipo",
         "linea": 5.5,
         "etiqueta": "Bayern Munich Corners equipo Over 5.5",
-        "cuota": 1.21,
+        "cuota": 1.31,
         "prob": 78.1,
-        "ev_pct": -5.5,
+        "ev_pct": 2.3,
         "tipo": "POR_EQUIPO",
         "prob_ml": 75.8,
-        "ev_ml": -8.3,
+        "ev_ml": -0.7,
         "prob_m3": 66.7,
-        "ev_m3": -19.2
+        "ev_m3": -12.6
       },
       {
         "mercado": "local_remates",
         "linea": 19.5,
         "etiqueta": "Bayern Munich Remates Over 19.5",
-        "cuota": 1.45,
+        "cuota": 1.42,
         "prob": 77.6,
-        "ev_pct": 12.5,
+        "ev_pct": 10.2,
         "tipo": "POR_EQUIPO",
         "prob_ml": 67.7,
-        "ev_ml": -1.8,
+        "ev_ml": -3.8,
         "prob_m3": 51.3,
-        "ev_m3": -25.6
+        "ev_m3": -27.2
       },
       {
         "mercado": "visit_remates_puerta",
@@ -737667,14 +737683,14 @@ const TRACKER_DATA = [
         "mercado": "local_remates",
         "linea": 20.5,
         "etiqueta": "Bayern Munich Remates Over 20.5",
-        "cuota": 1.65,
+        "cuota": 1.6,
         "prob": 73.0,
-        "ev_pct": 20.4,
+        "ev_pct": 16.8,
         "tipo": "POR_EQUIPO",
         "prob_ml": 62.1,
-        "ev_ml": 2.4,
+        "ev_ml": -0.7,
         "prob_m3": 45.0,
-        "ev_m3": -25.7
+        "ev_m3": -28.0
       },
       {
         "mercado": "local_remates_puerta",
@@ -737693,66 +737709,66 @@ const TRACKER_DATA = [
         "mercado": "visit_remates",
         "linea": 8.5,
         "etiqueta": "Werder Bremen Remates Over 8.5",
-        "cuota": 1.2,
+        "cuota": 1.23,
         "prob": 68.7,
-        "ev_pct": -17.6,
+        "ev_pct": -15.5,
         "tipo": "POR_EQUIPO",
         "prob_ml": 59.6,
-        "ev_ml": -28.5,
+        "ev_ml": -26.7,
         "prob_m3": 53.4,
-        "ev_m3": -36.0
+        "ev_m3": -34.4
       },
       {
         "mercado": "local_corners_equipo",
         "linea": 6.5,
         "etiqueta": "Bayern Munich Corners equipo Over 6.5",
-        "cuota": 1.42,
+        "cuota": 1.57,
         "prob": 68.4,
-        "ev_pct": -2.9,
+        "ev_pct": 7.4,
         "tipo": "POR_EQUIPO",
         "prob_ml": 65.5,
-        "ev_ml": -6.9,
+        "ev_ml": 2.9,
         "prob_m3": 54.9,
-        "ev_m3": -22.0
+        "ev_m3": -13.8
       },
       {
         "mercado": "local_remates",
         "linea": 21.5,
         "etiqueta": "Bayern Munich Remates Over 21.5",
-        "cuota": 1.91,
+        "cuota": 1.85,
         "prob": 68.0,
-        "ev_pct": 29.9,
+        "ev_pct": 25.8,
         "tipo": "POR_EQUIPO",
         "prob_ml": 56.3,
-        "ev_ml": 7.6,
+        "ev_ml": 4.2,
         "prob_m3": 39.0,
-        "ev_m3": -25.5
+        "ev_m3": -27.8
       },
       {
         "mercado": "local_remates",
         "linea": 22.5,
         "etiqueta": "Bayern Munich Remates Over 22.5",
-        "cuota": 2.27,
+        "cuota": 2.15,
         "prob": 62.7,
-        "ev_pct": 42.3,
+        "ev_pct": 34.8,
         "tipo": "POR_EQUIPO",
         "prob_ml": 50.6,
-        "ev_ml": 14.8,
+        "ev_ml": 8.7,
         "prob_m3": 33.4,
-        "ev_m3": -24.2
+        "ev_m3": -28.2
       },
       {
         "mercado": "visit_remates",
         "linea": 9.5,
         "etiqueta": "Werder Bremen Remates Over 9.5",
-        "cuota": 1.35,
+        "cuota": 1.39,
         "prob": 58.8,
-        "ev_pct": -20.6,
+        "ev_pct": -18.3,
         "tipo": "POR_EQUIPO",
         "prob_ml": 48.8,
-        "ev_ml": -34.1,
+        "ev_ml": -32.1,
         "prob_m3": 42.4,
-        "ev_m3": -42.7
+        "ev_m3": -41.0
       },
       {
         "mercado": "local_remates_puerta",
@@ -737771,27 +737787,27 @@ const TRACKER_DATA = [
         "mercado": "local_corners_equipo",
         "linea": 7.5,
         "etiqueta": "Bayern Munich Corners equipo Over 7.5",
-        "cuota": 1.75,
+        "cuota": 2.05,
         "prob": 58.0,
-        "ev_pct": 1.5,
+        "ev_pct": 18.9,
         "tipo": "POR_EQUIPO",
         "prob_ml": 54.8,
-        "ev_ml": -4.1,
+        "ev_ml": 12.3,
         "prob_m3": 43.4,
-        "ev_m3": -24.0
+        "ev_m3": -11.0
       },
       {
         "mercado": "visit_corners_equipo",
         "linea": 2.5,
         "etiqueta": "Werder Bremen Corners equipo Over 2.5",
-        "cuota": 1.62,
+        "cuota": 1.65,
         "prob": 58.0,
-        "ev_pct": -6.0,
+        "ev_pct": -4.3,
         "tipo": "POR_EQUIPO",
         "prob_ml": 57.4,
-        "ev_ml": -7.0,
+        "ev_ml": -5.3,
         "prob_m3": 59.5,
-        "ev_m3": -3.7
+        "ev_m3": -1.9
       },
       {
         "mercado": "visit_remates_puerta",
@@ -737814,54 +737830,54 @@ const TRACKER_DATA = [
         "mercado": "local_remates",
         "linea": 23.5,
         "etiqueta": "Bayern Munich Remates Over 23.5",
-        "cuota": 2.75,
+        "cuota": 2.62,
         "prob": 57.4,
-        "ev_pct": 57.8,
+        "ev_pct": 50.4,
         "tipo": "POR_EQUIPO",
         "prob_ml": 44.9,
-        "ev_ml": 23.6,
+        "ev_ml": 17.7,
         "prob_m3": 28.2,
-        "ev_m3": -22.3
+        "ev_m3": -26.0
       },
       {
         "mercado": "local_remates",
         "linea": 24.5,
         "etiqueta": "Bayern Munich Remates Over 24.5",
-        "cuota": 3.4,
+        "cuota": 3.2,
         "prob": 52.1,
-        "ev_pct": 77.1,
+        "ev_pct": 66.7,
         "tipo": "POR_EQUIPO",
         "prob_ml": 39.5,
-        "ev_ml": 34.3,
+        "ev_ml": 26.4,
         "prob_m3": 23.6,
-        "ev_m3": -19.7,
+        "ev_m3": -24.5,
         "es_remate": true
       },
       {
         "mercado": "visit_remates",
         "linea": 10.5,
         "etiqueta": "Werder Bremen Remates Over 10.5",
-        "cuota": 1.6,
+        "cuota": 1.65,
         "prob": 48.7,
-        "ev_pct": -22.1,
+        "ev_pct": -19.6,
         "tipo": "POR_EQUIPO",
         "prob_ml": 38.7,
-        "ev_ml": -38.1,
+        "ev_ml": -36.2,
         "prob_m3": 32.5,
-        "ev_m3": -48.0
+        "ev_m3": -46.3
       },
       {
         "mercado": "local_corners_equipo",
         "linea": 8.5,
         "etiqueta": "Bayern Munich Corners equipo Over 8.5",
-        "cuota": 2.3,
+        "cuota": 2.8,
         "prob": 47.7,
-        "ev_pct": 9.7,
+        "ev_pct": 33.6,
         "tipo": "POR_EQUIPO",
         "prob_ml": 44.4,
-        "ev_ml": 2.1,
+        "ev_ml": 24.2,
         "prob_m3": 33.1,
-        "ev_m3": -23.8
+        "ev_m3": -7.2
       },
       {
         "mercado": "local_remates_puerta",
@@ -737894,40 +737910,40 @@ const TRACKER_DATA = [
         "mercado": "visit_remates",
         "linea": 11.5,
         "etiqueta": "Werder Bremen Remates Over 11.5",
-        "cuota": 1.93,
+        "cuota": 2.05,
         "prob": 39.2,
-        "ev_pct": -24.3,
+        "ev_pct": -19.6,
         "tipo": "POR_EQUIPO",
         "prob_ml": 29.6,
-        "ev_ml": -42.9,
+        "ev_ml": -39.4,
         "prob_m3": 24.0,
-        "ev_m3": -53.6
+        "ev_m3": -50.7
       },
       {
         "mercado": "visit_corners_equipo",
         "linea": 3.5,
         "etiqueta": "Werder Bremen Corners equipo Over 3.5",
-        "cuota": 2.5,
+        "cuota": 2.55,
         "prob": 38.4,
-        "ev_pct": -4.0,
+        "ev_pct": -2.1,
         "tipo": "POR_EQUIPO",
         "prob_ml": 37.7,
-        "ev_ml": -5.7,
+        "ev_ml": -3.8,
         "prob_m3": 39.9,
-        "ev_m3": -0.3
+        "ev_m3": 1.7
       },
       {
         "mercado": "local_corners_equipo",
         "linea": 9.5,
         "etiqueta": "Bayern Munich Corners equipo Over 9.5",
-        "cuota": 3.15,
+        "cuota": 4.0,
         "prob": 38.1,
-        "ev_pct": 20.0,
+        "ev_pct": 52.4,
         "tipo": "POR_EQUIPO",
         "prob_ml": 34.8,
-        "ev_ml": 9.8,
+        "ev_ml": 39.4,
         "prob_m3": 24.4,
-        "ev_m3": -23.0
+        "ev_m3": -2.2
       },
       {
         "mercado": "local_remates_puerta",
@@ -737946,27 +737962,27 @@ const TRACKER_DATA = [
         "mercado": "visit_remates",
         "linea": 12.5,
         "etiqueta": "Werder Bremen Remates Over 12.5",
-        "cuota": 2.45,
+        "cuota": 2.62,
         "prob": 30.6,
-        "ev_pct": -25.0,
+        "ev_pct": -19.8,
         "tipo": "POR_EQUIPO",
         "prob_ml": 21.9,
-        "ev_ml": -46.3,
+        "ev_ml": -42.6,
         "prob_m3": 17.2,
-        "ev_m3": -57.9
+        "ev_m3": -55.0
       },
       {
         "mercado": "local_corners_equipo",
         "linea": 10.5,
         "etiqueta": "Bayern Munich Corners equipo Over 10.5",
-        "cuota": 4.3,
+        "cuota": 5.6,
         "prob": 29.6,
-        "ev_pct": 27.3,
+        "ev_pct": 65.8,
         "tipo": "POR_EQUIPO",
         "prob_ml": 26.6,
-        "ev_ml": 14.4,
+        "ev_ml": 49.0,
         "prob_m3": 17.5,
-        "ev_m3": -24.8
+        "ev_m3": -2.1
       },
       {
         "mercado": "visit_remates_puerta",
@@ -737985,48 +738001,48 @@ const TRACKER_DATA = [
         "mercado": "visit_remates",
         "linea": 13.5,
         "etiqueta": "Werder Bremen Remates Over 13.5",
-        "cuota": 3.2,
+        "cuota": 3.45,
         "prob": 23.2,
-        "ev_pct": -25.8,
+        "ev_pct": -20.0,
         "tipo": "POR_EQUIPO",
         "prob_ml": 15.7,
-        "ev_ml": -49.6,
+        "ev_ml": -45.7,
         "prob_m3": 11.9,
-        "ev_m3": -61.9
+        "ev_m3": -59.0
       },
       {
         "mercado": "visit_corners_equipo",
         "linea": 4.5,
         "etiqueta": "Werder Bremen Corners equipo Over 4.5",
-        "cuota": 4.15,
+        "cuota": 4.25,
         "prob": 23.0,
-        "ev_pct": -4.5,
+        "ev_pct": -2.2,
         "tipo": "POR_EQUIPO",
         "prob_ml": 22.5,
-        "ev_ml": -6.8,
+        "ev_ml": -4.5,
         "prob_m3": 24.3,
-        "ev_m3": 0.8
+        "ev_m3": 3.2
       },
       {
         "mercado": "visit_remates",
         "linea": 14.5,
         "etiqueta": "Werder Bremen Remates Over 14.5",
-        "cuota": 4.3,
+        "cuota": 4.65,
         "prob": 17.1,
-        "ev_pct": -26.5,
+        "ev_pct": -20.5,
         "tipo": "POR_EQUIPO",
         "prob_ml": 11.0,
-        "ev_ml": -52.8,
+        "ev_ml": -48.9,
         "prob_m3": 8.0,
-        "ev_m3": -65.6
+        "ev_m3": -62.8
       },
       {
         "mercado": "over25+btts",
         "linea": null,
         "etiqueta": "Over 2.5 + BTTS",
-        "cuota": 1.6,
+        "cuota": 1.55,
         "prob": 51.4,
-        "ev_pct": -17.7,
+        "ev_pct": -20.3,
         "tipo": "COMBINADA",
         "patas": [
           "over25",
@@ -738039,30 +738055,12 @@ const TRACKER_DATA = [
         "n_hist": 514
       },
       {
-        "mercado": "under45+over05_local",
-        "linea": null,
-        "etiqueta": "Under 4.5 + Over 0.5 L",
-        "cuota": 1.62,
-        "prob": 59.3,
-        "ev_pct": -3.9,
-        "tipo": "COMBINADA",
-        "patas": [
-          "under45",
-          "over05_local"
-        ],
-        "lift": 0.952,
-        "cuota_justa": 1.71,
-        "cuota_segura": 1.91,
-        "acierto_hist": 58.4,
-        "n_hist": 269
-      },
-      {
         "mercado": "over25+over05_visit",
         "linea": null,
         "etiqueta": "Over 2.5 + Over 0.5 V",
-        "cuota": 1.6,
+        "cuota": 1.53,
         "prob": 51.7,
-        "ev_pct": -17.2,
+        "ev_pct": -20.9,
         "tipo": "COMBINADA",
         "patas": [
           "over25",
@@ -738078,9 +738076,9 @@ const TRACKER_DATA = [
         "mercado": "visit_remates_over9.5+visit_remates_puerta_over2.5",
         "linea": null,
         "etiqueta": "V Remates Over 9.5 + V Remates a puerta Over 2.5",
-        "cuota": 1.53,
+        "cuota": 1.57,
         "prob": 53.4,
-        "ev_pct": -18.3,
+        "ev_pct": -16.1,
         "tipo": "COMBINADA",
         "patas": [
           "visit_remates_over9.5",
@@ -738096,9 +738094,9 @@ const TRACKER_DATA = [
         "mercado": "do1x+hcp3_visit",
         "linea": null,
         "etiqueta": "DO L o Empate + HCP +3 V",
-        "cuota": 1.65,
+        "cuota": 1.83,
         "prob": 51.7,
-        "ev_pct": -14.6,
+        "ev_pct": -5.3,
         "tipo": "COMBINADA",
         "patas": [
           "do1x",
@@ -738114,9 +738112,9 @@ const TRACKER_DATA = [
         "mercado": "over05_visit+visit_remates_puerta_over2.5",
         "linea": null,
         "etiqueta": "Over 0.5 V + V Remates a puerta Over 2.5",
-        "cuota": 1.57,
+        "cuota": 1.6,
         "prob": 54.9,
-        "ev_pct": -13.9,
+        "ev_pct": -12.2,
         "tipo": "COMBINADA",
         "patas": [
           "over05_visit",
@@ -738132,9 +738130,9 @@ const TRACKER_DATA = [
         "mercado": "over15+under45",
         "linea": null,
         "etiqueta": "Over 1.5 + Under 4.5",
-        "cuota": 1.72,
+        "cuota": 1.95,
         "prob": 54.5,
-        "ev_pct": -6.2,
+        "ev_pct": 6.3,
         "tipo": "COMBINADA",
         "patas": [
           "over15",
@@ -738290,7 +738288,7 @@ const TRACKER_DATA = [
       {
         "mercado": "btts",
         "etiqueta": "BTTS",
-        "cuota": 1.47,
+        "cuota": 1.45,
         "justa": 1.7,
         "segura": 1.83,
         "hist": 58.7,
@@ -738312,7 +738310,7 @@ const TRACKER_DATA = [
       {
         "mercado": "over25+btts",
         "etiqueta": "Over 2.5 + BTTS",
-        "cuota": 1.6,
+        "cuota": 1.55,
         "justa": 1.82,
         "segura": 2.0,
         "hist": 54.8,
@@ -738323,18 +738321,18 @@ const TRACKER_DATA = [
       {
         "mercado": "under45+over05_local",
         "etiqueta": "Under 4.5 + Over 0.5 L",
-        "cuota": 1.62,
+        "cuota": 1.85,
         "justa": 1.71,
         "segura": 1.91,
         "hist": 58.4,
         "n": 269,
-        "cruza": false,
+        "cruza": true,
         "cruza_segura": false
       },
       {
         "mercado": "over25+over05_visit",
         "etiqueta": "Over 2.5 + Over 0.5 V",
-        "cuota": 1.6,
+        "cuota": 1.53,
         "justa": 1.82,
         "segura": 2.05,
         "hist": 54.9,
@@ -738345,7 +738343,7 @@ const TRACKER_DATA = [
       {
         "mercado": "visit_remates_over9.5+visit_remates_puerta_over2.5",
         "etiqueta": "V Remates Over 9.5 + V Remates a puerta Over 2.5",
-        "cuota": 1.53,
+        "cuota": 1.57,
         "justa": 1.89,
         "segura": 2.18,
         "hist": 52.9,
@@ -738356,7 +738354,7 @@ const TRACKER_DATA = [
       {
         "mercado": "do1x+hcp3_visit",
         "etiqueta": "DO L o Empate + HCP +3 V",
-        "cuota": 1.65,
+        "cuota": 1.83,
         "justa": 1.92,
         "segura": 2.22,
         "hist": 52.1,
@@ -738367,7 +738365,7 @@ const TRACKER_DATA = [
       {
         "mercado": "over05_visit+visit_remates_puerta_over2.5",
         "etiqueta": "Over 0.5 V + V Remates a puerta Over 2.5",
-        "cuota": 1.57,
+        "cuota": 1.6,
         "justa": 1.98,
         "segura": 2.32,
         "hist": 50.6,
@@ -738378,12 +738376,12 @@ const TRACKER_DATA = [
       {
         "mercado": "over15+under45",
         "etiqueta": "Over 1.5 + Under 4.5",
-        "cuota": 1.72,
+        "cuota": 1.95,
         "justa": 1.81,
         "segura": 2.16,
         "hist": 55.3,
         "n": 155,
-        "cruza": false,
+        "cruza": true,
         "cruza_segura": false
       }
     ],
@@ -738518,8 +738516,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 83.9,
         "lift": null,
-        "cuota": 1.19,
-        "ev_pct": -0.1,
+        "cuota": 1.14,
+        "ev_pct": -4.3,
         "cotizada": true
       },
       {
@@ -738529,8 +738527,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 83.9,
         "lift": null,
-        "cuota": 1.19,
-        "ev_pct": -0.1,
+        "cuota": 1.14,
+        "ev_pct": -4.3,
         "cotizada": true
       },
       {
@@ -738540,8 +738538,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 77.9,
         "lift": null,
-        "cuota": 1.32,
-        "ev_pct": 2.8,
+        "cuota": 1.31,
+        "ev_pct": 2.0,
         "cotizada": true
       },
       {
@@ -738551,8 +738549,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 76.9,
         "lift": null,
-        "cuota": 1.45,
-        "ev_pct": 11.5,
+        "cuota": 1.42,
+        "ev_pct": 9.2,
         "cotizada": true
       },
       {
@@ -738573,8 +738571,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 74.8,
         "lift": null,
-        "cuota": 1.3,
-        "ev_pct": -2.8,
+        "cuota": 1.21,
+        "ev_pct": -9.5,
         "cotizada": true
       },
       {
@@ -738595,8 +738593,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 70.4,
         "lift": null,
-        "cuota": 1.35,
-        "ev_pct": -4.9,
+        "cuota": 1.32,
+        "ev_pct": -7.0,
         "cotizada": true
       },
       {
@@ -738606,8 +738604,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 69.6,
         "lift": null,
-        "cuota": 1.42,
-        "ev_pct": -1.2,
+        "cuota": 1.3,
+        "ev_pct": -9.5,
         "cotizada": true
       },
       {
@@ -738661,8 +738659,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 58.8,
         "lift": null,
-        "cuota": 1.55,
-        "ev_pct": -8.8,
+        "cuota": 1.47,
+        "ev_pct": -13.5,
         "cotizada": true
       },
       {
@@ -738672,8 +738670,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 58.1,
         "lift": null,
-        "cuota": 1.7,
-        "ev_pct": -1.3,
+        "cuota": 1.91,
+        "ev_pct": 10.9,
         "cotizada": true
       },
       {
@@ -738683,8 +738681,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 58.1,
         "lift": null,
-        "cuota": 1.7,
-        "ev_pct": -1.3,
+        "cuota": 1.91,
+        "ev_pct": 10.9,
         "cotizada": true
       },
       {
@@ -738705,8 +738703,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 56.8,
         "lift": null,
-        "cuota": 1.4,
-        "ev_pct": -20.4,
+        "cuota": 1.44,
+        "ev_pct": -18.2,
         "cotizada": true
       },
       {
@@ -738716,8 +738714,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 56.4,
         "lift": null,
-        "cuota": 1.75,
-        "ev_pct": -1.3,
+        "cuota": 1.72,
+        "ev_pct": -3.0,
         "cotizada": true
       },
       {
@@ -738727,8 +738725,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 55.0,
         "lift": null,
-        "cuota": 1.5,
-        "ev_pct": -17.5,
+        "cuota": 1.67,
+        "ev_pct": -8.2,
         "cotizada": true
       },
       {
@@ -738738,8 +738736,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 52.4,
         "lift": null,
-        "cuota": 1.85,
-        "ev_pct": -3.0,
+        "cuota": 1.6,
+        "ev_pct": -16.1,
         "cotizada": true
       },
       {
@@ -738749,8 +738747,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 51.6,
         "lift": null,
-        "cuota": 1.65,
-        "ev_pct": -14.9,
+        "cuota": 1.6,
+        "ev_pct": -17.4,
         "cotizada": true
       },
       {
@@ -738760,8 +738758,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 51.6,
         "lift": null,
-        "cuota": 1.62,
-        "ev_pct": -16.4,
+        "cuota": 1.6,
+        "ev_pct": -17.4,
         "cotizada": true
       },
       {
@@ -738793,8 +738791,8 @@ const TRACKER_DATA = [
         "validada": false,
         "prob": 50.2,
         "lift": null,
-        "cuota": 1.57,
-        "ev_pct": -21.2,
+        "cuota": 1.75,
+        "ev_pct": -12.1,
         "cotizada": true
       }
     ],
@@ -739166,61 +739164,221 @@ const TRACKER_DATA = [
           "estadistica": "faltas",
           "ambito": "total",
           "lado": "over",
+          "linea": 16.5,
+          "cuota": 1.52,
+          "prob": 60.7,
+          "cuota_justa": 1.65,
+          "ev_pct": -7.7
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 2.42,
+          "prob": 39.3,
+          "cuota_justa": 2.55,
+          "ev_pct": -4.9
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 17.5,
+          "cuota": 1.75,
+          "prob": 51.5,
+          "cuota_justa": 1.94,
+          "ev_pct": -9.9
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 17.5,
+          "cuota": 2.02,
+          "prob": 48.5,
+          "cuota_justa": 2.06,
+          "ev_pct": -1.9
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 18.5,
+          "cuota": 2.05,
+          "prob": 42.3,
+          "cuota_justa": 2.36,
+          "ev_pct": -13.3
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 18.5,
+          "cuota": 1.72,
+          "prob": 57.7,
+          "cuota_justa": 1.73,
+          "ev_pct": -0.8
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "over",
           "linea": 19.5,
-          "cuota": 1.93,
+          "cuota": 2.42,
           "prob": 33.7,
           "cuota_justa": 2.97,
-          "ev_pct": -34.9
+          "ev_pct": -18.4
         },
         {
           "estadistica": "faltas",
           "ambito": "total",
           "lado": "under",
           "linea": 19.5,
-          "cuota": 1.8,
+          "cuota": 1.52,
           "prob": 66.3,
           "cuota_justa": 1.51,
-          "ev_pct": 19.3
+          "ev_pct": 0.8
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 20.5,
+          "cuota": 2.92,
+          "prob": 26.0,
+          "cuota_justa": 3.84,
+          "ev_pct": -24.0
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 20.5,
+          "cuota": 1.37,
+          "prob": 74.0,
+          "cuota_justa": 1.35,
+          "ev_pct": 1.3
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 7.5,
+          "cuota": 1.4,
+          "prob": 69.7,
+          "cuota_justa": 1.43,
+          "ev_pct": -2.4
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 7.5,
+          "cuota": 2.82,
+          "prob": 30.3,
+          "cuota_justa": 3.3,
+          "ev_pct": -14.7
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 8.5,
+          "cuota": 1.7,
+          "prob": 57.1,
+          "cuota_justa": 1.75,
+          "ev_pct": -2.9
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 8.5,
+          "cuota": 2.07,
+          "prob": 42.9,
+          "cuota_justa": 2.33,
+          "ev_pct": -11.3
         },
         {
           "estadistica": "faltas",
           "ambito": "local",
           "lado": "over",
           "linea": 9.5,
-          "cuota": 1.83,
+          "cuota": 2.15,
           "prob": 44.3,
           "cuota_justa": 2.26,
-          "ev_pct": -18.9
+          "ev_pct": -4.8
         },
         {
           "estadistica": "faltas",
           "ambito": "local",
           "lado": "under",
           "linea": 9.5,
-          "cuota": 1.91,
+          "cuota": 1.65,
           "prob": 55.7,
           "cuota_justa": 1.8,
-          "ev_pct": 6.4
+          "ev_pct": -8.1
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 7.5,
+          "cuota": 1.4,
+          "prob": 62.3,
+          "cuota_justa": 1.6,
+          "ev_pct": -12.7
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 7.5,
+          "cuota": 2.82,
+          "prob": 37.7,
+          "cuota_justa": 2.65,
+          "ev_pct": 6.2
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 8.5,
+          "cuota": 1.7,
+          "prob": 48.9,
+          "cuota_justa": 2.04,
+          "ev_pct": -16.8
+        },
+        {
+          "estadistica": "faltas",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 8.5,
+          "cuota": 2.07,
+          "prob": 51.1,
+          "cuota_justa": 1.96,
+          "ev_pct": 5.7
         },
         {
           "estadistica": "faltas",
           "ambito": "visit",
           "lado": "over",
           "linea": 9.5,
-          "cuota": 1.83,
+          "cuota": 2.15,
           "prob": 36.2,
           "cuota_justa": 2.77,
-          "ev_pct": -33.8
+          "ev_pct": -22.3
         },
         {
           "estadistica": "faltas",
           "ambito": "visit",
           "lado": "under",
           "linea": 9.5,
-          "cuota": 1.91,
+          "cuota": 1.65,
           "prob": 63.8,
           "cuota_justa": 1.57,
-          "ev_pct": 22.0
+          "ev_pct": 5.4
         },
         {
           "estadistica": "offsides",
@@ -739443,6 +739601,198 @@ const TRACKER_DATA = [
           "ev_pct": -1.1
         },
         {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 34.5,
+          "cuota": 1.47,
+          "prob": 59.1,
+          "cuota_justa": 1.69,
+          "ev_pct": -13.1,
+          "prob_estilo": 69.3,
+          "ev_estilo": 1.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 34.5,
+          "cuota": 2.57,
+          "prob": 40.9,
+          "cuota_justa": 2.45,
+          "ev_pct": 5.0,
+          "prob_estilo": 30.7,
+          "ev_estilo": -21.0
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 35.5,
+          "cuota": 1.62,
+          "prob": 53.8,
+          "cuota_justa": 1.86,
+          "ev_pct": -12.8,
+          "prob_estilo": 64.3,
+          "ev_estilo": 4.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 35.5,
+          "cuota": 2.22,
+          "prob": 46.2,
+          "cuota_justa": 2.17,
+          "ev_pct": 2.5,
+          "prob_estilo": 35.7,
+          "ev_estilo": -20.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 37.5,
+          "cuota": 2.05,
+          "prob": 43.2,
+          "cuota_justa": 2.31,
+          "ev_pct": -11.3,
+          "prob_estilo": 53.8,
+          "ev_estilo": 10.3
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 37.5,
+          "cuota": 1.72,
+          "prob": 56.8,
+          "cuota_justa": 1.76,
+          "ev_pct": -2.4,
+          "prob_estilo": 46.2,
+          "ev_estilo": -20.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "over",
+          "linea": 38.5,
+          "cuota": 2.32,
+          "prob": 38.2,
+          "cuota_justa": 2.62,
+          "ev_pct": -11.4,
+          "prob_estilo": 48.5,
+          "ev_estilo": 12.6
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "total",
+          "lado": "under",
+          "linea": 38.5,
+          "cuota": 1.57,
+          "prob": 61.8,
+          "cuota_justa": 1.62,
+          "ev_pct": -2.9,
+          "prob_estilo": 51.5,
+          "ev_estilo": -19.2
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 14.5,
+          "cuota": 1.62,
+          "prob": 52.9,
+          "cuota_justa": 1.89,
+          "ev_pct": -14.4,
+          "prob_estilo": 60.0,
+          "ev_estilo": -2.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 14.5,
+          "cuota": 2.2,
+          "prob": 47.1,
+          "cuota_justa": 2.12,
+          "ev_pct": 3.7,
+          "prob_estilo": 40.0,
+          "ev_estilo": -12.0
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "over",
+          "linea": 16.5,
+          "cuota": 2.37,
+          "prob": 36.3,
+          "cuota_justa": 2.76,
+          "ev_pct": -14.1,
+          "prob_estilo": 43.1,
+          "ev_estilo": 2.1
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "local",
+          "lado": "under",
+          "linea": 16.5,
+          "cuota": 1.55,
+          "prob": 63.7,
+          "cuota_justa": 1.57,
+          "ev_pct": -1.2,
+          "prob_estilo": 56.9,
+          "ev_estilo": -11.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 20.5,
+          "cuota": 1.65,
+          "prob": 53.7,
+          "cuota_justa": 1.86,
+          "ev_pct": -11.4,
+          "prob_estilo": 61.7,
+          "ev_estilo": 1.8
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 20.5,
+          "cuota": 2.15,
+          "prob": 46.3,
+          "cuota_justa": 2.16,
+          "ev_pct": -0.5,
+          "prob_estilo": 38.3,
+          "ev_estilo": -17.7
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "over",
+          "linea": 22.5,
+          "cuota": 2.27,
+          "prob": 40.3,
+          "cuota_justa": 2.48,
+          "ev_pct": -8.5,
+          "prob_estilo": 48.2,
+          "ev_estilo": 9.4
+        },
+        {
+          "estadistica": "tackles",
+          "ambito": "visit",
+          "lado": "under",
+          "linea": 22.5,
+          "cuota": 1.6,
+          "prob": 59.7,
+          "cuota_justa": 1.68,
+          "ev_pct": -4.5,
+          "prob_estilo": 51.8,
+          "ev_estilo": -17.1
+        },
+        {
           "estadistica": "palo",
           "ambito": "total",
           "lado": "over",
@@ -739523,7 +739873,620 @@ const TRACKER_DATA = [
       }
     },
     "id_origen": "372",
-    "reglas_d2": "hipotesis-2026-11-02"
+    "reglas_d2": "hipotesis-2026-11-02",
+    "cierre": {
+      "capturado": "2026-12-18T14:03:03-05:00",
+      "minutos_antes": 26.9,
+      "fuente": "betano",
+      "n_ini": 130,
+      "n_fin": 162,
+      "n_comun": 130,
+      "sin_refrescar": 0,
+      "mov": {
+        "BTTS": [
+          1.47,
+          1.45
+        ],
+        "Bayern Munich Corners equipo Over 10.5": [
+          4.3,
+          5.6
+        ],
+        "Bayern Munich Corners equipo Over 5.5": [
+          1.21,
+          1.31
+        ],
+        "Bayern Munich Corners equipo Over 6.5": [
+          1.42,
+          1.57
+        ],
+        "Bayern Munich Corners equipo Over 7.5": [
+          1.75,
+          2.05
+        ],
+        "Bayern Munich Corners equipo Over 8.5": [
+          2.3,
+          2.8
+        ],
+        "Bayern Munich Corners equipo Over 9.5": [
+          3.15,
+          4.0
+        ],
+        "Bayern Munich Remates Over 18.5": [
+          1.31,
+          1.29
+        ],
+        "Bayern Munich Remates Over 19.5": [
+          1.45,
+          1.42
+        ],
+        "Bayern Munich Remates Over 20.5": [
+          1.65,
+          1.6
+        ],
+        "Bayern Munich Remates Over 21.5": [
+          1.91,
+          1.85
+        ],
+        "Bayern Munich Remates Over 22.5": [
+          2.27,
+          2.15
+        ],
+        "Bayern Munich Remates Over 23.5": [
+          2.75,
+          2.62
+        ],
+        "Bayern Munich Remates Over 24.5": [
+          3.4,
+          3.2
+        ],
+        "Bayern Munich Remates a puerta Over 10.5": [
+          5.2,
+          5.2
+        ],
+        "Bayern Munich Remates a puerta Over 6.5": [
+          1.52,
+          1.52
+        ],
+        "Bayern Munich Remates a puerta Over 7.5": [
+          1.93,
+          1.93
+        ],
+        "Bayern Munich Remates a puerta Over 8.5": [
+          2.57,
+          2.57
+        ],
+        "Bayern Munich Remates a puerta Over 9.5": [
+          3.65,
+          3.65
+        ],
+        "DO Bayern Munich o Empate": [
+          1.12,
+          1.09
+        ],
+        "DO Empate o Werder Bremen": [
+          3.2,
+          3.9
+        ],
+        "Empate": [
+          5.5,
+          6.5
+        ],
+        "Local Faltas Over 9.5": [
+          1.83,
+          2.15
+        ],
+        "Local Faltas Under 9.5": [
+          1.91,
+          1.65
+        ],
+        "Local Offsides Over 0.5": [
+          1.18,
+          1.18
+        ],
+        "Local Offsides Over 1.5": [
+          1.8,
+          1.8
+        ],
+        "Local Offsides Over 2.5": [
+          3.35,
+          3.35
+        ],
+        "Local Offsides Under 0.5": [
+          4.5,
+          4.5
+        ],
+        "Local Offsides Under 1.5": [
+          1.95,
+          1.95
+        ],
+        "Local Offsides Under 2.5": [
+          1.3,
+          1.3
+        ],
+        "Over 0.5 Bayern Munich": [
+          1.05,
+          1.03
+        ],
+        "Over 0.5 Werder Bremen": [
+          1.39,
+          1.4
+        ],
+        "Over 1.5": [
+          1.09,
+          1.06
+        ],
+        "Over 2.5": [
+          1.3,
+          1.21
+        ],
+        "Over 3.5": [
+          1.75,
+          1.52
+        ],
+        "Over 6.5 corners": [
+          1.07,
+          1.1
+        ],
+        "Over 7.5 corners": [
+          1.14,
+          1.2
+        ],
+        "Remates a puerta totales Over 11.5": [
+          1.93,
+          1.93
+        ],
+        "Remates a puerta totales Over 12.5": [
+          2.45,
+          2.45
+        ],
+        "Remates a puerta totales Over 13.5": [
+          3.2,
+          3.2
+        ],
+        "Remates a puerta totales Over 14.5": [
+          4.3,
+          4.3
+        ],
+        "Remates a puerta totales Over 15.5": [
+          5.8,
+          5.8
+        ],
+        "Remates a puerta totales Under 11.5": [
+          1.8,
+          1.8
+        ],
+        "Remates a puerta totales Under 12.5": [
+          1.5,
+          1.5
+        ],
+        "Remates a puerta totales Under 13.5": [
+          1.32,
+          1.32
+        ],
+        "Remates a puerta totales Under 14.5": [
+          1.19,
+          1.19
+        ],
+        "Remates a puerta totales Under 15.5": [
+          1.11,
+          1.11
+        ],
+        "Remates totales Over 31.5": [
+          1.6,
+          1.6
+        ],
+        "Remates totales Over 32.5": [
+          1.8,
+          1.8
+        ],
+        "Remates totales Over 33.5": [
+          2.05,
+          2.05
+        ],
+        "Remates totales Over 34.5": [
+          2.35,
+          2.35
+        ],
+        "Remates totales Over 35.5": [
+          2.75,
+          2.75
+        ],
+        "Remates totales Over 36.5": [
+          3.25,
+          3.25
+        ],
+        "Remates totales Under 31.5": [
+          2.25,
+          2.25
+        ],
+        "Remates totales Under 32.5": [
+          1.95,
+          1.95
+        ],
+        "Remates totales Under 33.5": [
+          1.72,
+          1.72
+        ],
+        "Remates totales Under 34.5": [
+          1.55,
+          1.55
+        ],
+        "Remates totales Under 35.5": [
+          1.42,
+          1.42
+        ],
+        "Remates totales Under 36.5": [
+          1.31,
+          1.31
+        ],
+        "Total Faltas Over 19.5": [
+          1.93,
+          2.42
+        ],
+        "Total Faltas Under 19.5": [
+          1.8,
+          1.52
+        ],
+        "Total Offsides Over 1.5": [
+          1.13,
+          1.13
+        ],
+        "Total Offsides Over 2.5": [
+          1.42,
+          1.42
+        ],
+        "Total Offsides Over 3.5": [
+          2.0,
+          2.0
+        ],
+        "Total Offsides Over 4.5": [
+          3.15,
+          3.15
+        ],
+        "Total Offsides Over 5.5": [
+          5.2,
+          5.2
+        ],
+        "Total Offsides Under 1.5": [
+          5.4,
+          5.4
+        ],
+        "Total Offsides Under 2.5": [
+          2.77,
+          2.77
+        ],
+        "Total Offsides Under 3.5": [
+          1.75,
+          1.75
+        ],
+        "Total Offsides Under 4.5": [
+          1.33,
+          1.33
+        ],
+        "Total Offsides Under 5.5": [
+          1.14,
+          1.14
+        ],
+        "Total Palo Over 0.5": [
+          1.8,
+          1.8
+        ],
+        "Total Palo Over 1.5": [
+          3.65,
+          3.65
+        ],
+        "Total Palo Under 0.5": [
+          1.95,
+          1.95
+        ],
+        "Total Palo Under 1.5": [
+          1.18,
+          1.18
+        ],
+        "Under 2.5": [
+          3.55,
+          4.5
+        ],
+        "Under 3.5": [
+          2.1,
+          2.55
+        ],
+        "Under 4.5": [
+          1.5,
+          1.72
+        ],
+        "Victoria Bayern Munich": [
+          1.37,
+          1.29
+        ],
+        "Victoria Werder Bremen": [
+          7.1,
+          8.25
+        ],
+        "Visita Faltas Over 9.5": [
+          1.83,
+          2.15
+        ],
+        "Visita Faltas Under 9.5": [
+          1.91,
+          1.65
+        ],
+        "Visita Offsides Over 0.5": [
+          1.18,
+          1.18
+        ],
+        "Visita Offsides Over 1.5": [
+          1.8,
+          1.8
+        ],
+        "Visita Offsides Over 2.5": [
+          3.35,
+          3.35
+        ],
+        "Visita Offsides Under 0.5": [
+          4.5,
+          4.5
+        ],
+        "Visita Offsides Under 1.5": [
+          1.95,
+          1.95
+        ],
+        "Visita Offsides Under 2.5": [
+          1.3,
+          1.3
+        ],
+        "Werder Bremen Corners equipo Over 2.5": [
+          1.62,
+          1.65
+        ],
+        "Werder Bremen Corners equipo Over 3.5": [
+          2.5,
+          2.55
+        ],
+        "Werder Bremen Corners equipo Over 4.5": [
+          4.15,
+          4.25
+        ],
+        "Werder Bremen Remates Over 10.5": [
+          1.6,
+          1.65
+        ],
+        "Werder Bremen Remates Over 11.5": [
+          1.93,
+          2.05
+        ],
+        "Werder Bremen Remates Over 12.5": [
+          2.45,
+          2.62
+        ],
+        "Werder Bremen Remates Over 13.5": [
+          3.2,
+          3.45
+        ],
+        "Werder Bremen Remates Over 14.5": [
+          4.3,
+          4.65
+        ],
+        "Werder Bremen Remates Over 8.5": [
+          1.2,
+          1.23
+        ],
+        "Werder Bremen Remates Over 9.5": [
+          1.35,
+          1.39
+        ],
+        "Werder Bremen Remates a puerta Over 2.5": [
+          1.28,
+          1.28
+        ],
+        "Werder Bremen Remates a puerta Over 3.5": [
+          1.7,
+          1.7
+        ],
+        "Werder Bremen Remates a puerta Over 4.5": [
+          2.5,
+          2.5
+        ],
+        "Werder Bremen Remates a puerta Over 5.5": [
+          3.95,
+          3.95
+        ],
+        "btts+do1x": [
+          1.65,
+          1.6
+        ],
+        "do1x+hcp3_visit": [
+          1.65,
+          1.83
+        ],
+        "do1x+over05_visit": [
+          1.62,
+          1.6
+        ],
+        "do1x+over15": [
+          1.19,
+          1.14
+        ],
+        "do1x+under45": [
+          1.7,
+          1.91
+        ],
+        "do1x+visit_remates_puerta_over2.5": [
+          1.45,
+          1.42
+        ],
+        "hcp2_des": [
+          1.91,
+          2.27
+        ],
+        "hcp3_des": [
+          1.4,
+          1.57
+        ],
+        "over05_local+hcp3_visit": [
+          1.5,
+          1.67
+        ],
+        "over05_visit+visit_remates_puerta_over2.5": [
+          1.57,
+          1.6
+        ],
+        "over15+do1x": [
+          1.19,
+          1.14
+        ],
+        "over15+hcp3_visit": [
+          1.57,
+          1.75
+        ],
+        "over15+over05_visit": [
+          1.42,
+          1.42
+        ],
+        "over15+under45": [
+          1.72,
+          1.95
+        ],
+        "over15+visit_remates_puerta_over2.5": [
+          1.35,
+          1.32
+        ],
+        "over25+btts": [
+          1.6,
+          1.55
+        ],
+        "over25+do1x": [
+          1.42,
+          1.3
+        ],
+        "over25+over05_local": [
+          1.3,
+          1.21
+        ],
+        "over25+over05_visit": [
+          1.6,
+          1.53
+        ],
+        "over25+visit_remates_puerta_over2.5": [
+          1.55,
+          1.47
+        ],
+        "over35+do1x": [
+          1.85,
+          1.6
+        ],
+        "under45+do1x": [
+          1.7,
+          1.91
+        ],
+        "under45+over05_local": [
+          1.62,
+          1.85
+        ],
+        "visit_remates_over8.5+visit_remates_puerta_over2.5": [
+          1.4,
+          1.44
+        ],
+        "visit_remates_over9.5+visit_remates_puerta_over2.5": [
+          1.53,
+          1.57
+        ],
+        "visit_remates_puerta_over2.5+over05_local": [
+          1.32,
+          1.31
+        ],
+        "visit_remates_puerta_over3.5+over05_local": [
+          1.72,
+          1.72
+        ],
+        "visit_remates_puerta_over3.5+over15": [
+          1.75,
+          1.72
+        ]
+      },
+      "igual": false,
+      "cambios": [
+        "ENTRA COMBO Under 4.5 + Over 0.5 L (cuota 1.85)",
+        "PICK BTTS: cuota 1.47 -> 1.45",
+        "SALE PICK Over 2.5 (cuota 1.3)",
+        "PICK Over 3.5: cuota 1.75 -> 1.52",
+        "REMATE Bayern Munich Remates Over 24.5: cuota 3.4 -> 3.2"
+      ],
+      "reemplazado": true,
+      "apuestas_analisis": [
+        {
+          "tipo": "PICK",
+          "mercado": "over25",
+          "linea": null,
+          "etiqueta": "Over 2.5",
+          "cuota": 1.3,
+          "prob": 73.6,
+          "ev_pct": -4.3,
+          "hipotesis": "H2",
+          "estado": "PENDIENTE",
+          "pl": null
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "over35",
+          "linea": null,
+          "etiqueta": "Over 3.5",
+          "cuota": 1.75,
+          "prob": 55.2,
+          "ev_pct": -3.4,
+          "hipotesis": "H3",
+          "estado": "PENDIENTE",
+          "pl": null
+        },
+        {
+          "tipo": "PICK",
+          "mercado": "btts",
+          "linea": null,
+          "etiqueta": "BTTS",
+          "cuota": 1.47,
+          "prob": 58.7,
+          "ev_pct": -13.7,
+          "cuota_justa": 1.7,
+          "cuota_segura": 1.83,
+          "acierto_hist": 58.7,
+          "n_hist": 606,
+          "hipotesis": "H4",
+          "estado": "PENDIENTE",
+          "pl": null
+        },
+        {
+          "tipo": "REMATE",
+          "mercado": "local_remates",
+          "linea": 24.5,
+          "etiqueta": "Bayern Munich Remates Over 24.5",
+          "lado": "local",
+          "cuota": 3.4,
+          "prob": 52.1,
+          "ev_pct": 77.1,
+          "estado": "PENDIENTE",
+          "pl": null,
+          "gap_media": -0.98,
+          "equipo_favorito": true,
+          "cruzaron_ambos": false,
+          "hipotesis": "R1"
+        },
+        {
+          "tipo": "PUERTA",
+          "mercado": "local_remates_puerta",
+          "linea": 9.5,
+          "etiqueta": "Bayern Munich Remates a puerta Over 9.5",
+          "lado": "local",
+          "cuota": 3.65,
+          "prob": 46.6,
+          "ev_pct": 70.1,
+          "estado": "PENDIENTE",
+          "pl": null,
+          "gap_media": 0.04,
+          "equipo_favorito": true,
+          "hipotesis": "S1"
+        }
+      ]
+    }
   },
   {
     "id": "216",
