@@ -344970,7 +344970,16 @@ const TRACKER_DATA = [
         "acerto": true
       }
     ],
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 21,
+      "local_ST": 7,
+      "local_C": 6,
+      "local_GF": 4,
+      "visit_S": 4,
+      "visit_ST": 2,
+      "visit_C": 3,
+      "visit_GF": 0
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -353263,7 +353272,16 @@ const TRACKER_DATA = [
         "acerto": false
       }
     ],
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 17,
+      "local_ST": 3,
+      "local_C": 3,
+      "local_GF": 1,
+      "visit_S": 18,
+      "visit_ST": 8,
+      "visit_C": 5,
+      "visit_GF": 0
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -355888,7 +355906,16 @@ const TRACKER_DATA = [
         "acerto": false
       }
     ],
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 14,
+      "local_ST": 5,
+      "local_C": 3,
+      "local_GF": 0,
+      "visit_S": 13,
+      "visit_ST": 6,
+      "visit_C": 6,
+      "visit_GF": 0
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": true,
@@ -358197,7 +358224,16 @@ const TRACKER_DATA = [
         "acerto": false
       }
     ],
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 23,
+      "local_ST": 3,
+      "local_C": 9,
+      "local_GF": 1,
+      "visit_S": 15,
+      "visit_ST": 8,
+      "visit_C": 5,
+      "visit_GF": 3
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": false,
@@ -385756,7 +385792,16 @@ const TRACKER_DATA = [
         "acerto": false
       }
     ],
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 24,
+      "local_ST": 7,
+      "local_C": 13,
+      "local_GF": 1,
+      "visit_S": 8,
+      "visit_ST": 2,
+      "visit_C": 1,
+      "visit_GF": 2
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": false,
@@ -405164,7 +405209,16 @@ const TRACKER_DATA = [
         "acerto": true
       }
     ],
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 13,
+      "local_ST": 3,
+      "local_C": 4,
+      "local_GF": 2,
+      "visit_S": 16,
+      "visit_ST": 6,
+      "visit_C": 4,
+      "visit_GF": 2
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": true,
@@ -406664,7 +406718,16 @@ const TRACKER_DATA = [
         "acerto": false
       }
     ],
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 7,
+      "local_ST": 5,
+      "local_C": 4,
+      "local_GF": 1,
+      "visit_S": 23,
+      "visit_ST": 12,
+      "visit_C": 8,
+      "visit_GF": 5
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": false,
@@ -412426,7 +412489,16 @@ const TRACKER_DATA = [
         "acerto": true
       }
     ],
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 13,
+      "local_ST": 2,
+      "local_C": 1,
+      "local_GF": 1,
+      "visit_S": 16,
+      "visit_ST": 6,
+      "visit_C": 3,
+      "visit_GF": 3
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": false,
@@ -415482,7 +415554,16 @@ const TRACKER_DATA = [
         "acerto": false
       }
     ],
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 18,
+      "local_ST": 8,
+      "local_C": 11,
+      "local_GF": 3,
+      "visit_S": 6,
+      "visit_ST": 1,
+      "visit_C": 3,
+      "visit_GF": 0
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -418588,7 +418669,16 @@ const TRACKER_DATA = [
         "acerto": true
       }
     ],
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 20,
+      "local_ST": 9,
+      "local_C": 2,
+      "local_GF": 2,
+      "visit_S": 9,
+      "visit_ST": 7,
+      "visit_C": 3,
+      "visit_GF": 4
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": false,
@@ -424126,7 +424216,7 @@ const TRACKER_DATA = [
           "acerto": false
         }
       ],
-      "real": null
+      "real": 34
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -427196,7 +427286,16 @@ const TRACKER_DATA = [
         "PICK Over 0.5 Coventry: cuota 1.22 -> 1.23"
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 21,
+      "local_ST": 8,
+      "local_C": 4,
+      "local_GF": 2,
+      "visit_S": 13,
+      "visit_ST": 2,
+      "visit_C": 7,
+      "visit_GF": 0
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -434083,7 +434182,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 23
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -435611,7 +435710,16 @@ const TRACKER_DATA = [
         "ENTRA REMATE Atletico Madrid Remates Over 13.5 (cuota 4.7)"
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 13,
+      "local_ST": 7,
+      "local_C": 5,
+      "local_GF": 2,
+      "visit_S": 10,
+      "visit_ST": 5,
+      "visit_C": 7,
+      "visit_GF": 1
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -460755,7 +460863,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 30
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -463877,7 +463985,16 @@ const TRACKER_DATA = [
         "SALE PICK Over 2.5 (cuota 1.82)"
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 13,
+      "local_ST": 4,
+      "local_C": 3,
+      "local_GF": 1,
+      "visit_S": 17,
+      "visit_ST": 6,
+      "visit_C": 3,
+      "visit_GF": 1
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": true,
@@ -467082,7 +467199,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 25
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -470188,7 +470305,16 @@ const TRACKER_DATA = [
         "ENTRA PICK Over 0.5 Newcastle United (cuota 1.2)"
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 12,
+      "local_ST": 5,
+      "local_C": 4,
+      "local_GF": 2,
+      "visit_S": 13,
+      "visit_ST": 3,
+      "visit_C": 3,
+      "visit_GF": 1
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -473466,7 +473592,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 28
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -476583,7 +476709,16 @@ const TRACKER_DATA = [
         "PICK Over 0.5 Everton: cuota 1.4 -> 1.44"
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 14,
+      "local_ST": 4,
+      "local_C": 9,
+      "local_GF": 2,
+      "visit_S": 14,
+      "visit_ST": 3,
+      "visit_C": 6,
+      "visit_GF": 1
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -479977,7 +480112,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 28
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -483115,7 +483250,16 @@ const TRACKER_DATA = [
         "REMATE Bournemouth Remates Over 17.5: cuota 4.4 -> 4.1"
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 13,
+      "local_ST": 4,
+      "local_C": 1,
+      "local_GF": 0,
+      "visit_S": 15,
+      "visit_ST": 3,
+      "visit_C": 7,
+      "visit_GF": 0
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": true,
@@ -486328,7 +486472,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 21
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -488282,7 +488426,16 @@ const TRACKER_DATA = [
       },
       "estilo_backfill": "2026-12-06"
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 12,
+      "local_ST": 1,
+      "local_C": 5,
+      "local_GF": 1,
+      "visit_S": 9,
+      "visit_ST": 4,
+      "visit_C": 1,
+      "visit_GF": 1
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": true,
@@ -515928,7 +516081,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 16
     },
     "puerta_total": {
       "mu_local": 5.977,
@@ -516033,7 +516186,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 4
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -517339,7 +517492,16 @@ const TRACKER_DATA = [
       },
       "estilo_backfill": "2026-12-06"
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 10,
+      "local_ST": 3,
+      "local_C": 3,
+      "local_GF": 2,
+      "visit_S": 6,
+      "visit_ST": 1,
+      "visit_C": 2,
+      "visit_GF": 1
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -519973,7 +520135,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 27
     },
     "puerta_total": {
       "mu_local": 6.396,
@@ -520078,7 +520240,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 11
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -521384,7 +521546,16 @@ const TRACKER_DATA = [
       },
       "estilo_backfill": "2026-12-06"
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 22,
+      "local_ST": 7,
+      "local_C": 12,
+      "local_GF": 3,
+      "visit_S": 5,
+      "visit_ST": 4,
+      "visit_C": 0,
+      "visit_GF": 3
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": true,
@@ -523500,7 +523671,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 30
     },
     "puerta_total": {
       "mu_local": 5.815,
@@ -523605,7 +523776,7 @@ const TRACKER_DATA = [
           "acerto": false
         }
       ],
-      "real": null
+      "real": 12
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -524911,7 +525082,16 @@ const TRACKER_DATA = [
       },
       "estilo_backfill": "2026-12-06"
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 24,
+      "local_ST": 8,
+      "local_C": 13,
+      "local_GF": 0,
+      "visit_S": 6,
+      "visit_ST": 4,
+      "visit_C": 2,
+      "visit_GF": 2
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": false,
@@ -557057,7 +557237,7 @@ const TRACKER_DATA = [
           "acerto": false
         }
       ],
-      "real": null
+      "real": 38
     },
     "puerta_total": {
       "mu_local": 5.366,
@@ -557162,7 +557342,7 @@ const TRACKER_DATA = [
           "acerto": false
         }
       ],
-      "real": null
+      "real": 11
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -557693,7 +557873,16 @@ const TRACKER_DATA = [
       },
       "estilo_backfill": "2026-12-06"
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 24,
+      "local_ST": 7,
+      "local_C": 10,
+      "local_GF": 2,
+      "visit_S": 14,
+      "visit_ST": 4,
+      "visit_C": 6,
+      "visit_GF": 1
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -570254,7 +570443,7 @@ const TRACKER_DATA = [
           "prob": 83.3,
           "cuota_justa": 1.2,
           "ev_pct": -0.0,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -570265,7 +570454,7 @@ const TRACKER_DATA = [
           "prob": 16.7,
           "cuota_justa": 6.0,
           "ev_pct": -28.3,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -570276,7 +570465,7 @@ const TRACKER_DATA = [
           "prob": 64.3,
           "cuota_justa": 1.56,
           "ev_pct": 2.8,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -570287,7 +570476,7 @@ const TRACKER_DATA = [
           "prob": 35.7,
           "cuota_justa": 2.8,
           "ev_pct": -18.9,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -570298,7 +570487,7 @@ const TRACKER_DATA = [
           "prob": 43.9,
           "cuota_justa": 2.28,
           "ev_pct": 6.2,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -570309,7 +570498,7 @@ const TRACKER_DATA = [
           "prob": 56.1,
           "cuota_justa": 1.78,
           "ev_pct": -14.7,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -570320,7 +570509,7 @@ const TRACKER_DATA = [
           "prob": 26.7,
           "cuota_justa": 3.74,
           "ev_pct": 8.3,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -570331,7 +570520,7 @@ const TRACKER_DATA = [
           "prob": 73.3,
           "cuota_justa": 1.36,
           "ev_pct": -11.3,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -570342,7 +570531,7 @@ const TRACKER_DATA = [
           "prob": 14.7,
           "cuota_justa": 6.79,
           "ev_pct": 0.1,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -570353,7 +570542,7 @@ const TRACKER_DATA = [
           "prob": 85.3,
           "cuota_justa": 1.17,
           "ev_pct": -7.9,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -570364,7 +570553,7 @@ const TRACKER_DATA = [
           "prob": 83.0,
           "cuota_justa": 1.21,
           "ev_pct": 1.2,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -570375,7 +570564,7 @@ const TRACKER_DATA = [
           "prob": 17.0,
           "cuota_justa": 5.87,
           "ev_pct": -31.0,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -570386,7 +570575,7 @@ const TRACKER_DATA = [
           "prob": 55.3,
           "cuota_justa": 1.81,
           "ev_pct": 7.8,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -570397,7 +570586,7 @@ const TRACKER_DATA = [
           "prob": 44.7,
           "cuota_justa": 2.24,
           "ev_pct": -19.5,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -570408,7 +570597,7 @@ const TRACKER_DATA = [
           "prob": 30.6,
           "cuota_justa": 3.27,
           "ev_pct": 16.3,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -570419,7 +570608,7 @@ const TRACKER_DATA = [
           "prob": 69.4,
           "cuota_justa": 1.44,
           "ev_pct": -13.9,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -570430,7 +570619,7 @@ const TRACKER_DATA = [
           "prob": 75.0,
           "cuota_justa": 1.33,
           "ev_pct": -6.2,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -570441,7 +570630,7 @@ const TRACKER_DATA = [
           "prob": 25.0,
           "cuota_justa": 4.01,
           "ev_pct": -7.7,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -570452,7 +570641,7 @@ const TRACKER_DATA = [
           "prob": 42.7,
           "cuota_justa": 2.34,
           "ev_pct": -10.4,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -570463,7 +570652,7 @@ const TRACKER_DATA = [
           "prob": 57.3,
           "cuota_justa": 1.74,
           "ev_pct": -4.2,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -570474,7 +570663,7 @@ const TRACKER_DATA = [
           "prob": 19.6,
           "cuota_justa": 5.11,
           "ev_pct": -16.8,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -570485,7 +570674,7 @@ const TRACKER_DATA = [
           "prob": 80.4,
           "cuota_justa": 1.24,
           "ev_pct": -3.5,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -570614,6 +570803,10 @@ const TRACKER_DATA = [
         "faltas": {
           "local": 12.0,
           "visit": 23.0
+        },
+        "offsides": {
+          "local": 0.0,
+          "visit": 0.0
         },
         "saques_meta": {
           "local": 8.0,
@@ -614864,7 +615057,7 @@ const TRACKER_DATA = [
           "prob": 82.3,
           "cuota_justa": 1.22,
           "ev_pct": -7.0,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -614875,7 +615068,7 @@ const TRACKER_DATA = [
           "prob": 17.7,
           "cuota_justa": 5.65,
           "ev_pct": -4.4,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -614886,7 +615079,7 @@ const TRACKER_DATA = [
           "prob": 62.6,
           "cuota_justa": 1.6,
           "ev_pct": -11.0,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -614897,7 +615090,7 @@ const TRACKER_DATA = [
           "prob": 37.4,
           "cuota_justa": 2.68,
           "ev_pct": 3.5,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -614908,7 +615101,7 @@ const TRACKER_DATA = [
           "prob": 42.1,
           "cuota_justa": 2.38,
           "ev_pct": -15.9,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -614919,7 +615112,7 @@ const TRACKER_DATA = [
           "prob": 57.9,
           "cuota_justa": 1.73,
           "ev_pct": 1.4,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -614930,7 +615123,7 @@ const TRACKER_DATA = [
           "prob": 25.2,
           "cuota_justa": 3.97,
           "ev_pct": -20.7,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -614941,7 +615134,7 @@ const TRACKER_DATA = [
           "prob": 74.8,
           "cuota_justa": 1.34,
           "ev_pct": -0.5,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -614952,7 +615145,7 @@ const TRACKER_DATA = [
           "prob": 13.6,
           "cuota_justa": 7.35,
           "ev_pct": -29.3,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -614963,7 +615156,7 @@ const TRACKER_DATA = [
           "prob": 86.4,
           "cuota_justa": 1.16,
           "ev_pct": -1.5,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -614974,7 +615167,7 @@ const TRACKER_DATA = [
           "prob": 54.8,
           "cuota_justa": 1.82,
           "ev_pct": -12.3,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -614985,7 +615178,7 @@ const TRACKER_DATA = [
           "prob": 45.2,
           "cuota_justa": 2.21,
           "ev_pct": 1.7,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -614996,7 +615189,7 @@ const TRACKER_DATA = [
           "prob": 30.1,
           "cuota_justa": 3.32,
           "ev_pct": -17.1,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -615007,7 +615200,7 @@ const TRACKER_DATA = [
           "prob": 69.9,
           "cuota_justa": 1.43,
           "ev_pct": -0.8,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -615018,7 +615211,7 @@ const TRACKER_DATA = [
           "prob": 14.3,
           "cuota_justa": 7.01,
           "ev_pct": -25.8,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -615029,7 +615222,7 @@ const TRACKER_DATA = [
           "prob": 85.7,
           "cuota_justa": 1.17,
           "ev_pct": -2.3,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -615040,7 +615233,7 @@ const TRACKER_DATA = [
           "prob": 73.5,
           "cuota_justa": 1.36,
           "ev_pct": -8.2,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -615051,7 +615244,7 @@ const TRACKER_DATA = [
           "prob": 26.5,
           "cuota_justa": 3.77,
           "ev_pct": -1.8,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -615062,7 +615255,7 @@ const TRACKER_DATA = [
           "prob": 40.5,
           "cuota_justa": 2.47,
           "ev_pct": -16.2,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -615073,7 +615266,7 @@ const TRACKER_DATA = [
           "prob": 59.5,
           "cuota_justa": 1.68,
           "ev_pct": 1.2,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -615084,7 +615277,7 @@ const TRACKER_DATA = [
           "prob": 17.9,
           "cuota_justa": 5.58,
           "ev_pct": -24.8,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -615095,7 +615288,7 @@ const TRACKER_DATA = [
           "prob": 82.1,
           "cuota_justa": 1.22,
           "ev_pct": -1.5,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -615921,6 +616114,10 @@ const TRACKER_DATA = [
         "faltas": {
           "local": 5.0,
           "visit": 12.0
+        },
+        "offsides": {
+          "local": 0.0,
+          "visit": 0.0
         },
         "saques_meta": {
           "local": 3.0,
@@ -711968,7 +712165,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 29
     },
     "puerta_total": {
       "mu_local": 6.678,
@@ -712097,7 +712294,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 13
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -713781,7 +713978,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 11,
+      "local_ST": 7,
+      "local_C": 10,
+      "local_GF": 4,
+      "visit_S": 18,
+      "visit_ST": 6,
+      "visit_C": 8,
+      "visit_GF": 2
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -715948,7 +716154,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 34
     },
     "puerta_total": {
       "mu_local": 7.181,
@@ -716077,7 +716283,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 10
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -717751,7 +717957,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 27,
+      "local_ST": 9,
+      "local_C": 9,
+      "local_GF": 2,
+      "visit_S": 7,
+      "visit_ST": 1,
+      "visit_C": 3,
+      "visit_GF": 1
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -720679,7 +720894,7 @@ const TRACKER_DATA = [
           "acerto": false
         }
       ],
-      "real": null
+      "real": 46
     },
     "puerta_total": {
       "mu_local": 5.586,
@@ -720808,7 +721023,7 @@ const TRACKER_DATA = [
           "acerto": false
         }
       ],
-      "real": null
+      "real": 17
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -722546,7 +722761,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 16,
+      "local_ST": 9,
+      "local_C": 4,
+      "local_GF": 4,
+      "visit_S": 30,
+      "visit_ST": 8,
+      "visit_C": 13,
+      "visit_GF": 1
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -725146,7 +725370,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 34
     },
     "puerta_total": {
       "mu_local": 6.177,
@@ -725275,7 +725499,7 @@ const TRACKER_DATA = [
           "acerto": false
         }
       ],
-      "real": null
+      "real": 13
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -727026,7 +727250,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 15,
+      "local_ST": 4,
+      "local_C": 2,
+      "local_GF": 1,
+      "visit_S": 19,
+      "visit_ST": 9,
+      "visit_C": 8,
+      "visit_GF": 4
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": false,
@@ -729626,7 +729859,7 @@ const TRACKER_DATA = [
           "acerto": false
         }
       ],
-      "real": null
+      "real": 41
     },
     "puerta_total": {
       "mu_local": 5.285,
@@ -729731,7 +729964,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 11
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -731017,7 +731250,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 18,
+      "local_ST": 4,
+      "local_C": 2,
+      "local_GF": 2,
+      "visit_S": 23,
+      "visit_ST": 7,
+      "visit_C": 12,
+      "visit_GF": 2
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": true,
@@ -765460,7 +765702,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 22
     },
     "puerta_total": {
       "mu_local": 5.291,
@@ -765565,7 +765807,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 9
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -768643,7 +768885,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 15,
+      "local_ST": 6,
+      "local_C": 13,
+      "local_GF": 3,
+      "visit_S": 7,
+      "visit_ST": 3,
+      "visit_C": 5,
+      "visit_GF": 3
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": true,
@@ -771049,7 +771300,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 31
     },
     "puerta_total": {
       "mu_local": 7.182,
@@ -771178,7 +771429,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 10
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -772756,7 +773007,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 23,
+      "local_ST": 6,
+      "local_C": 7,
+      "local_GF": 1,
+      "visit_S": 8,
+      "visit_ST": 4,
+      "visit_C": 2,
+      "visit_GF": 1
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": true,
@@ -775390,7 +775650,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 27
     },
     "puerta_total": {
       "mu_local": 6.187,
@@ -775495,7 +775755,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 8
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -777081,7 +777341,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 15,
+      "local_ST": 5,
+      "local_C": 7,
+      "local_GF": 2,
+      "visit_S": 12,
+      "visit_ST": 3,
+      "visit_C": 3,
+      "visit_GF": 1
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -780215,7 +780484,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 24
     },
     "puerta_total": {
       "mu_local": 4.585,
@@ -780320,7 +780589,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 8
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -782049,7 +782318,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 10,
+      "local_ST": 5,
+      "local_C": 3,
+      "local_GF": 2,
+      "visit_S": 14,
+      "visit_ST": 3,
+      "visit_C": 11,
+      "visit_GF": 0
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -785333,7 +785611,7 @@ const TRACKER_DATA = [
           "acerto": false
         }
       ],
-      "real": null
+      "real": 30
     },
     "puerta_total": {
       "mu_local": 4.723,
@@ -785438,7 +785716,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 8
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -787125,7 +787403,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 16,
+      "local_ST": 3,
+      "local_C": 3,
+      "local_GF": 1,
+      "visit_S": 14,
+      "visit_ST": 5,
+      "visit_C": 7,
+      "visit_GF": 2
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": false,
@@ -790063,7 +790350,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 24
     },
     "puerta_total": {
       "mu_local": 4.735,
@@ -790168,7 +790455,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 9
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -791835,7 +792122,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 13,
+      "local_ST": 7,
+      "local_C": 2,
+      "local_GF": 0,
+      "visit_S": 11,
+      "visit_ST": 2,
+      "visit_C": 5,
+      "visit_GF": 1
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": false,
@@ -794743,7 +795039,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 17
     },
     "puerta_total": {
       "mu_local": 4.162,
@@ -794848,7 +795144,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 7
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -796561,7 +796857,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 2,
+      "local_ST": 2,
+      "local_C": 5,
+      "local_GF": 1,
+      "visit_S": 15,
+      "visit_ST": 5,
+      "visit_C": 9,
+      "visit_GF": 0
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -832927,7 +833232,7 @@ const TRACKER_DATA = [
           "prob": 79.4,
           "cuota_justa": 1.26,
           "ev_pct": -3.9,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -832938,7 +833243,7 @@ const TRACKER_DATA = [
           "prob": 20.6,
           "cuota_justa": 4.86,
           "ev_pct": -16.7,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -832949,7 +833254,7 @@ const TRACKER_DATA = [
           "prob": 58.3,
           "cuota_justa": 1.71,
           "ev_pct": -3.7,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -832960,7 +833265,7 @@ const TRACKER_DATA = [
           "prob": 41.7,
           "cuota_justa": 2.4,
           "ev_pct": -10.5,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -832971,7 +833276,7 @@ const TRACKER_DATA = [
           "prob": 37.6,
           "cuota_justa": 2.66,
           "ev_pct": -4.2,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -832982,7 +833287,7 @@ const TRACKER_DATA = [
           "prob": 62.4,
           "cuota_justa": 1.6,
           "ev_pct": -8.2,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -832993,7 +833298,7 @@ const TRACKER_DATA = [
           "prob": 21.5,
           "cuota_justa": 4.65,
           "ev_pct": -7.6,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -833004,7 +833309,7 @@ const TRACKER_DATA = [
           "prob": 78.5,
           "cuota_justa": 1.27,
           "ev_pct": -6.6,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -833015,7 +833320,7 @@ const TRACKER_DATA = [
           "prob": 11.1,
           "cuota_justa": 9.02,
           "ev_pct": -19.1,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -833026,7 +833331,7 @@ const TRACKER_DATA = [
           "prob": 88.9,
           "cuota_justa": 1.12,
           "ev_pct": -4.9,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -833037,7 +833342,7 @@ const TRACKER_DATA = [
           "prob": 83.7,
           "cuota_justa": 1.19,
           "ev_pct": -3.7,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -833048,7 +833353,7 @@ const TRACKER_DATA = [
           "prob": 16.3,
           "cuota_justa": 6.13,
           "ev_pct": -20.1,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -833059,7 +833364,7 @@ const TRACKER_DATA = [
           "prob": 56.6,
           "cuota_justa": 1.77,
           "ev_pct": -3.8,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -833070,7 +833375,7 @@ const TRACKER_DATA = [
           "prob": 43.4,
           "cuota_justa": 2.3,
           "ev_pct": -10.2,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -833081,7 +833386,7 @@ const TRACKER_DATA = [
           "prob": 31.9,
           "cuota_justa": 3.14,
           "ev_pct": -4.3,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -833092,7 +833397,7 @@ const TRACKER_DATA = [
           "prob": 68.1,
           "cuota_justa": 1.47,
           "ev_pct": -7.4,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -833103,7 +833408,7 @@ const TRACKER_DATA = [
           "prob": 65.7,
           "cuota_justa": 1.52,
           "ev_pct": -6.7,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -833114,7 +833419,7 @@ const TRACKER_DATA = [
           "prob": 34.3,
           "cuota_justa": 2.92,
           "ev_pct": -6.8,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -833125,7 +833430,7 @@ const TRACKER_DATA = [
           "prob": 30.9,
           "cuota_justa": 3.24,
           "ev_pct": -12.0,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -833136,7 +833441,7 @@ const TRACKER_DATA = [
           "prob": 69.1,
           "cuota_justa": 1.45,
           "ev_pct": -3.9,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -833147,7 +833452,7 @@ const TRACKER_DATA = [
           "prob": 11.4,
           "cuota_justa": 8.74,
           "ev_pct": -26.8,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -833158,7 +833463,7 @@ const TRACKER_DATA = [
           "prob": 88.6,
           "cuota_justa": 1.13,
           "ev_pct": -2.6,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -833533,6 +833838,10 @@ const TRACKER_DATA = [
         "faltas": {
           "local": 15.0,
           "visit": 3.0
+        },
+        "offsides": {
+          "local": 0.0,
+          "visit": 0.0
         },
         "saques_meta": {
           "local": 5.0,
@@ -837062,7 +837371,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 29
     },
     "puerta_total": {
       "mu_local": 3.994,
@@ -837167,7 +837476,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 5
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -838776,7 +839085,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 4,
+      "local_ST": 1,
+      "local_C": 2,
+      "local_GF": 1,
+      "visit_S": 25,
+      "visit_ST": 4,
+      "visit_C": 8,
+      "visit_GF": 1
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": true,
@@ -842565,7 +842883,7 @@ const TRACKER_DATA = [
           "prob": 79.2,
           "cuota_justa": 1.26,
           "ev_pct": -10.5,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -842576,7 +842894,7 @@ const TRACKER_DATA = [
           "prob": 20.8,
           "cuota_justa": 4.81,
           "ev_pct": 12.3,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -842587,7 +842905,7 @@ const TRACKER_DATA = [
           "prob": 57.9,
           "cuota_justa": 1.73,
           "ev_pct": -17.8,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -842598,7 +842916,7 @@ const TRACKER_DATA = [
           "prob": 42.1,
           "cuota_justa": 2.38,
           "ev_pct": 16.6,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -842609,7 +842927,7 @@ const TRACKER_DATA = [
           "prob": 37.0,
           "cuota_justa": 2.7,
           "ev_pct": -26.0,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -842620,7 +842938,7 @@ const TRACKER_DATA = [
           "prob": 63.0,
           "cuota_justa": 1.59,
           "ev_pct": 10.2,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -842631,7 +842949,7 @@ const TRACKER_DATA = [
           "prob": 21.0,
           "cuota_justa": 4.77,
           "ev_pct": -34.0,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -842642,7 +842960,7 @@ const TRACKER_DATA = [
           "prob": 79.0,
           "cuota_justa": 1.27,
           "ev_pct": 5.1,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -842653,7 +842971,7 @@ const TRACKER_DATA = [
           "prob": 10.7,
           "cuota_justa": 9.37,
           "ev_pct": -44.5,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -842664,7 +842982,7 @@ const TRACKER_DATA = [
           "prob": 89.3,
           "cuota_justa": 1.12,
           "ev_pct": 1.8,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -842675,7 +842993,7 @@ const TRACKER_DATA = [
           "prob": 76.0,
           "cuota_justa": 1.32,
           "ev_pct": -5.0,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -842686,7 +843004,7 @@ const TRACKER_DATA = [
           "prob": 24.0,
           "cuota_justa": 4.17,
           "ev_pct": -11.3,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -842697,7 +843015,7 @@ const TRACKER_DATA = [
           "prob": 44.1,
           "cuota_justa": 2.27,
           "ev_pct": -8.8,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -842708,7 +843026,7 @@ const TRACKER_DATA = [
           "prob": 55.9,
           "cuota_justa": 1.79,
           "ev_pct": -4.9,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -842719,7 +843037,7 @@ const TRACKER_DATA = [
           "prob": 20.7,
           "cuota_justa": 4.83,
           "ev_pct": -13.1,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -842730,7 +843048,7 @@ const TRACKER_DATA = [
           "prob": 79.3,
           "cuota_justa": 1.26,
           "ev_pct": -4.8,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -842741,7 +843059,7 @@ const TRACKER_DATA = [
           "prob": 44.7,
           "cuota_justa": 2.24,
           "ev_pct": -28.5,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -842752,7 +843070,7 @@ const TRACKER_DATA = [
           "prob": 55.3,
           "cuota_justa": 1.81,
           "ev_pct": 24.5,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -842763,7 +843081,7 @@ const TRACKER_DATA = [
           "prob": 21.2,
           "cuota_justa": 4.72,
           "ev_pct": -41.7,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -842774,7 +843092,7 @@ const TRACKER_DATA = [
           "prob": 78.8,
           "cuota_justa": 1.27,
           "ev_pct": 11.9,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -842785,7 +843103,7 @@ const TRACKER_DATA = [
           "prob": 8.6,
           "cuota_justa": 11.69,
           "ev_pct": -55.5,
-          "acerto": null
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -842796,7 +843114,7 @@ const TRACKER_DATA = [
           "prob": 91.4,
           "cuota_justa": 1.09,
           "ev_pct": 4.2,
-          "acerto": null
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -843171,6 +843489,10 @@ const TRACKER_DATA = [
         "faltas": {
           "local": 13.0,
           "visit": 13.0
+        },
+        "offsides": {
+          "local": 0.0,
+          "visit": 0.0
         },
         "saques_meta": {
           "local": 2.0,
@@ -861180,7 +861502,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 25
     },
     "puerta_total": {
       "mu_local": 5.813,
@@ -861285,7 +861607,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 8
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -862854,7 +863176,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 13,
+      "local_ST": 5,
+      "local_C": 10,
+      "local_GF": 2,
+      "visit_S": 12,
+      "visit_ST": 3,
+      "visit_C": 3,
+      "visit_GF": 0
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -885311,7 +885642,7 @@ const TRACKER_DATA = [
           "acerto": false
         }
       ],
-      "real": null
+      "real": 36
     },
     "puerta_total": {
       "mu_local": 6.937,
@@ -885416,7 +885747,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 10
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -886881,7 +887212,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 29,
+      "local_ST": 10,
+      "local_C": 10,
+      "local_GF": 5,
+      "visit_S": 7,
+      "visit_ST": 0,
+      "visit_C": 0,
+      "visit_GF": 0
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -889587,7 +889927,7 @@ const TRACKER_DATA = [
           "acerto": false
         }
       ],
-      "real": null
+      "real": 32
     },
     "puerta_total": {
       "mu_local": 3.737,
@@ -889692,7 +890032,7 @@ const TRACKER_DATA = [
           "acerto": false
         }
       ],
-      "real": null
+      "real": 11
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -892866,7 +893206,16 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 11,
+      "local_ST": 5,
+      "local_C": 5,
+      "local_GF": 2,
+      "visit_S": 21,
+      "visit_ST": 6,
+      "visit_C": 12,
+      "visit_GF": 0
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
