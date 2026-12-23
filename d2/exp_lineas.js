@@ -38,14 +38,19 @@ const GOL_GRUPO={victoria_local:'1x2',empate:'1x2',victoria_visit:'1x2',do1x:'do
 const TIPO_LBL={remates:'Remates',remates_puerta:'A puerta',corners_equipo:'Córners'};
 const GOL_LBL={empate:'Empate',over15:'Over 1.5',over25:'Over 2.5',over35:'Over 3.5',over45:'Over 4.5',under25:'Under 2.5',under35:'Under 3.5',under45:'Under 4.5',btts:'BTTS',corners65:'Córners tot. 6.5',corners75:'Córners tot. 7.5'};
 const _rol=(lado,fav)=>lado===fav?'fav':'desfav';
-const _pos=p=>p==null?'pos ?':'pos '+(p>0?'+':'')+p;
-function _pataTxt(k,favLado,mu){
+const _pos=p=>'pos '+(p==null?'?':p>0?'+'+p:p<0?'−'+(-p):'0');
+const _posL=(lin,mu)=>mu==null?null:Math.round(lin-(Math.floor(mu)-0.5)); // ESCALA ÚNICA (2026-12-23), igual que _posN de index.html
+const _rolL=(lado,fav)=>lado===fav?'favorito':'desfavorecido';
+G._expPos=_pos; G._expPosL=_posL; // los otros bloques del archivo usan la misma escala
+function _pataTxt(k,favLado,mu,lamT){
   let m=/^(local|visit)_(remates_puerta|remates|corners_equipo)_over([\d.]+)$/.exec(k);
-  if(m){ const muE=num(((mu||{})[m[1]]||{})[m[2]]); return TIPO_LBL[m[2]]+' '+_rol(m[1],favLado)+' '+_pos(muE==null?null:Math.round(+m[3]-(Math.floor(muE)-0.5))); }
-  m=/^over05_(local|visit)$/.exec(k); if(m)return 'Over 0.5 '+_rol(m[1],favLado);
-  m=/^hcp(\d)_(local|visit|des)$/.exec(k); if(m)return 'HCP +'+m[1]+' '+(m[2]==='des'?'desfav':_rol(m[2],favLado));
-  if(k==='victoria_local'||k==='victoria_visit')return 'Gana '+_rol(k==='victoria_local'?'local':'visit',favLado);
-  if(k==='do1x'||k==='dox2')return 'DO '+_rol(k==='do1x'?'local':'visit',favLado);
+  if(m){ const muE=num(((mu||{})[m[1]]||{})[m[2]]); return TIPO_LBL[m[2]]+' '+_rol(m[1],favLado)+' · '+_pos(_posL(+m[3],muE)); }
+  m=/^(over|under)(\d)5$/.exec(k); if(m)return (m[1]==='over'?'Over':'Under')+' de goles · '+_pos(_posL(+m[2]+0.5,lamT));
+  m=/^corners(\d)5$/.exec(k); if(m){ const a=num((mu.local||{}).corners_equipo), b=num((mu.visit||{}).corners_equipo); return 'Córners total · '+_pos(a==null||b==null?null:_posL(+m[1]+0.5,a+b)); }
+  m=/^over05_(local|visit)$/.exec(k); if(m)return 'Over 0.5 del '+_rolL(m[1],favLado);
+  m=/^hcp(\d)_(local|visit|des)$/.exec(k); if(m)return 'HCP +'+m[1]+' del '+(m[2]==='des'?'desfavorecido':_rolL(m[2],favLado));
+  if(k==='victoria_local'||k==='victoria_visit')return 'Victoria del '+_rolL(k==='victoria_local'?'local':'visit',favLado);
+  if(k==='do1x'||k==='dox2')return 'DO del '+_rolL(k==='do1x'?'local':'visit',favLado);
   return GOL_LBL[k]||k;
 }
 const _sg0=x=>(x>0?'+':'')+x;
@@ -98,7 +103,7 @@ function expFilas(DATA){
       const key=k+'|'+(it.linea==null?'':it.linea);
       if(k.indexOf('+')>=0){ // combinada (COMBO o COMBINADA)
         const patas=k.split('+'); const cls=patas.map(_claseKey).sort().join('+');
-        mk('comb','comb:'+cls,'val',null,key,it,win,{nPatasEq:patas.filter(p=>/remates|corners_equipo/.test(p)).length,lift:num(it.lift)},patas.map(p=>_pataTxt(p,favLado,mu)).sort().join(' + '));
+        mk('comb','comb:'+cls,'val',null,key,it,win,{nPatasEq:patas.filter(p=>/remates|corners_equipo/.test(p)).length,lift:num(it.lift)},patas.map(p=>_pataTxt(p,favLado,mu,M.lamT)).sort().join(' + '));
         continue;
       }
       const mEq=/^(local|visit)_(remates_puerta|remates|corners_equipo)$/.exec(k);
@@ -114,13 +119,13 @@ function expFilas(DATA){
           _rol(lado,favLado)+' ('+(L?'local':'visita')+') · '+_pos(promedio==null?null:Math.round(lin-promedio)));
         continue;
       }
-      if(GOL_GRUPO[k]){ mk('goles','gol:'+GOL_GRUPO[k],k,_ladoKey(k,lamL,lamV),key,it,win,null,_pataTxt(k,favLado,mu)); }
+      if(GOL_GRUPO[k]){ mk('goles','gol:'+GOL_GRUPO[k],k,_ladoKey(k,lamL,lamV),key,it,win,/^corners\d+$/.test(k)&&M.coL!=null&&M.coV!=null?{gapCor:r4(+k.slice(7)/10-M.coL-M.coV)}:null,_pataTxt(k,favLado,mu,M.lamT)); }
     }
     // 2) combinadas extra (no validadas) con cuota
     for(const w of (e.combinadas_extra||[])){
       if(!w.cotizada||!num(w.cuota))continue;
       const k=w.mercado; const patas=k.split('+'); const cls=patas.map(_claseKey).sort().join('+');
-      mk('comb','comb:'+cls,'extra:'+(w.motivo||''),null,'CX|'+k,w,w.acerto==null?null:!!w.acerto,{nPatasEq:patas.filter(p=>/remates|corners_equipo/.test(p)).length,lift:num(w.lift)},patas.map(p=>_pataTxt(p,favLado,mu)).sort().join(' + '));
+      mk('comb','comb:'+cls,'extra:'+(w.motivo||''),null,'CX|'+k,w,w.acerto==null?null:!!w.acerto,{nPatasEq:patas.filter(p=>/remates|corners_equipo/.test(p)).length,lift:num(w.lift)},patas.map(p=>_pataTxt(p,favLado,mu,M.lamT)).sort().join(' + '));
     }
     // 3) remates totales y a puerta totales del partido
     for(const [blk,nom] of [[e.remates_total,'remTot'],[e.puerta_total,'pueTot']]){
@@ -128,7 +133,7 @@ function expFilas(DATA){
       for(const it of blk.items){ if(!num(it.cuota))continue;
         const lin=+it.linea;
         mk('totales','tot:'+nom+':'+it.lado,nom,null,nom+'|'+it.lado+'|'+lin,it,it.acerto==null?null:!!it.acerto,{linea:lin,mu:muT,gap:muT==null?null:r4(lin-muT),gapRel:muT?r4((lin-muT)/muT):null,esOver:it.lado==='over'?1:0},
-          (it.lado==='over'?'Más':'Menos')+' · línea − media '+(muT==null?'?':_sg0(Math.round(lin-muT))));
+          (it.lado==='over'?'Más':'Menos')+' · '+_pos(_posL(lin,muT)));
       }
     }
     // 4) estadísticas extra de Betano
@@ -183,6 +188,7 @@ if(typeof module!=='undefined') module.exports={expFilas,expCumple,expStats};
 
 // ── Tab «Exploración» del d2 ──────────────────────────────────────────────────
 (function(G){
+const _pos=G._expPos, _posL=G._expPosL;
 if(typeof document==='undefined')return;
 const VAR_LBL={cuota:'cuota',pimp:'P implícita',prob:'P del modelo',ev:'EV del modelo',edge:'P modelo − P implícita',lamT:'λ total',lamDif:'|λL − λV|',
   lamMax:'λ del favorito',lamMin:'λ del desfavorecido',cFav:'cuota del favorito (1X2)',cO15:'cuota Over 1.5',cO25:'cuota Over 2.5',cBtts:'cuota BTTS',jornada:'jornada',
@@ -256,7 +262,7 @@ function expDetalle(el,cid){
   const L=[...m.entries()].sort((x,y)=>(y[1].a.length+y[1].b.length)-(x[1].a.length+x[1].b.length));
   const cel=(sel)=>{ if(!sel.length)return '<td>—</td><td></td><td></td><td></td>'; const s=expStats(sel);
     return '<td>'+s.n+' <span style="color:var(--text3)">('+s.p+' p)</span></td><td>'+(100*s.w/s.n).toFixed(0)+' %</td><td>'+s.cm.toFixed(2)+'</td><td style="'+col(s.pl)+'">'+sg(s.pl)+' <span style="color:var(--text3)">('+(s.roi>=0?'+':'')+(100*s.roi).toFixed(0)+' %)</span></td>'; };
-  let h='<div style="font-size:10.5px;color:var(--text3);margin:4px 0">fav / desfav = equipo de mayor / menor λ final. <b>pos</b> = línea − línea promedio (media del modelo redondeada hacia abajo − 0.5: media 12.3 → Over 11.5 es pos 0; −1 = una línea más baja, más fácil). En totales y estadísticas, distancia de la línea a la media del modelo.</div>'
+  let h='<div style="font-size:10.5px;color:var(--text3);margin:4px 0">fav / desfav = equipo de mayor / menor λ final. <b>pos</b> = línea − línea promedio (media del modelo redondeada hacia abajo − 0.5: media 12.3 → Over 11.5 es pos 0; −1 = una línea más baja). La misma escala vale para totales (media del partido) y goles (λ total); en estadísticas, línea en % de la media.</div>'
     +'<table class="hm-table" style="font-size:10.5px;white-space:nowrap"><tr><th>selección</th><th colspan="4">ANTES (#001–#'+M.corte_id+')</th><th colspan="4">PRUEBA REAL</th></tr>'
     +'<tr><th></th><th>líneas</th><th>acierto</th><th>cuota</th><th>P&L (ROI)</th><th>líneas</th><th>acierto</th><th>cuota</th><th>P&L (ROI)</th></tr>';
   for(const [k,o] of L.slice(0,25)) h+='<tr><td>'+k+'</td>'+cel(o.a)+cel(o.b)+'</tr>';
@@ -310,15 +316,23 @@ function _grMerc(g){ const a=g.split(':');
   if(a[0]==='tot')return {tipo:a[1]==='remTot'?'REMATE':'A PUERTA',merc:'Total · '+(a[2]==='over'?'Más':'Menos'),cupo:'tot:'+a[1]};
   return {tipo:'ESTADÍSTICAS',merc:(_GR_STX[a[1]]||a[1])+' · '+(a[2]==='total'?'total':'por equipo')+' · '+(a[3]==='over'?'Más':'Menos'),cupo:a.slice(0,3).join(':')}; }
 const _grSg=n=>n>0?'+'+n:n<0?'−'+(-n):'0';
+// TODO EN POSICIÓN (2026-12-23, a pedido): ninguna línea se nombra por su cantidad ni por local / visita.
+//  · pos = línea − línea promedio (media redondeada hacia abajo − 0.5), la MISMA escala en todo el dashboard: por equipo, con la media del equipo;
+//    en totales (remates, a puerta, córners), con la media del partido; en goles, con la λ total.
+//  · combinadas: cada pata con la misma regla (patrón de _pataTxt). El hándicap ya es relativo al favorito; BTTS no tiene línea.
+//  La ventana |línea − media| ≤ 4 y los grupos son los de siempre: solo cambió el nombre («1 bajo la media» = pos 0).
 // Línea(s) a las que pertenece una fila: [{k,txt,d}]; d = distancia (se toma la publicada más cercana de cada partido).
-function _grLinea(r){ const f=r.f, a=r.grupo.split(':'), rol=f.esFav==null?'':(f.esFav===1?'fav':'desf');
-  if(a[0]==='eq'){ if(f.posProm==null||!rol)return []; const n=Math.round(f.posProm); return Math.abs(n)>4?[]:[{k:rol+n,txt:rol+' · pos '+_grSg(n),d:0}]; }
-  if(a[0]==='tot'){ if(f.gap==null)return []; const n=Math.round(f.gap); return Math.abs(n)>4?[]:[{k:'m'+n,txt:n===0?'en la media':Math.abs(n)+(n<0?' bajo la media':' sobre la media'),d:0}]; }
+function _grLinea(r){ const f=r.f, a=r.grupo.split(':'), rol=f.esFav==null?'':(f.esFav===1?'fav':'desfav');
+  if(a[0]==='eq'){ if(f.posProm==null||!rol)return []; const n=Math.round(f.posProm); return Math.abs(n)>4?[]:[{k:rol+n,txt:rol+' · '+_pos(n),d:0}]; }
+  if(a[0]==='tot'){ if(f.gap==null)return []; const n=Math.round(f.gap); return Math.abs(n)>4?[]:[{k:'m'+n,txt:_pos(_posL(f.linea,f.mu)),d:0}]; }
+  if(r.grupo==='gol:cornersTot'){ if(f.gapCor==null)return []; const t=(r.patron||'').split(' · ')[1]; return t?[{k:t,txt:t,d:0}]:[]; }
   if(a[0]==='stx'){ if(f.gapRel==null||(a[2]==='equipo'&&!rol))return []; const eq=a[2]==='equipo'?rol+' · ':''; return [-20,-10,0,10,20].map(t=>({k:eq+t,txt:eq+'la más cercana a '+_grSg(t)+' % de la media',d:Math.abs(f.gapRel-t/100)})); }
-  if(a[0]==='comb'){ const k=(r.key||'').replace(/^CX\|/,'').replace(/\|$/,'').split('+').sort().join('+'); return [{k,txt:_expEtq(r),d:0}]; }
+  if(a[0]==='comb'){ const t=r.patron; return t&&!/pos \?/.test(t)?[{k:t,txt:t,d:0}]:[]; }
   if(r.cuota<1.25&&_GR_GOL[r.grupo])return []; if(r.cuota>2&&_GR_GOL[r.grupo])return []; // PICK del d2: cuota 1.25–2.00
+  if(r.grupo==='gol:over'||r.grupo==='gol:under'){ const t=(r.patron||'').split(' · ')[1]; return t?[{k:t,txt:t,d:0}]:[]; }
+  if(r.grupo==='gol:1x2'&&rol&&r.sub!=='empate')return [{k:rol,txt:'Victoria del '+(rol==='fav'?'favorito':'desfavorecido'),d:0}];
   if((r.grupo==='gol:do'||r.grupo==='gol:o05')&&rol)return [{k:rol,txt:(r.grupo==='gol:do'?'DO del ':'Over 0.5 del ')+(rol==='fav'?'favorito':'desfavorecido'),d:0}];
-  return [{k:r.sub,txt:{hcp2_des:'HCP +2 del desfavorecido',hcp3_des:'HCP +3 del desfavorecido',victoria_local:'Victoria del local',victoria_visit:'Victoria de la visita',empate:'Empate'}[r.sub]||_expEtq(r),d:0}]; }
+  return [{k:r.sub,txt:{hcp2_des:'HCP +2 del desfavorecido',hcp3_des:'HCP +3 del desfavorecido',empate:'Empate'}[r.sub]||_expEtq(r),d:0}]; }
 // Metas según la cuota media de la línea (2026-12-23): una línea mala (ROI -5 %) entra por suerte 10 de cada 100 veces (15-60 partidos)
 // y se gradúa 5 de cada 100 (30-100 partidos nuevos), sea cual sea su cuota. Antes: 80 % y 90 % fijos. No cambiarlas tras ver partidos nuevos.
 const GRAD_META_C=[1.15,1.25,1.40,1.50,1.60,1.70,1.85,2.00,2.20,2.50,3.00],
@@ -375,7 +389,7 @@ function _gradRender(rows){
   const porTipo=(L,fila,vacio,nc=11)=>GRAD_TIPOS.map(t=>{ const q=L.filter(m=>m.tipo===t); if(!q.length)return vacio?'<tr class="exp-grp"><td colspan="'+nc+'">'+t+' <span style="font-weight:400;color:var(--text3)">— '+vacio+'</span></td></tr>':''; return '<tr class="exp-grp"><td colspan="'+nc+'">'+t+'</td></tr>'+q.map(m=>'<tr>'+fila(m)+'</tr>').join(''); }).join('');
   let h='<div style="font-size:13px;font-weight:700;margin:22px 0 4px">Líneas a graduar — tipo de apuesta → mercado → condición → una sola línea</div>'
     +'<p style="font-size:12px;color:var(--text3);margin:0 0 6px">La tabla se recalcula sola al cerrar cada partido. Un mercado sube desde <b>En espera</b> cuando una condición junta '+GRAD_N0+' partidos en PRUEBA REAL (id &gt; '+C0+') con la <b>seguridad que pide su cuota</b>, y desde ahí cuenta <b>solo los partidos posteriores a su entrada</b>. <b>PROVISIONAL</b> = ≥ '+GRAD_N0+' nuevos y la meta de entrada; <b>GRADUADA</b> = ≥ '+GRAD_N+' y la meta de graduar; con ≥ '+GRAD_N+' y ≤ '+GRAD_NO*100+' % se <b>descarta</b> y el mercado vuelve a buscar. «Antes de entrar» es optimista: con eso se eligió. Solo medición.</p>'
-    +'<details><summary style="cursor:pointer;font-size:12px;color:var(--accent,#378add)">Qué es la seguridad y cuánta pide cada cuota</summary><p style="font-size:12px;color:var(--text3);margin:4px 0"><b>Seguridad</b> = qué tan probable es que la línea gane dinero de verdad y no por suerte; no es el % de aciertos. <b>mín.</b> = acierto mínimo para no perder (1 ÷ cuota media). Una línea mala (−5 % de ROI) entra por suerte 10 de cada 100 veces y se gradúa 5 de cada 100, sea cual sea su cuota. Entre dos cuotas se interpola; se usa la cuota media de la línea en PRUEBA REAL. En los cuadros 1 y 2, el número con ≥ bajo «seguridad» es la meta de graduar.</p><div style="overflow-x:auto"><table class="hm-table" style="font-size:12.5px"><tr><th>cuota</th>'+GRAD_META_C.map((c,i)=>'<th>'+(i?'':'≤ ')+c.toFixed(2)+(i===GRAD_META_C.length-1?' o más':'')+'</th>').join('')+'</tr><tr><td>entrar</td>'+GRAD_META_IN.map(x=>'<td>'+pr(x)+'</td>').join('')+'</tr><tr><td>graduar</td>'+GRAD_META_SI.map(x=>'<td>'+pr(x)+'</td>').join('')+'</tr></table></div></details>'
+    +'<details><summary style="cursor:pointer;font-size:12px;color:var(--accent,#378add)">Qué es la seguridad y cuánta pide cada cuota</summary><p style="font-size:12px;color:var(--text3);margin:4px 0"><b>Seguridad</b> = qué tan probable es que la línea gane dinero de verdad y no por suerte; no es el % de aciertos. <b>mín.</b> = acierto mínimo para no perder (1 ÷ cuota media). <b>Línea</b>: todas van por posición, no por cantidad, para comparar lo mismo en cualquier partido. fav / desfav = equipo con mayor / menor λ final. <b>pos 0</b> = línea promedio: lo esperado redondeado hacia abajo − 0.5; −1 es una línea más baja y +1 una más alta. Vale igual para un equipo (12.3 remates esperados → Over 11.5), para los totales (27.8 → 26.5) y para los goles (3.3 → Over 2.5). En las estadísticas de Betano la línea va en % de la media, porque sus escalas son muy distintas (4 offsides, 900 pases). La cantidad exacta de cada partido sale en «Lo que saldría en los partidos pendientes». Una línea mala (−5 % de ROI) entra por suerte 10 de cada 100 veces y se gradúa 5 de cada 100, sea cual sea su cuota. Entre dos cuotas se interpola; se usa la cuota media de la línea en PRUEBA REAL. En los cuadros 1 y 2, el número con ≥ bajo «seguridad» es la meta de graduar.</p><div style="overflow-x:auto"><table class="hm-table" style="font-size:12.5px"><tr><th>cuota</th>'+GRAD_META_C.map((c,i)=>'<th>'+(i?'':'≤ ')+c.toFixed(2)+(i===GRAD_META_C.length-1?' o más':'')+'</th>').join('')+'</tr><tr><td>entrar</td>'+GRAD_META_IN.map(x=>'<td>'+pr(x)+'</td>').join('')+'</tr><tr><td>graduar</td>'+GRAD_META_SI.map(x=>'<td>'+pr(x)+'</td>').join('')+'</tr></table></div></details>'
     +'<div style="font-size:12.5px;font-weight:700;margin:8px 0 4px">1. A graduar ('+T.length+' mercados)</div>'
     +tabla('<th>mercado</th><th>condición para jugar</th><th>línea única</th><th>entró</th>'+cab+'<th style="'+BL+'">estado</th>',
       porTipo(T,m=>{ const x=m.tit, e=est(x); return '<td>'+m.merc+'</td><td style="white-space:normal">'+cond(x)+'</td><td style="white-space:normal"><b>'+x.txt+'</b></td><td>#'+x.desde+'</td><td style="'+SA+BL+'">'+parPl(cerr(x.sel,C0,x.desde),1)+'</td>'+nue(x)+'<td style="'+BL+'color:'+e[1]+';font-weight:600;font-size:11.5px;white-space:normal">'+e[0]+'</td>'; },'ningún mercado llegó todavía: ver En espera'),W1);
@@ -521,13 +535,12 @@ function _smLineas(est){
 function _smPat(x,idx){
   const e=idx.get(x.id); let amb='Total';
   if(x.amb!=='total'&&e){ const ll=+e.lambda_final_l, lv=+e.lambda_final_v, fav=x.amb==='local'?ll>=lv:lv>ll; amb=(fav?'fav':'desfav')+' ('+(x.amb==='local'?'local':'visita')+')'; }
-  const r=v=>{ const d=Math.round(+x.linea-v); return (d>0?'+':'')+d; };
-  return amb+' · '+(x.lado==='over'?'Más':'Menos')+' · línea − media '+(x.mu==null?'?':r(x.mu));
+    return amb+' · '+(x.lado==='over'?'Más':'Menos')+' · '+_pos(_posL(+x.linea,x.mu));
 }
 function _smDesglose(key,corte,reglas,Lc,tit){
   if(typeof _desHtml!=='function')return '';
   return _desHtml(key,corte,reglas.map(([n,f])=>[n.replace(/&gt;/g,'>'),f(Lc)]),{pat:_smPat,titulo:'Qué líneas elige cada regla (ámbito, lado y distancia de la línea a la media)',
-    nota:'<b>Total</b> = línea del partido; en las de equipo, fav / desfav = equipo de mayor / menor λ final. <b>línea − media</b> = línea elegida menos la media del modelo vigente para ese ámbito, redondeada a la unidad (la media '+tit+' queda casi siempre a 0–1 unidad de la vigente; se agrupa por la vigente para no partir los grupos). En un «Más», negativo = más fácil; en un «Menos», positivo = más fácil.'});
+    nota:'<b>Total</b> = línea del partido; en las de equipo, fav / desfav = equipo de mayor / menor λ final. <b>pos</b> = línea − línea promedio (media del modelo vigente para ese ámbito redondeada hacia abajo − 0.5; la media '+tit+' queda casi siempre a 0–1 unidad de la vigente; se agrupa por la vigente para no partir los grupos). En un «Más», negativo = más fácil; en un «Menos», positivo = más fácil.'});
 }
 // una línea por partido y ámbito (total, local, visita): la de mayor EV×P entre las que cumplen
 function _smElegir(L,cond,ev,p){ const m=new Map(); for(const x of L){ if(!cond(x))continue; const k=x.id+'|'+x.amb, sc=x[ev]*x[p], o=m.get(k); if(!o||sc>o.sc||(sc===o.sc&&x[p]>o.x[p]))m.set(k,{x,sc}); } return [...m.values()].map(o=>o.x); }

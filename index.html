@@ -358,7 +358,7 @@
       <div class="card-title">COMBOs por par de mercados</div>
       <p style="font-size:12px;color:var(--text3);margin:0 0 10px">
         Cada COMBO se analiza como una unidad (su cuota ya incluye la correlación entre patas),
-        agrupado por el par de mercados sin las líneas. <b>Prob. modelo vs WR</b> mide si la
+        agrupado por el par de líneas <b>en posición</b> (pos = línea − línea promedio; en goles, respecto de la λ total; fav / desfav por λ final). <b>Prob. modelo vs WR</b> mide si la
         probabilidad conjunta del engine es honesta; <b>margen</b> es cuánto superó la cuota
         a la línea justa validada; <b>pata que falló</b> sale de los 60 resultados del partido.
         Con menos de 5 cerrados por par, solo orienta.</p>
@@ -369,24 +369,24 @@
   <!-- Remates: REMATE (remates totales por equipo) y A PUERTA; reune lo que estaba en Mercados, Mejoras y (d2) Hipótesis -->
   <div class="tab-panel" id="tab-remates">
     <!--D2_REMATES-->
-    <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Rendimiento por cuota y por línea</div>
+    <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Rendimiento por cuota y por posición de la línea</div>
     <div class="card card-full" style="margin-bottom:16px">
       <div class="card-title">REMATE — lado × rango de cuota — WR% y ROI% (remates totales de un equipo)</div>
       <div style="overflow-x:auto" id="hm-remate-cuota"></div>
       <div class="chart-note">Una apuesta REMATE por partido (línea de mayor EV×prob, lado de mayor P%). A diferencia del PICK
         <b>no tiene tope de cuota</b>, por eso hay rangos 2.00-3.00 y 3.00+. Celdas coloreadas por ROI%.</div>
-      <div style="font-size:12px;color:var(--text3);margin:16px 0 4px;font-weight:600">Por línea — ¿el modelo acierta lo que dice en cada línea?</div>
+      <div style="font-size:12px;color:var(--text3);margin:16px 0 4px;font-weight:600">Por posición — ¿el modelo acierta lo que dice en cada una?</div>
       <div style="overflow-x:auto" id="remate-lineas"></div>
-      <div class="chart-note">P modelo = probabilidad media que el engine daba a esa línea; Acierto = lo que pasó. Las líneas largas
+      <div class="chart-note">pos = línea − línea promedio (media esperada del equipo redondeada hacia abajo − 0.5: media 12.3 → Over 11.5 es pos 0). P modelo = probabilidad media que el engine daba; Acierto = lo que pasó. Las líneas largas
         (cuota alta) son donde se concentra el retorno y donde la muestra es más frágil.</div>
     </div>
     <div class="card card-full" id="card-puerta-mercados" style="margin-bottom:16px;display:none">
       <div class="card-title">A PUERTA — lado × rango de cuota — WR% y ROI% (remates a puerta de un equipo)</div>
       <div style="overflow-x:auto" id="hm-puerta-cuota"></div>
       <div class="chart-note">Hasta una apuesta A PUERTA por equipo (la línea de mayor EV×prob con cuota mínima 1.60). Celdas coloreadas por ROI%.</div>
-      <div style="font-size:12px;color:var(--text3);margin:16px 0 4px;font-weight:600">Por línea — ¿el modelo acierta lo que dice en cada línea?</div>
+      <div style="font-size:12px;color:var(--text3);margin:16px 0 4px;font-weight:600">Por posición — ¿el modelo acierta lo que dice en cada una?</div>
       <div style="overflow-x:auto" id="puerta-lineas"></div>
-      <div class="chart-note">P modelo = probabilidad media que el engine daba a esa línea; Acierto = lo que pasó.</div>
+      <div class="chart-note">pos = línea − línea promedio, como en REMATE. P modelo = probabilidad media que el engine daba; Acierto = lo que pasó.</div>
     </div>
     <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Remates totales del partido — Más / Menos</div>
     <p style="font-size:12px;color:var(--text3);margin:0 0 10px">Los remates de los dos equipos sumados (mercado «Remates totales» de Betano). Solo observación (desde 2026-11-29): no es PICK ni REMATE;
@@ -468,7 +468,7 @@
           sin exigir el filtro.</p>
         <div id="seg-equipo"></div>
         <div style="margin-top:18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-          <b style="font-size:13px">Local vs Visita, favorito vs no favorito</b>
+          <b style="font-size:13px">Local vs Visita, favorito vs desfavorecido</b>
           <select id="seg-lambda-modo" onchange="renderSegLambda()" style="font-size:12px">
             <option value="filtro">Solo las que pasan el filtro de PICK</option>
             <option value="todas">Sin filtro (más muestra)</option></select>
@@ -1608,7 +1608,7 @@ function renderBets(){
           <div class="detail-item"><span class="detail-key">Confianza</span><span>${p.confianza}</span></div>
           <div class="detail-item"><span class="detail-key">Resultado</span><span>${p.resultado_partido||'Pendiente'}</span></div>
           <div class="detail-item"><span class="detail-key">Notas</span><span>${p.notas||'—'}</span></div>
-          ${((a.tipo==='REMATE'||a.tipo==='PUERTA')&&a.gap_media!=null)?`<div class="detail-item"><span class="detail-key">${a.tipo==='PUERTA'?'A PUERTA (S1)':'REMATE (R1)'}</span><span>línea − media del modelo: ${a.gap_media>=0?'+':''}${a.gap_media} · ${a.lado==='local'?'local':'visita'} ${a.equipo_favorito?'favorito':'no favorito'}${a.cruzaron_ambos?' · pasaban los dos lados':''}</span></div>`:''}
+          ${((a.tipo==='REMATE'||a.tipo==='PUERTA')&&a.gap_media!=null)?`<div class="detail-item"><span class="detail-key">${a.tipo==='PUERTA'?'A PUERTA (S1)':'REMATE (R1)'}</span><span>línea − media del modelo: ${a.gap_media>=0?'+':''}${a.gap_media} · ${a.lado==='local'?'local':'visita'} ${a.equipo_favorito?'favorito':'desfavorecido'}${a.cruzaron_ambos?' · pasaban los dos lados':''}</span></div>`:''}
           ${(p.watchlist&&p.watchlist.length)?`<div class="detail-item" style="grid-column:1/-1;margin-top:6px">
             <span class="detail-key">Watchlist (${p.watchlist.length})</span>
             <div>${p.watchlist.map(w=>`<div class="wl-item"><span>${w.etiqueta||w.mercado} <span class="wl-tag">EV ${w.ev_pct>=0?'+':''}${fmt(w.ev_pct,1)}%</span></span><span style="color:var(--text3)">cuota ${fmt(w.cuota)} · prob ${fmtP(w.prob)}</span></div>`).join('')}</div>
@@ -2259,7 +2259,7 @@ function renderMercadoCuotaHeatmap(){
   ];
 
   const mktMap={};
-  bets.forEach(a=>{const k=a.mercado.split('+')[0].trim();if(!mktMap[k])mktMap[k]=[];mktMap[k].push(a);});
+  bets.forEach(a=>{const k=_linPata(a.mercado.split('+')[0],a.partido);if(!mktMap[k])mktMap[k]=[];mktMap[k].push(a);});
   const markets=Object.keys(mktMap).sort((a,b)=>mktMap[b].length-mktMap[a].length).slice(0,12);
 
   if(!markets.length){el.innerHTML='<p class="empty">Sin datos</p>';return;}
@@ -2333,9 +2333,9 @@ function _hmRemateTipo(tipo, idHm, idLin, filas, bands, minN){
   el.innerHTML=html;
 
   if(!el2) return;
-  const porLinea={}; bets.forEach(a=>{ if(a.linea==null) return; (porLinea[a.linea]=porLinea[a.linea]||[]).push(a); });
-  const lineas=Object.keys(porLinea).map(Number).sort((a,b)=>a-b);
-  let h2='<table class="hm-table"><thead><tr><th>Línea (Over)</th><th>N</th><th>P modelo</th><th>Acierto</th><th>Cuota media</th><th>ROI</th><th>Unidades</th></tr></thead><tbody>';
+  const porLinea={}; bets.forEach(a=>{ if(a.linea==null) return; const L=_linPata(a.mercado+'_over'+a.linea,a.partido).replace(/^(Remates|A puerta) /,''); (porLinea[L]=porLinea[L]||[]).push(a); });
+  const _kp=t=>{const m=/pos ([+−]?)(\d+)/.exec(t); return (t[0]==='f'?0:1000)+(m?(m[1]==='−'?-1:1)*m[2]:500);}, lineas=Object.keys(porLinea).sort((a,b)=>_kp(a)-_kp(b));
+  let h2='<table class="hm-table"><thead><tr><th>Posición (Over)</th><th>N</th><th>P modelo</th><th>Acierto</th><th>Cuota media</th><th>ROI</th><th>Unidades</th></tr></thead><tbody>';
   lineas.forEach(L=>{
     const en=porLinea[L], cs=calcStats(en), n=en.length;
     const pm=en.reduce((t,a)=>t+(a.prob||0),0)/n, cm=en.reduce((t,a)=>t+a.cuota,0)/n, roi=cs.roi||0, pl=cs.pl||0;
@@ -2372,7 +2372,7 @@ function renderMercadoLigaHeatmap(){
 
   const ligas=Object.keys(LIGA_NAMES).filter(l=>_DATA.some(p=>p.liga===l));
   const mktMap={};
-  bets.forEach(a=>{const k=a.mercado.split('+')[0].trim();(mktMap[k]=mktMap[k]||[]).push(a);});
+  bets.forEach(a=>{const k=_linPata(a.mercado.split('+')[0],a.partido);(mktMap[k]=mktMap[k]||[]).push(a);});
   const markets=Object.keys(mktMap).sort((a,b)=>mktMap[b].length-mktMap[a].length).slice(0,12);
   if(!markets.length){el.innerHTML='<p class="empty">Sin datos</p>';return;}
 
@@ -2535,7 +2535,7 @@ function renderMercadoFreq(){
   // Solo confirmadas (GANADA/PERDIDA) -- las pendientes no tienen resultado
   // contra el cual validar, mezclarlas infla el conteo sin aportar al WR/PL.
   flatBets().filter(a=>a.tipo==='PICK'&&(a.estado==='GANADA'||a.estado==='PERDIDA'))
-    .forEach(a=>{const k=a.mercado.split('+')[0].trim();if(!map[k])map[k]=[];map[k].push(a);});
+    .forEach(a=>{const k=_linPata(a.mercado.split('+')[0],a.partido);if(!map[k])map[k]=[];map[k].push(a);});
   document.getElementById('mercado-freq').innerHTML=
     Object.entries(map).sort((a,b)=>b[1].length-a[1].length).slice(0,8).map(([m,bets])=>{
       const s=calcStats(bets);
@@ -2560,7 +2560,7 @@ function _comboPata(k,p){
   const esDes=(m[2]==='visit')?locFav:!locFav;
   return esDes?('hcp'+m[1]+'_des'):null;   // hcp del favorito: no existe en el snapshot
 }
-const _COMBO_ET={over15:'Over 1.5',over25:'Over 2.5',over35:'Over 3.5',under25:'Under 2.5',under35:'Under 3.5',under45:'Under 4.5',
+const _COMBO_ET={empate:'Empate',over15:'Over 1.5',over25:'Over 2.5',over35:'Over 3.5',under25:'Under 2.5',under35:'Under 3.5',under45:'Under 4.5',
   btts:'BTTS',over05_local:'Over 0.5 L',over05_visit:'Over 0.5 V',do1x:'DO 1X',dox2:'DO X2',
   hcp2_local:'HCP +2 L',hcp2_visit:'HCP +2 V',hcp3_local:'HCP +3 L',hcp3_visit:'HCP +3 V',hcp2_des:'HCP +2',hcp3_des:'HCP +3'};
 function _comboEtPata(x){
@@ -2568,8 +2568,25 @@ function _comboEtPata(x){
   const base=_claveMercado(x).replace(/^local_/,'L ').replace(/^visit_/,'V ');
   return base.replace('remates_puerta','remates a puerta').replace('corners_equipo','córners');
 }
-function _comboNombrePar(k){
-  return k.split('+').map(_comboEtPata).sort().join(' + ');
+// ESCALA ÚNICA DE POSICIÓN (2026-12-23, a pedido): la misma en todos los tabs. pos = línea − línea promedio; línea promedio = media esperada
+// redondeada hacia abajo − 0.5 (media 12.3 → Over 11.5 = pos 0). Media: la del equipo en remates, a puerta y córners por equipo; la del partido en
+// totales; λ total en goles. fav / desfav = equipo de mayor / menor λ final (empate: el local es fav). d2/exp_lineas.js usa los mismos textos.
+const _posN=(lin,mu)=>(mu==null||isNaN(+mu))?null:Math.round(+lin-(Math.floor(+mu)-0.5));
+const _posTxt=n=>'pos '+(n==null?'?':n>0?'+'+n:n<0?'−'+(-n):'0');
+const _posKi=(a,b)=>{ const o=[]; for(let k=a;k<=b;k++) o.push([_posTxt(k)+(k===a?' o menos':k===b?' o más':k===0?' (línea promedio)':''),x=>k===a?x.k<=a:k===b?x.k>=b:x.k===k,k===0?1:0]); return o; };
+function _linPata(k,p){
+  k=String(k).trim(); const ll=+p.lambda_final_l, lv=+p.lambda_final_v, fav=ll>=lv?'local':'visit', rol=x=>x===fav?'favorito':'desfavorecido', mu=p.mu_equipo||{}; let m;
+  if(m=/^(local|visit)_(remates_puerta|remates|corners_equipo)_over([\d.]+)$/.exec(k)) return {remates:'Remates',remates_puerta:'A puerta',corners_equipo:'Córners'}[m[2]]+' '+(m[1]===fav?'fav':'desfav')+' · '+_posTxt(_posN(m[3],(mu[m[1]]||{})[m[2]]));
+  if(m=/^over05_(local|visit)$/.exec(k)) return 'Over 0.5 del '+rol(m[1]);
+  if(m=/^(over|under)(\d)5$/.exec(k)) return (m[1]==='over'?'Over':'Under')+' de goles · '+_posTxt(_posN(+m[2]+0.5,ll+lv));
+  if(m=/^corners(\d)5$/.exec(k)) return 'Córners total · '+_posTxt(mu.local&&mu.visit&&mu.local.corners_equipo!=null&&mu.visit.corners_equipo!=null?_posN(+m[1]+0.5,mu.local.corners_equipo+mu.visit.corners_equipo):null);
+  if(m=/^hcp(\d)_(local|visit|des)$/.exec(k)) return 'HCP +'+m[1]+' del '+(m[2]==='des'?'desfavorecido':rol(m[2]));
+  if(k==='do1x'||k==='dox2') return 'DO del '+rol(k==='do1x'?'local':'visit');
+  if(k==='victoria_local'||k==='victoria_visit') return 'Victoria del '+rol(k==='victoria_local'?'local':'visit');
+  return _COMBO_ET[k]||k;
+}
+function _comboNombrePar(k,p){
+  return k.split('+').map(x=>_linPata(x,p)).sort().join(' + ');
 }
 var _cppSort={col:'n',dir:'desc'};
 // Semaforo de un par de mercados del COMBO. Rojo = en revision (n>=8 y ROI < -30% o sesgo < -15 pp); amarillo = n>=5, ROI<0 y sesgo < -10 pp; gris = menos de 5 cerrados.
@@ -2589,7 +2606,7 @@ function renderCombosPorPar(){
   const todos=flatBets().filter(a=>a.tipo==='COMBO'&&(a.estado==='GANADA'||a.estado==='PERDIDA'));
   if(!todos.length){el.innerHTML='<p class="empty">Sin COMBOs cerrados todavía.</p>';return;}
   const mapa={};
-  todos.forEach(a=>{const k=_comboNombrePar(a.mercado);(mapa[k]=mapa[k]||[]).push(a);});
+  todos.forEach(a=>{const k=_comboNombrePar(a.mercado,a.partido);(mapa[k]=mapa[k]||[]).push(a);});
   const pct=(n,d)=>d?(n/d*100).toFixed(0)+'%':'—';
   const fila=(k,arr)=>{
     const g=arr.filter(a=>a.estado==='GANADA').length;
@@ -2605,7 +2622,7 @@ function renderCombosPorPar(){
       const sr=a.partido.snapshot_resultados||{};
       (a.patas||a.mercado.split('+')).forEach(pt=>{
         const key=_comboPata(pt.trim(),a.partido);
-        if(key&&sr[key]===false){const n=_comboEtPata(pt);fallos[n]=(fallos[n]||0)+1;}
+        if(key&&sr[key]===false){const n=_linPata(pt,a.partido);fallos[n]=(fallos[n]||0)+1;}
       });
     });
     const fTxt=Object.keys(fallos).length?Object.entries(fallos).map(([n,c])=>n+' ×'+c).join(', '):(arr.some(a=>a.estado==='PERDIDA')?'sin dato':'—');
@@ -2648,7 +2665,7 @@ function renderCalibByMarket(){
   if(bets.length<3){el.innerHTML='<p class="empty">Minimo 3 apuestas confirmadas con prob</p>';return;}
 
   const mktMap={};
-  bets.forEach(a=>{const k=a.mercado.split('+')[0].trim();if(!mktMap[k])mktMap[k]=[];mktMap[k].push(a);});
+  bets.forEach(a=>{const k=_linPata(a.mercado.split('+')[0],a.partido);if(!mktMap[k])mktMap[k]=[];mktMap[k].push(a);});
 
   const MIN_N=3;
   const rows=Object.entries(mktMap)
@@ -4100,9 +4117,8 @@ function _wlTipo(w){
 // observacion y el ranking deja de significar nada.
 function _wlGrupo(w){
   const k=String(w.mercado||'');
-  if(!k.includes('+')) return _claveMercado(k);
-  return k.split('+').map(p=>_claveMercado(p.trim())
-    .replace(/^local_/,'L ').replace(/^visit_/,'V ')).join(' + ');
+  // fav / desfav y sin la línea (2026-12-23): «Remates fav», «Over de goles»; así cada grupo junta bastantes observaciones.
+  return k.split('+').map(x=>{ x=x.trim(); if(/^(local|visit)_/.test(x)&&!/_over/.test(x)) x+='_over'+(w.linea!=null?w.linea:0.5); return _linPata(x,w.partido).replace(/ · pos .*$/,''); }).sort().join(' + ');
 }
 
 function _tablaBandas(obs){
@@ -4184,14 +4200,14 @@ function _segCab(primera,extra){
 }
 // Simulacion: habilitar la cohorte (-5<EV<=0, cruza linea validada) respetando las demas reglas.
 const SEG_TOTALES=new Set(['over15','over25','over35','over45','under15','under25','under35','under45']);
-// Mercados por equipo partidos en 4 grupos: (equipo local / visita) x (favorito / no favorito).
+// Mercados por equipo partidos en 4 grupos: (equipo local / visita) x (favorito / desfavorecido).
 // Favorito = el equipo del mercado tiene mayor lambda_final que su rival en ese partido.
 function renderSegLambda(){
   const el=document.getElementById('seg-equipo-lambda'); if(!el||!window._segEqLambda) return;
   const {eq,unica}=window._segEqLambda;
   const modo=(document.getElementById('seg-lambda-modo')||{}).value||'filtro';
   const tipos=[['remates','Remates'],['remates_puerta','Remates a puerta'],['corners_equipo','Córners']];
-  const grupos=[['Local favorito','local',true],['Local no favorito','local',false],['Visita favorito','visit',true],['Visita no favorito','visit',false]];
+  const grupos=[['Local favorito','local',true],['Local desfavorecido','local',false],['Visita favorito','visit',true],['Visita desfavorecido','visit',false]];
   const info=w=>{ const l=w.mercado.startsWith('local_');
     const own=l?w.partido.lambda_final_l:w.partido.lambda_final_v, riv=l?w.partido.lambda_final_v:w.partido.lambda_final_l;
     return (own==null||riv==null)?null:{lado:l?'local':'visit',own,riv,fav:own>riv}; };
@@ -5113,7 +5129,7 @@ function _comboCerrados(){
   const out=[];
   _DATA.forEach(p=>(p.apuestas||[]).forEach(a=>{
     if(a.tipo==='COMBO'&&(a.estado==='GANADA'||a.estado==='PERDIDA'))
-      out.push({id:+p.id,m:a.mercado,cuota:+a.cuota,prob:(+a.prob||0),win:a.estado==='GANADA',pl:+a.pl||0});
+      out.push({id:+p.id,p,m:a.mercado,cuota:+a.cuota,prob:(+a.prob||0),win:a.estado==='GANADA',pl:+a.pl||0});
   }));
   return out.sort((a,b)=>a.id-b.id);
 }
@@ -5208,7 +5224,7 @@ function _comboRenderReglas(){
 function _comboRenderPares(){
   const el=document.getElementById('combo-vig-pares'); if(!el) return;
   const todos=_comboCerrados(); if(!todos.length){ el.innerHTML='<p class="empty">Sin COMBO cerrados.</p>'; return; }
-  const mapa={}; todos.forEach(a=>{ const k=_comboNombrePar(a.m); (mapa[k]=mapa[k]||[]).push(a); });
+  const mapa={}; todos.forEach(a=>{ const k=_comboNombrePar(a.m,a.p); (mapa[k]=mapa[k]||[]).push(a); });
   const f1=v=>(v>=0?'+':'')+v.toFixed(0);
   const filas=Object.entries(mapa).map(([k,arr])=>{ const w=_comboVentana(arr); return {k,w,e:_comboSemaforo(arr.length,w.roi,w.ses)}; })
     .filter(r=>r.e==='rojo'||r.e==='amarillo').sort((a,b)=>(a.e===b.e?a.w.roi-b.w.roi:(a.e==='rojo'?-1:1)));
@@ -5222,7 +5238,7 @@ function _extraItems(){
     if(!p.resultado_partido||!(p.combinadas_extra&&p.combinadas_extra.length)) return;   // misma muestra para validadas y extras: solo partidos con registro ampliado
     const id=+p.id, fl=+p.lambda_final_l, fv=+p.lambda_final_v, favL=fl>=fv;
     const cat=m=>{ const eq=m.split('+').filter(x=>/^(local|visit)_/.test(x)).map(x=>x.startsWith('local_')); if(!eq.length) return 'solo goles';
-      return eq.every(x=>x===favL)?'favorito':eq.every(x=>x!==favL)?'no favorito':'mixto'; };
+      return eq.every(x=>x===favL)?'favorito':eq.every(x=>x!==favL)?'desfavorecido':'mixto'; };
     (p.watchlist||[]).forEach(w=>{ if(w.tipo!=='COMBINADA'||!w.cuota||w.acerto==null||w.regla_d2) return;
       out.push({id,m:w.mercado,cuota:+w.cuota,win:!!w.acerto,pr:+w.prob,orig:(w.cuota_justa&&w.cuota>=w.cuota_justa)?'validada que cruza':'validada que no cruza',cat:cat(w.mercado)}); });
     (p.apuestas||[]).forEach(a=>{ if(a.tipo==='COMBO'&&a.promovida_combinada&&(a.estado==='GANADA'||a.estado==='PERDIDA'))
@@ -5244,7 +5260,7 @@ function _mejRenderExtras(){
   const fila=(l,a,b)=>'<tr'+(b?' style="background:var(--surface2);font-weight:600"':'')+'><td style="text-align:left">'+l+'</td>'+cel(_mejSt(a))+'</tr>';
   const ORIG=['validada que cruza','validada que no cruza','extra: fuera de banda','extra: espejo','extra: goles'];
   const t1=ORIG.map(o=>fila(o,I.filter(x=>x.orig===o))).join('')+fila('Todas las cotizadas',I,1);
-  const CAT=['solo goles','favorito','no favorito','mixto'];
+  const CAT=['solo goles','favorito','desfavorecido','mixto'];
   const t2=CAT.map(c=>fila(c,I.filter(x=>x.cat===c))).join('');
   const BP=[['P &lt; 50%',x=>x.pr<50],['50 – 65%',x=>x.pr>=50&&x.pr<65],['65 – 80%',x=>x.pr>=65&&x.pr<80],['P ≥ 80%',x=>x.pr>=80]];
   const t3=BP.map(([l,f])=>fila(l,I.filter(f))).join('');
@@ -5306,7 +5322,7 @@ function _mejRenderFavorito(){
     +fila(ES_D2?'… todos los partidos de este dashboard (muestra nueva)':'… partidos nuevos (la única prueba real)',C.filter(x=>x.id>MEJ_CORTE_ID))
     +fila('Favorito local',F.filter(x=>x.lado==='local'))+fila('Favorito visita',F.filter(x=>x.lado==='visita'));
   const t0=(t,x,c)=>'<div style="font-size:12px;color:var(--text3);margin:'+(t.startsWith('①')?'0':'16px')+' 0 6px;font-weight:600">'+t+'</div>'+tab(c,x);
-  el.innerHTML=t0('① Favorito frente a no favorito',t1,'Selección')
+  el.innerHTML=t0('① Favorito frente a desfavorecido',t1,'Selección')
     +t0('② Favorito por cuota',t2,'Cuota')
     +t0('③ Favorito por λ diferencia (λ favorito − λ rival)',t3,'λ diferencia')
     +t0('④ Favorito por λ proporción (λ favorito ÷ λ rival)',t4,'λ proporción')
@@ -5351,8 +5367,8 @@ function _desPat(x,idx){
   const lin=x.linea!=null?+x.linea:(a&&a.linea!=null?+a.linea:null), p=idx.get(x.id);
   if(!p||!lado||lin==null||!mc) return 'sin dato de línea';
   const ll=+p.lambda_final_l, lv=+p.lambda_final_v, fav=lado==='local'?ll>=lv:lv>ll, mu=((p.mu_equipo||{})[lado]||{})[mc];
-  const pos=mu==null?null:Math.round(lin-(Math.floor(mu)-0.5));
-  return (fav?'fav':'desfav')+' ('+(lado==='local'?'local':'visita')+') · pos '+(pos==null?'?':(pos>0?'+':'')+pos);
+  const pos=_posN(lin,mu);
+  return (fav?'fav':'desfav')+' ('+(lado==='local'?'local':'visita')+') · '+_posTxt(pos);
 }
 function _desPintar(key,i){
   const S=_DES_STORE[key], box=document.getElementById('des-'+key); if(!S||!box) return; i=+i||0;
@@ -5422,8 +5438,8 @@ function _hipRenderRemate(B){
   const L=Lall.filter(x=>_remEvOk(x.ev,'r'));
   const bandas=[['< −4 (el modelo las sobreestima)',x=>x.d<-4],['−4 a −2 · zona R1',x=>x.d>=-4&&x.d<-2,1],['−2 a 0 · zona R1',x=>x.d>=-2&&x.d<0,1],['0 a +2 (solo entran si siguen en la línea promedio)',x=>x.d>=0&&x.d<2],['+2 o más (nunca se apuestan)',x=>x.d>=2]];
   const f1=bandas.map(([l,f,z])=>_hipFila(l,L.filter(f),{b:z})).join('')+_hipFila('Todas las líneas con '+_remEvTxt('r'),L,{sub:1});
-  const f2=[['Local favorito',x=>x.a.lado==='local'&&x.a.equipo_favorito===true],['Local no favorito',x=>x.a.lado==='local'&&x.a.equipo_favorito===false],
-    ['Visita favorito',x=>x.a.lado==='visit'&&x.a.equipo_favorito===true],['Visita no favorito',x=>x.a.lado==='visit'&&x.a.equipo_favorito===false]]
+  const f2=[['Local favorito',x=>x.a.lado==='local'&&x.a.equipo_favorito===true],['Local desfavorecido',x=>x.a.lado==='local'&&x.a.equipo_favorito===false],
+    ['Visita favorito',x=>x.a.lado==='visit'&&x.a.equipo_favorito===true],['Visita desfavorecido',x=>x.a.lado==='visit'&&x.a.equipo_favorito===false]]
     .map(([l,f])=>_hipFila(l,B.rem.filter(f),{sub:1})).join('')+_hipFila('Todos los REMATE R1',B.rem,{b:1});
   // ③ Regla A (anterior: -4 <= línea − media < 0) frente a regla B (vigente desde 2026-11-06: línea − media >= -4 y tope en la LÍNEA PROMEDIO,
   //   media X,Y -> promedio X, línea promedio Over (X-1),5, o sea k = línea − ((X-1)+0,5) <= 0). Cada una elige como R1: mejor EV×P por lado y,
@@ -5460,7 +5476,7 @@ function _hipRenderRemate(B){
     +_hipTabla('Cuota',[['cuota &lt; 1.40',x=>x.cuota<1.40],['1.40 – 1.60',x=>x.cuota>=1.40&&x.cuota<1.60],['1.60 – 2.00',x=>x.cuota>=1.60&&x.cuota<2.00],['2.00 – 3.00',x=>x.cuota>=2.00&&x.cuota<3.00],['3.00 o más',x=>x.cuota>=3.00]]
       .map(([l,f])=>_hipFila(l,L.filter(f))).join('')+_hipFila('Todas las líneas con '+_remEvTxt('r'),L,{sub:1})+_hipFila('Contraste: líneas con EV ≤ 0 (no se apuestan)',Lall.filter(x=>x.ev<=0),{sub:1}))
     +'<div style="font-size:12px;color:var(--text3);margin:16px 0 6px;font-weight:600">⑤ Las mismas líneas por posición respecto a la LÍNEA PROMEDIO (media X,Y → promedio = X, línea promedio = Over (X−1),5; ej. media 12,3 → Over 11,5)</div>'
-    +_hipTabla('Posición',[['3 o más líneas por debajo',x=>x.k<=-3,0],['2 por debajo',x=>x.k===-2,0],['1 por debajo (X−1,5)',x=>x.k===-1,0],['LÍNEA PROMEDIO (X−0,5): media X,Y → Over (X−1),5 = «X o más»',x=>x.k===0,1],['1 por encima (X+0,5)',x=>x.k===1,0],['2 por encima',x=>x.k===2,0],['3 o más por encima',x=>x.k>=3,0]]
+    +_hipTabla('Posición',_posKi(-3,3)
       .map(([l,f,b])=>_hipFila(l,L.filter(f),{b})).join('')+_hipFila('Todas las líneas con '+_remEvTxt('r'),L,{sub:1}));
 }
 function _hipRenderCuota(B){
@@ -5502,10 +5518,10 @@ function _hipRenderPuerta(B){
   const di=[['&lt; −2',x=>x.d<-2],['−2 a −1',x=>x.d>=-2&&x.d<-1],['−1 a 0',x=>x.d>=-1&&x.d<0],['0 a +1',x=>x.d>=0&&x.d<1],['+1 a +2',x=>x.d>=1&&x.d<2],['≥ +2',x=>x.d>=2]];
   const hi=pos.filter(x=>x.cuota>=1.60);
   const f2=di.map(([l,f])=>_hipFila(l,hi.filter(f))).join('')+_hipFila('Todas ('+_remEvTxt('s')+' y cuota ≥ 1.60)',hi,{sub:1});
-  const ki=[['2 o más líneas por debajo',x=>x.k<=-2],['1 línea por debajo (X−1,5)',x=>x.k===-1],['LÍNEA PROMEDIO (X−0,5): media X,Y → Over (X−1),5 = «X o más»',x=>x.k===0],['1 línea por encima (X+0,5)',x=>x.k===1],['2 líneas por encima',x=>x.k===2],['3 o más por encima',x=>x.k>=3]];
+  const ki=_posKi(-2,3);
   const f4=ki.map(([l,f])=>_hipFila(l,hi.filter(f))).join('')+_hipFila('Todas ('+_remEvTxt('s')+' y cuota ≥ 1.60)',hi,{sub:1});
-  const f3=[['Local favorito',x=>x.a.lado==='local'&&x.a.equipo_favorito===true],['Local no favorito',x=>x.a.lado==='local'&&x.a.equipo_favorito===false],
-    ['Visita favorito',x=>x.a.lado==='visit'&&x.a.equipo_favorito===true],['Visita no favorito',x=>x.a.lado==='visit'&&x.a.equipo_favorito===false]]
+  const f3=[['Local favorito',x=>x.a.lado==='local'&&x.a.equipo_favorito===true],['Local desfavorecido',x=>x.a.lado==='local'&&x.a.equipo_favorito===false],
+    ['Visita favorito',x=>x.a.lado==='visit'&&x.a.equipo_favorito===true],['Visita desfavorecido',x=>x.a.lado==='visit'&&x.a.equipo_favorito===false]]
     .map(([l,f])=>_hipFila(l,B.puerta.filter(f),{sub:1})).join('')+_hipFila('Todas las S1 apostadas',B.puerta,{b:1});
   const tt=(t,x)=>'<div style="font-size:12px;color:var(--text3);margin:'+(t.startsWith('①')?'0':'16px')+' 0 6px;font-weight:600">'+t+'</div>'+x;
   el.innerHTML=tt('① Todas las líneas de remates a puerta con '+_remEvTxt('s')+', por cuota (se apuesten o no): ¿qué pasa con las bandas que S1 deja fuera?',_hipTabla('Cuota',f1))
@@ -5644,7 +5660,7 @@ function _remRenderDiag(){
   if(!R.length&&!S.length){ el.innerHTML='<p class="empty">Sin líneas de remates cerradas todavía.</p>'; return; }
   const tt=(t,x)=>'<div style="font-size:12px;color:var(--text3);margin:16px 0 6px;font-weight:600">'+t+'</div>'+x;
   const mp=l=>l.length?' <span style="color:var(--text3);font-size:11px">· el modelo daba '+Math.round(l.reduce((t,x)=>t+x.prob,0)/l.length)+'%</span>':'';
-  const ki=[['3 o más líneas por debajo',x=>x.k<=-3,0],['2 por debajo',x=>x.k===-2,0],['1 por debajo (X−1,5)',x=>x.k===-1,0],['LÍNEA PROMEDIO (X−0,5)',x=>x.k===0,1],['1 por encima',x=>x.k===1,0],['2 por encima',x=>x.k===2,0],['3 o más por encima',x=>x.k>=3,0]];
+  const ki=_posKi(-3,3);
   const pos=l=>_hipTabla('Posición',ki.map(([n,f,b])=>_hipFila(n,l.filter(f),{b})).join('')+_hipFila('Todas',l,{sub:1}));
   const Rp=R.filter(x=>_remEvOk(x.ev,'r')), Sp=S.filter(x=>_remEvOk(x.ev,'s')&&x.cuota>=1.60);
   const eb=[['EV ≤ −20 %',x=>x.ev<=-20],['−20 a −10 %',x=>x.ev>-20&&x.ev<=-10],['−10 a 0 %',x=>x.ev>-10&&x.ev<=0],['0 a +10 %',x=>x.ev>0&&x.ev<=10],['+10 a +20 %',x=>x.ev>10&&x.ev<=20],['+20 a +40 %',x=>x.ev>20&&x.ev<=40],['más de +40 %',x=>x.ev>40]];
@@ -5661,14 +5677,14 @@ function _remRenderDiag(){
    +tt('④ H-excluir (hipótesis en observación): no apostar Over de remates de equipos de ataque débil',hx)
    +tt('⑤ Remates A PUERTA ('+_remEvTxt('s')+' y cuota ≥ 1.60) por cuota, rol del equipo, lado y media esperada de remates a puerta',_hipTabla('Corte',
       [['cuota 1.60 – 2.20',x=>x.cuota<2.2],['cuota 2.20 – 3.50',x=>x.cuota>=2.2&&x.cuota<3.5],['cuota 3.50 o más',x=>x.cuota>=3.5],
-       ['equipo favorito (mayor λ)',x=>x.fav],['equipo no favorito',x=>!x.fav],['local',x=>x.lado==='local'],['visita',x=>x.lado==='visit'],
+       ['equipo favorito (mayor λ)',x=>x.fav],['equipo desfavorecido',x=>!x.fav],['local',x=>x.lado==='local'],['visita',x=>x.lado==='visit'],
        ['media esperada &lt; 3.5',x=>x.mu<3.5],['media 3.5 – 5',x=>x.mu>=3.5&&x.mu<5],['media ≥ 5',x=>x.mu>=5]].map(([n,f])=>_hipFila(n,Sp.filter(f))).join('')+_hipFila('Todas',Sp,{sub:1})))
    +tt('⑥ Remates A PUERTA: ROI según el EV que veía el modelo (todas las líneas con cuota ≥ 1.60, con y sin EV positivo)',_hipTabla('EV que veía el modelo',
       [['EV ≤ 0 % · no se apostaría',x=>x.ev<=0],['0 a +10 %',x=>x.ev>0&&x.ev<=10],['+10 a +25 %',x=>x.ev>10&&x.ev<=25],['más de +25 %',x=>x.ev>25]]
       .map(([n,f])=>{const l=S.filter(x=>x.cuota>=1.60&&f(x)); return _hipFila(n+mp(l),l);}).join('')))
    +tt('⑦ Remates TOTALES ('+_remEvTxt('r')+') por cuota, rol del equipo, lado y media esperada de remates',_hipTabla('Corte',
       [['cuota menos de 1.60',x=>x.cuota<1.60],['cuota 1.60 – 2.50',x=>x.cuota>=1.60&&x.cuota<2.50],['cuota 2.50 – 4.00',x=>x.cuota>=2.50&&x.cuota<4.00],['cuota 4.00 o más',x=>x.cuota>=4.00],
-       ['equipo favorito (mayor λ)',x=>x.fav],['equipo no favorito',x=>!x.fav],['local',x=>x.lado==='local'],['visita',x=>x.lado==='visit'],
+       ['equipo favorito (mayor λ)',x=>x.fav],['equipo desfavorecido',x=>!x.fav],['local',x=>x.lado==='local'],['visita',x=>x.lado==='visit'],
        ['media esperada &lt; 11',x=>x.mu<11],['media 11 – 13',x=>x.mu>=11&&x.mu<13],['media 13 – 15',x=>x.mu>=13&&x.mu<15],['media ≥ 15',x=>x.mu>=15]].map(([n,f])=>_hipFila(n,Rp.filter(f))).join('')+_hipFila('Todas',Rp,{sub:1})))
    +'<p style="font-size:12px;color:var(--text3);margin:8px 0 0">Las '+Ex.length+' líneas que H-excluir deja fuera vienen de solo <b>'+nEx+'</b> partido'+(nEx===1?'':'s')
    +': la muestra independiente es esa, no el número de líneas. No concluir hasta acumular más partidos con equipos débiles.</p>';
@@ -5689,7 +5705,7 @@ function _remMedCl(arr){      // arr:[{id,e}] -> media y margen ±90% agrupando 
   return {n,m,moe:1.645*Math.sqrt([...by.values()].reduce((t,v)=>t+v*v,0))/n,np:by.size};
 }
 function _remCalibTabla(L){
-  const ki=[['3 o más líneas por debajo',x=>x.k<=-3],['2 por debajo',x=>x.k===-2],['1 por debajo (X−1,5)',x=>x.k===-1],['LÍNEA PROMEDIO (X−0,5)',x=>x.k===0],['1 por encima',x=>x.k===1],['2 por encima',x=>x.k===2],['3 o más por encima',x=>x.k>=3]];
+  const ki=_posKi(-3,3);
   const fila=(n,l,sub)=>{
     if(!l.length) return '<tr><td style="text-align:left">'+n+'</td><td class="num" style="color:var(--text3)">0</td><td colspan="6" style="color:var(--text3);text-align:center">sin líneas</td></tr>';
     const pm=l.reduce((t,x)=>t+x.pm,0)/l.length*100, pk=l.reduce((t,x)=>t+x.pk,0)/l.length*100, re=l.filter(x=>x.win).length/l.length*100;
@@ -5951,7 +5967,7 @@ function _remRenderD1S(){
 // Se elige UNA línea por equipo y partido (las líneas de un mismo equipo y partido son casi el mismo evento).
 //   PRINCIPAL (c145): entre las líneas 1, 2 y 3 por debajo de la de la casa, la de cuota más cercana a 1.45.
 //   VARIANTES (solo descriptivas, mismos partidos): fija −3, −2, −1, la línea de la casa (0) y cuota más cercana a 1.30 o 1.60. No se elige la mejor después.
-//   CONTROLES (misma regla principal): local no favorito, visita favorita, visita no favorita (se espera que no ganen).
+//   CONTROLES (misma regla principal): local desfavorecido, visita favorita, visita no favorita (se espera que no ganen).
 // Favorito = mayor λ final (empate: local). Se necesita una escalera de al menos 4 líneas.
 const LF_FECHA='2026-11-26', LF_CORTE_ID=74, LF_N=40, LF_MARGEN=1.06;
 const LF_REGLAS=[['c145','Principal · línea 1 a 3 por debajo de la casa con cuota más cercana a 1.45'],['f3','Variante · fija 3 por debajo'],['f2','Variante · fija 2 por debajo'],['f1','Variante · fija 1 por debajo'],
@@ -6523,7 +6539,7 @@ function _remSimUI(t){
     +num('p-min','Prob. desde (%)','80')+num('p-max','Prob. hasta (%)','80')
     +num('mu-min','Media esperada desde','110')+num('mu-max','Media esperada hasta','110')+'</div>'
     +'<div style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;font-size:12px;margin:0 0 10px">'
-    +sel('rol','Equipo',[['todos','Favorito y no favorito'],['fav','Solo favorito (mayor λ)'],['nofav','Solo no favorito']])
+    +sel('rol','Equipo',[['todos','Favorito y desfavorecido'],['fav','Solo favorito (mayor λ)'],['nofav','Solo desfavorecido']])
     +sel('lado','Lado',[['todos','Local y visita'],['local','Solo local'],['visit','Solo visita']])
     +sel('crit','Entre las que pasan, elegir la de',[['evp','mayor EV×P (como hoy)'],['prob','mayor probabilidad'],['ev','mayor EV'],['cumin','menor cuota'],['cumax','mayor cuota'],['prom','más cercana a la línea promedio'],['lbaja','línea más baja'],['lalta','línea más alta']])
     +(REM_FIJACION?sel('muestra','Partidos',[['todos','Todos los del d2'],['nuevos','Solo posteriores a la fijación (#'+String(REM_CAND_CORTE_ID+1).padStart(3,'0')+' en adelante)']]):'')
@@ -6563,7 +6579,7 @@ function _remSimRender(t){
     +'<td class="num">'+x.cuota.toFixed(2)+'</td><td class="num">'+Math.round(x.prob)+'%</td><td class="num">'+(x.ev>=0?'+':'')+x.ev.toFixed(1)+'%</td><td class="num">'+(x.k>0?'+':'')+x.k+'</td>'
     +'<td class="num '+(x.win?'pl-pos':'pl-neg')+'">'+(x.win?'acertó':'falló')+'</td><td class="num '+(x.win?'pl-pos':'pl-neg')+'">'+(x.win?'+':'')+(x.win?x.cuota-1:-1).toFixed(2)+'</td></tr>').join('');
   document.getElementById(pref+'out').innerHTML=
-    '<p style="font-size:12px;color:var(--text3);margin:0 0 8px">Pasan los filtros <b>'+conLinea+'</b> de <b>'+equipos+'</b> equipos-partido ('+pas.length+' líneas). Posición: 0 = línea promedio, −1 = una línea por debajo, +1 = una por encima. «Línea − media» usa la media esperada de remates del modelo.</p>'
+    '<p style="font-size:12px;color:var(--text3);margin:0 0 8px">Pasan los filtros <b>'+conLinea+'</b> de <b>'+equipos+'</b> equipos-partido ('+pas.length+' líneas). Posición: pos 0 = línea promedio, pos −1 = una línea por debajo, pos +1 = una por encima. «Línea − media» usa la media esperada de remates del modelo.</p>'
     +_hipTabla('Selección',filas)
     +'<details style="margin-top:10px"><summary style="cursor:pointer;font-size:12px;color:var(--text2)">Ver cada apuesta de «Tu selección» ('+sel.length+')</summary>'
     +'<div class="table-wrap table-wrap-scroll" style="max-height:320px;overflow-y:auto;margin-top:6px"><table class="hm-table"><thead><tr><th style="text-align:left">#</th><th style="text-align:left">Partido</th><th style="text-align:left">Línea</th><th class="num">Cuota</th><th class="num">Prob.</th><th class="num">EV</th><th class="num">Posición</th><th class="num">Resultado</th><th class="num">u</th></tr></thead><tbody>'
@@ -6592,11 +6608,11 @@ function _remFbRender(t){
   const num=id=>{ const v=document.getElementById(pref+id).value; return v===''?null:+v; };
   const minN=num('min')||1, roiMin=num('roi')==null?0:num('roi'), cuMin=num('cu'), grp=document.getElementById(pref+'grp').value;
   const Lall=_remLineas(t==='r'?'remates':'remates_puerta').filter(x=>_remLadoOk(x.lado,t)), L=Lall.filter(x=>cuMin==null||x.cuota>=cuMin);
-  const kb=k=>Math.max(-2,Math.min(2,k)), kl=k=>k<=-2?'2 o más por debajo':(k===-1?'1 por debajo':(k===0?'línea promedio':(k===1?'1 por encima':'2 o más por encima')));
+  const kb=k=>Math.max(-2,Math.min(2,k)), kl=k=>_posTxt(k)+(k<=-2?' o menos':k>=2?' o más':'');
   const cb=c=>c<1.6?0:(c<2.2?1:(c<3.5?2:3)), cl=['cuota &lt; 1.60','1.60–2.20','2.20–3.50','3.50 o más'];
   const lab=new Map();
   const key=x=>{
-    const kk=kb(x.k), c=cb(x.cuota), r=x.fav?'favorito':'no favorito'; let k,l;
+    const kk=kb(x.k), c=cb(x.cuota), r=x.fav?'favorito':'desfavorecido'; let k,l;
     if(grp==='p'){ k='p'+kk; l=kl(x.k); } else if(grp==='c'){ k='c'+c; l=cl[c]; }
     else if(grp==='pcr'){ k='pcr'+kk+'|'+c+'|'+x.fav; l=kl(x.k)+' · '+cl[c]+' · '+r; } else { k='pc'+kk+'|'+c; l=kl(x.k)+' · '+cl[c]; }
     lab.set(k,l); return k;
@@ -6958,14 +6974,14 @@ function _remRenderTotal(key,id,nom,desde,ref){
   // Una fila por línea (desdoblado 2026-11-30, a pedido): cada línea es una apuesta distinta, no se agrupan «2 o más por encima».
   // Siempre de −3 a +3; si Betano publica líneas más lejos de la media, se agregan las filas que falten.
   const kMin=Math.min(-3,...C.map(x=>x.k)), kMax=Math.max(3,...C.map(x=>x.k)), ks=[];
-  for(let kk=kMin;kk<=kMax;kk++) ks.push([kk===0?'en la media (X−0,5)':(kk<0?(-kk)+' por debajo':kk+' por encima'),k=>k===kk]);
+  for(let kk=kMin;kk<=kMax;kk++) ks.push([_posTxt(kk)+(kk===0?' (línea promedio)':''),k=>k===kk]);
   const _fp=(lado,pref)=>ks.map(([n,fn])=>_hipFila(pref+' · '+n,C.filter(x=>x.lado===lado&&fn(x.k)))).join('');
   // 2026-11-30, a pedido: primero todos los «Menos» y luego todos los «Más»; en cada bloque, de la línea más por debajo de la media a la más por encima (los extremos, los más lejos del centro).
-  const pos=_hipTabla('Posición de la línea frente a la media esperada',_fp('under','Menos')+_fp('over','Más'));
+  const pos=_hipTabla('Posición de la línea',_fp('under','Menos')+_fp('over','Más'));
   el.innerHTML=resumen
     +tt('① ¿Cumple lo que promete? Acierto real del «Más» por tramo de probabilidad (todas las líneas, con o sin cuota; el «Menos» es el complemento). Filas con menos de 15 líneas, atenuadas',cal)
     +tt('② ¿Rinde frente a la cuota? ROI de las líneas con cuota de Betano, por lado y EV que veía el modelo',roi)
-    +tt('③ ROI por posición de la línea frente a la media que esperaba el modelo (X = media redondeada hacia abajo)',pos)
+    +tt('③ ROI por posición (pos 0 = línea promedio: media esperada del partido redondeada hacia abajo − 0,5; media 27,8 → 26,5)',pos)
     +'<p style="font-size:12px;color:var(--text3);margin:8px 0 0">'+(ref||'Referencia previa (5.061 partidos, sin cuotas): con la dispersión propia del total, el modelo mejora entre +2,5 % y +3,0 % de log-loss sobre la tasa base. ')+'Si en ① «Dif.» se aleja de ±5 en varios tramos con 15+ líneas, hay que recalibrar. Sobre el ROI no se concluye hasta acumular ~40 partidos con cuotas: las líneas de un mismo partido se parecen entre sí.</p>';
 }
 function renderRemates(){
@@ -7145,8 +7161,8 @@ function renderStatsExtra(){
   const escTabla=(pool,titulo)=>{
     const T=pool.filter(x=>x.amb==='total'), pc=k=>(k>0?'+':'')+k, lab=k=>k===0?'central':pc(k)+(k<0?' (línea más baja)':' (línea más alta)');
     let h='';
-    ['under','over'].forEach(l=>{ for(let k=-3;k<=3;k++) h+=escF((l==='under'?'Menos':'Más')+' · posición '+lab(k),x=>x.lado===l&&x.pos===k,T,k===0?{b:1}:{}); });
-    h+=escF('Menos · las 7 posiciones',x=>x.lado==='under',T,{b:1})+escF('Más · las 7 posiciones',x=>x.lado==='over',T,{b:1});
+    ['under','over'].forEach(l=>{ for(let k=-3;k<=3;k++) h+=escF((l==='under'?'Menos':'Más')+' · escalón '+lab(k),x=>x.lado===l&&x.pos===k,T,k===0?{b:1}:{}); });
+    h+=escF('Menos · los 7 escalones',x=>x.lado==='under',T,{b:1})+escF('Más · los 7 escalones',x=>x.lado==='over',T,{b:1});
     return _hipTabla(titulo,h);
   };
   const escEst=(pool,titulo)=>{
@@ -7176,11 +7192,11 @@ function renderStatsExtra(){
   const poolP=ESC.filter(x=>x.id<=STX_ESC_CORTE_ID), poolR=ESC.filter(x=>x.id>STX_ESC_CORTE_ID);
   const escPct=Math.min(100,escReal/STX_N*100);
   const t7='<p style="font-size:12px;color:var(--text3);margin:0 0 8px">Regla fijada el 2026-12-02 con los 11 partidos #107–#117: por estadística (saques de meta, saques de banda, tackles, faltas, offsides; pases queda fuera porque la definición de Betano y la de SofaScore no son comparables, y palo casi no ocurre) y partido, <b>línea central</b> = la del «Más» con cuota más cercana a '+STX_ESC_CENTRAL.toFixed(2)
-      +'; las posiciones −3 … +3 son las líneas vecinas de la escalera. 1u por línea. <b>Un dato por partido y estadística en cada posición</b>; la columna «u / partido» suma las estadísticas de un mismo partido como una sola observación. Es solo medición: <b>nunca es PICK, REMATE ni COMBO</b> y no cambia ningún parámetro del modelo. Local y visita van de control (no son apuestas). Faltas «Menos» es el contra-control (la que ya rindió en el piloto); Betano suele publicar una sola línea de faltas del Total, así que ahí solo existe la posición central.</p>'
+      +'; los escalones −3 … +3 son las líneas vecinas (no es la «pos» del resto del dashboard, que se mide desde la media del modelo). 1u por línea. <b>Un dato por partido y estadística en cada escalón</b>; la columna «u / partido» suma las estadísticas de un mismo partido como una sola observación. Es solo medición: <b>nunca es PICK, REMATE ni COMBO</b> y no cambia ningún parámetro del modelo. Local y visita van de control (no son apuestas). Faltas «Menos» es el contra-control (la que ya rindió en el piloto); Betano suele publicar una sola línea de faltas del Total, así que ahí solo existe la posición central.</p>'
     +'<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 8px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+escPct+'%;height:100%;background:var(--accent,#378add)"></div></div><span><b>'+escReal+'</b> de '+STX_N+' partidos cerrados posteriores al #'+STX_ESC_CORTE_ID+' (prueba real)</span></div>'
-    +'<div style="font-size:12px;font-weight:600;margin:10px 0 4px">PRUEBA REAL (partidos con id &gt; '+STX_ESC_CORTE_ID+')</div>'+escTabla(poolR,'Total · por posición de la escalera')
+    +'<div style="font-size:12px;font-weight:600;margin:10px 0 4px">PRUEBA REAL (partidos con id &gt; '+STX_ESC_CORTE_ID+')</div>'+escTabla(poolR,'Total · por escalón (alrededor de la línea central de la casa, no de la media del modelo)')
     +'<div style="height:8px"></div>'+escEst(poolR,'Por estadística (Total)')+'<div style="height:8px"></div>'+escCtl(poolR,'Controles (no son apuestas)')
-    +'<div style="font-size:12px;font-weight:600;margin:16px 0 4px">Muestra en la que se pensó (#107–#'+STX_ESC_CORTE_ID+', optimista: la regla se fijó mirando estos partidos)</div>'+escTabla(poolP,'Total · por posición de la escalera')
+    +'<div style="font-size:12px;font-weight:600;margin:16px 0 4px">Muestra en la que se pensó (#107–#'+STX_ESC_CORTE_ID+', optimista: la regla se fijó mirando estos partidos)</div>'+escTabla(poolP,'Total · por escalón (alrededor de la línea central de la casa, no de la media del modelo)')
     +'<div style="height:8px"></div>'+escEst(poolP,'Por estadística (Total)')+'<div style="height:8px"></div>'+escCtl(poolP,'Controles (no son apuestas)')
     +'<div style="font-size:12px;font-weight:600;margin:16px 0 4px">Sesgo de la línea central de la casa (todos los partidos; «Más real» = veces que lo real superó la línea)</div>'+escSesgo(ESC);
   const grp=t=>'<div style="font-size:13px;font-weight:700;margin:26px 0 2px;padding-top:10px;border-top:2px solid var(--border)">'+t+'</div>';
@@ -7234,8 +7250,8 @@ function _stxCandChip(lst){
 // Patrón del desglose de ⑧: distancia de la línea elegida a la media del modelo (total del partido), en unidades de la estadística.
 function _stxPat(x){
   if(x.mu==null) return 'sin media del modelo';
-  const d=Math.round(+x.linea-x.mu), fac=x.sl==='over'?d<0:d>0;
-  return 'línea − media '+(d>0?'+':'')+d+(d===0?' (en la media)':(fac?' (más fácil que la media)':' (más difícil que la media)'));
+  const d=_posN(x.linea,x.mu), fac=x.sl==='over'?d<0:d>0;
+  return _posTxt(d)+(d===0?' (línea promedio)':(fac?' (más fácil)':' (más difícil)'));
 }
 function _stxCandHtml(){
   _desIni();
@@ -7255,7 +7271,7 @@ function _stxCandHtml(){
     +'<div style="font-size:12px;font-weight:600;margin:10px 0 4px">PRUEBA REAL (partidos con id &gt; '+STX_CAND_CORTE_ID+')</div>'+tabla(true)
     +'<div style="font-size:12px;font-weight:600;margin:16px 0 4px">Muestra en la que se pensó (#107–#'+STX_CAND_CORTE_ID+', optimista)</div>'+tabla(false)
     +_desFin('stx8',STX_CAND_CORTE_ID,{pat:_stxPat,titulo:'Qué líneas elige cada regla (distancia de la línea a la media del modelo)',
-      nota:'<b>línea − media</b> = línea elegida menos la media del modelo para el total del partido, redondeada a la unidad (tackles, faltas y saques de banda). En un «Más», una línea por debajo de la media es más fácil; en un «Menos», una por encima. ANTES = #107–#'+STX_CAND_CORTE_ID+' (las estadísticas de Betano se registran desde el #107).'});
+      nota:'<b>pos</b> = línea − línea promedio (media del modelo para el total del partido redondeada hacia abajo − 0.5; tackles, faltas y saques de banda). En un «Más», una pos negativa es más fácil; en un «Menos», una positiva. ANTES = #107–#'+STX_CAND_CORTE_ID+' (las estadísticas de Betano se registran desde el #107).'});
 }
 function renderAll(){
   _d2OcultarReglasD1();

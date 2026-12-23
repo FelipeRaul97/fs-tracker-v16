@@ -9,12 +9,12 @@ const PAL=['#378add','#e24b4a','#3b9d4a','#e08a1e','#8b5cf6','#14b8a6','#d946ef'
 const GF={fam:new Set(),sub:new Set(),mer:new Set(),liga:new Set(),lado:new Set(),rol:new Set(),cuo:new Set(),
   by:'sub',met:'pl',x:'id',tot:true,hidden:new Set(),col:{}};
 const DIMS=[['fam','Familia'],['sub','Subtipo'],['mer','Mercado'],['liga','Liga'],['lado','Lado'],['rol','Favorito'],['cuo','Banda de cuota']];
-const POR=[['sub','Subtipo (H1…H7, R1, S1, K1)'],['fam','Familia'],['mer','Mercado'],['liga','Liga'],['lado','Lado'],['rol','Favorito / no favorito'],['cuo','Banda de cuota'],['all','Todo junto (una línea)']];
+const POR=[['sub','Subtipo (H1…H7, R1, S1, K1)'],['fam','Familia'],['mer','Mercado'],['liga','Liga'],['lado','Lado'],['rol','Favorito / desfavorecido'],['cuo','Banda de cuota'],['all','Todo junto (una línea)']];
 const HSUB={H1:'Over 1.5',H2:'Over 2.5',H3:'Over 3.5',H4:'BTTS',H5a:'Under 3.5',H5b:'Under 2.5',H6:'DO favorito',H7:'Hándicap'};
 const MERC={over15:'Over 1.5',over25:'Over 2.5',over35:'Over 3.5',over45:'Over 4.5',under25:'Under 2.5',under35:'Under 3.5',under45:'Under 4.5',btts:'BTTS',
   do1x:'Doble oportunidad',dox2:'Doble oportunidad',hcp2_des:'Hándicap +2',hcp3_des:'Hándicap +3',over05_local:'Over 0.5 equipo',over05_visit:'Over 0.5 equipo'};
 const LIGAS={D1:'Bundesliga',E0:'Premier',F1:'Ligue 1',I1:'Serie A',SP1:'LaLiga'};
-const ORD={fam:['PICK','REMATE','A PUERTA','CÓRNERS K1'],cuo:['1.25–1.50','1.50–2.00','2.00–3.00','3.00 o más'],lado:['Local','Visita','—'],rol:['Favorito','No favorito','—']};
+const ORD={fam:['PICK','REMATE','A PUERTA','CÓRNERS K1'],cuo:['1.25–1.50','1.50–2.00','2.00–3.00','3.00 o más'],lado:['Local','Visita','—'],rol:['Favorito','Desfavorecido','—']};
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const banda=c=>c<1.5?'1.25–1.50':c<2?'1.50–2.00':c<3?'2.00–3.00':'3.00 o más';
 const f1=(v,d)=>(v>=0?'+':'')+v.toFixed(d==null?2:d);
@@ -35,7 +35,7 @@ function registros(){
     } else if(a.tipo==='REMATE'||a.tipo==='PUERTA'){
       const lado=/^local/.test(a.mercado||'')?'Local':'Visita', rem=a.tipo==='REMATE';
       R.push(base(p,{fam:rem?'REMATE':'A PUERTA',sub:rem?'R1 · Remates':'S1 · A puerta',mer:rem?'Remates totales equipo':'Remates a puerta equipo',lado,
-        rol:a.equipo_favorito===true?'Favorito':a.equipo_favorito===false?'No favorito':'—',win,cuota,pl:a.pl,et:a.etiqueta}));
+        rol:a.equipo_favorito===true?'Favorito':a.equipo_favorito===false?'Desfavorecido':'—',win,cuota,pl:a.pl,et:a.etiqueta}));
     }
   }));
   // Córners K1 (hipotética, no se apuesta): EV > 0, cuota >= 1.60, una línea por equipo y partido de mayor EV×P — igual que el resumen del tab Remates.
@@ -43,7 +43,7 @@ function registros(){
     const K=_remLineas('corners_equipo').filter(x=>x.ev>0&&x.cuota>=1.60);
     _remUna(K,x=>true,x=>x.ev*x.prob).sort((a,b)=>a.id-b.id).forEach(x=>{
       const p=info[x.id]; if(!p) return;
-      R.push(base(p,{fam:'CÓRNERS K1',sub:'K1 · Córners (hipotética)',mer:'Córners equipo',lado:x.lado==='local'?'Local':'Visita',rol:x.fav?'Favorito':'No favorito',
+      R.push(base(p,{fam:'CÓRNERS K1',sub:'K1 · Córners (hipotética)',mer:'Córners equipo',lado:x.lado==='local'?'Local':'Visita',rol:x.fav?'Favorito':'Desfavorecido',
         win:x.win,cuota:x.cuota,pl:null,et:x.et,hip:true}));
     });
   }catch(e){ /* sin datos de córners */ }
