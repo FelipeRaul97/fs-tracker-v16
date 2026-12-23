@@ -220,17 +220,17 @@ const EXP_DESC=70, EXP_CONF=100;   // 2026-12-06, a pedido: con 70 partidos solo
 // ── PRESENTACIÓN DE LAS TABLAS DEL TAB (2026-12-22, a pedido): texto a la izquierda, números a la derecha en columna, mismo ancho en las tablas de graduar. No cambia cifras.
 const EXP_CSS='<style>'
   +'#exp-out .hm-table th,#exp-out .hm-table td{padding:7px 9px;vertical-align:middle;line-height:1.4}'
-  +'#exp-out .hm-table th{white-space:normal;font-size:10.5px;line-height:1.25;vertical-align:bottom}'
+  +'#exp-out .hm-table th{white-space:normal;font-size:12.5px;line-height:1.25;vertical-align:middle}'
   +'#exp-out .hm-table .c-t{text-align:left}'
-  +'#exp-out .hm-table .c-n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}'
+  +'#exp-out .hm-table .c-n{text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}'
   +'#exp-out .hm-table th.c-n{white-space:normal}'
   +'#exp-out .hm-table td:first-child{font-weight:500}'
   +'#exp-out .exp-w{overflow-x:auto}'
   +'#exp-out .exp-fix{table-layout:fixed;min-width:1080px}'
   +'#exp-out .exp-fix td{overflow-wrap:break-word}'
-  +'#exp-out .exp-fix .c-n span,#exp-out #exp-cand-t>table td.c-n>span{display:block;font-size:10.5px}'
+  +'#exp-out .exp-fix .c-n span,#exp-out #exp-cand-t>table td.c-n>span{display:block;font-size:11.5px}'
   +'#exp-out .exp-fix td.c-n>span.in{display:inline;font-size:inherit}'
-  +'#exp-out .hm-table tr.exp-grp td{background:var(--surface2);font-weight:700;font-size:11px;letter-spacing:.04em;text-align:left;padding:5px 9px;color:var(--text)}'
+  +'#exp-out .hm-table tr.exp-grp td{background:var(--surface2);font-weight:600;font-size:12.5px;text-align:left;padding:6px 9px;color:var(--text)}'
   +'#exp-out #exp-cand-t>table{white-space:normal!important}'
   +'#exp-out #exp-cand-t>table>tbody>tr>td{vertical-align:top}#exp-out #exp-cand-t>table>tbody>tr>td:nth-child(3){min-width:130px}'
   +'#exp-out #exp-cand-t>table{overflow:visible}#exp-out #exp-cand-t>table>tbody>tr>td:last-child{white-space:nowrap}#exp-out #exp-cand-t>table>tbody>tr:first-child>th:first-child{background:var(--surface2)}'
@@ -352,7 +352,7 @@ function gradTodo(rows,ini){ const ids=[...new Set(rows.filter(r=>r.win!=null).m
 function gradCupo(ms){ // apuestas {m,r} posteriores a la entrada, una por cupo y partido (manda la de mayor probabilidad al entrar)
   const t=new Map(), L=[]; for(const m of ms.filter(x=>x.tit).sort((a,b)=>b.tit.pIn-a.tit.pIn))for(const r of m.tit.sel){ if(r.id<=m.tit.desde)continue; const k=r.id+'|'+m.cupo, o={m,r,cede:t.get(k)||null}; if(!o.cede)t.set(k,m); L.push(o); } return L; }
 function _gradRender(rows){
-  const ck=rows.length+'|'+rows.filter(r=>r.win!=null).length; if(!G._grC||G._grC.k!==ck)G._grC={k:ck,ms:gradTodo(rows)}; const ms=G._grC.ms, C0=G.EXP_META.corte_id, SA='background:rgba(127,127,127,.13);', SP='background:rgba(55,138,221,.16);', BL='border-left:3px solid var(--text2,#666);';
+  const ck=rows.length+'|'+rows.filter(r=>r.win!=null).length; if(!G._grC||G._grC.k!==ck)G._grC={k:ck,ms:gradTodo(rows)}; const ms=G._grC.ms, C0=G.EXP_META.corte_id, SA='background:var(--surface2);', SP='background:rgba(47,91,224,.09);', BL='border-left:2px solid var(--border3);';
   const cerr=(sel,a,b)=>sel.filter(r=>r.win!=null&&r.id>a&&r.id<=b), pr=p=>p==null?'—':(100*p).toFixed(0)+' %';
   const cond=x=>'<b>'+x.c.id+(x.c2?' + '+x.c2.id:'')+'</b>: '+condTxt(x.c)+(x.c2?' · <b>y</b> '+condTxt(x.c2):'');
   const par=s=>{ const e=expStats(s); return s.length?e.w+'/'+e.n+' <span style="'+col(e.roi)+'">'+pc(e.roi)+'</span>':'—'; };
@@ -360,8 +360,8 @@ function _gradRender(rows){
   const est=x=>{ const s=cerr(x.sel,x.desde,1e9), p=gradProb(s), n=s.length; if(x.grad)return ['GRADUADA (#'+x.grad+')','var(--green,#2e9e5b)']; if(n>=GRAD_N0&&p>=GRAD_PRO&&_grRoi(s)>0)return ['PROVISIONAL','var(--accent,#378add)']; return [n>=GRAD_N?'sigue en prueba':'en curso','var(--text3)']; };
   const cab='<th style="'+SA+BL+'">antes de entrar</th><th style="'+SP+BL+'">partidos</th><th style="'+SP+'">aciertos</th><th style="'+SP+'">P&L</th><th style="'+SP+'">ROI ±90 %</th><th style="'+SP+'">prob.</th>';
   const T=ms.filter(m=>m.tit), W=ms.filter(m=>!m.tit&&m.cands.length), Z=ms.filter(m=>!m.cands.length);
-  const tabla=(cabeza,fil,w)=>'<div style="overflow-x:auto"><table class="hm-table exp-fix" style="font-size:11.5px"><colgroup>'+w.map(x=>'<col style="width:'+x+'%">').join('')+'</colgroup><tr>'+cabeza+'</tr>'+fil+'</table></div>';
-  const W1=[13,24,13.5,5,9.5,5.5,6,5.5,7,5,6], W3=[16,34,18,7,9,6,10];
+  const tabla=(cabeza,fil,w)=>'<div style="overflow-x:auto"><table class="hm-table exp-fix" style="font-size:13px"><colgroup>'+w.map(x=>'<col style="width:'+x+'%">').join('')+'</colgroup><tr>'+cabeza+'</tr>'+fil+'</table></div>';
+  const W1=[13,22,13,5.5,9,6.5,6,5.5,7,5,7.5], W3=[16,34,18,7,9,6,10];
   const porTipo=(L,fila,vacio,nc=11)=>GRAD_TIPOS.map(t=>{ const q=L.filter(m=>m.tipo===t); if(!q.length)return vacio?'<tr class="exp-grp"><td colspan="'+nc+'">'+t+' <span style="font-weight:400;color:var(--text3)">— '+vacio+'</span></td></tr>':''; return '<tr class="exp-grp"><td colspan="'+nc+'">'+t+'</td></tr>'+q.map(m=>'<tr>'+fila(m)+'</tr>').join(''); }).join('');
   let h='<div style="font-size:13px;font-weight:700;margin:22px 0 4px">Líneas a graduar — tipo de apuesta → mercado → condición → una sola línea</div>'
     +'<p style="font-size:12px;color:var(--text3);margin:0 0 6px">La tabla se recalcula sola al cerrar cada partido. Un mercado sube desde <b>En espera</b> cuando una condición junta '+GRAD_N0+' partidos en PRUEBA REAL (id &gt; '+C0+') con ≥ '+GRAD_PRO*100+' % de probabilidad de ventaja, y desde ahí cuenta <b>solo los partidos posteriores a su entrada</b>. <b>PROVISIONAL</b> = ≥ '+GRAD_N0+' nuevos y ≥ '+GRAD_PRO*100+' %; <b>GRADUADA</b> = ≥ '+GRAD_N+' y ≥ '+GRAD_SI*100+' %; con ≥ '+GRAD_N+' y ≤ '+GRAD_NO*100+' % se <b>descarta</b> y el mercado vuelve a buscar. «Antes de entrar» es optimista: con eso se eligió. Solo medición.</p>'
@@ -371,8 +371,8 @@ function _gradRender(rows){
   const L=gradCupo(ms), J=expStats(L.filter(o=>!o.cede&&o.r.win!=null).map(o=>o.r));
   h+='<div style="font-size:12px;margin:6px 0"><b>Todas juntas en partidos nuevos</b> (un COMBO por partido y nunca Más y Menos del mismo mercado): '+(J.n?J.p+' partidos · '+J.n+' apuestas · '+J.w+' aciertos · <span style="'+col(J.pl)+'">'+sg(J.pl)+'u</span> · '+pc(J.roi,J.roiE):'todavía sin partidos cerrados')+'</div>';
   const pen=L.filter(o=>o.r.win==null).sort((a,b)=>a.r.id-b.r.id);
-  if(pen.length){ const nom=new Map(_DATA.map(e=>[parseInt(e.id,10),e.partido])); h+='<details open><summary style="cursor:pointer;font-size:12px;font-weight:600">Lo que saldría en los partidos pendientes ('+pen.length+')</summary><div style="max-height:260px;overflow:auto"><table class="hm-table" style="font-size:11.5px"><tr><th>partido</th><th>tipo</th><th>línea</th><th>cuota</th><th></th></tr>'+pen.map(o=>'<tr'+(o.cede?' style="opacity:.55"':'')+'><td>#'+o.r.id+' '+(nom.get(o.r.id)||'')+'</td><td>'+o.m.tipo+'</td><td>'+_expEtq(o.r)+'</td><td>'+(+o.r.cuota).toFixed(2)+'</td><td>'+(o.cede?'cede ante '+o.cede.merc:'')+'</td></tr>').join('')+'</table></div></details>'; }
-  const H=ms.flatMap(m=>m.hist.map(x=>({m,x}))); if(H.length)h+='<details><summary style="cursor:pointer;font-size:12px">Salieron de la tabla ('+H.length+')</summary>'+H.map(({m,x})=>'<div style="font-size:11.5px">'+m.tipo+' · '+m.merc+' · '+x.x.c.id+' · '+x.x.txt+': '+x.que+' en #'+x.en+' ('+par(cerr(x.x.sel,x.x.desde,x.en))+')</div>').join('')+'</details>';
+  if(pen.length){ const nom=new Map(_DATA.map(e=>[parseInt(e.id,10),e.partido])); h+='<details open><summary style="cursor:pointer;font-size:12px;font-weight:600">Lo que saldría en los partidos pendientes ('+pen.length+')</summary><div style="max-height:260px;overflow:auto"><table class="hm-table" style="font-size:13px"><tr><th>partido</th><th>tipo</th><th>línea</th><th>cuota</th><th></th></tr>'+pen.map(o=>'<tr'+(o.cede?' style="opacity:.55"':'')+'><td>#'+o.r.id+' '+(nom.get(o.r.id)||'')+'</td><td>'+o.m.tipo+'</td><td>'+_expEtq(o.r)+'</td><td>'+(+o.r.cuota).toFixed(2)+'</td><td>'+(o.cede?'cede ante '+o.cede.merc:'')+'</td></tr>').join('')+'</table></div></details>'; }
+  const H=ms.flatMap(m=>m.hist.map(x=>({m,x}))); if(H.length)h+='<details><summary style="cursor:pointer;font-size:12px">Salieron de la tabla ('+H.length+')</summary>'+H.map(({m,x})=>'<div style="font-size:13px">'+m.tipo+' · '+m.merc+' · '+x.x.c.id+' · '+x.x.txt+': '+x.que+' en #'+x.en+' ('+par(cerr(x.x.sel,x.x.desde,x.en))+')</div>').join('')+'</details>';
   const K=T.filter(m=>m.cru);
   let k='<p style="font-size:12px;color:var(--text3);margin:4px 0">La misma línea de la titular, exigiendo además una segunda condición. Solo se vigila: no se juega aparte. Reemplaza a la titular si junta '+GRAD_N0+' partidos nuevos con ≥ '+GRAD_PRO*100+' % y rinde más que ella en ese mismo tramo.</p>'
     +tabla('<th>mercado</th><th>condición cruzada</th><th>línea</th><th>desde</th>'+cab+'<th style="'+BL+'">titular en ese tramo</th>',porTipo(K,m=>{ const x=m.cru; return '<td>'+m.merc+'</td><td style="white-space:normal">'+cond(x)+'</td><td style="white-space:normal"><b>'+x.txt+'</b></td><td>#'+x.desde+'</td><td style="'+SA+BL+'">'+par(cerr(x.sel,C0,x.desde))+'</td>'+nue(x)+'<td style="'+BL+'">'+par(cerr(m.tit.sel,x.desde,1e9))+'</td>'; }),W1);
@@ -435,9 +435,9 @@ function renderExploracion(){
     +'<label>por página <select onchange="expPag(+this.value,0)" style="font-size:12px">'+[10,20,50,100,9999].map(v=>'<option value="'+v+'"'+(v===_expPg.n?' selected':'')+'>'+(v===9999?'todas':v)+'</option>').join('')+'</select></label></div>';
   h+='<div id="exp-cand"></div>'+ctlPag;
   // ANTES (gris) y PRUEBA REAL (azul) separados por color de fondo y un borde grueso al empezar cada bloque
-  const SA='background:rgba(127,127,127,.13);', SP='background:rgba(55,138,221,.16);', BL='border-left:3px solid var(--text2,#666);';
+  const SA='background:var(--surface2);', SP='background:rgba(47,91,224,.09);', BL='border-left:2px solid var(--border3);';
   const plc=(v,ex)=>'<td style="'+ex+col(v)+'">'+sg(v)+'</td>';
-  h+='<div id="exp-cand-t" style="overflow-x:auto"><table class="hm-table" style="font-size:11.5px;white-space:nowrap"><tr>'+_expTh('id','id','',' rowspan="2"')+_expTh('niv.','niv','',' rowspan="2"')+_expTh('mercado','merc','',' rowspan="2"')+_expTh('condiciones','cond','white-space:normal;min-width:240px',' rowspan="2"')
+  h+='<div id="exp-cand-t" style="overflow-x:auto"><table class="hm-table" style="font-size:13px;white-space:nowrap"><tr>'+_expTh('id','id','',' rowspan="2"')+_expTh('niv.','niv','',' rowspan="2"')+_expTh('mercado','merc','',' rowspan="2"')+_expTh('condiciones','cond','white-space:normal;min-width:240px',' rowspan="2"')
     +'<th colspan="7" style="text-align:center;'+SA+BL+'">ANTES · partidos #001–#'+M.corte_id+' (donde se encontró la regla)</th><th colspan="7" style="text-align:center;'+SP+BL+'">PRUEBA REAL · partidos con id &gt; '+M.corte_id+'</th>'+_expTh('estado','est',BL,' rowspan="2"')+'</tr>'
     +'<tr class="sub2">'+_expTh('líneas / part.','lin',SA+BL)+_expTh('P&L búsq.','plb',SA)+_expTh('ROI búsq.','roib',SA)+_expTh('P&L comprob.','plc',SA)+_expTh('ROI comprob.','roic',SA)+_expTh('P&L total','plt',SA)+_expTh('ROI total','roit',SA)
     +_expTh('part.','p',SP+BL)+_expTh('líneas','n',SP)+_expTh('acierto','ac',SP)+_expTh('cuota','cm',SP)+_expTh('P&L','pl',SP)+_expTh('ROI ±90 %','roi',SP)+_expTh('u/part. ±90 %','upp',SP)+'</tr>';
@@ -469,9 +469,9 @@ function renderExploracion(){
     const L=[...m.values()].sort((a,b)=>{ const na=Math.min(...a.ids.map(i=>NV[cNv.get(i)])), nb=Math.min(...b.ids.map(i=>NV[cNv.get(i)])); return na-nb||b.ids.length-a.ids.length||a.r.etiqueta.localeCompare(b.r.etiqueta); });
     tLin+=L.length;
     h+='<details'+(e===abiertos[0]?' open':'')+' style="margin:10px 0"><summary style="cursor:pointer;font-size:12.5px"><b>#'+id+' '+e.partido+'</b> <span style="color:var(--text3)">'+(e.liga||'')+' · '+(e.fecha||'')+' '+(e.hora||'')+' · '+L.length+' línea'+(L.length===1?'':'s')+' de '+rs.length+' cotizadas</span></summary>';
-    if(!L.length){ h+='<div style="font-size:11.5px;color:var(--text3)">ninguna regla elige líneas de este partido</div></details>'; continue; }
+    if(!L.length){ h+='<div style="font-size:13px;color:var(--text3)">ninguna regla elige líneas de este partido</div></details>'; continue; }
     const THs='position:sticky;top:0;background:var(--surface,#fff);z-index:1';
-    h+='<div style="overflow:auto;max-height:300px"><table class="hm-table" style="font-size:11.5px"><tr><th style="'+THs+'">línea</th><th style="'+THs+'">cuota</th><th style="'+THs+'">nivel</th><th style="'+THs+'">reglas</th></tr>';
+    h+='<div style="overflow:auto;max-height:300px"><table class="hm-table" style="font-size:13px"><tr><th style="'+THs+'">línea</th><th style="'+THs+'">cuota</th><th style="'+THs+'">nivel</th><th style="'+THs+'">reglas</th></tr>';
     for(const o of L){ const nv=['A','B','C'][Math.min(...o.ids.map(i=>NV[cNv.get(i)]))-1];
       h+='<tr><td style="white-space:normal">'+_expEtq(o.r)+'</td><td>'+(+o.r.cuota).toFixed(2)+'</td><td style="font-weight:600">'+nv+'</td><td style="white-space:normal;color:var(--text2)">'+o.ids.length+' · '+o.ids.map(i=>i+' <span style="color:var(--text3)">('+cNv.get(i)+')</span>').join(', ')+'</td></tr>'; }
     h+='</table></div></details>';
@@ -652,7 +652,7 @@ G._ctxRender=function(){
     const nom='<b>'+f.id+'</b> · '+f.apuesta+' · <b>'+f.tipo+'</b> si '+f.txt;
     filas+=fila(nom,'PRUEBA REAL (#'+String(CTX_CORTE_ID+1).padStart(3,'0')+'+)','dentro',iR,true)+fila('','PRUEBA REAL','fuera',oR)
       +fila('','#001–#'+CTX_CORTE_ID+' (optimista)','dentro',st(pre.filter(x=>x.dentro)))+fila('','#001–#'+CTX_CORTE_ID+' (optimista)','fuera',st(pre.filter(x=>!x.dentro)))
-      +'<tr><td colspan="9" style="font-size:11.5px;padding-bottom:10px">Veredicto: '+veredicto(f,iR,oR)+'</td></tr>';
+      +'<tr><td colspan="9" style="font-size:13px;padding-bottom:10px">Veredicto: '+veredicto(f,iR,oR)+'</td></tr>';
     prog+='<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 4px"><div style="flex:0 0 160px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+Math.min(100,iR.p/CTX_N*100)+'%;height:100%;background:var(--accent,#378add)"></div></div><span>'+f.id+': <b>'+iR.p+'</b> de '+CTX_N+' partidos dentro del filtro</span></div>';
   });
   const pend=F.filter(x=>x.win==null&&x.dentro);

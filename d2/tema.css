@@ -1,0 +1,134 @@
+/* TEMA DEL TRACKER (2026-12-22, a pedido). Solo presentación. Lo cargan los dos dashboards DESPUÉS de los estilos de index.html.
+   Editar SOLO tracker/tema.css; build_d2.py lo copia a tracker/d2/. */
+:root,:root[data-theme="light"]{
+  --bg:#eef1f6; --surface:#ffffff; --surface2:#f3f5f9; --border:#e0e5ed; --border2:#e0e5ed; --border3:#aab4c4;
+  --text:#141c2c; --text2:#465166; --text3:#66718a;
+  --green:#0b6b45; --green-bg:#dff3e9; --green-mid:#0f8a59;
+  --red:#a82a33; --red-bg:#fbe5e6; --red-mid:#cf3a44;
+  --amber:#85510a; --amber-bg:#fbeed6; --amber-mid:#b8730f;
+  --blue:#2146b8; --blue-bg:#e5ebfd; --blue-mid:#2f5be0;
+  --violet:#6236b0; --violet-bg:#eee6fb; --violet-mid:#7a4bd0;
+  --gray:#566177; --gray-bg:#e9edf3; --accent:#2f5be0;
+  --side:#131b2e; --side2:#212c47; --sidet:#b4bed4; --sideg:#8390ad;
+  --sombra:0 1px 2px rgba(20,28,44,.05),0 4px 14px rgba(20,28,44,.05);
+  --r:8px; --rlg:12px; --cond:'IBM Plex Sans Condensed','Arial Narrow','Segoe UI',sans-serif;
+}
+:root[data-theme="dark"]{
+  --bg:#0c111c; --surface:#151c2b; --surface2:#1c2537; --border:#29344a; --border2:#29344a; --border3:#55637f;
+  --text:#edf1f8; --text2:#b7c1d6; --text3:#93a0ba;
+  --green:#6fd6a5; --green-bg:#12362a; --green-mid:#45c48a;
+  --red:#ff9ba1; --red-bg:#411c23; --red-mid:#f56b74;
+  --amber:#f3c678; --amber-bg:#3a2b10; --amber-mid:#e3a63f;
+  --blue:#a9c0ff; --blue-bg:#1c2b56; --blue-mid:#7597ff;
+  --violet:#cbb2fa; --violet-bg:#2c2150; --violet-mid:#a883f0;
+  --gray:#b7c1d6; --gray-bg:#26314a; --accent:#7597ff;
+  --side:#0f1523; --side2:#212c47; --sidet:#b4bed4; --sideg:#8390ad; --sombra:none;
+  --r:8px; --rlg:12px; --cond:'IBM Plex Sans Condensed','Arial Narrow','Segoe UI',sans-serif;
+}
+html{color-scheme:light;scroll-padding-top:16px}
+:root[data-theme="dark"]{color-scheme:dark}
+body{font-family:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;font-size:14px;line-height:1.5;font-variant-numeric:tabular-nums}
+button,select,input,textarea{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Estructura: barra lateral + contenido */
+.app{max-width:none;margin:0;padding:0 28px 48px 0;display:grid;grid-template-columns:224px minmax(0,1fr);column-gap:28px;align-content:start;min-height:100vh}
+.app>*{grid-column:2;min-width:0}
+.topbar{margin:0;padding:20px 0 16px}
+.topbar h1{font-size:22px;font-weight:600;letter-spacing:-.01em}
+.app>.metrics,.app>.tab-panel{width:100%;max-width:1480px;margin-inline:auto}
+.app>.topbar{width:100%;max-width:1480px;margin-inline:auto}
+.app>.tabs{grid-column:1;grid-row:1/span 60;align-self:start;position:sticky;top:0;height:100vh;margin:0;padding:18px 12px 24px;
+  display:flex;flex-direction:column;gap:1px;overflow:hidden auto;background:var(--side);border:0;scrollbar-width:thin;scrollbar-color:var(--side2) transparent}
+.tabs::before{content:'Forescore';font-size:17px;font-weight:600;color:#fff;padding:2px 12px 12px}
+.tabs .tab{flex:none;margin:0;padding:7px 12px;border:0;border-radius:7px;font-size:13.5px;color:var(--sidet);opacity:1;white-space:normal;transition:background-color .15s,color .15s}
+.tabs .tab:hover{background:var(--side2);color:#fff}
+.tabs .tab.active{background:#2f5be0;color:#fff;font-weight:600}
+.tabs .tab-grp{align-self:stretch;flex:none;margin:14px 0 3px;padding:0 12px;border:0;font-size:12px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--sideg);white-space:normal}
+.tabs .tab-grp:first-child{margin-top:0;padding-left:12px}
+
+/* Resumen */
+.metrics{display:grid;grid-template-columns:minmax(290px,1.9fr) repeat(6,minmax(112px,1fr));gap:12px;margin-bottom:22px}
+.metric{background:var(--surface);border:1px solid var(--border);border-radius:var(--rlg);padding:13px 15px;box-shadow:var(--sombra)}
+.metric-label{font-size:12.5px;text-transform:none;letter-spacing:0;color:var(--text3);margin-bottom:3px}
+.metric-val{font-size:23px;font-weight:600;line-height:1.2;letter-spacing:-.01em}
+.metric-sub{font-size:11.5px;color:var(--text3);margin-top:4px}
+.metric-hero{display:flex;align-items:center;gap:16px}
+.metric-hero .metric-val{font-size:32px}
+.metric-hero svg{flex:1;min-width:90px;height:58px;display:block}
+
+/* Tarjetas y rótulos */
+.card{border-radius:var(--rlg);padding:18px 20px;box-shadow:var(--sombra)}
+.card-title{font-size:15px;font-weight:600;color:var(--text);text-transform:none;letter-spacing:0;line-height:1.35;margin-bottom:10px;text-wrap:balance}
+.card p{max-width:118ch}
+.tab-panel>div[style*="font-size:14px;font-weight:700"]{font-size:18px!important;font-weight:600!important;margin:30px 0 10px!important}
+.tab-panel.active{animation:entra .22s ease-out}
+@keyframes entra{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+summary{transition:color .15s}summary:hover{color:var(--accent)}
+a{color:var(--accent)}
+
+/* Tablas: texto a la izquierda, valores y sus encabezados centrados */
+.table-wrap{border-radius:10px;border-color:var(--border)}
+.table-wrap-scroll{max-height:max(420px,calc(100vh - 290px));scrollbar-width:thin}
+th,.hm-table thead th,.hm-table th{font-family:var(--cond);font-size:12.5px;font-weight:600;color:var(--text2);text-transform:none;letter-spacing:0;background:var(--surface2);border-bottom:1px solid var(--border3);vertical-align:middle;line-height:1.25}
+td{border-bottom:1px solid var(--border)}
+.num,th.num,td.num{text-align:center}
+.hm-table{font-size:13px;border-radius:10px;border-color:var(--border)}
+.hm-table th,.hm-table td{padding:8px 10px;border-bottom-color:var(--border)}
+.hm-table thead th:first-child{text-align:left}
+.hm-table tbody tr:hover td{background-image:linear-gradient(rgba(47,91,224,.07),rgba(47,91,224,.07));background-color:transparent}
+.hm-table tbody tr{transition:none}
+#diag-equipos table,#diag-ligas table,#diag-conf table{width:100%;max-width:none}
+th.ord{cursor:pointer;user-select:none}
+th.ord::after{content:'↕';opacity:.35;font-size:11px;margin-left:4px}
+th.ord:hover{color:var(--accent)}th.ord:hover::after{opacity:1}
+th.ord[data-o="-1"]::after{content:'▼';opacity:1;color:var(--accent)}
+th.ord[data-o="1"]::after{content:'▲';opacity:1;color:var(--accent)}
+
+#exp-out th::first-letter{text-transform:uppercase}
+
+/* Apuestas */
+#bets-tbody tr.bets-group{background:var(--surface)!important}
+#bets-tbody tr.bets-group:hover{background:var(--surface2)!important}
+#bets-tbody tr.bets-group>td{padding-block:12px}
+#bets-tbody tr.bets-group>td:nth-child(2){font-size:17px;text-align:center;white-space:nowrap}
+#bets-tbody tr.bets-group>td:last-child{font-size:13px!important}
+#bets-tbody tr.bets-item:not(.detail-row)>td{background:var(--surface2)}
+.partido-cell{font-weight:600;font-size:14.5px}
+.partido-sub{line-height:1.55}
+.badge{border-radius:6px;padding:3px 9px;font-weight:600;font-size:11.5px}
+.pl-pos,.pl-neg{font-weight:600}
+
+/* Controles */
+select,input[type=number],input[type=text],input[type=search]{background:var(--surface);color:var(--text);border:1px solid var(--border3);border-radius:7px;padding:5px 8px;font-size:13px!important}
+.filters select{border-color:var(--border3);padding:6px 10px}
+.btn,.theme-switch{border-color:var(--border3);background:var(--surface);color:var(--text2);padding:6px 12px;font-size:13px}
+.btn:active,.theme-switch:active{transform:translateY(1px)}
+.btn-primary{background:#2f5be0;border-color:#2f5be0;color:#fff}.btn-primary:hover{background:#2146b8;border-color:#2146b8}
+input[type=checkbox]{accent-color:var(--accent)}
+#ir-arriba{position:fixed;right:22px;bottom:22px;z-index:50;width:40px;height:40px;border-radius:50%;border:1px solid var(--border3);background:var(--surface);color:var(--text);font-size:17px;cursor:pointer;box-shadow:var(--sombra);opacity:0;pointer-events:none;transition:opacity .2s}
+#ir-arriba.v{opacity:1;pointer-events:auto}
+
+@media(max-width:1250px){.metrics{grid-template-columns:repeat(auto-fit,minmax(118px,1fr))}.metric-hero{grid-column:1/-1}}
+@media(max-width:900px){
+  .app{display:block;padding:0 14px 40px}
+  .app>.tabs{position:sticky;top:0;z-index:40;height:auto;flex-direction:row;align-items:center;margin:0 -14px 16px;padding:8px 14px;overflow:auto hidden;gap:4px;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs::before{display:none}
+  .tabs .tab{white-space:nowrap;padding:9px 12px}
+  .tabs .tab-grp{margin:0 2px 0 12px;padding:0;align-self:center;white-space:nowrap}
+  .topbar h1{font-size:19px}
+  .grid2{grid-template-columns:minmax(0,1fr)}
+  .card{padding:14px}
+  .metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.metric{padding:10px 11px}.metric-val{font-size:18px}.metric-hero .metric-val{font-size:26px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* Ajustes */
+#tab-apuestas thead th:nth-child(3){min-width:330px}
+svg.chart{font-family:var(--cond)}
+[style*="font-size:10px"],[style*="font-size:9px"]{font-size:11px!important}
+@media(max-width:900px){
+  .tab-panel>div[style*="gap: 6px"]:first-child,.tab-panel>div[style*="gap:6px"]:first-child{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}
+  .tab-panel>div:first-child>a{white-space:nowrap;flex:none}
+  .topbar-right{margin:0}
+}

@@ -12,6 +12,7 @@
   try{
     const t=localStorage.getItem('forescore_theme');
     if(t==='light'||t==='dark') document.documentElement.setAttribute('data-theme',t);
+    else document.documentElement.setAttribute('data-theme',window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
   }catch(e){}
 })();
 </script>
@@ -252,6 +253,9 @@
   /* Token modal input */
   #token-input{font-family:monospace;font-size:12px;}
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Condensed:wght@500;600&display=swap">
+<link rel="stylesheet" href="tema.css?v=1">
 </head>
 <body>
 <div class="app">
@@ -1472,16 +1476,19 @@ function renderMetrics(){
   const pending=all.filter(a=>a.estado==='PENDIENTE').length;
   const plC=s.pl>=0?'green':'red';
   const wrC=s.wr>=55?'green':s.wr>=45?'amber':'red';
-  document.getElementById('metrics').innerHTML=`
-    <div class="metric"><div class="metric-label">Apuestas</div><div class="metric-val">${s.total}</div></div>
-    <div class="metric"><div class="metric-label">Confirmadas</div><div class="metric-val">${s.settled}</div></div>
-    <div class="metric"><div class="metric-label">Pendientes</div><div class="metric-val amber">${pending}</div></div>
-    <div class="metric"><div class="metric-label">Win Rate</div><div class="metric-val ${wrC}">${s.wr!=null?s.wr.toFixed(1)+'%':'—'}</div></div>
-    <div class="metric"><div class="metric-label">P&amp;L acum</div><div class="metric-val ${plC}">${fmtL(s.pl)}</div></div>
-    <div class="metric"><div class="metric-label">ROI%</div><div class="metric-val ${plC}">${s.roi!=null?s.roi.toFixed(1)+'%':'—'}</div></div>
-    <div class="metric"><div class="metric-label">EV% prom</div><div class="metric-val ${s.evProm>=0?'green':'red'}">${s.evProm!=null?(s.evProm>=0?'+':'')+s.evProm.toFixed(1)+'%':'—'}</div></div>
-    <div class="metric"><div class="metric-label">Watchlist</div><div class="metric-val" style="color:var(--amber-mid)">${_DATA.reduce((s,p)=>s+(p.watchlist||[]).length,0)}</div></div>
-    <div class="metric"><div class="metric-label">Partidos</div><div class="metric-val">${_DATA.length}</div></div>`;
+  // P&L acumulado partido por partido, para la línea de la tarjeta principal
+  let ac=0; const serie=[0]; [..._DATA].sort((a,b)=>_pFechaHora(a)-_pFechaHora(b)).forEach(p=>{ const c=(p.apuestas||[]).filter(a=>a.estado==='GANADA'||a.estado==='PERDIDA'); if(c.length){ ac+=c.reduce((t,a)=>t+(a.pl||0),0); serie.push(ac); } });
+  const mn=Math.min(...serie), mx=Math.max(...serie), Y=v=>(54-(v-mn)/((mx-mn)||1)*48).toFixed(1), X=k=>(k/Math.max(1,serie.length-1)*300).toFixed(1);
+  const lin=serie.map((v,k)=>X(k)+','+Y(v)).join(' '), cL=ac>=0?'var(--green-mid)':'var(--red-mid)';
+  const spark=serie.length>2?`<svg viewBox="0 0 300 58" preserveAspectRatio="none" role="img" aria-label="P&L acumulado por partido"><polygon points="0,${Y(0)} ${lin} 300,${Y(0)}" fill="${cL}" opacity=".13"/><line x1="0" x2="300" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--border3)" stroke-dasharray="3 4" vector-effect="non-scaling-stroke"/><polyline points="${lin}" fill="none" stroke="${cL}" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>`:'';
+  const tj=(l,v,c,sub)=>`<div class="metric"><div class="metric-label">${l}</div><div class="metric-val ${c||''}">${v}</div>${sub?`<div class="metric-sub">${sub}</div>`:''}</div>`;
+  document.getElementById('metrics').innerHTML=`<div class="metric metric-hero"><div><div class="metric-label">P&amp;L acumulado</div><div class="metric-val ${plC}">${fmtL(s.pl)}</div></div>${spark}</div>`
+    +tj('ROI',s.roi!=null?(s.roi>=0?'+':'')+s.roi.toFixed(1)+'%':'—',plC,'por unidad apostada')
+    +tj('Acierto',s.wr!=null?s.wr.toFixed(1)+'%':'—','','de las cerradas')
+    +tj('Apuestas',s.total,'',s.settled+' cerradas · '+pending+' pendiente'+(pending===1?'':'s'))
+    +tj('Partidos',_DATA.length,'','analizados')
+    +tj('EV promedio',s.evProm!=null?(s.evProm>=0?'+':'')+s.evProm.toFixed(1)+'%':'—','','según el modelo')
+    +tj('Watchlist',_DATA.reduce((t,p)=>t+(p.watchlist||[]).length,0),'','líneas sin apostar');
   const last=_DATA[_DATA.length-1];
   document.querySelector('.topbar h1').nextElementSibling||0;
 }
@@ -1655,7 +1662,7 @@ function renderPLChart(){
   svg.appendChild(svgEl('line',{x1:PL,y1:syPL(0),x2:W-PR,y2:syPL(0),stroke:'var(--border2)','stroke-width':'1'}));
   const aD=settled.map((_,i)=>`${i===0?'M':'L'}${sx(i)},${syPL(cumPL[i])}`).join(' ')
     +` L${sx(settled.length-1)},${syPL(0)} L${sx(0)},${syPL(0)} Z`;
-  svg.appendChild(svgEl('path',{d:aD,fill:cumPL[cumPL.length-1]>=0?'rgba(99,153,34,0.15)':'rgba(226,75,74,0.15)'}));
+  svg.appendChild(svgEl('path',{d:aD,fill:cumPL[cumPL.length-1]>=0?'rgba(15,138,89,0.15)':'rgba(207,58,68,0.15)'}));
   const plD=settled.map((_,i)=>`${i===0?'M':'L'}${sx(i)},${syPL(cumPL[i])}`).join(' ');
   svg.appendChild(svgEl('path',{d:plD,fill:'none',stroke:cumPL[cumPL.length-1]>=0?'var(--green-mid)':'var(--red-mid)','stroke-width':'2'}));
   // Puntos invisibles con tooltip nativo por apuesta (2026-09-21, a pedido --
@@ -2193,10 +2200,10 @@ function renderCuotaROI(){
 // (mercado x liga) para no duplicar los mismos 5 umbrales dos veces.
 function _hmBgRoi(roi,n){
   if(n===0)return'var(--surface2)';
-  if(roi>=15)return'rgba(99,153,34,0.55)';
-  if(roi>=0)return'rgba(99,153,34,0.28)';
-  if(roi>=-15)return'rgba(226,75,74,0.28)';
-  return'rgba(226,75,74,0.50)';
+  if(roi>=15)return'rgba(15,138,89,0.34)';
+  if(roi>=0)return'rgba(15,138,89,0.15)';
+  if(roi>=-15)return'rgba(207,58,68,0.13)';
+  return'rgba(207,58,68,0.30)';
 }
 
 // Fila TOTAL al pie de un heatmap mercado x <columna> (2026-09-21, a pedido).
@@ -2265,7 +2272,7 @@ function renderMercadoCuotaHeatmap(){
   markets.forEach(mkt=>{
     const all=mktMap[mkt];
     const s=calcStats(all);
-    html+=`<tr><td>${mkt}</td><td style="color:var(--text3)">${s.settled}</td>`;
+    html+=`<tr><td>${_COMBO_ET[mkt]||mkt}</td><td style="color:var(--text3)">${s.settled}</td>`;
     bands.forEach(b=>{
       const en=all.filter(a=>a.cuota>=b.min&&a.cuota<b.max);
       if(!en.length){html+='<td style="background:var(--surface2);color:var(--text3);text-align:center">--</td>';return;}
@@ -2376,7 +2383,7 @@ function renderMercadoLigaHeatmap(){
   markets.forEach(mkt=>{
     const all=mktMap[mkt];
     const s=calcStats(all);
-    html+=`<tr><td>${mkt}</td><td style="color:var(--text3)">${s.settled}</td>`;
+    html+=`<tr><td>${_COMBO_ET[mkt]||mkt}</td><td style="color:var(--text3)">${s.settled}</td>`;
     ligas.forEach(liga=>{
       const en=all.filter(a=>a.partido.liga===liga);
       if(!en.length){html+='<td style="background:var(--surface2);color:var(--text3);text-align:center">--</td>';return;}
@@ -2533,7 +2540,7 @@ function renderMercadoFreq(){
     Object.entries(map).sort((a,b)=>b[1].length-a[1].length).slice(0,8).map(([m,bets])=>{
       const s=calcStats(bets);
       const plC=s.pl>=0?'pl-pos':'pl-neg';
-      return`<div class="stat-row"><span class="stat-label" style="font-size:12px">${m}</span>
+      return`<div class="stat-row"><span class="stat-label" style="font-size:12px">${_COMBO_ET[m]||m}</span>
         <span style="display:flex;gap:10px;font-size:12px">
           <span style="color:var(--text3)">${bets.length}x</span>
           <span>${s.wr!=null?s.wr.toFixed(0)+'%WR':'—'}</span>
@@ -2667,7 +2674,7 @@ function renderCalibByMarket(){
       const barW=Math.min(Math.abs(r.sesgo)*3,100);
       const barDir=r.sesgo>=0?'var(--green-mid)':'var(--red-mid)';
       return`<tr>
-        <td style="text-align:left;font-weight:500">${r.mkt}</td>
+        <td style="text-align:left;font-weight:500">${_COMBO_ET[r.mkt]||r.mkt}</td>
         <td style="color:var(--text3)">${r.n}</td>
         <td>${r.probMed.toFixed(1)}%</td>
         <td>${r.wr.toFixed(1)}%</td>
@@ -2903,7 +2910,7 @@ function renderWatchlist(){
       const cerr=items.filter(w=>w.acerto!=null);
       const wr=cerr.length?(cerr.filter(w=>w.acerto).length/cerr.length*100):null;
       const roi=cerr.length?cerr.reduce((s,w)=>s+_wlPL(w),0)/cerr.length*100:null;
-      return`<div class="stat-row"><span class="stat-label" style="font-size:12px">${m}</span>
+      return`<div class="stat-row"><span class="stat-label" style="font-size:12px">${_COMBO_ET[m]||m}</span>
         <span style="display:flex;gap:10px;font-size:12px">
           <span style="color:var(--text3)">${items.length}x</span>
           ${wr!=null?`<span style="color:var(--text2)">${wr.toFixed(0)}% ac.</span>`:''}
@@ -4047,10 +4054,10 @@ function renderSnapshotCalib(){
   const BANDAS=[[0,20],[20,40],[40,60],[60,80],[80,101]];
   function _bgSesgo(sg,poco){
     const hi=poco?0.30:0.55, lo=poco?0.14:0.28;
-    if(sg>=15)return'rgba(99,153,34,'+hi+')';
-    if(sg>=0)return'rgba(99,153,34,'+lo+')';
-    if(sg>=-15)return'rgba(226,75,74,'+lo+')';
-    return'rgba(226,75,74,'+hi+')';
+    if(sg>=15)return'rgba(15,138,89,'+hi+')';
+    if(sg>=0)return'rgba(15,138,89,'+lo+')';
+    if(sg>=-15)return'rgba(207,58,68,'+lo+')';
+    return'rgba(207,58,68,'+hi+')';
   }
   xEl.innerHTML='<table class="hm-table"><thead><tr><th style="text-align:left">Mercado</th>'
     +BANDAS.map(b=>'<th>'+b[0]+'-'+(b[1]===101?100:b[1])+'%</th>').join('')
@@ -7217,7 +7224,8 @@ _pintarThemeSwitch();
 // SO en vivo (ej. Windows pasa a modo oscuro a la noche automaticamente).
 if(window.matchMedia){
   window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{
-    if(!document.documentElement.getAttribute('data-theme')) _pintarThemeSwitch();
+    let g=null; try{ g=localStorage.getItem('forescore_theme'); }catch(e){}
+    if(g!=='light'&&g!=='dark'){ document.documentElement.setAttribute('data-theme',matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'); _pintarThemeSwitch(); }
   });
 }
 
@@ -7277,5 +7285,6 @@ if(localStorage.getItem('forescore_data')){
   document.getElementById('save-status').textContent='Cambios locales pendientes';
 }
 </script>
+<script src="tema.js?v=1"></script>
 </body>
 </html>
