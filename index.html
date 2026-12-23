@@ -5873,6 +5873,29 @@ function _d1sElegir(L,s,lado){      // s: 'e' engine, 'm' M2; EV y probabilidad 
   Object.values(por).forEach(o=>{ const c=pp[o.x.id]; if(!c||o.x['p'+s]>c['p'+s]) pp[o.x.id]=o.x; });
   return Object.values(pp);
 }
+// ── D1-E dividida según el acuerdo de M2 (solo d2, 2026-12-23, a pedido) ── D1-E no cambia: solo se parte en dos. «De acuerdo» = D1-M2 (local) elige la MISMA línea en ese partido;
+// «sin acuerdo» = M2 no tiene línea con EV > 0 o elige otra. Se vio sobre #001–#253 (optimista): de acuerdo 35 apuestas, 51 % de acierto, +34.6u, +99 % ±55; sin acuerdo 91, 32 %, +11.0u, +12 % ±30.
+// La prueba real son los partidos con id > D1A_CORTE_ID; se decide con D1A_N apuestas de acuerdo. No cambiar la división tras ver partidos nuevos.
+const D1A_FECHA='2026-12-23', D1A_CORTE_ID=253, D1A_N=30;
+function _d1aSep(Lm){
+  const m=new Set(_d1sElegir(Lm,'m','local')), e=_d1sElegir(Lm,'e','local');
+  return {si:e.filter(x=>m.has(x)),no:e.filter(x=>!m.has(x))};
+}
+function _d1aHtml(Lm){
+  const D=_d1aSep(Lm), cn=String(D1A_CORTE_ID).padStart(3,'0'), cn1=String(D1A_CORTE_ID+1).padStart(3,'0');
+  const pre=l=>l.filter(x=>x.id<=D1A_CORTE_ID), nue=l=>l.filter(x=>x.id>D1A_CORTE_ID);
+  const par=(n,l,b)=>_hipFila(n+' <span style="color:var(--text3);font-size:11px">· muestra en la que se pensó (#001–#'+cn+')</span>',pre(l),{sub:1})
+    +_hipFila((b?'<b>'+n+'</b>':n)+' <span style="color:var(--text3);font-size:11px">· PRUEBA REAL (#'+cn1+' en adelante)</span>',nue(l),b?{b:1}:{sub:1});
+  const k=nue(D.si).length, pct=Math.min(100,k/D1A_N*100);
+  _desIni();
+  const f=par('D1-E con M2 de acuerdo',D.si,true)+par('D1-E sin acuerdo de M2',D.no,false);
+  return '<div id="d1a-out" style="margin-top:18px"><div style="font-size:13px;font-weight:600;margin:0 0 6px">D1-E según el acuerdo de M2</div>'
+    +'<p style="font-size:12px;color:var(--text3);margin:0 0 10px"><b>De acuerdo</b> = D1-M2 elige la misma línea del local. <b>Sin acuerdo</b> = M2 no tiene línea con EV &gt; 0 o elige otra. Entre las dos filas suman D1-E completa. La división se vio en esos mismos partidos: la primera fila es optimista.</p>'
+    +'<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 10px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+pct+'%;height:100%;background:var(--accent,#378add)"></div></div>'
+    +'<span><b>'+k+'</b> de '+D1A_N+' apuestas nuevas con M2 de acuerdo (fijada el '+D1A_FECHA+', partido #'+cn1+' en adelante)</span></div>'
+    +'<p style="font-size:12px;margin:0 0 10px">Se sostiene si, con esas '+D1A_N+' apuestas, «de acuerdo» cumple en PRUEBA REAL ROI − ±90% &gt; 0 <b>y</b> u/partido − ±90% &gt; 0, y además rinde más que «sin acuerdo»; se descarta si ROI + ±90% &lt; 0.</p>'
+    +_hipTabla('D1-E (una apuesta de remates totales del local por partido)',f)+_desFin('d1a',D1A_CORTE_ID)+'</div>';
+}
 function _remRenderD1S(){
   const el=document.getElementById('d1s-out'); if(!el) return;
   const Lm=_m2Lineas(_m2Entradas()).filter(x=>_remLadoOk(x.lado,'r')), B=_hipBets(), rem=B.rem.filter(x=>_remLadoOk(x.lado||((x.a&&x.a.mercado||'').startsWith('local')?'local':'visit'),'r'));
@@ -5895,8 +5918,8 @@ function _remRenderD1S(){
     +'<span><b>'+nuevos+'</b> de '+D1S_N+' partidos cerrados desde la fijación ('+D1S_FECHA+', partido #'+cn1+' en adelante); '+nue(ce).length+' apuestas D1-E (local) y '+nue(cm).length+' D1-M2</span></div>'
     +'<p style="font-size:12px;margin:0 0 10px">'+(nuevos<D1S_N?'Faltan <b>'+(D1S_N-nuevos)+'</b> partidos cerrados para decidir. ':'')
     +'Cada versión se sostiene si en su fila PRUEBA REAL ROI − ±90% &gt; 0 <b>y</b> u/partido − ±90% &gt; 0 y además rinde más que el REMATE R1 vigente en los mismos partidos; se descarta si ROI + ±90% &lt; 0. '
-    +'La muestra en la que se pensó sale optimista: la regla se probó sobre esos mismos partidos y su ganancia depende de pocas apuestas de cuota alta (sin las 10 mayores ganancias D1-E local queda en +4.9u y D1-M2 en −17.3u).</p>'
-    +_hipTabla('Regla (una apuesta de remates totales por partido)',f)+_desFin('d1s',D1S_CORTE_ID);
+    +'La muestra en la que se pensó sale optimista: la regla se probó sobre esos mismos partidos y su ganancia depende de pocas apuestas de cuota alta (sin las 10 mayores ganancias D1-E local queda en +4.9u y D1-M2 local en −7.8u).</p>'
+    +_hipTabla('Regla (una apuesta de remates totales por partido)',f)+_desFin('d1s',D1S_CORTE_ID)+_d1aHtml(Lm);
 }
 // ── Candidata L-fav: remates del LOCAL FAVORITO, una línea bajo la que fija la casa (solo d2, 2026-11-26, a pedido) ──────────
 // Regla escrita ANTES de ver partidos nuevos: no se cambian umbrales. Salió de mirar los partidos #001–#074 del d2 (la muestra en la que se
@@ -6044,7 +6067,7 @@ function _remRenderResumen(){
   const lf=_lfEscaleras().filter(e=>e.lado==='local'&&e.fav).map(e=>_lfElige(e,'c145')).filter(Boolean);
   const lp=_lfEscaleras('remates_puerta').filter(e=>e.lado==='local').map(e=>_lfElige(e,'p1')).filter(Boolean);
   const s1loc=[]; _DATA.forEach(p=>(p.apuestas||[]).forEach(a=>{ if(a.tipo==='PUERTA'&&(a.estado==='GANADA'||a.estado==='PERDIDA')&&a.mercado.startsWith('local')) s1loc.push({id:+p.id,cuota:+a.cuota,win:a.estado==='GANADA',lado:'local'}); }));
-  const Lm=_m2Lineas(_m2Entradas()), RA=_m2cUna(R.filter(x=>x.d>=RA_D),x=>true,ev);
+  const Lm=_m2Lineas(_m2Entradas()), D1A=_d1aSep(Lm), RA=_m2cUna(R.filter(x=>x.d>=RA_D),x=>true,ev);
   const f=l=>l.map(x=>({id:x.id,cuota:x.cuota,win:x.win,lado:x.lado||(x.a&&x.a.mercado?(x.a.mercado.startsWith('local')?'local':'visit'):null)}));
   const r1=[
     ['REMATE R1 vigente (lo realmente apostado)','vigente',f(B.rem),null],
@@ -6054,6 +6077,8 @@ function _remRenderResumen(){
     ['T2 · (M2+M3)/2 − cuota sin margen ≥ 0.06','fijada 23-nov',f(_m2cUna(Rm,x=>cen(x)&&dif(x)>=0.06,dif)),M2C_CORTE_ID],
     ['R1-M2 −10 · R1 con la probabilidad de M2 y EV &gt; −10 %','fijada 6-dic',f(_r2mElegir(Lm,'m',R2M_EV)),R2M_CORTE_ID],
     ['D1-E · elección del REMATE del d1 con el engine, solo local (≤ 1 por partido)','fijada 18-dic',f(_d1sElegir(Lm,'e','local')),D1S_CORTE_ID],
+    ['D1-E con M2 de acuerdo (las dos eligen la misma línea del local)','fijada 23-dic',f(D1A.si),D1A_CORTE_ID],
+    ['D1-E sin acuerdo de M2','fijada 23-dic',f(D1A.no),D1A_CORTE_ID],
     ['D1-M2 · elección del REMATE del d1 con M2, solo local (≤ 1 por partido)','fijada 18-dic',f(_d1sElegir(Lm,'m','local')),D1S_CORTE_ID],
     ['R1 con la probabilidad de M2 (misma regla)','sombra M2',f(_m2Elegir(Lm,'remates','m','pos')),null],
     ['R1 con la probabilidad de M3 (misma regla)','sombra M3',f(_m2Elegir(Lm,'remates','3','pos')),null],
