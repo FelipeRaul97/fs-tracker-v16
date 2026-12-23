@@ -6127,7 +6127,8 @@ function _remRenderResumen(){
     ['K1 con la probabilidad de M3 (misma regla)','sombra M3',f(_m2Elegir(Lm,'corners_equipo','3','pos')),null],
     ['K1 · solo VISITANTE (candidata)','fijada 28-nov',f(_remUna(Kq,x=>x.lado==='visit',ev)),K1_CORTE_ID],
     ['K1 con cuota ≤ 2.50','fijada 28-nov',f(_remUna(Kq,x=>x.cuota<=2.5,ev)),K1_CORTE_ID],
-    ['K1 solo del equipo favorito','fijada 28-nov',f(_remUna(Kq,x=>x.fav,ev)),K1_CORTE_ID],
+    ['K1 solo del equipo favorito, con el engine','fijada 28-nov',f(_remUna(Kq,x=>x.fav,ev)),K1_CORTE_ID],
+    ['K1 solo del equipo favorito, con M2','fijada 23-dic',f(_k1fSep(Lm).fav),K1F_CORTE_ID],
     ['K1 en la línea promedio o por debajo','fijada 28-nov',f(_remUna(Kq,x=>x.k<=0,ev)),K1_CORTE_ID],
     ['K1 sin piso de cuota (EV &gt; 0 y cualquier cuota)','referencia',f(_remUna(K.filter(x=>x.ev>0),x=>true,ev)),null],
     ['Contraste · engine con EV ≤ 0 y cuota ≥ 1.60','referencia',f(_remUna(K.filter(x=>x.ev<=0&&x.cuota>=1.60),x=>true,ev)),null]];
@@ -6149,6 +6150,32 @@ function _remRenderResumen(){
     +'<b>Ninguna tiene todavía prueba real suficiente</b>: las reglas «fijadas» salieron de mirar los primeros partidos (su ROI es optimista) y las «exploradas» son variantes sin prueba. '
     +'Miralo con el ±90%: casi todos los intervalos incluyen el cero. Las reglas que solo miran al local (L-fav, A puerta LOCAL, S1 solo local) dejan vacía la fila de visitante. Cada regla está detallada en su tarjeta, más abajo.</p>'
     +tabla('REMATES totales (R1)',r1)+tabla('REMATES A PUERTA (S1)',s1)+tabla('CÓRNERS por equipo (K1)',k1);
+}
+// ── K1 solo FAVORITO con M2 (solo d2, 2026-12-23, a pedido) ── córners por equipo del favorito (mayor λ final): EV de M2 > 0, cuota ≥ 1.60, UNA línea, la de mayor EV×P de M2.
+// Se armó mirando #001–#253 (optimista): 125 apuestas, 36 %, +57.2u, +46 % ±29. La prueba real son los partidos con id > K1F_CORTE_ID; se decide con K1F_N apuestas (~200 partidos).
+// «K1 solo del equipo favorito» con el engine se fijó antes (K1_CORTE_ID) y sigue su propio conteo. No cambiar la regla tras ver partidos nuevos.
+const K1F_FECHA='2026-12-23', K1F_CORTE_ID=253, K1F_N=100;
+function _k1fSep(Lm){
+  const F=new Map(_DATA.map(p=>[+p.id,(+p.lambda_final_l)-(+p.lambda_final_v)])), fav=x=>{ const d=F.get(x.id); return x.lado==='local'?d>0:d<0; };
+  const l=_m2Elegir(Lm,'corners_equipo','m','pos'); return {fav:l.filter(fav),des:l.filter(x=>!fav(x))};
+}
+function _k1fHtml(Lm){
+  const D=_k1fSep(Lm), K=_remLineas('corners_equipo'), eng=_remUna(K.filter(x=>x.fav&&x.ev>0&&x.cuota>=1.60),x=>true,x=>x.ev*x.prob), sin=K.filter(x=>x.fav&&x.cuota>=2.5);
+  const c3=n=>String(n).padStart(3,'0'), g=t=>' <span style="color:var(--text3);font-size:11px">· '+t+'</span>';
+  const par=(n,l,b)=>_hipFila(n+g('muestra en la que se pensó (#001–#'+c3(K1F_CORTE_ID)+')'),l.filter(x=>x.id<=K1F_CORTE_ID),{sub:1})
+    +_hipFila((b?'<b>'+n+'</b>':n)+g('PRUEBA REAL (#'+c3(K1F_CORTE_ID+1)+' en adelante)'),l.filter(x=>x.id>K1F_CORTE_ID),b?{b:1}:{sub:1});
+  const k=D.fav.filter(x=>x.id>K1F_CORTE_ID).length, pct=Math.min(100,k/K1F_N*100);
+  _desIni();
+  const f=par('K1 solo FAVORITO con M2',D.fav,true)+par('K1 solo FAVORITO con el engine',eng,false)+par('Control · K1 solo DESFAVORECIDO con M2',D.des,false)
+    +par('Control · todas las líneas de córners del favorito con cuota ≥ 2.50, sin elegir',sin,false);
+  const des=_desFin('k1f',K1F_CORTE_ID);
+  const f2=_hipFila('K1 solo FAVORITO con el engine'+g('su propia prueba, fijada el '+K1_FECHA+' (#'+c3(K1_CORTE_ID+1)+' en adelante)'),eng.filter(x=>x.id>K1_CORTE_ID),{});
+  return '<div id="k1f-out" style="margin-top:22px"><div style="font-size:13px;font-weight:600;margin:0 0 6px">K1 solo favorito con M2</div>'
+    +'<p style="font-size:12px;color:var(--text3);margin:0 0 10px">Córners «Más de» del <b>equipo favorito</b> (mayor λ final). De sus líneas con EV de M2 mayor que 0 y cuota de 1.60 o más se elige <b>una</b>: la de mayor EV × probabilidad. Cuotas altas (media ≈ 4): acierta cerca de 1 de cada 3, con rachas largas de fallos. La muestra anterior es optimista: la regla se armó viéndola.</p>'
+    +'<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 10px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+pct+'%;height:100%;background:var(--accent,#378add)"></div></div>'
+    +'<span><b>'+k+'</b> de '+K1F_N+' apuestas nuevas (fijada el '+K1F_FECHA+', partido #'+c3(K1F_CORTE_ID+1)+' en adelante)</span></div>'
+    +'<p style="font-size:12px;margin:0 0 10px">Se sostiene si, con esas '+K1F_N+' apuestas, cumple en PRUEBA REAL ROI − ±90% &gt; 0 <b>y</b> u/partido − ±90% &gt; 0, y además rinde más que los dos controles; se descarta si ROI + ±90% &lt; 0. El control «sin elegir» dice si gana la regla o si solo están saliendo más córners de los que espera la casa.</p>'
+    +_hipTabla('Córners del favorito (una apuesta por partido)',f+f2)+des+'</div>';
 }
 // ── Candidata K1-visita: córners por equipo del VISITANTE con la regla de S1 (solo d2, 2026-11-28, a pedido) ────────────────────
 // Regla escrita ANTES de ver partidos nuevos: no se cambian umbrales ni criterio. Salió de mirar #001–#079 (muestra en la que se pensó: optimista); la prueba real
@@ -6180,7 +6207,7 @@ function _remRenderK1(){
     +'<b>A</b> se sostiene si en su fila PRUEBA REAL ROI − ±90% &gt; 0 y u/partido − ±90% &gt; 0, <b>y</b> los controles de local no ganan; se descarta si ROI + ±90% &lt; 0. Las referencias muestran si depende del modelo o de la cuota; no se elige otra después. La muestra en la que se pensó sale optimista (el lado se eligió mirando esos mismos datos).</p>'
     +_hipTabla('Visitante: una línea por equipo y partido',f1)
     +'<div style="font-size:12px;color:var(--text3);margin:16px 0 6px;font-weight:600">Controles: el local con las mismas reglas</div>'
-    +_hipTabla('Grupo de control',f2)+_desFin('k1',K1_CORTE_ID);
+    +_hipTabla('Grupo de control',f2)+_desFin('k1',K1_CORTE_ID)+_k1fHtml(Lm);
 }
 // ── Candidata U-λ: Under cuando las λ están parejas (solo d2, 2026-11-26, a pedido) ────────────────────────────────────────
 // Regla escrita ANTES de ver partidos nuevos: no se cambian umbrales. Salió de mirar los partidos #001–#074 del d2 (la muestra en la que se
