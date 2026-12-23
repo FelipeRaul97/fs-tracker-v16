@@ -410,7 +410,7 @@
     </div>
     </details>
     <details class="rem-grupo" id="rem-g2" data-ind="2 · Candidatas" open>
-      <summary style="font-size:15px;font-weight:700;cursor:pointer;margin:26px 0 6px;padding:9px 12px;background:var(--surface2);border-radius:8px;color:var(--text)">2 · Candidatas fijadas — se miden solo con partidos nuevos <span style="font-weight:400;font-size:12px;color:var(--text3)">· R-alta, K1-visita, K1 favorito con M2, L-fav, M2 · M3, R1-M2 −10, D1-sel y A puerta local; ninguna se apuesta</span></summary>
+      <summary style="font-size:15px;font-weight:700;cursor:pointer;margin:26px 0 6px;padding:9px 12px;background:var(--surface2);border-radius:8px;color:var(--text)">2 · Candidatas fijadas — se miden solo con partidos nuevos <span style="font-weight:400;font-size:12px;color:var(--text3)">· R-alta, K1-visita, córners del favorito, L-fav, M2 · M3, R1-M2 −10, D1-sel y A puerta local; ninguna se apuesta</span></summary>
     <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Candidata R-alta — remates totales con la línea al menos 2 sobre la media (fijada el 2026-11-28)</div>
     <div class="grid2" style="margin-bottom:16px">
       <div class="card card-full">
@@ -419,7 +419,7 @@
         <div id="ra-out"></div>
       </div>
     </div>
-    <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Candidata K1-visita — córners por equipo del visitante con la regla de S1 (fijada el 2026-11-28) y K1 solo favorito con M2 (2026-12-23)</div>
+    <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Candidata K1-visita — córners por equipo del visitante con la regla de S1 (fijada el 2026-11-28) y córners del favorito: K1 con M2 y línea más baja con cuota ≥ 2.50 (2026-12-23)</div>
     <div class="grid2" style="margin-bottom:16px">
       <div class="card card-full">
         <div class="card-title">K1 solo visitante (EV &gt; 0, cuota ≥ 1.60, mayor EV×P), con variantes y el local como control</div>
@@ -459,7 +459,7 @@
         <div id="d1s-out"></div>
       </div>
     </div>
-    <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Candidata A puerta local — línea +1 sobre la casa y S1 solo local (fijada el 2026-11-26)</div>
+    <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Candidata A puerta local — línea +1 sobre la casa y S1 solo local (fijada el 2026-11-26), y M3 solo local (2026-12-23)</div>
     <div class="grid2" style="margin-bottom:16px">
       <div class="card card-full">
         <div class="card-title">Remates a puerta del local: A (una línea por encima de la casa) y B (S1 restringido al local), con la visita de control</div>
@@ -6324,7 +6324,32 @@ function _remRenderLP(){
     +'Deciden <b>A y B</b>: cada una se sostiene si en su fila PRUEBA REAL ROI − ±90% &gt; 0 y u/partido − ±90% &gt; 0, <b>y</b> los controles de visita no ganan. Las referencias muestran si el resultado depende de la línea; no se elige otra después. La muestra en la que se pensó sale optimista y A y B comparten en parte las mismas líneas: no son dos pruebas independientes.</p>'
     +_hipTabla('Local: una línea por partido',f1)
     +'<div style="font-size:12px;color:var(--text3);margin:16px 0 6px;font-weight:600">Controles: la visita con las mismas reglas</div>'
-    +_hipTabla('Grupo de control',f2)+_desFin('lp',LP_CORTE_ID);
+    +_hipTabla('Grupo de control',f2)+_desFin('lp',LP_CORTE_ID)+_m3lHtml(_m2Lineas(_m2Entradas()));
+}
+// ── A PUERTA con M3, solo LOCAL (solo d2, 2026-12-23, a pedido) ── EV de M3 > 0, UNA línea por partido (mayor EV×P de M3), sea favorito o no.
+//   principal: cuota ≥ 1.60 · variante: cuota ≥ M3L_CUOTA. Se encontraron mirando #001–#253 entre miles de reglas (optimista): 88 ap., +25.5u, +29 % ±23 y 80 ap., +31.5u, +39 % ±29.
+// Contra el azar la mejor de la exploración no se distingue (27 de 100 simulaciones la igualan). Prueba real: id > K1F_CORTE_ID; se decide con M3L_N apuestas. No cambiar tras ver partidos nuevos.
+const M3L_N=100, M3L_CUOTA=2.5;
+function _m3lSep(Lm){
+  const L=Lm.filter(x=>x.merc==='remates_puerta'), una=(lado,c)=>_m2Elegir(L.filter(x=>x.lado===lado&&x.cuota>=c),'remates_puerta','3','pos');
+  return {a:una('local',1.6),b:una('local',M3L_CUOTA),va:una('visit',1.6),vb:una('visit',M3L_CUOTA)};
+}
+function _m3lHtml(Lm){
+  const D=_m3lSep(Lm), F=new Map(_DATA.map(p=>[+p.id,(+p.lambda_final_l)>=(+p.lambda_final_v)])), c3=n=>String(n).padStart(3,'0'), g=t=>' <span style="color:var(--text3);font-size:11px">· '+t+'</span>';
+  const s1=[]; _DATA.forEach(p=>(p.apuestas||[]).forEach(a=>{ if(a.tipo==='PUERTA'&&(a.estado==='GANADA'||a.estado==='PERDIDA')&&a.mercado.startsWith('local')) s1.push({id:+p.id,cuota:+a.cuota,win:a.estado==='GANADA',a}); }));
+  const par=(n,l,b)=>_hipFila(n+g('muestra en la que se pensó (#001–#'+c3(K1F_CORTE_ID)+')'),l.filter(x=>x.id<=K1F_CORTE_ID),{sub:1})
+    +_hipFila((b?'<b>'+n+'</b>':n)+g('PRUEBA REAL (#'+c3(K1F_CORTE_ID+1)+' en adelante)'),l.filter(x=>x.id>K1F_CORTE_ID),b?{b:1}:{sub:1});
+  const k=D.a.filter(x=>x.id>K1F_CORTE_ID).length, kb=D.b.filter(x=>x.id>K1F_CORTE_ID).length, pct=Math.min(100,k/M3L_N*100);
+  _desIni();
+  const f=par('M3 solo LOCAL (principal)',D.a,true)+par('↳ local FAVORITO',D.a.filter(x=>F.get(x.id)),false)+par('↳ local NO favorito',D.a.filter(x=>!F.get(x.id)),false)
+    +par('M3 solo LOCAL con cuota ≥ 2.50 (variante)',D.b,true)+par('Comparación · S1 solo local, con el engine',s1,false)
+    +par('Control · M3 solo VISITANTE',D.va,false)+par('Control · M3 solo VISITANTE con cuota ≥ 2.50',D.vb,false);
+  return '<div id="m3l-out" style="margin-top:22px"><div style="font-size:13px;font-weight:600;margin:0 0 6px">A PUERTA con M3, solo local</div>'
+    +'<p style="font-size:12px;color:var(--text3);margin:0 0 10px">Remates a puerta «Más de» del <b>equipo local</b>, sea favorito o no. De sus líneas con EV de M3 mayor que 0 se elige <b>una</b>: la de mayor EV × probabilidad. La principal acepta cuotas desde 1.60; la variante, solo desde 2.50. La muestra anterior es optimista: salen de explorar miles de reglas con esos mismos partidos.</p>'
+    +'<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 10px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+pct+'%;height:100%;background:var(--accent,#378add)"></div></div>'
+    +'<span><b>'+k+'</b> de '+M3L_N+' apuestas nuevas de la principal y <b>'+kb+'</b> de la variante (fijadas el '+K1F_FECHA+', partido #'+c3(K1F_CORTE_ID+1)+' en adelante)</span></div>'
+    +'<p style="font-size:12px;margin:0 0 10px">Cada una se sostiene si, con '+M3L_N+' apuestas, cumple en PRUEBA REAL ROI − ±90% &gt; 0 <b>y</b> u/partido − ±90% &gt; 0, y rinde más que su control de visitante; se descarta si ROI + ±90% &lt; 0. M3 aporta algo solo si además le gana a «S1 solo local».</p>'
+    +_hipTabla('Remates a puerta (una apuesta por partido)',f)+_desFin('m3l',K1F_CORTE_ID)+'</div>';
 }
 // ── Candidata R-alta: remates totales con la línea al menos 2 sobre la media esperada (solo d2, 2026-11-28, a pedido) ────────────
 // Regla escrita ANTES de ver partidos nuevos: no se cambian umbrales ni criterio. Salió de mirar #001–#079 (muestra en la que se pensó: optimista); la
@@ -6404,6 +6429,8 @@ function _remRenderResumen(){
     ['P1 · M2 y M3 con EV &gt; +5 % a la vez','fijada 23-nov',f(_m2cUna(Sm,x=>ev2(x)>0.05&&ev3(x)>0.05,x=>(ev2(x)+ev3(x))/2)),M2C_CORTE_ID],
     ['P2 · (M2+M3)/2 − cuota sin margen ≥ 0.06','fijada 23-nov',f(_m2cUna(Sm,x=>cen(x)&&dif(x)>=0.06,dif)),M2C_CORTE_ID],
     ['A puerta LOCAL · línea +1 sobre la casa','fijada 26-nov',f(lp),LP_CORTE_ID],
+    ['A PUERTA con M3, solo local','fijada 23-dic',f(_m3lSep(Lm).a),K1F_CORTE_ID],
+    ['A PUERTA con M3, solo local, cuota ≥ 2.50','fijada 23-dic',f(_m3lSep(Lm).b),K1F_CORTE_ID],
     ['S1 solo local (lo registrado)','referencia',f(s1loc),null],
     ['S1 con la probabilidad de M2 (misma regla)','sombra M2',f(_m2Elegir(Lm,'remates_puerta','m','pos')),null],
     ['S1 con la probabilidad de M3 (misma regla)','sombra M3',f(_m2Elegir(Lm,'remates_puerta','3','pos')),null],
@@ -6418,6 +6445,7 @@ function _remRenderResumen(){
     ['K1 con cuota ≤ 2.50','fijada 28-nov',f(_remUna(Kq,x=>x.cuota<=2.5,ev)),K1_CORTE_ID],
     ['K1 solo del equipo favorito, con el engine','fijada 28-nov',f(_remUna(Kq,x=>x.fav,ev)),K1_CORTE_ID],
     ['K1 solo del equipo favorito, con M2','fijada 23-dic',f(_k1fSep(Lm).fav),K1F_CORTE_ID],
+    ['Favorito · línea más baja con cuota ≥ 2.50, sin modelo (≤ 1 por partido)','fijada 23-dic',f(_k1bSep().fav),K1F_CORTE_ID],
     ['K1 en la línea promedio o por debajo','fijada 28-nov',f(_remUna(Kq,x=>x.k<=0,ev)),K1_CORTE_ID],
     ['K1 sin piso de cuota (EV &gt; 0 y cualquier cuota)','referencia',f(_remUna(K.filter(x=>x.ev>0),x=>true,ev)),null],
     ['Contraste · engine con EV ≤ 0 y cuota ≥ 1.60','referencia',f(_remUna(K.filter(x=>x.ev<=0&&x.cuota>=1.60),x=>true,ev)),null]];
@@ -6466,6 +6494,26 @@ function _k1fHtml(Lm){
     +'<p style="font-size:12px;margin:0 0 10px">Se sostiene si, con esas '+K1F_N+' apuestas, cumple en PRUEBA REAL ROI − ±90% &gt; 0 <b>y</b> u/partido − ±90% &gt; 0, y además rinde más que los dos controles; se descarta si ROI + ±90% &lt; 0. El control «sin elegir» dice si gana la regla o si solo están saliendo más córners de los que espera la casa.</p>'
     +_hipTabla('Córners del favorito (una apuesta por partido)',f+f2)+des+'</div>';
 }
+// ── Córners del favorito · línea más baja con cuota ≥ K1B_CUOTA (solo d2, 2026-12-23, a pedido) ── sin modelo: del equipo de mayor λ final, UNA línea por partido.
+// Se encontró mirando #001–#253 (optimista): 237 apuestas, 44 %, cuota 3.03, +79.6u, +34 % ±16. Prueba real: id > K1F_CORTE_ID; se decide con K1F_N apuestas (~106 partidos). No cambiar tras ver partidos nuevos.
+const K1B_CUOTA=2.5;
+function _k1bUna(L){ const m=new Map(); L.filter(x=>x.cuota>=K1B_CUOTA).forEach(x=>{ const a=m.get(x.id); if(!a||x.cuota<a.cuota) m.set(x.id,x); }); return [...m.values()]; }
+function _k1bSep(){ const K=_remLineas('corners_equipo'); return {fav:_k1bUna(K.filter(x=>x.fav)),des:_k1bUna(K.filter(x=>x.riv>x.own))}; }
+function _k1bHtml(Lm){
+  const D=_k1bSep(), c3=n=>String(n).padStart(3,'0'), g=t=>' <span style="color:var(--text3);font-size:11px">· '+t+'</span>';
+  const par=(n,l,b)=>_hipFila(n+g('muestra en la que se pensó (#001–#'+c3(K1F_CORTE_ID)+')'),l.filter(x=>x.id<=K1F_CORTE_ID),{sub:1})
+    +_hipFila((b?'<b>'+n+'</b>':n)+g('PRUEBA REAL (#'+c3(K1F_CORTE_ID+1)+' en adelante)'),l.filter(x=>x.id>K1F_CORTE_ID),b?{b:1}:{sub:1});
+  const k=D.fav.filter(x=>x.id>K1F_CORTE_ID).length, pct=Math.min(100,k/K1F_N*100);
+  _desIni();
+  const f=par('Favorito · línea más baja con cuota ≥ 2.50',D.fav,true)+par('↳ solo cuando es LOCAL',D.fav.filter(x=>x.lado==='local'),false)+par('↳ solo cuando es VISITANTE',D.fav.filter(x=>x.lado==='visit'),false)
+    +par('Control · lo mismo en el DESFAVORECIDO',D.des,false)+par('Comparación · K1 solo FAVORITO con M2',_k1fSep(Lm).fav,false);
+  return '<div id="k1b-out" style="margin-top:22px"><div style="font-size:13px;font-weight:600;margin:0 0 6px">Córners del favorito — la línea más baja con cuota ≥ 2.50</div>'
+    +'<p style="font-size:12px;color:var(--text3);margin:0 0 10px">Sin modelo ni EV: de los córners «Más de» del <b>equipo favorito</b> (mayor λ final, local o visitante) se toma la línea <b>más fácil que pague 2.50 o más</b>. Una apuesta por partido. La muestra anterior es optimista: la regla se armó viéndola.</p>'
+    +'<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 10px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+pct+'%;height:100%;background:var(--accent,#378add)"></div></div>'
+    +'<span><b>'+k+'</b> de '+K1F_N+' apuestas nuevas (fijada el '+K1F_FECHA+', partido #'+c3(K1F_CORTE_ID+1)+' en adelante)</span></div>'
+    +'<p style="font-size:12px;margin:0 0 10px">Se sostiene si, con esas '+K1F_N+' apuestas, cumple en PRUEBA REAL ROI − ±90% &gt; 0 <b>y</b> u/partido − ±90% &gt; 0, y además rinde más que el control; se descarta si ROI + ±90% &lt; 0.</p>'
+    +_hipTabla('Córners por equipo (una apuesta por partido)',f)+_desFin('k1b',K1F_CORTE_ID)+'</div>';
+}
 // ── Candidata K1-visita: córners por equipo del VISITANTE con la regla de S1 (solo d2, 2026-11-28, a pedido) ────────────────────
 // Regla escrita ANTES de ver partidos nuevos: no se cambian umbrales ni criterio. Salió de mirar #001–#079 (muestra en la que se pensó: optimista); la prueba real
 // son los partidos con id > K1_CORTE_ID. Hallazgo: K1 (EV > 0, cuota ≥ 1.60, mayor EV×P) rinde distinto por lado: visitante +34.9 % ±56 (30 líneas, +10.5u) y local −10.8 % ±37
@@ -6496,7 +6544,7 @@ function _remRenderK1(){
     +'<b>A</b> se sostiene si en su fila PRUEBA REAL ROI − ±90% &gt; 0 y u/partido − ±90% &gt; 0, <b>y</b> los controles de local no ganan; se descarta si ROI + ±90% &lt; 0. Las referencias muestran si depende del modelo o de la cuota; no se elige otra después. La muestra en la que se pensó sale optimista (el lado se eligió mirando esos mismos datos).</p>'
     +_hipTabla('Visitante: una línea por equipo y partido',f1)
     +'<div style="font-size:12px;color:var(--text3);margin:16px 0 6px;font-weight:600">Controles: el local con las mismas reglas</div>'
-    +_hipTabla('Grupo de control',f2)+_desFin('k1',K1_CORTE_ID)+_k1fHtml(Lm);
+    +_hipTabla('Grupo de control',f2)+_desFin('k1',K1_CORTE_ID)+_k1fHtml(Lm)+_k1bHtml(Lm);
 }
 // ── Candidata U-λ: Under cuando las λ están parejas (solo d2, 2026-11-26, a pedido) ────────────────────────────────────────
 // Regla escrita ANTES de ver partidos nuevos: no se cambian umbrales. Salió de mirar los partidos #001–#074 del d2 (la muestra en la que se
