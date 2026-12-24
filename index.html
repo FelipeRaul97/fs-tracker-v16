@@ -358,7 +358,7 @@
       <div class="card-title">COMBOs por par de mercados</div>
       <p style="font-size:12px;color:var(--text3);margin:0 0 10px">
         Cada COMBO se analiza como una unidad (su cuota ya incluye la correlación entre patas),
-        agrupado por el par de líneas <b>en posición</b> (pos = línea − línea promedio; en goles, respecto de la λ total; fav / desfav por λ final). <b>Prob. modelo vs WR</b> mide si la
+        agrupado por el par de líneas <b>en posición</b> (pos = línea − línea promedio; fav / desfav por λ final; Over y Under de goles, por su cantidad). <b>Prob. modelo vs WR</b> mide si la
         probabilidad conjunta del engine es honesta; <b>margen</b> es cuánto superó la cuota
         a la línea justa validada; <b>pata que falló</b> sale de los 60 resultados del partido.
         Con menos de 5 cerrados por par, solo orienta.</p>
@@ -2560,7 +2560,7 @@ function _comboPata(k,p){
   const esDes=(m[2]==='visit')?locFav:!locFav;
   return esDes?('hcp'+m[1]+'_des'):null;   // hcp del favorito: no existe en el snapshot
 }
-const _COMBO_ET={empate:'Empate',over15:'Over 1.5',over25:'Over 2.5',over35:'Over 3.5',under25:'Under 2.5',under35:'Under 3.5',under45:'Under 4.5',
+const _COMBO_ET={empate:'Empate',over45:'Over 4.5',over15:'Over 1.5',over25:'Over 2.5',over35:'Over 3.5',under25:'Under 2.5',under35:'Under 3.5',under45:'Under 4.5',
   btts:'BTTS',over05_local:'Over 0.5 L',over05_visit:'Over 0.5 V',do1x:'DO 1X',dox2:'DO X2',
   hcp2_local:'HCP +2 L',hcp2_visit:'HCP +2 V',hcp3_local:'HCP +3 L',hcp3_visit:'HCP +3 V',hcp2_des:'HCP +2',hcp3_des:'HCP +3'};
 function _comboEtPata(x){
@@ -2570,7 +2570,7 @@ function _comboEtPata(x){
 }
 // ESCALA ÚNICA DE POSICIÓN (2026-12-23, a pedido): la misma en todos los tabs. pos = línea − línea promedio; línea promedio = media esperada
 // redondeada hacia abajo − 0.5 (media 12.3 → Over 11.5 = pos 0). Media: la del equipo en remates, a puerta y córners por equipo; la del partido en
-// totales; λ total en goles. fav / desfav = equipo de mayor / menor λ final (empate: el local es fav). d2/exp_lineas.js usa los mismos textos.
+// totales. Over / Under de goles NO llevan pos: se nombran por su cantidad. fav / desfav = equipo de mayor / menor λ final (empate: el local es fav). d2/exp_lineas.js usa los mismos textos.
 const _posN=(lin,mu)=>(mu==null||isNaN(+mu))?null:Math.round(+lin-(Math.floor(+mu)-0.5));
 const _posTxt=n=>'pos '+(n==null?'?':n>0?'+'+n:n<0?'−'+(-n):'0');
 const _posKi=(a,b)=>{ const o=[]; for(let k=a;k<=b;k++) o.push([_posTxt(k)+(k===a?' o menos':k===b?' o más':k===0?' (línea promedio)':''),x=>k===a?x.k<=a:k===b?x.k>=b:x.k===k,k===0?1:0]); return o; };
@@ -2578,7 +2578,7 @@ function _linPata(k,p){
   k=String(k).trim(); const ll=+p.lambda_final_l, lv=+p.lambda_final_v, fav=ll>=lv?'local':'visit', rol=x=>x===fav?'favorito':'desfavorecido', mu=p.mu_equipo||{}; let m;
   if(m=/^(local|visit)_(remates_puerta|remates|corners_equipo)_over([\d.]+)$/.exec(k)) return {remates:'Remates',remates_puerta:'A puerta',corners_equipo:'Córners'}[m[2]]+' '+(m[1]===fav?'fav':'desfav')+' · '+_posTxt(_posN(m[3],(mu[m[1]]||{})[m[2]]));
   if(m=/^over05_(local|visit)$/.exec(k)) return 'Over 0.5 del '+rol(m[1]);
-  if(m=/^(over|under)(\d)5$/.exec(k)) return (m[1]==='over'?'Over':'Under')+' de goles · '+_posTxt(_posN(+m[2]+0.5,ll+lv));
+  // Over / Under de goles van por su cantidad (Over 2.5): es la misma apuesta en cualquier partido (2026-12-23, a pedido).
   if(m=/^corners(\d)5$/.exec(k)) return 'Córners total · '+_posTxt(mu.local&&mu.visit&&mu.local.corners_equipo!=null&&mu.visit.corners_equipo!=null?_posN(+m[1]+0.5,mu.local.corners_equipo+mu.visit.corners_equipo):null);
   if(m=/^hcp(\d)_(local|visit|des)$/.exec(k)) return 'HCP +'+m[1]+' del '+(m[2]==='des'?'desfavorecido':rol(m[2]));
   if(k==='do1x'||k==='dox2') return 'DO del '+rol(k==='do1x'?'local':'visit');
