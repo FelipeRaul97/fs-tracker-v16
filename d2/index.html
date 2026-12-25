@@ -281,6 +281,7 @@
     <div class="tab" data-tab="graf">Gráficos</div>
     <span class="tab-grp">Propuestas a promocionar</span>
     <div class="tab" data-tab="hipotesis">Hipótesis</div>
+    <div class="tab" data-tab="tri">Tendencia · 3 líneas</div>
     <div class="tab" data-tab="h4">H4 · BTTS</div>
     <div class="tab" data-tab="h7">H7 · Hándicap</div>
     <div class="tab" data-tab="pat">Patrones PICK</div>
@@ -1318,6 +1319,14 @@
       </div>
     </div>
   </div>
+  <div class="tab-panel" id="tab-tri">
+    <div class="grid2" style="margin-bottom:16px">
+      <div class="card card-full">
+        <div class="card-title">TENDENCIA — las 3 líneas con más tendencia de cada partido, juntas (solo medición)</div>
+        <div id="tri-out"></div>
+      </div>
+    </div>
+  </div>
   <div class="tab-panel" id="tab-exp">
     <div class="grid2" style="margin-bottom:16px">
       <div class="card card-full">
@@ -1555,6 +1564,7 @@
 <script src="data.js"></script>
 <script src="exp_lineas.js"></script>
 <script src="graficos.js"></script>
+<script src="tendencia.js"></script>
 <script src="exp_candidatas.js"></script>
 <script>
 // ── Config ────────────────────────────────────────────────
@@ -7576,6 +7586,7 @@ function renderAll(){
   if(active==='pat'){renderPatrones();}
   if(active==='stx'){renderStatsExtra();}
   if(active==='exp'&&typeof renderExploracion==='function'){renderExploracion();}
+  if(active==='tri'&&typeof renderTendencia3==='function'){renderTendencia3();}
   if(active==='graf'&&typeof renderGraficos==='function'){renderGraficos();}
   if(active==='ligas'){renderLigaTipo();renderLigaRollingROI();renderMercadoLigaHeatmap();renderLigaCards();}
   if(active==='watchlist'){renderWatchlist(); _hipRenderRazon();}
