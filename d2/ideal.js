@@ -11,7 +11,7 @@ const EST=[['E217','10','Faltas · total · Menos'],['E210','desfav · 20','Falt
 const TOT=[['E072','m-2','pos −1','remates a puerta del partido · Más']];
 const MK=[['r','REMATES · POR EQUIPO','D1-E con veto de M2'],['p','A PUERTA · POR EQUIPO','M3, solo local, cuota ≥ 2.50'],['E072','A PUERTA · TOTAL','Más, pos −1 (E072)'],['k','CÓRNERS','K1 solo del favorito, con M2'],...EST.map(e=>[e[0],'ESTADÍSTICAS',e[2]+' ('+e[0]+')'])];
 const LIG=[['E0','Premier League'],['SP1','LaLiga'],['I1','Serie A'],['D1','Bundesliga'],['F1','Ligue 1']];
-const PG={n:20,p:0,f:'todos',l:'todas'}, g3='color:var(--text3)';
+const PG={n:20,p:0,f:'todos',l:'todas',o:new Set()}, g3='color:var(--text3)';
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const NOM={faltas:'Faltas',offsides:'Offsides',saques_banda:'Saques de banda',saques_meta:'Saques de meta',tackles:'Tackles'};
 
@@ -47,11 +47,15 @@ function renderIdeal(){
   const por=new Map(); A.forEach(x=>{ if(!por.has(x.id)) por.set(x.id,[]); por.get(x.id).push(x); });
   const tt=(t,s)=>'<div style="font-size:14px;font-weight:700;margin:22px 0 '+(s?2:6)+'px">'+t+'</div>'+(s?'<p style="font-size:12px;'+g3+';margin:0 0 6px">'+s+'</p>':'');
   const res=(l)=>_hipTabla('Mercado',_hipFila('<b>TODOS</b>',l,{b:1})+MK.map(m=>_hipFila('<b>'+m[1]+'</b> · '+m[2],l.filter(x=>x.mk===m[0]))).join(''));
-  const pol=l=>'<div style="margin-top:12px">'+_hipTabla('Liga · los 8 mercados juntos',LIG.map(([k,t])=>_hipFila('<b>'+t+'</b>',l.filter(x=>x.p.liga===k))).join(''))+'</div>', nl=PG.l==='todas'?'':' · '+LIG.find(x=>x[0]===PG.l)[1];
+  // Por liga: cada fila se abre con un clic y muestra sus mercados. sec: 'n' (prueba real) o 'a' (anteriores). Las filas con onclick quedan fuera del orden por columna de tema.js.
+  const pol=(l,sec)=>'<div style="margin:14px 0 6px;display:flex;gap:10px;align-items:center;flex-wrap:wrap"><b style="font-size:13px">Por liga</b><span style="font-size:12px;'+g3+'">toca una liga para ver sus mercados</span><button onclick="idealLiga(\''+sec+'\')" style="font-size:12px;padding:3px 10px">Abrir / cerrar todas</button></div>'
+    +_hipTabla('Liga / mercado',LIG.map(([k,t])=>{ const q=l.filter(x=>x.p.liga===k), id=sec+k, ab=PG.o.has(id);
+      return _hipFila('<span data-fl="'+id+'" style="display:inline-block;width:16px">'+(ab?'▾':'▸')+'</span><b>'+t+'</b>',q,{b:1}).replace('<tr style="','<tr onclick="idealLiga(\''+sec+'\',\''+k+'\')" style="cursor:pointer;')
+        +MK.map(m=>_hipFila('<b>'+m[1]+'</b> · '+m[2],q.filter(x=>x.mk===m[0]),{sub:1}).replace('<tr style="','<tr data-lg="'+id+'" style="'+(ab?'':'display:none;'))).join(''); }).join('')).replace(' table-wrap-scroll',''), nl=PG.l==='todas'?'':' · '+LIG.find(x=>x[0]===PG.l)[1];
   let h='<p style="font-size:13px;margin:0 0 4px;line-height:1.55">Qué pasa si en cada partido se juegan <b>solo estos 8 mercados</b>, 1u por apuesta y como máximo una por mercado. Se actualiza solo al cargar, al cambiar las cuotas 40 minutos antes y al cerrar cada partido. Solo medición: no se apuesta y no cambia el tab Apuestas.</p>'
     +'<div style="margin:12px 0 0;font-size:13px"><b>Liga</b> <select id="ideal-liga" onchange="idealPag(0,null,this.value)" style="font-size:13px;margin-left:6px">'+[['todas','Todas las ligas'],...LIG].map(([k,t])=>'<option value="'+k+'"'+(PG.l===k?' selected':'')+'>'+t+'</option>').join('')+'</select> <span style="font-size:12px;'+g3+'">cambia todo el tab</span></div>';
-  h+=tt('Prueba real — partidos nuevos (desde el #'+(CORTE+1)+')'+nl)+res(nue)+(nl?'':pol(nue));
-  h+=tt('Partidos anteriores (#001 – #'+CORTE+') — optimista'+nl,'Los 8 mercados se eligieron mirando estos mismos partidos, así que aquí tienen que salir bien. Las estadísticas de Betano solo tienen cuotas desde el #107.')+res(ant)+(nl?'':pol(ant));
+  h+=tt('Prueba real — partidos nuevos (desde el #'+(CORTE+1)+')'+nl)+res(nue)+(nl?'':pol(nue,'n'));
+  h+=tt('Partidos anteriores (#001 – #'+CORTE+') — optimista'+nl,'Los 8 mercados se eligieron mirando estos mismos partidos, así que aquí tienen que salir bien. Las estadísticas de Betano solo tienen cuotas desde el #107.')+res(ant)+(nl?'':pol(ant,'a'));
   const pd=DL.filter(p=>!p.resultado_partido).sort((a,b)=>(a.fecha+(a.hora||'')).localeCompare(b.fecha+(b.hora||'')));
   h+=tt('Por jugar')+(pd.length?tabla(pd.map(p=>bloque(p,por.get(+p.id)||[])).join('')):'<p style="font-size:12px;'+g3+'">No hay partidos pendientes'+(nl?' de esta liga':' cargados')+'.</p>');
   let ac=0; const J=DL.filter(p=>p.resultado_partido).sort((a,b)=>a.id-b.id).map(p=>{ const l=por.get(+p.id)||[]; if(+p.id===CORTE+1) ac=0; ac+=suma(l); return {p,l,ac}; }).reverse();
@@ -71,5 +75,7 @@ function renderIdeal(){
   out.innerHTML=h;
 }
 G.renderIdeal=renderIdeal; G._idealApuestas=apuestas;
+G.idealLiga=(sec,k)=>{ const ids=(k?[k]:LIG.map(x=>x[0])).map(x=>sec+x), abrir=!ids.every(i=>PG.o.has(i));
+  ids.forEach(i=>{ if(abrir) PG.o.add(i); else PG.o.delete(i); document.querySelectorAll('#ideal-out tr[data-lg="'+i+'"]').forEach(t=>{ t.style.display=abrir?'':'none'; }); const f=document.querySelector('#ideal-out [data-fl="'+i+'"]'); if(f) f.textContent=abrir?'▾':'▸'; }); };
 G.idealPag=(p,f,l)=>{ PG.p=Math.max(0,p); if(f) PG.f=f; if(l) PG.l=l; const y=window.scrollY; renderIdeal(); window.scrollTo(0,y); };
 })(window);
