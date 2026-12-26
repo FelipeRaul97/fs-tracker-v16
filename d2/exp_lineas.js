@@ -611,7 +611,7 @@ function _tkRender(){
   h+=_smDesglose('tkn',TK_CORTE_ID,reglas,Lc,'con nivel de la liga');
   return h;
 }
-G.renderExploracion=renderExploracion; G.expPag=expPag; G._expPg0=_expPg0; G.expOrden=expOrden; G._expResetOrden=()=>{_expSort={k:null,d:0};};
+G.renderExploracion=renderExploracion; G.gradMercados=gradMercados; G.expCondTxt=condTxt; G.expPag=expPag; G._expPg0=_expPg0; G.expOrden=expOrden; G._expResetOrden=()=>{_expSort={k:null,d:0};};
 })(typeof window!=='undefined'?window:globalThis);
 
 // ── Filtros de contexto: ¿las otras cuotas del partido promueven o evitan lo que ya se juega? (2026-12-09, a pedido; solo medición) ──

@@ -278,6 +278,7 @@
   <div class="tabs">
     <span class="tab-grp">Seguimiento</span>
     <div class="tab active" data-tab="apuestas">Apuestas</div>
+    <div class="tab" data-tab="ideal">Ideal</div>
     <div class="tab" data-tab="graf">Gráficos</div>
     <span class="tab-grp">Propuestas a promocionar</span>
     <div class="tab" data-tab="hipotesis">Hipótesis</div>
@@ -1319,6 +1320,14 @@
       </div>
     </div>
   </div>
+  <div class="tab-panel" id="tab-ideal">
+    <div class="grid2" style="margin-bottom:16px">
+      <div class="card card-full">
+        <div class="card-title">IDEAL — seguimiento por partido solo con los 7 mercados elegidos</div>
+        <div id="ideal-out"></div>
+      </div>
+    </div>
+  </div>
   <div class="tab-panel" id="tab-tri">
     <div class="grid2" style="margin-bottom:16px">
       <div class="card card-full">
@@ -1565,6 +1574,7 @@
 <script src="exp_lineas.js"></script>
 <script src="graficos.js"></script>
 <script src="tendencia.js"></script>
+<script src="ideal.js"></script>
 <script src="exp_candidatas.js"></script>
 <script>
 // ── Config ────────────────────────────────────────────────
@@ -7587,6 +7597,7 @@ function renderAll(){
   if(active==='stx'){renderStatsExtra();}
   if(active==='exp'&&typeof renderExploracion==='function'){renderExploracion();}
   if(active==='tri'&&typeof renderTendencia3==='function'){renderTendencia3();}
+  if(active==='ideal'&&typeof renderIdeal==='function'){renderIdeal();}
   if(active==='graf'&&typeof renderGraficos==='function'){renderGraficos();}
   if(active==='ligas'){renderLigaTipo();renderLigaRollingROI();renderMercadoLigaHeatmap();renderLigaCards();}
   if(active==='watchlist'){renderWatchlist(); _hipRenderRazon();}
