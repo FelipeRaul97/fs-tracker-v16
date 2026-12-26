@@ -8,7 +8,8 @@
 const CORTE=253;
 const EST=[['E217','10','Faltas · total · Menos'],['E210','desfav · 20','Faltas · por equipo · Menos'],['E235','fav · -20','Offsides · por equipo · Menos'],['E255','0','Saques de banda · total · Más']];
 const MK=[['r','REMATE','D1-E con veto de M2'],['p','A PUERTA','M3, solo local, cuota ≥ 2.50'],['k','CÓRNERS','K1 solo del favorito, con M2'],...EST.map(e=>[e[0],'ESTADÍSTICAS',e[2]+' ('+e[0]+')'])];
-const PG={n:20,p:0,f:'todos'}, g3='color:var(--text3)';
+const LIG=[['E0','Premier League'],['SP1','LaLiga'],['I1','Serie A'],['D1','Bundesliga'],['F1','Ligue 1']];
+const PG={n:20,p:0,f:'todos',l:'todas'}, g3='color:var(--text3)';
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const NOM={faltas:'Faltas',offsides:'Offsides',saques_banda:'Saques de banda',saques_meta:'Saques de meta',tackles:'Tackles'};
 
@@ -38,16 +39,18 @@ const tabla=f=>'<div class="table-wrap"><table class="hm-table" style="width:100
 
 function renderIdeal(){
   const out=document.getElementById('ideal-out'); if(!out) return;
-  const A=apuestas(), C=A.filter(x=>x.win!=null), nue=C.filter(x=>x.id>CORTE), ant=C.filter(x=>x.id<=CORTE);
+  const DL=PG.l==='todas'?_DATA:_DATA.filter(p=>p.liga===PG.l), A=apuestas().filter(x=>PG.l==='todas'||x.p.liga===PG.l), C=A.filter(x=>x.win!=null), nue=C.filter(x=>x.id>CORTE), ant=C.filter(x=>x.id<=CORTE);
   const por=new Map(); A.forEach(x=>{ if(!por.has(x.id)) por.set(x.id,[]); por.get(x.id).push(x); });
   const tt=(t,s)=>'<div style="font-size:14px;font-weight:700;margin:22px 0 '+(s?2:6)+'px">'+t+'</div>'+(s?'<p style="font-size:12px;'+g3+';margin:0 0 6px">'+s+'</p>':'');
   const res=(l)=>_hipTabla('Mercado',_hipFila('<b>TODOS</b>',l,{b:1})+MK.map(m=>_hipFila('<b>'+m[1]+'</b> · '+m[2],l.filter(x=>x.mk===m[0]))).join(''));
-  let h='<p style="font-size:13px;margin:0 0 4px;line-height:1.55">Qué pasa si en cada partido se juegan <b>solo estos 7 mercados</b>, 1u por apuesta y como máximo una por mercado. Se actualiza solo al cargar, al cambiar las cuotas 40 minutos antes y al cerrar cada partido. Solo medición: no se apuesta y no cambia el tab Apuestas.</p>';
-  h+=tt('Prueba real — partidos nuevos (desde el #'+(CORTE+1)+')')+res(nue);
-  h+=tt('Partidos anteriores (#001 – #'+CORTE+') — optimista','Los 7 mercados se eligieron mirando estos mismos partidos, así que aquí tienen que salir bien. Las estadísticas de Betano solo tienen cuotas desde el #107.')+res(ant);
-  const pd=_DATA.filter(p=>!p.resultado_partido).sort((a,b)=>(a.fecha+(a.hora||'')).localeCompare(b.fecha+(b.hora||'')));
-  h+=tt('Por jugar')+(pd.length?tabla(pd.map(p=>bloque(p,por.get(+p.id)||[])).join('')):'<p style="font-size:12px;'+g3+'">No hay partidos pendientes cargados.</p>');
-  let ac=0; const J=_DATA.filter(p=>p.resultado_partido).sort((a,b)=>a.id-b.id).map(p=>{ const l=por.get(+p.id)||[]; if(+p.id===CORTE+1) ac=0; ac+=suma(l); return {p,l,ac}; }).reverse();
+  const pol=l=>'<div style="margin-top:12px">'+_hipTabla('Liga · los 7 mercados juntos',LIG.map(([k,t])=>_hipFila('<b>'+t+'</b>',l.filter(x=>x.p.liga===k))).join(''))+'</div>', nl=PG.l==='todas'?'':' · '+LIG.find(x=>x[0]===PG.l)[1];
+  let h='<p style="font-size:13px;margin:0 0 4px;line-height:1.55">Qué pasa si en cada partido se juegan <b>solo estos 7 mercados</b>, 1u por apuesta y como máximo una por mercado. Se actualiza solo al cargar, al cambiar las cuotas 40 minutos antes y al cerrar cada partido. Solo medición: no se apuesta y no cambia el tab Apuestas.</p>'
+    +'<div style="margin:12px 0 0;font-size:13px"><b>Liga</b> <select id="ideal-liga" onchange="idealPag(0,null,this.value)" style="font-size:13px;margin-left:6px">'+[['todas','Todas las ligas'],...LIG].map(([k,t])=>'<option value="'+k+'"'+(PG.l===k?' selected':'')+'>'+t+'</option>').join('')+'</select> <span style="font-size:12px;'+g3+'">cambia todo el tab</span></div>';
+  h+=tt('Prueba real — partidos nuevos (desde el #'+(CORTE+1)+')'+nl)+res(nue)+(nl?'':pol(nue));
+  h+=tt('Partidos anteriores (#001 – #'+CORTE+') — optimista'+nl,'Los 7 mercados se eligieron mirando estos mismos partidos, así que aquí tienen que salir bien. Las estadísticas de Betano solo tienen cuotas desde el #107.')+res(ant)+(nl?'':pol(ant));
+  const pd=DL.filter(p=>!p.resultado_partido).sort((a,b)=>(a.fecha+(a.hora||'')).localeCompare(b.fecha+(b.hora||'')));
+  h+=tt('Por jugar')+(pd.length?tabla(pd.map(p=>bloque(p,por.get(+p.id)||[])).join('')):'<p style="font-size:12px;'+g3+'">No hay partidos pendientes'+(nl?' de esta liga':' cargados')+'.</p>');
+  let ac=0; const J=DL.filter(p=>p.resultado_partido).sort((a,b)=>a.id-b.id).map(p=>{ const l=por.get(+p.id)||[]; if(+p.id===CORTE+1) ac=0; ac+=suma(l); return {p,l,ac}; }).reverse();
   const V=J.filter(o=>PG.f==='todos'?o.l.length:PG.f==='real'?+o.p.id>CORTE:o.l.some(x=>x.mk===PG.f)), np=Math.max(1,Math.ceil(V.length/PG.n)); PG.p=Math.min(PG.p,np-1);
   const bt=(d,t,off)=>'<button onclick="idealPag('+(PG.p+d)+')"'+(off?' disabled':'')+' style="font-size:14px;padding:3px 11px">'+t+'</button>';
   h+='<div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:22px 0 6px"><span style="font-size:14px;font-weight:700">Partidos jugados</span><select onchange="idealPag(0,this.value)" style="font-size:12px">'
@@ -63,5 +66,5 @@ function renderIdeal(){
   out.innerHTML=h;
 }
 G.renderIdeal=renderIdeal; G._idealApuestas=apuestas;
-G.idealPag=(p,f)=>{ PG.p=Math.max(0,p); if(f) PG.f=f; const y=window.scrollY; renderIdeal(); window.scrollTo(0,y); };
+G.idealPag=(p,f,l)=>{ PG.p=Math.max(0,p); if(f) PG.f=f; if(l) PG.l=l; const y=window.scrollY; renderIdeal(); window.scrollTo(0,y); };
 })(window);
