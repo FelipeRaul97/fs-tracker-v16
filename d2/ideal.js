@@ -29,15 +29,26 @@ function apuestas(){ // [{id,p,mk,txt,cuota,win}]; win=null si el partido no se 
     out.push({id:r.id,p,mk:c,txt:(amb==='total'?'':eq[amb==='local'?0:1]+' ')+(amb==='total'?NOM[est]+' del partido':NOM[est])+' '+(lado==='over'?'Over':'Under')+' '+lin,cuota:+r.cuota,win:r.win==null?null:!!r.win}); }))));
   const o=MK.map(m=>m[0]); return out.map(x=>Object.assign(x,{a:{}})).sort((a,b)=>a.id-b.id||o.indexOf(a.mk)-o.indexOf(b.mk));
 }
+// Dato real de la línea (remates, a puerta, córners o estadística). Sin stats_reales oficiales se usa stats_provisional y lleva «*».
+function real(x){
+  const p=x.p, s=p.stats_reales||p.stats_provisional, pr=!p.stats_reales; let v=null, q=false;
+  if(x.win==null) return null;
+  const loc=x.txt.startsWith(p.partido.split(' vs ')[0]+' ')?'local':'visit';
+  const n=o=>o==null?null:+o, tot=(a,b)=>a==null||b==null?null:+a + +b;
+  if(x.mk==='E072'){ v=s?tot(s.local_ST,s.visit_ST):null; q=pr; }
+  else if(x.mk==='r'||x.mk==='p'||x.mk==='k'){ v=s?n(s[loc+'_'+{r:'S',p:'ST',k:'C'}[x.mk]]):null; q=pr; }
+  else { const R=((p.stats_extra||{}).real||{})[{E217:'faltas',E210:'faltas',E235:'offsides',E255:'saques_banda'}[x.mk]]; v=!R?null:x.mk==='E210'||x.mk==='E235'?n(R[loc]):tot(R.local,R.visit); }
+  return v==null?null:{v,q};
+}
 const pl=x=>x.win==null?null:x.win?x.cuota-1:-1, suma=l=>l.reduce((a,x)=>a+(pl(x)||0),0), u2=v=>'<span class="'+_mejCl(v)+'">'+_mejSg(v,2)+'u</span>';
-const cab='<colgroup><col style="width:17%"><col><col style="width:12%"><col style="width:14%"><col style="width:14%"></colgroup><thead><tr><th style="text-align:left">Mercado</th><th style="text-align:left">Línea</th><th class="num">Cuota</th><th class="num">Resultado</th><th class="num">P&amp;L</th></tr></thead>';
+const cab='<colgroup><col style="width:17%"><col><col style="width:11%"><col style="width:13%"><col style="width:11%"><col style="width:13%"></colgroup><thead><tr><th style="text-align:left">Mercado</th><th style="text-align:left">Línea</th><th class="num">Cuota</th><th class="num">Resultado</th><th class="num" title="Lo que pasó en el partido. Con * es provisional: falta el dato oficial.">Dato real</th><th class="num">P&amp;L</th></tr></thead>';
 const tipo=mk=>MK.find(m=>m[0]===mk);
 function bloque(p,l,ac){
   const g=l.filter(x=>x.win).length, j=l.filter(x=>x.win!=null).length;
   return '<tr style="background:var(--surface2)"><td colspan="3" style="text-align:left;white-space:normal"><b>'+esc(p.partido)+'</b>'+(p.resultado_partido?' <b>'+esc(p.resultado_partido)+'</b>':'')+' <span style="font-size:11px;'+g3+'">#'+p.id+' · '+p.liga+' · '+p.fecha+' '+(p.hora||'')+(+p.id>CORTE?' · prueba real':'')+'</span></td>'
-    +(p.resultado_partido?'<td class="num"><b>'+(l.length?g+' de '+j:'—')+'</b></td><td class="num"><b>'+(l.length?u2(suma(l)):'—')+'</b><div style="font-size:11px;'+g3+'">acum. '+_mejSg(ac,1)+'u</div></td>':'<td class="num" style="'+g3+'">por jugar</td><td class="num">—</td>')+'</tr>'
-    +(l.length?l.map(x=>'<tr><td style="text-align:left;white-space:normal" title="'+esc(tipo(x.mk)[2])+'">'+tipo(x.mk)[1]+'</td><td style="text-align:left;white-space:normal">'+esc(x.txt)+'</td><td class="num">'+x.cuota.toFixed(2)+'</td><td class="num">'+(x.win==null?'<span style="'+g3+'">pendiente</span>':x.win?'✅ ganada':'❌ perdida')+'</td><td class="num">'+(x.win==null?'—':u2(pl(x)))+'</td></tr>').join('')
-      :'<tr><td colspan="5" style="text-align:left;'+g3+'">Ningún mercado cumple su condición: no se juega.</td></tr>');
+    +(p.resultado_partido?'<td class="num"><b>'+(l.length?g+' de '+j:'—')+'</b></td><td></td><td class="num"><b>'+(l.length?u2(suma(l)):'—')+'</b><div style="font-size:11px;'+g3+'">acum. '+_mejSg(ac,1)+'u</div></td>':'<td class="num" style="'+g3+'">por jugar</td><td></td><td class="num">—</td>')+'</tr>'
+    +(l.length?l.map(x=>'<tr><td style="text-align:left;white-space:normal" title="'+esc(tipo(x.mk)[2])+'">'+tipo(x.mk)[1]+'</td><td style="text-align:left;white-space:normal">'+esc(x.txt)+'</td><td class="num">'+x.cuota.toFixed(2)+'</td><td class="num">'+(x.win==null?'<span style="'+g3+'">pendiente</span>':x.win?'✅ ganada':'❌ perdida')+'</td><td class="num" data-real>'+(r=>r?'<b>'+r.v+'</b>'+(r.q?'*':''):'—')(real(x))+'</td><td class="num">'+(x.win==null?'—':u2(pl(x)))+'</td></tr>').join('')
+      :'<tr><td colspan="6" style="text-align:left;'+g3+'">Ningún mercado cumple su condición: no se juega.</td></tr>');
 }
 const tabla=f=>'<div class="table-wrap"><table class="hm-table" style="width:100%;min-width:620px;table-layout:fixed">'+cab+'<tbody>'+f+'</tbody></table></div>';
 
@@ -64,7 +75,7 @@ function renderIdeal(){
   h+='<div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:22px 0 6px"><span style="font-size:14px;font-weight:700">Partidos jugados</span><select onchange="idealPag(0,this.value)" style="font-size:12px">'
     +[['todos','Todos los que tuvieron apuesta'],['real','Solo prueba real'],...MK.map(m=>[m[0],'Con '+m[1]+' · '+m[2]])].map(([k,t])=>'<option value="'+k+'"'+(PG.f===k?' selected':'')+'>'+t+'</option>').join('')+'</select>'
     +'<span style="font-size:12px;'+g3+'">'+V.length+' partidos</span>'+bt(-1,'‹',!PG.p)+'<span style="font-size:12px">'+(PG.p+1)+' de '+np+'</span>'+bt(1,'›',PG.p>=np-1)+'</div>'
-    +'<p style="font-size:11px;'+g3+';margin:0 0 6px">«acum.» suma todos los mercados desde el #001 y vuelve a 0 en el #'+(CORTE+1)+', donde empieza la prueba real.</p>'
+    +'<p style="font-size:11px;'+g3+';margin:0 0 6px">«acum.» suma todos los mercados desde el #001 y vuelve a 0 en el #'+(CORTE+1)+', donde empieza la prueba real. «Dato real» es lo que pasó en el partido; con * es provisional, hasta que llegue el dato oficial.</p>'
     +(V.length?tabla(V.slice(PG.p*PG.n,PG.p*PG.n+PG.n).map(o=>bloque(o.p,o.l,o.ac)).join('')):'<p style="font-size:12px;'+g3+'">Todavía no hay partidos cerrados aquí.</p>');
   h+='<details style="margin-top:18px"><summary style="cursor:pointer;font-size:13px;font-weight:600">Cuándo se juega cada mercado</summary><ul style="font-size:12px;line-height:1.6;margin:8px 0 0 18px">'
     +'<li><b>REMATES · POR EQUIPO:</b> remates totales del local, línea con EV del engine mayor que 0 y mayor EV × P. No se juega si M2 le da a esa línea un EV de −20 % o menos.</li>'
@@ -74,7 +85,7 @@ function renderIdeal(){
     +EST.map(([c,k,t])=>{ const r=(G.EXP_CAND||[]).find(x=>x.id===c), a=k.split(' · '); return '<li><b>'+t+':</b> '+c+', '+expCondTxt(r)+'. Línea: '+(a[1]?(a[0]==='fav'?'del favorito, ':'del desfavorecido, '):'')+'la más cercana a '+_mejSg(+a[a.length-1],0).replace('-','−').replace('+0','0')+' % de la media.</li>'; }).join('')+'</ul></details>';
   out.innerHTML=h;
 }
-G.renderIdeal=renderIdeal; G._idealApuestas=apuestas;
+G.renderIdeal=renderIdeal; G._idealApuestas=apuestas; G._idealReal=real;
 G.idealLiga=(sec,k)=>{ const ids=(k?[k]:LIG.map(x=>x[0])).map(x=>sec+x), abrir=!ids.every(i=>PG.o.has(i));
   ids.forEach(i=>{ if(abrir) PG.o.add(i); else PG.o.delete(i); document.querySelectorAll('#ideal-out tr[data-lg="'+i+'"]').forEach(t=>{ t.style.display=abrir?'':'none'; }); const f=document.querySelector('#ideal-out [data-fl="'+i+'"]'); if(f) f.textContent=abrir?'▾':'▸'; }); };
 G.idealPag=(p,f,l)=>{ PG.p=Math.max(0,p); if(f) PG.f=f; if(l) PG.l=l; const y=window.scrollY; renderIdeal(); window.scrollTo(0,y); };

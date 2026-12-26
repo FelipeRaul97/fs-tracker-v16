@@ -883799,6 +883799,14 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
+    },
+    "stats_provisional": {
+      "local_S": 27,
+      "visit_S": 6,
+      "local_ST": 7,
+      "visit_ST": 3,
+      "local_C": 11,
+      "visit_C": 2
     }
   },
   {
@@ -1013081,6 +1013089,14 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
+    },
+    "stats_provisional": {
+      "local_S": 12,
+      "visit_S": 22,
+      "local_ST": 4,
+      "visit_ST": 6,
+      "local_C": 6,
+      "visit_C": 8
     }
   },
   {
@@ -1083037,7 +1083053,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 27
     },
     "puerta_total": {
       "mu_local": 5.639,
@@ -1083142,7 +1083158,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 8
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -1084447,7 +1084463,16 @@ const TRACKER_DATA = [
         }
       }
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 19,
+      "local_ST": 5,
+      "local_C": 8,
+      "local_GF": 0,
+      "visit_S": 8,
+      "visit_ST": 3,
+      "visit_C": 0,
+      "visit_GF": 2
+    },
     "snapshot_resultados": {
       "victoria_local": false,
       "empate": false,
@@ -1087232,7 +1087257,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 29
     },
     "puerta_total": {
       "mu_local": 5.93,
@@ -1087337,7 +1087362,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 8
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -1087945,7 +1087970,16 @@ const TRACKER_DATA = [
         }
       }
     },
-    "stats_reales": null,
+    "stats_reales": {
+      "local_S": 18,
+      "local_ST": 4,
+      "local_C": 5,
+      "local_GF": 2,
+      "visit_S": 11,
+      "visit_ST": 4,
+      "visit_C": 3,
+      "visit_GF": 1
+    },
     "snapshot_resultados": {
       "victoria_local": true,
       "empate": false,
@@ -1094423,6 +1094457,14 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
+    },
+    "stats_provisional": {
+      "local_S": 19,
+      "visit_S": 9,
+      "local_ST": 6,
+      "visit_ST": 4,
+      "local_C": 5,
+      "visit_C": 5
     }
   },
   {
@@ -1101238,6 +1101280,14 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
+    },
+    "stats_provisional": {
+      "local_S": 14,
+      "visit_S": 11,
+      "local_ST": 4,
+      "visit_ST": 3,
+      "local_C": 5,
+      "visit_C": 4
     }
   },
   {
@@ -1107927,6 +1107977,14 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": true,
       "visit_corners_equipo_over9.5": true,
       "visit_corners_equipo_over10.5": true
+    },
+    "stats_provisional": {
+      "local_S": 4,
+      "visit_S": 21,
+      "local_ST": 3,
+      "visit_ST": 8,
+      "local_C": 4,
+      "visit_C": 11
     }
   },
   {
@@ -1114398,6 +1114456,14 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
+    },
+    "stats_provisional": {
+      "local_S": 18,
+      "visit_S": 11,
+      "local_ST": 2,
+      "visit_ST": 5,
+      "local_C": 11,
+      "visit_C": 4
     }
   },
   {
@@ -1120781,6 +1120847,14 @@ const TRACKER_DATA = [
       "visit_corners_equipo_over8.5": false,
       "visit_corners_equipo_over9.5": false,
       "visit_corners_equipo_over10.5": false
+    },
+    "stats_provisional": {
+      "local_S": 11,
+      "visit_S": 14,
+      "local_ST": 1,
+      "visit_ST": 1,
+      "local_C": 2,
+      "visit_C": 3
     }
   },
   {
