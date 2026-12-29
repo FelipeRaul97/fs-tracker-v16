@@ -1030341,7 +1030341,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 17
     },
     "puerta_total": {
       "mu_local": 3.918,
@@ -1030446,7 +1030446,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 8
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -1033606,14 +1033606,15 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
-    "stats_provisional": {
+    "stats_reales": {
       "local_S": 2,
-      "visit_S": 15,
       "local_ST": 2,
-      "visit_ST": 6,
       "local_C": 2,
-      "visit_C": 7
+      "local_GF": 0,
+      "visit_S": 15,
+      "visit_ST": 6,
+      "visit_C": 7,
+      "visit_GF": 5
     },
     "snapshot_resultados": {
       "victoria_local": false,
@@ -1037128,7 +1037129,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 26
     },
     "puerta_total": {
       "mu_local": 4.853,
@@ -1037233,7 +1037234,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 8
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -1040458,14 +1040459,15 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
-    "stats_provisional": {
+    "stats_reales": {
       "local_S": 11,
-      "visit_S": 15,
       "local_ST": 3,
-      "visit_ST": 5,
       "local_C": 3,
-      "visit_C": 4
+      "local_GF": 1,
+      "visit_S": 15,
+      "visit_ST": 5,
+      "visit_C": 4,
+      "visit_GF": 1
     },
     "snapshot_resultados": {
       "victoria_local": false,
@@ -1042943,7 +1042945,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 20
     },
     "puerta_total": {
       "mu_local": 3.941,
@@ -1043048,7 +1043050,7 @@ const TRACKER_DATA = [
           "acerto": true
         }
       ],
-      "real": null
+      "real": 4
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -1046383,14 +1046385,15 @@ const TRACKER_DATA = [
         }
       ]
     },
-    "stats_reales": null,
-    "stats_provisional": {
+    "stats_reales": {
       "local_S": 11,
-      "visit_S": 9,
       "local_ST": 3,
-      "visit_ST": 1,
       "local_C": 4,
-      "visit_C": 4
+      "local_GF": 0,
+      "visit_S": 9,
+      "visit_ST": 1,
+      "visit_C": 4,
+      "visit_GF": 0
     },
     "snapshot_resultados": {
       "victoria_local": false,
