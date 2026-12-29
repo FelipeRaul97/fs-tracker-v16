@@ -1151212,7 +1151212,7 @@ const TRACKER_DATA = [
       "visit": 6
     },
     "notas": "",
-    "resultado_partido": null,
+    "resultado_partido": "0-5",
     "goles_esperados": "2.57",
     "apuestas": [
       {
@@ -1151222,8 +1151222,8 @@ const TRACKER_DATA = [
         "cuota": 1.87,
         "prob": 52.3,
         "ev_pct": -2.2,
-        "estado": "PENDIENTE",
-        "pl": null,
+        "estado": "PERDIDA",
+        "pl": -1.0,
         "patas": [
           "under45",
           "over05_local"
@@ -1151244,8 +1151244,8 @@ const TRACKER_DATA = [
         "cuota": 3.55,
         "prob": 32.9,
         "ev_pct": 16.8,
-        "estado": "PENDIENTE",
-        "pl": null,
+        "estado": "PERDIDA",
+        "pl": -1.0,
         "lineas_pasan": 3,
         "cruzaron_ambos": true
       }
@@ -1151258,7 +1151258,8 @@ const TRACKER_DATA = [
         "cuota": 4.6,
         "prob": 24.2,
         "ev_pct": 11.3,
-        "regla_1x2_no_pick": true
+        "regla_1x2_no_pick": true,
+        "acerto": false
       },
       {
         "mercado": "empate",
@@ -1151267,7 +1151268,8 @@ const TRACKER_DATA = [
         "cuota": 3.6,
         "prob": 28.1,
         "ev_pct": 1.2,
-        "regla_1x2_no_pick": true
+        "regla_1x2_no_pick": true,
+        "acerto": false
       },
       {
         "mercado": "victoria_visit",
@@ -1151275,7 +1151277,8 @@ const TRACKER_DATA = [
         "etiqueta": "Victoria Leeds",
         "cuota": 1.8,
         "prob": 52.0,
-        "ev_pct": -6.4
+        "ev_pct": -6.4,
+        "acerto": true
       },
       {
         "mercado": "do1x",
@@ -1151283,7 +1151286,8 @@ const TRACKER_DATA = [
         "etiqueta": "DO Hull o Empate",
         "cuota": 2.05,
         "prob": 48.0,
-        "ev_pct": -1.6
+        "ev_pct": -1.6,
+        "acerto": false
       },
       {
         "mercado": "dox2",
@@ -1151291,7 +1151295,8 @@ const TRACKER_DATA = [
         "etiqueta": "DO Empate o Leeds",
         "cuota": 1.22,
         "prob": 75.8,
-        "ev_pct": -7.5
+        "ev_pct": -7.5,
+        "acerto": true
       },
       {
         "mercado": "over15",
@@ -1151303,7 +1151308,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.29,
         "cuota_segura": 1.35,
         "acierto_hist": 77.7,
-        "n_hist": 556
+        "n_hist": 556,
+        "acerto": true
       },
       {
         "mercado": "over25",
@@ -1151311,7 +1151317,8 @@ const TRACKER_DATA = [
         "etiqueta": "Over 2.5",
         "cuota": 1.95,
         "prob": 49.1,
-        "ev_pct": -4.3
+        "ev_pct": -4.3,
+        "acerto": true
       },
       {
         "mercado": "under25",
@@ -1151323,7 +1151330,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.92,
         "cuota_segura": 2.15,
         "acierto_hist": 52.1,
-        "n_hist": 307
+        "n_hist": 307,
+        "acerto": false
       },
       {
         "mercado": "over35",
@@ -1151331,7 +1151339,8 @@ const TRACKER_DATA = [
         "etiqueta": "Over 3.5",
         "cuota": 3.3,
         "prob": 25.8,
-        "ev_pct": -14.9
+        "ev_pct": -14.9,
+        "acerto": true
       },
       {
         "mercado": "under35",
@@ -1151339,7 +1151348,8 @@ const TRACKER_DATA = [
         "etiqueta": "Under 3.5",
         "cuota": 1.34,
         "prob": 74.2,
-        "ev_pct": -0.6
+        "ev_pct": -0.6,
+        "acerto": false
       },
       {
         "mercado": "under45",
@@ -1151347,7 +1151357,8 @@ const TRACKER_DATA = [
         "etiqueta": "Under 4.5",
         "cuota": 1.13,
         "prob": 88.1,
-        "ev_pct": -0.4
+        "ev_pct": -0.4,
+        "acerto": false
       },
       {
         "mercado": "btts",
@@ -1151355,7 +1151366,8 @@ const TRACKER_DATA = [
         "etiqueta": "BTTS",
         "cuota": 1.83,
         "prob": 54.6,
-        "ev_pct": -0.1
+        "ev_pct": -0.1,
+        "acerto": false
       },
       {
         "mercado": "over05_local",
@@ -1151363,7 +1151375,8 @@ const TRACKER_DATA = [
         "etiqueta": "Over 0.5 Hull",
         "cuota": 1.55,
         "prob": 64.5,
-        "ev_pct": -0.0
+        "ev_pct": -0.0,
+        "acerto": false
       },
       {
         "mercado": "over05_visit",
@@ -1151375,7 +1151388,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.29,
         "cuota_segura": 1.39,
         "acierto_hist": 77.7,
-        "n_hist": 233
+        "n_hist": 233,
+        "acerto": true
       },
       {
         "mercado": "hcp2_des",
@@ -1151384,7 +1151398,8 @@ const TRACKER_DATA = [
         "cuota": 1.36,
         "prob": 73.8,
         "ev_pct": 0.4,
-        "filtro_edge": "EV=+0.4% < 1.5"
+        "filtro_edge": "EV=+0.4% < 1.5",
+        "acerto": false
       },
       {
         "mercado": "hcp3_des",
@@ -1151392,7 +1151407,8 @@ const TRACKER_DATA = [
         "etiqueta": "HCP +3 Hull",
         "cuota": 1.12,
         "prob": 89.2,
-        "ev_pct": -0.1
+        "ev_pct": -0.1,
+        "acerto": false
       },
       {
         "mercado": "corners65",
@@ -1151400,7 +1151416,8 @@ const TRACKER_DATA = [
         "etiqueta": "Over 6.5 corners",
         "cuota": 1.15,
         "prob": 85.8,
-        "ev_pct": -1.3
+        "ev_pct": -1.3,
+        "acerto": true
       },
       {
         "mercado": "corners75",
@@ -1151408,7 +1151425,8 @@ const TRACKER_DATA = [
         "etiqueta": "Over 7.5 corners",
         "cuota": 1.28,
         "prob": 76.0,
-        "ev_pct": -2.7
+        "ev_pct": -2.7,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo",
@@ -1151425,7 +1151443,8 @@ const TRACKER_DATA = [
         "prob_ml": 76.3,
         "ev_ml": -6.9,
         "prob_m3": 77.5,
-        "ev_m3": -5.5
+        "ev_m3": -5.5,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo",
@@ -1151442,7 +1151461,8 @@ const TRACKER_DATA = [
         "prob_ml": 59.9,
         "ev_ml": -7.2,
         "prob_m3": 61.4,
-        "ev_m3": -4.8
+        "ev_m3": -4.8,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo",
@@ -1151455,7 +1151475,8 @@ const TRACKER_DATA = [
         "prob_ml": 43.5,
         "ev_ml": -6.4,
         "prob_m3": 45.2,
-        "ev_m3": -2.8
+        "ev_m3": -2.8,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo",
@@ -1151468,7 +1151489,8 @@ const TRACKER_DATA = [
         "prob_ml": 29.5,
         "ev_ml": -1.2,
         "prob_m3": 31.0,
-        "ev_m3": 4.0
+        "ev_m3": 4.0,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo",
@@ -1151481,7 +1151503,8 @@ const TRACKER_DATA = [
         "prob_ml": 18.8,
         "ev_ml": -4.2,
         "prob_m3": 20.0,
-        "ev_m3": 2.3
+        "ev_m3": 2.3,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta",
@@ -1151498,7 +1151521,8 @@ const TRACKER_DATA = [
         "prob_ml": 70.3,
         "ev_ml": -7.9,
         "prob_m3": 74.2,
-        "ev_m3": -2.8
+        "ev_m3": -2.8,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta",
@@ -1151515,7 +1151539,8 @@ const TRACKER_DATA = [
         "prob_ml": 50.1,
         "ev_ml": -10.8,
         "prob_m3": 54.9,
-        "ev_m3": -2.2
+        "ev_m3": -2.2,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta",
@@ -1151528,7 +1151553,8 @@ const TRACKER_DATA = [
         "prob_ml": 31.7,
         "ev_ml": -16.0,
         "prob_m3": 36.3,
-        "ev_m3": -3.8
+        "ev_m3": -3.8,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta",
@@ -1151541,7 +1151567,8 @@ const TRACKER_DATA = [
         "prob_ml": 17.9,
         "ev_ml": -23.9,
         "prob_m3": 21.6,
-        "ev_m3": -8.4
+        "ev_m3": -8.4,
+        "acerto": false
       },
       {
         "mercado": "local_remates",
@@ -1151558,7 +1151585,8 @@ const TRACKER_DATA = [
         "prob_ml": 73.5,
         "ev_ml": -8.9,
         "prob_m3": 74.3,
-        "ev_m3": -7.9
+        "ev_m3": -7.9,
+        "acerto": false
       },
       {
         "mercado": "local_remates",
@@ -1151571,7 +1151599,8 @@ const TRACKER_DATA = [
         "prob_ml": 64.2,
         "ev_ml": -8.8,
         "prob_m3": 65.2,
-        "ev_m3": -7.4
+        "ev_m3": -7.4,
+        "acerto": false
       },
       {
         "mercado": "local_remates",
@@ -1151584,7 +1151613,8 @@ const TRACKER_DATA = [
         "prob_ml": 54.5,
         "ev_ml": -8.9,
         "prob_m3": 55.6,
-        "ev_m3": -7.2
+        "ev_m3": -7.2,
+        "acerto": false
       },
       {
         "mercado": "local_remates",
@@ -1151597,7 +1151627,8 @@ const TRACKER_DATA = [
         "prob_ml": 45.0,
         "ev_ml": -6.8,
         "prob_m3": 46.1,
-        "ev_m3": -4.6
+        "ev_m3": -4.6,
+        "acerto": false
       },
       {
         "mercado": "local_remates",
@@ -1151610,7 +1151641,8 @@ const TRACKER_DATA = [
         "prob_ml": 36.1,
         "ev_ml": -3.7,
         "prob_m3": 37.1,
-        "ev_m3": -0.9
+        "ev_m3": -0.9,
+        "acerto": false
       },
       {
         "mercado": "local_remates",
@@ -1151623,7 +1151655,8 @@ const TRACKER_DATA = [
         "prob_ml": 28.1,
         "ev_ml": -0.1,
         "prob_m3": 29.1,
-        "ev_m3": 3.3
+        "ev_m3": 3.3,
+        "acerto": false
       },
       {
         "mercado": "local_remates",
@@ -1151636,7 +1151669,8 @@ const TRACKER_DATA = [
         "prob_ml": 21.4,
         "ev_ml": 2.7,
         "prob_m3": 22.2,
-        "ev_m3": 6.7
+        "ev_m3": 6.7,
+        "acerto": false
       },
       {
         "mercado": "visit_corners_equipo",
@@ -1151649,7 +1151683,8 @@ const TRACKER_DATA = [
         "prob_ml": 71.8,
         "ev_ml": -11.0,
         "prob_m3": 71.9,
-        "ev_m3": -10.8
+        "ev_m3": -10.8,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo",
@@ -1151662,7 +1151697,8 @@ const TRACKER_DATA = [
         "prob_ml": 57.1,
         "ev_ml": -12.6,
         "prob_m3": 57.3,
-        "ev_m3": -12.4
+        "ev_m3": -12.4,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo",
@@ -1151675,7 +1151711,8 @@ const TRACKER_DATA = [
         "prob_ml": 42.8,
         "ev_ml": -12.2,
         "prob_m3": 43.0,
-        "ev_m3": -11.9
+        "ev_m3": -11.9,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo",
@@ -1151688,7 +1151725,8 @@ const TRACKER_DATA = [
         "prob_ml": 30.4,
         "ev_ml": -10.4,
         "prob_m3": 30.5,
-        "ev_m3": -10.0
+        "ev_m3": -10.0,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo",
@@ -1151701,7 +1151739,8 @@ const TRACKER_DATA = [
         "prob_ml": 20.5,
         "ev_ml": -10.8,
         "prob_m3": 20.6,
-        "ev_m3": -10.3
+        "ev_m3": -10.3,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_puerta",
@@ -1151714,7 +1151753,8 @@ const TRACKER_DATA = [
         "prob_ml": 73.8,
         "ev_ml": 0.4,
         "prob_m3": 71.3,
-        "ev_m3": -3.1
+        "ev_m3": -3.1,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta",
@@ -1151727,7 +1151767,8 @@ const TRACKER_DATA = [
         "prob_ml": 57.4,
         "ev_ml": 2.1,
         "prob_m3": 54.2,
-        "ev_m3": -3.5
+        "ev_m3": -3.5,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta",
@@ -1151740,7 +1151781,8 @@ const TRACKER_DATA = [
         "prob_ml": 40.9,
         "ev_ml": 4.2,
         "prob_m3": 37.7,
-        "ev_m3": -3.9
+        "ev_m3": -3.9,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta",
@@ -1151753,7 +1151795,8 @@ const TRACKER_DATA = [
         "prob_ml": 26.7,
         "ev_ml": 4.3,
         "prob_m3": 24.0,
-        "ev_m3": -6.4
+        "ev_m3": -6.4,
+        "acerto": false
       },
       {
         "mercado": "visit_remates",
@@ -1151766,7 +1151809,8 @@ const TRACKER_DATA = [
         "prob_ml": 71.0,
         "ev_ml": -14.1,
         "prob_m3": 73.4,
-        "ev_m3": -11.2
+        "ev_m3": -11.2,
+        "acerto": true
       },
       {
         "mercado": "visit_remates",
@@ -1151779,7 +1151823,8 @@ const TRACKER_DATA = [
         "prob_ml": 63.1,
         "ev_ml": -15.4,
         "prob_m3": 65.8,
-        "ev_m3": -11.8
+        "ev_m3": -11.8,
+        "acerto": true
       },
       {
         "mercado": "visit_remates",
@@ -1151792,7 +1151837,8 @@ const TRACKER_DATA = [
         "prob_ml": 55.0,
         "ev_ml": -15.9,
         "prob_m3": 57.9,
-        "ev_m3": -11.4
+        "ev_m3": -11.4,
+        "acerto": true
       },
       {
         "mercado": "visit_remates",
@@ -1151805,7 +1151851,8 @@ const TRACKER_DATA = [
         "prob_ml": 46.9,
         "ev_ml": -14.7,
         "prob_m3": 49.9,
-        "ev_m3": -9.2
+        "ev_m3": -9.2,
+        "acerto": true
       },
       {
         "mercado": "visit_remates",
@@ -1151818,7 +1151865,8 @@ const TRACKER_DATA = [
         "prob_ml": 39.2,
         "ev_ml": -13.0,
         "prob_m3": 42.2,
-        "ev_m3": -6.3
+        "ev_m3": -6.3,
+        "acerto": false
       },
       {
         "mercado": "visit_remates",
@@ -1151831,7 +1151879,8 @@ const TRACKER_DATA = [
         "prob_ml": 32.1,
         "ev_ml": -10.1,
         "prob_m3": 35.0,
-        "ev_m3": -2.1
+        "ev_m3": -2.1,
+        "acerto": false
       },
       {
         "mercado": "visit_remates",
@@ -1151845,7 +1151894,8 @@ const TRACKER_DATA = [
         "ev_ml": -8.4,
         "prob_m3": 28.4,
         "ev_m3": 1.0,
-        "es_remate": true
+        "es_remate": true,
+        "acerto": false
       },
       {
         "mercado": "over15+under45",
@@ -1151863,7 +1151913,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.59,
         "cuota_segura": 1.64,
         "acierto_hist": 62.9,
-        "n_hist": 3128
+        "n_hist": 3128,
+        "acerto": false
       },
       {
         "mercado": "over15+dox2",
@@ -1151881,7 +1151932,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.69,
         "cuota_segura": 1.88,
         "acierto_hist": 59.1,
-        "n_hist": 351
+        "n_hist": 351,
+        "acerto": true
       },
       {
         "mercado": "over15+hcp3_local",
@@ -1151899,7 +1151951,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.56,
         "cuota_segura": 1.71,
         "acierto_hist": 64.1,
-        "n_hist": 284
+        "n_hist": 284,
+        "acerto": false
       },
       {
         "mercado": "over15+over05_visit",
@@ -1151917,7 +1151970,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.43,
         "cuota_segura": 1.56,
         "acierto_hist": 69.9,
-        "n_hist": 269
+        "n_hist": 269,
+        "acerto": true
       },
       {
         "mercado": "over15+over05_local",
@@ -1151935,7 +1151989,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.75,
         "cuota_segura": 1.98,
         "acierto_hist": 57.1,
-        "n_hist": 210
+        "n_hist": 210,
+        "acerto": false
       },
       {
         "mercado": "over15+hcp2_visit",
@@ -1151953,7 +1152008,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.58,
         "cuota_segura": 1.79,
         "acierto_hist": 63.1,
-        "n_hist": 179
+        "n_hist": 179,
+        "acerto": true
       },
       {
         "mercado": "under45+over05_visit",
@@ -1151971,7 +1152027,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.47,
         "cuota_segura": 1.57,
         "acierto_hist": 68.3,
-        "n_hist": 576
+        "n_hist": 576,
+        "acerto": false
       },
       {
         "mercado": "dox2+under45",
@@ -1151989,7 +1152046,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.44,
         "cuota_segura": 1.57,
         "acierto_hist": 69.3,
-        "n_hist": 349
+        "n_hist": 349,
+        "acerto": false
       },
       {
         "mercado": "dox2+over05_visit",
@@ -1152007,7 +1152065,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.47,
         "cuota_segura": 1.61,
         "acierto_hist": 68.1,
-        "n_hist": 330
+        "n_hist": 330,
+        "acerto": true
       },
       {
         "mercado": "under35+dox2",
@@ -1152025,7 +1152084,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.8,
         "cuota_segura": 2.02,
         "acierto_hist": 55.5,
-        "n_hist": 337
+        "n_hist": 337,
+        "acerto": false
       },
       {
         "mercado": "under35+hcp2_visit",
@@ -1152043,7 +1152103,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.48,
         "cuota_segura": 1.62,
         "acierto_hist": 67.7,
-        "n_hist": 269
+        "n_hist": 269,
+        "acerto": false
       },
       {
         "mercado": "under35+over05_visit",
@@ -1152061,7 +1152122,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.91,
         "cuota_segura": 2.18,
         "acierto_hist": 52.4,
-        "n_hist": 233
+        "n_hist": 233,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo_over3.5+local_remates_over8.5",
@@ -1152079,7 +1152141,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.83,
         "cuota_segura": 2.13,
         "acierto_hist": 54.8,
-        "n_hist": 157
+        "n_hist": 157,
+        "acerto": false
       },
       {
         "mercado": "over05_visit+hcp2_visit",
@@ -1152097,7 +1152160,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.26,
         "cuota_segura": 1.38,
         "acierto_hist": 79.6,
-        "n_hist": 152
+        "n_hist": 152,
+        "acerto": true
       }
     ],
     "mercados_snapshot": {
@@ -1152249,7 +1152313,8 @@ const TRACKER_DATA = [
         "hist": 77.7,
         "n": 556,
         "cruza": true,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "under25",
@@ -1152260,7 +1152325,8 @@ const TRACKER_DATA = [
         "hist": 52.1,
         "n": 307,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "over05_visit",
@@ -1152271,7 +1152337,8 @@ const TRACKER_DATA = [
         "hist": 77.7,
         "n": 233,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over2.5",
@@ -1152282,7 +1152349,8 @@ const TRACKER_DATA = [
         "hist": 74.9,
         "n": 279,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo_over3.5",
@@ -1152293,7 +1152361,8 @@ const TRACKER_DATA = [
         "hist": 62.6,
         "n": 219,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta_over2.5",
@@ -1152304,7 +1152373,8 @@ const TRACKER_DATA = [
         "hist": 72.0,
         "n": 189,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta_over3.5",
@@ -1152315,7 +1152385,8 @@ const TRACKER_DATA = [
         "hist": 53.3,
         "n": 152,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "local_remates_over8.5",
@@ -1152326,7 +1152397,8 @@ const TRACKER_DATA = [
         "hist": 76.0,
         "n": 183,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "over15+under45",
@@ -1152337,7 +1152409,8 @@ const TRACKER_DATA = [
         "hist": 62.9,
         "n": 3128,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "over15+dox2",
@@ -1152348,7 +1152421,8 @@ const TRACKER_DATA = [
         "hist": 59.1,
         "n": 351,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "over15+hcp3_local",
@@ -1152359,7 +1152433,8 @@ const TRACKER_DATA = [
         "hist": 64.1,
         "n": 284,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "over15+over05_visit",
@@ -1152370,7 +1152445,8 @@ const TRACKER_DATA = [
         "hist": 69.9,
         "n": 269,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "over15+over05_local",
@@ -1152381,7 +1152457,8 @@ const TRACKER_DATA = [
         "hist": 57.1,
         "n": 210,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "over15+hcp2_visit",
@@ -1152392,7 +1152469,8 @@ const TRACKER_DATA = [
         "hist": 63.1,
         "n": 179,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "under45+over05_visit",
@@ -1152403,7 +1152481,8 @@ const TRACKER_DATA = [
         "hist": 68.3,
         "n": 576,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "under45+over05_local",
@@ -1152414,7 +1152493,8 @@ const TRACKER_DATA = [
         "hist": 54.4,
         "n": 171,
         "cruza": true,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "dox2+under45",
@@ -1152425,7 +1152505,8 @@ const TRACKER_DATA = [
         "hist": 69.3,
         "n": 349,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "dox2+over05_visit",
@@ -1152436,7 +1152517,8 @@ const TRACKER_DATA = [
         "hist": 68.1,
         "n": 330,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "under35+dox2",
@@ -1152447,7 +1152529,8 @@ const TRACKER_DATA = [
         "hist": 55.5,
         "n": 337,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "under35+hcp2_visit",
@@ -1152458,7 +1152541,8 @@ const TRACKER_DATA = [
         "hist": 67.7,
         "n": 269,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "under35+over05_visit",
@@ -1152469,7 +1152553,8 @@ const TRACKER_DATA = [
         "hist": 52.4,
         "n": 233,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo_over3.5+local_remates_over8.5",
@@ -1152480,7 +1152565,8 @@ const TRACKER_DATA = [
         "hist": 54.8,
         "n": 157,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "over05_visit+hcp2_visit",
@@ -1152491,7 +1152577,8 @@ const TRACKER_DATA = [
         "hist": 79.6,
         "n": 152,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       }
     ],
     "validadas": [
@@ -1152504,7 +1152591,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.64,
         "acierto_hist": 62.9,
         "n_hist": 3128,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "under45+over05_visit",
@@ -1152515,7 +1152603,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.57,
         "acierto_hist": 68.3,
         "n_hist": 576,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over15",
@@ -1152526,7 +1152615,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.35,
         "acierto_hist": 77.7,
         "n_hist": 556,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "over15+dox2",
@@ -1152537,7 +1152627,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.88,
         "acierto_hist": 59.1,
         "n_hist": 351,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "dox2+under45",
@@ -1152548,7 +1152639,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.57,
         "acierto_hist": 69.3,
         "n_hist": 349,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "under35+dox2",
@@ -1152559,7 +1152651,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.02,
         "acierto_hist": 55.5,
         "n_hist": 337,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "dox2+over05_visit",
@@ -1152570,7 +1152663,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.61,
         "acierto_hist": 68.1,
         "n_hist": 330,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "under25",
@@ -1152581,7 +1152675,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.15,
         "acierto_hist": 52.1,
         "n_hist": 307,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over15+hcp3_local",
@@ -1152592,7 +1152687,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.71,
         "acierto_hist": 64.1,
         "n_hist": 284,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over15+hcp3_visit",
@@ -1152603,7 +1152699,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.56,
         "acierto_hist": 69.6,
         "n_hist": 283,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over2.5",
@@ -1152614,7 +1152711,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.44,
         "acierto_hist": 74.9,
         "n_hist": 279,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "under35+hcp2_visit",
@@ -1152625,7 +1152723,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.62,
         "acierto_hist": 67.7,
         "n_hist": 269,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over15+over05_visit",
@@ -1152636,7 +1152735,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.56,
         "acierto_hist": 69.9,
         "n_hist": 269,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "under35+over05_visit",
@@ -1152647,7 +1152747,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.18,
         "acierto_hist": 52.4,
         "n_hist": 233,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over05_visit",
@@ -1152658,7 +1152759,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.39,
         "acierto_hist": 77.7,
         "n_hist": 233,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over3.5",
@@ -1152669,7 +1152771,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.79,
         "acierto_hist": 62.6,
         "n_hist": 219,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over15+over05_local",
@@ -1152680,7 +1152783,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.98,
         "acierto_hist": 57.1,
         "n_hist": 210,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta_over2.5",
@@ -1152691,7 +1152795,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.53,
         "acierto_hist": 72.0,
         "n_hist": 189,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "local_remates_over8.5",
@@ -1152702,7 +1152807,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.44,
         "acierto_hist": 76.0,
         "n_hist": 183,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over15+hcp2_visit",
@@ -1152713,7 +1152819,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.79,
         "acierto_hist": 63.1,
         "n_hist": 179,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "under45+over05_local",
@@ -1152724,7 +1152831,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.13,
         "acierto_hist": 54.4,
         "n_hist": 171,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo_over3.5+local_remates_over8.5",
@@ -1152735,7 +1152843,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.13,
         "acierto_hist": 54.8,
         "n_hist": 157,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta_over3.5",
@@ -1152746,7 +1152855,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.2,
         "acierto_hist": 53.3,
         "n_hist": 152,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over05_visit+hcp2_visit",
@@ -1152757,7 +1152867,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.38,
         "acierto_hist": 79.6,
         "n_hist": 152,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       }
     ],
     "combinadas_extra": [
@@ -1152770,7 +1152881,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_over7.5+visit_remates_puerta_over2.5",
@@ -1152781,7 +1152893,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_over8.5+visit_remates_puerta_over2.5",
@@ -1152792,7 +1152905,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over2.5+visit_remates_over8.5",
@@ -1152803,7 +1152917,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_over9.5+visit_remates_puerta_over2.5",
@@ -1152814,7 +1152929,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "under45+hcp3_local",
@@ -1152825,7 +1152941,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.22,
         "ev_pct": -0.8,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "visit_corners_equipo_over2.5+visit_remates_over9.5",
@@ -1152836,7 +1152953,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_over10.5+visit_remates_puerta_over2.5",
@@ -1152847,7 +1152965,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over2.5+visit_remates_over10.5",
@@ -1152858,7 +1152977,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over3.5+visit_remates_over8.5",
@@ -1152869,7 +1152989,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over3.5+visit_remates_over9.5",
@@ -1152880,7 +1153001,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_over7.5+visit_remates_puerta_over3.5",
@@ -1152891,7 +1153013,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "over05_visit+visit_remates_puerta_over2.5",
@@ -1152902,7 +1153025,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.27,
         "ev_pct": -8.2,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_over8.5+visit_remates_puerta_over3.5",
@@ -1152913,7 +1153037,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over2.5+visit_remates_over11.5",
@@ -1152924,7 +1153049,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.28,
         "ev_pct": -8.1,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over3.5+visit_remates_over7.5",
@@ -1152935,7 +1153061,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_over9.5+visit_remates_puerta_over3.5",
@@ -1152946,7 +1153073,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "over05_visit+local_remates_puerta_over2.5",
@@ -1152957,7 +1153085,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.5,
         "ev_pct": 4.8,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo_over2.5+local_remates_over7.5",
@@ -1152968,7 +1153097,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": false
       },
       {
         "mercado": "visit_corners_equipo_over3.5+visit_remates_over10.5",
@@ -1152979,7 +1153109,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "under35+hcp3_local",
@@ -1152990,7 +1153121,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.44,
         "ev_pct": -0.2,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_over10.5+visit_remates_puerta_over3.5",
@@ -1153001,7 +1153133,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "over05_visit+hcp3_local",
@@ -1153012,7 +1153145,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.35,
         "ev_pct": -7.7,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "local_remates_over7.5+local_remates_puerta_over2.5",
@@ -1153023,7 +1153157,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": false
       },
       {
         "mercado": "under45+hcp2_local",
@@ -1153034,7 +1153169,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.5,
         "ev_pct": 0.5,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "under45+dox2",
@@ -1153045,7 +1153181,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.38,
         "ev_pct": -7.6,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over15+visit_remates_puerta_over2.5",
@@ -1153056,7 +1153193,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.42,
         "ev_pct": -6.2,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "dox2+hcp3_local",
@@ -1153067,7 +1153205,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.4,
         "ev_pct": -9.1,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "visit_corners_equipo_over3.5+visit_remates_over11.5",
@@ -1153078,7 +1153217,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.42,
         "ev_pct": -8.0,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over2.5+visit_remates_over12.5",
@@ -1153089,7 +1153229,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.4,
         "ev_pct": -9.6,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_over11.5+visit_remates_puerta_over3.5",
@@ -1153100,7 +1153241,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.47,
         "ev_pct": -5.3,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over2.5+local_remates_over8.5",
@@ -1153111,7 +1153253,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.44,
         "ev_pct": -7.9,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over05_visit+visit_remates_puerta_over3.5",
@@ -1153122,7 +1153265,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.47,
         "ev_pct": -9.3,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "over15+local_remates_puerta_over2.5",
@@ -1153133,7 +1153277,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.6,
         "ev_pct": -1.7,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "local_remates_over8.5+local_remates_puerta_over2.5",
@@ -1153144,7 +1153289,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.47,
         "ev_pct": -11.2,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over05_local+hcp3_local",
@@ -1153155,7 +1153301,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.62,
         "ev_pct": -2.5,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "under35+hcp2_local",
@@ -1153166,7 +1153313,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.67,
         "ev_pct": 0.0,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_puerta_over2.5+over05_local",
@@ -1153177,7 +1153325,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.72,
         "ev_pct": 2.4,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "visit_corners_equipo_over3.5+visit_remates_over12.5",
@@ -1153188,7 +1153337,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.55,
         "ev_pct": -8.6,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over4.5+visit_remates_over9.5",
@@ -1153199,7 +1153349,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_over12.5+visit_remates_puerta_over3.5",
@@ -1153210,7 +1153361,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.6,
         "ev_pct": -6.7,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over3.5+local_remates_over7.5",
@@ -1153221,7 +1153373,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_puerta_over3.5+over15",
@@ -1153232,7 +1153385,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.62,
         "ev_pct": -7.2,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over3.5+visit_remates_puerta_over3.5",
@@ -1153243,7 +1153397,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.65,
         "ev_pct": -6.4,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over4.5+visit_remates_over10.5",
@@ -1153254,7 +1153409,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "hcp2_local+visit_remates_puerta_over3.5",
@@ -1153265,7 +1153421,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 2.02,
         "ev_pct": 10.4,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "visit_corners_equipo_over4.5+visit_remates_over11.5",
@@ -1153276,7 +1153433,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.72,
         "ev_pct": -6.5,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over2.5+local_remates_over9.5",
@@ -1153287,7 +1153445,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.62,
         "ev_pct": -12.2,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over05_local+hcp2_local",
@@ -1153298,7 +1153457,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.82,
         "ev_pct": -1.4,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "visit_corners_equipo_over3.5+visit_remates_over13.5",
@@ -1153309,7 +1153469,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.75,
         "ev_pct": -5.4,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_remates_over9.5+local_remates_puerta_over2.5",
@@ -1153320,7 +1153481,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.62,
         "ev_pct": -12.7,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta_over2.5+over05_local",
@@ -1153331,7 +1153493,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.75,
         "ev_pct": -6.8,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over05_visit+hcp2_local",
@@ -1153342,7 +1153505,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.72,
         "ev_pct": -8.9,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_over10.5+visit_remates_puerta_over4.5",
@@ -1153353,7 +1153517,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta_over3.5+over05_local",
@@ -1153364,7 +1153529,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 2.05,
         "ev_pct": 5.9,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over05_visit+local_remates_puerta_over3.5",
@@ -1153375,7 +1153541,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 2.05,
         "ev_pct": 5.8,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "btts+visit_remates_puerta_over2.5",
@@ -1153386,7 +1153553,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.93,
         "ev_pct": -0.9,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "local_remates_over7.5+local_remates_puerta_over3.5",
@@ -1153397,7 +1153565,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo_over2.5+local_remates_over10.5",
@@ -1153408,7 +1153577,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.87,
         "ev_pct": -4.7,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       }
     ],
     "remates_total": {
@@ -1153426,7 +1153596,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.38,
           "cuota": 1.42,
           "cotizada": true,
-          "ev_pct": 2.7
+          "ev_pct": 2.7,
+          "acerto": false
         },
         {
           "mercado": "total_remates_under",
@@ -1153437,7 +1153608,8 @@ const TRACKER_DATA = [
           "cuota_justa": 3.61,
           "cuota": 2.77,
           "cotizada": true,
-          "ev_pct": -23.3
+          "ev_pct": -23.3,
+          "acerto": true
         },
         {
           "mercado": "total_remates_over",
@@ -1153448,7 +1153620,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.51,
           "cuota": 1.57,
           "cotizada": true,
-          "ev_pct": 3.8
+          "ev_pct": 3.8,
+          "acerto": false
         },
         {
           "mercado": "total_remates_under",
@@ -1153459,7 +1153632,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.95,
           "cuota": 2.3,
           "cotizada": true,
-          "ev_pct": -22.0
+          "ev_pct": -22.0,
+          "acerto": true
         },
         {
           "mercado": "total_remates_over",
@@ -1153470,7 +1153644,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.68,
           "cuota": 1.78,
           "cotizada": true,
-          "ev_pct": 6.1
+          "ev_pct": 6.1,
+          "acerto": false
         },
         {
           "mercado": "total_remates_under",
@@ -1153481,7 +1153656,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.47,
           "cuota": 1.95,
           "cotizada": true,
-          "ev_pct": -21.2
+          "ev_pct": -21.2,
+          "acerto": true
         },
         {
           "mercado": "total_remates_over",
@@ -1153492,7 +1153668,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.89,
           "cuota": 2.07,
           "cotizada": true,
-          "ev_pct": 9.5
+          "ev_pct": 9.5,
+          "acerto": false
         },
         {
           "mercado": "total_remates_under",
@@ -1153503,7 +1153680,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.12,
           "cuota": 1.7,
           "cotizada": true,
-          "ev_pct": -19.9
+          "ev_pct": -19.9,
+          "acerto": true
         },
         {
           "mercado": "total_remates_over",
@@ -1153514,7 +1153692,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.16,
           "cuota": 2.42,
           "cotizada": true,
-          "ev_pct": 11.8
+          "ev_pct": 11.8,
+          "acerto": false
         },
         {
           "mercado": "total_remates_under",
@@ -1153525,7 +1153704,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.86,
           "cuota": 1.52,
           "cotizada": true,
-          "ev_pct": -18.2
+          "ev_pct": -18.2,
+          "acerto": true
         },
         {
           "mercado": "total_remates_over",
@@ -1153536,7 +1153716,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.52,
           "cuota": 2.9,
           "cotizada": true,
-          "ev_pct": 15.1
+          "ev_pct": 15.1,
+          "acerto": false
         },
         {
           "mercado": "total_remates_under",
@@ -1153547,7 +1153728,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.66,
           "cuota": 1.38,
           "cotizada": true,
-          "ev_pct": -16.8
+          "ev_pct": -16.8,
+          "acerto": true
         },
         {
           "mercado": "total_remates_over",
@@ -1153558,7 +1153740,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.97,
           "cuota": 3.5,
           "cotizada": true,
-          "ev_pct": 17.6
+          "ev_pct": 17.6,
+          "acerto": false
         },
         {
           "mercado": "total_remates_under",
@@ -1153569,7 +1153752,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.51,
           "cuota": 1.27,
           "cotizada": true,
-          "ev_pct": -15.7
+          "ev_pct": -15.7,
+          "acerto": true
         },
         {
           "mercado": "total_remates_over",
@@ -1153580,7 +1153764,8 @@ const TRACKER_DATA = [
           "cuota_justa": 3.57,
           "cuota": null,
           "cotizada": false,
-          "ev_pct": null
+          "ev_pct": null,
+          "acerto": false
         },
         {
           "mercado": "total_remates_under",
@@ -1153591,9 +1153776,11 @@ const TRACKER_DATA = [
           "cuota_justa": 1.39,
           "cuota": null,
           "cotizada": false,
-          "ev_pct": null
+          "ev_pct": null,
+          "acerto": true
         }
-      ]
+      ],
+      "real": null
     },
     "puerta_total": {
       "mu_local": 3.918,
@@ -1153610,7 +1153797,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.54,
           "cuota": 1.5,
           "cotizada": true,
-          "ev_pct": -2.8
+          "ev_pct": -2.8,
+          "acerto": true
         },
         {
           "mercado": "total_puerta_under",
@@ -1153621,7 +1153809,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.84,
           "cuota": 2.45,
           "cotizada": true,
-          "ev_pct": -13.8
+          "ev_pct": -13.8,
+          "acerto": false
         },
         {
           "mercado": "total_puerta_over",
@@ -1153632,7 +1153821,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.94,
           "cuota": 1.88,
           "cotizada": true,
-          "ev_pct": -3.0
+          "ev_pct": -3.0,
+          "acerto": false
         },
         {
           "mercado": "total_puerta_under",
@@ -1153643,7 +1153833,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.07,
           "cuota": 1.85,
           "cotizada": true,
-          "ev_pct": -10.5
+          "ev_pct": -10.5,
+          "acerto": true
         },
         {
           "mercado": "total_puerta_over",
@@ -1153654,7 +1153845,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.58,
           "cuota": 2.47,
           "cotizada": true,
-          "ev_pct": -4.2
+          "ev_pct": -4.2,
+          "acerto": false
         },
         {
           "mercado": "total_puerta_under",
@@ -1153665,7 +1153857,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.63,
           "cuota": 1.5,
           "cotizada": true,
-          "ev_pct": -8.2
+          "ev_pct": -8.2,
+          "acerto": true
         },
         {
           "mercado": "total_puerta_over",
@@ -1153676,7 +1153869,8 @@ const TRACKER_DATA = [
           "cuota_justa": 3.64,
           "cuota": 3.35,
           "cotizada": true,
-          "ev_pct": -7.9
+          "ev_pct": -7.9,
+          "acerto": false
         },
         {
           "mercado": "total_puerta_under",
@@ -1153687,9 +1153881,11 @@ const TRACKER_DATA = [
           "cuota_justa": 1.38,
           "cuota": 1.29,
           "cotizada": true,
-          "ev_pct": -6.5
+          "ev_pct": -6.5,
+          "acerto": true
         }
-      ]
+      ],
+      "real": null
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -1153805,7 +1154001,8 @@ const TRACKER_DATA = [
           "cuota": 1.85,
           "prob": 47.5,
           "cuota_justa": 2.1,
-          "ev_pct": -12.1
+          "ev_pct": -12.1,
+          "acerto": false
         },
         {
           "estadistica": "faltas",
@@ -1153815,7 +1154012,8 @@ const TRACKER_DATA = [
           "cuota": 1.88,
           "prob": 52.5,
           "cuota_justa": 1.91,
-          "ev_pct": -1.4
+          "ev_pct": -1.4,
+          "acerto": true
         },
         {
           "estadistica": "faltas",
@@ -1153825,7 +1154023,8 @@ const TRACKER_DATA = [
           "cuota": 1.95,
           "prob": 38.2,
           "cuota_justa": 2.62,
-          "ev_pct": -25.5
+          "ev_pct": -25.5,
+          "acerto": true
         },
         {
           "estadistica": "faltas",
@@ -1153835,7 +1154034,8 @@ const TRACKER_DATA = [
           "cuota": 1.8,
           "prob": 61.8,
           "cuota_justa": 1.62,
-          "ev_pct": 11.3
+          "ev_pct": 11.3,
+          "acerto": false
         },
         {
           "estadistica": "faltas",
@@ -1153845,7 +1154045,8 @@ const TRACKER_DATA = [
           "cuota": 2.02,
           "prob": 50.3,
           "cuota_justa": 1.99,
-          "ev_pct": 1.7
+          "ev_pct": 1.7,
+          "acerto": false
         },
         {
           "estadistica": "faltas",
@@ -1153855,7 +1154056,8 @@ const TRACKER_DATA = [
           "cuota": 1.75,
           "prob": 49.7,
           "cuota_justa": 2.01,
-          "ev_pct": -13.1
+          "ev_pct": -13.1,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1153865,7 +1154067,8 @@ const TRACKER_DATA = [
           "cuota": 1.22,
           "prob": 77.0,
           "cuota_justa": 1.3,
-          "ev_pct": -6.1
+          "ev_pct": -6.1,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1153875,7 +1154078,8 @@ const TRACKER_DATA = [
           "cuota": 4.0,
           "prob": 23.0,
           "cuota_justa": 4.34,
-          "ev_pct": -7.8
+          "ev_pct": -7.8,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1153885,7 +1154089,8 @@ const TRACKER_DATA = [
           "cuota": 1.55,
           "prob": 59.4,
           "cuota_justa": 1.68,
-          "ev_pct": -7.9
+          "ev_pct": -7.9,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1153895,7 +1154100,8 @@ const TRACKER_DATA = [
           "cuota": 2.35,
           "prob": 40.6,
           "cuota_justa": 2.46,
-          "ev_pct": -4.6
+          "ev_pct": -4.6,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1153905,7 +1154111,8 @@ const TRACKER_DATA = [
           "cuota": 2.2,
           "prob": 41.7,
           "cuota_justa": 2.4,
-          "ev_pct": -8.3
+          "ev_pct": -8.3,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1153915,7 +1154122,8 @@ const TRACKER_DATA = [
           "cuota": 1.62,
           "prob": 58.3,
           "cuota_justa": 1.71,
-          "ev_pct": -5.5
+          "ev_pct": -5.5,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1153925,7 +1154133,8 @@ const TRACKER_DATA = [
           "cuota": 3.35,
           "prob": 26.7,
           "cuota_justa": 3.74,
-          "ev_pct": -10.4
+          "ev_pct": -10.4,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1153935,7 +1154144,8 @@ const TRACKER_DATA = [
           "cuota": 1.29,
           "prob": 73.3,
           "cuota_justa": 1.37,
-          "ev_pct": -5.5
+          "ev_pct": -5.5,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1153945,7 +1154155,8 @@ const TRACKER_DATA = [
           "cuota": 5.3,
           "prob": 15.8,
           "cuota_justa": 6.33,
-          "ev_pct": -16.2
+          "ev_pct": -16.2,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1153955,7 +1154166,8 @@ const TRACKER_DATA = [
           "cuota": 1.13,
           "prob": 84.2,
           "cuota_justa": 1.19,
-          "ev_pct": -4.9
+          "ev_pct": -4.9,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1153965,7 +1154177,8 @@ const TRACKER_DATA = [
           "cuota": 1.6,
           "prob": 57.1,
           "cuota_justa": 1.75,
-          "ev_pct": -8.6
+          "ev_pct": -8.6,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1153975,7 +1154188,8 @@ const TRACKER_DATA = [
           "cuota": 2.25,
           "prob": 42.9,
           "cuota_justa": 2.33,
-          "ev_pct": -3.5
+          "ev_pct": -3.5,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1153985,7 +1154199,8 @@ const TRACKER_DATA = [
           "cuota": 2.72,
           "prob": 32.4,
           "cuota_justa": 3.09,
-          "ev_pct": -11.9
+          "ev_pct": -11.9,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1153995,7 +1154210,8 @@ const TRACKER_DATA = [
           "cuota": 1.42,
           "prob": 67.6,
           "cuota_justa": 1.48,
-          "ev_pct": -4.0
+          "ev_pct": -4.0,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1154005,7 +1154221,8 @@ const TRACKER_DATA = [
           "cuota": 5.2,
           "prob": 15.9,
           "cuota_justa": 6.3,
-          "ev_pct": -17.5
+          "ev_pct": -17.5,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1154015,7 +1154232,8 @@ const TRACKER_DATA = [
           "cuota": 1.14,
           "prob": 84.1,
           "cuota_justa": 1.19,
-          "ev_pct": -4.1
+          "ev_pct": -4.1,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1154025,7 +1154243,8 @@ const TRACKER_DATA = [
           "cuota": 1.47,
           "prob": 62.9,
           "cuota_justa": 1.59,
-          "ev_pct": -7.5
+          "ev_pct": -7.5,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1154035,7 +1154254,8 @@ const TRACKER_DATA = [
           "cuota": 2.57,
           "prob": 37.1,
           "cuota_justa": 2.7,
-          "ev_pct": -4.7
+          "ev_pct": -4.7,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1154045,7 +1154265,8 @@ const TRACKER_DATA = [
           "cuota": 2.35,
           "prob": 38.5,
           "cuota_justa": 2.6,
-          "ev_pct": -9.5
+          "ev_pct": -9.5,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1154055,7 +1154276,8 @@ const TRACKER_DATA = [
           "cuota": 1.55,
           "prob": 61.5,
           "cuota_justa": 1.63,
-          "ev_pct": -4.7
+          "ev_pct": -4.7,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1154065,7 +1154287,8 @@ const TRACKER_DATA = [
           "cuota": 4.25,
           "prob": 20.5,
           "cuota_justa": 4.87,
-          "ev_pct": -12.7
+          "ev_pct": -12.7,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1154075,7 +1154298,8 @@ const TRACKER_DATA = [
           "cuota": 1.2,
           "prob": 79.5,
           "cuota_justa": 1.26,
-          "ev_pct": -4.6
+          "ev_pct": -4.6,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154087,7 +1154311,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.19,
           "ev_pct": -6.7,
           "prob_estilo": 84.5,
-          "ev_estilo": -6.2
+          "ev_estilo": -6.2,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154099,7 +1154324,8 @@ const TRACKER_DATA = [
           "cuota_justa": 6.29,
           "ev_pct": -4.6,
           "prob_estilo": 15.5,
-          "ev_estilo": -7.1
+          "ev_estilo": -7.1,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154111,7 +1154337,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.3,
           "ev_pct": -8.5,
           "prob_estilo": 77.3,
-          "ev_estilo": -8.1
+          "ev_estilo": -8.1,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154123,7 +1154350,8 @@ const TRACKER_DATA = [
           "cuota_justa": 4.32,
           "ev_pct": 0.7,
           "prob_estilo": 22.7,
-          "ev_estilo": -1.1
+          "ev_estilo": -1.1,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154135,7 +1154363,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.46,
           "ev_pct": -9.7,
           "prob_estilo": 68.7,
-          "ev_estilo": -9.3
+          "ev_estilo": -9.3,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154147,7 +1154376,8 @@ const TRACKER_DATA = [
           "cuota_justa": 3.17,
           "ev_pct": 1.1,
           "prob_estilo": 31.3,
-          "ev_estilo": 0.0
+          "ev_estilo": 0.0,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154159,7 +1154389,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.69,
           "ev_pct": -10.0,
           "prob_estilo": 59.4,
-          "ev_estilo": -9.7
+          "ev_estilo": -9.7,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154171,7 +1154402,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.45,
           "ev_pct": -0.1,
           "prob_estilo": 40.6,
-          "ev_estilo": -0.6
+          "ev_estilo": -0.6,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154183,7 +1154415,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.01,
           "ev_pct": -11.3,
           "prob_estilo": 49.9,
-          "ev_estilo": -11.3
+          "ev_estilo": -11.3,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154195,7 +1154428,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.99,
           "ev_pct": -2.2,
           "prob_estilo": 50.1,
-          "ev_estilo": -2.2
+          "ev_estilo": -2.2,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154207,7 +1154441,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.46,
           "ev_pct": -10.4,
           "prob_estilo": 40.6,
-          "ev_estilo": -10.8
+          "ev_estilo": -10.8,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154219,7 +1154454,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.69,
           "ev_pct": -4.0,
           "prob_estilo": 59.4,
-          "ev_estilo": -3.7
+          "ev_estilo": -3.7,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154231,7 +1154467,8 @@ const TRACKER_DATA = [
           "cuota_justa": 3.09,
           "ev_pct": -10.5,
           "prob_estilo": 32.0,
-          "ev_estilo": -11.3
+          "ev_estilo": -11.3,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154243,7 +1154480,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.48,
           "ev_pct": -3.9,
           "prob_estilo": 68.0,
-          "ev_estilo": -3.5
+          "ev_estilo": -3.5,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154255,7 +1154493,8 @@ const TRACKER_DATA = [
           "cuota_justa": 4.01,
           "ev_pct": -11.5,
           "prob_estilo": 24.5,
-          "ev_estilo": -12.9
+          "ev_estilo": -12.9,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154267,7 +1154506,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.33,
           "ev_pct": -4.7,
           "prob_estilo": 75.5,
-          "ev_estilo": -4.2
+          "ev_estilo": -4.2,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154279,7 +1154519,8 @@ const TRACKER_DATA = [
           "cuota_justa": 5.35,
           "ev_pct": -13.1,
           "prob_estilo": 18.2,
-          "ev_estilo": -15.2
+          "ev_estilo": -15.2,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154291,7 +1154532,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.23,
           "ev_pct": -4.9,
           "prob_estilo": 81.8,
-          "ev_estilo": -4.3
+          "ev_estilo": -4.3,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154303,7 +1154545,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.29,
           "ev_pct": -7.2,
           "prob_estilo": 78.7,
-          "ev_estilo": -5.6
+          "ev_estilo": -5.6,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154315,7 +1154558,8 @@ const TRACKER_DATA = [
           "cuota_justa": 4.42,
           "ev_pct": -4.9,
           "prob_estilo": 21.3,
-          "ev_estilo": -10.4
+          "ev_estilo": -10.4,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154327,7 +1154571,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.51,
           "ev_pct": -7.5,
           "prob_estilo": 67.5,
-          "ev_estilo": -5.5
+          "ev_estilo": -5.5,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154339,7 +1154584,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.95,
           "ev_pct": -4.4,
           "prob_estilo": 32.5,
-          "ev_estilo": -8.3
+          "ev_estilo": -8.3,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154351,7 +1154597,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.85,
           "ev_pct": -7.2,
           "prob_estilo": 55.3,
-          "ev_estilo": -5.0
+          "ev_estilo": -5.0,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154363,7 +1154610,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.17,
           "ev_pct": -5.6,
           "prob_estilo": 44.7,
-          "ev_estilo": -8.3
+          "ev_estilo": -8.3,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154375,7 +1154623,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.37,
           "ev_pct": -5.2,
           "prob_estilo": 43.2,
-          "ev_estilo": -2.8
+          "ev_estilo": -2.8,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154387,7 +1154636,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.73,
           "ev_pct": -7.4,
           "prob_estilo": 56.8,
-          "ev_estilo": -9.1
+          "ev_estilo": -9.1,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154399,7 +1154649,8 @@ const TRACKER_DATA = [
           "cuota_justa": 3.18,
           "ev_pct": -4.0,
           "prob_estilo": 32.2,
-          "ev_estilo": -1.7
+          "ev_estilo": -1.7,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154411,7 +1154662,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.46,
           "ev_pct": -8.2,
           "prob_estilo": 67.8,
-          "ev_estilo": -9.2
+          "ev_estilo": -9.2,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154423,7 +1154675,8 @@ const TRACKER_DATA = [
           "cuota_justa": 4.43,
           "ev_pct": -3.0,
           "prob_estilo": 23.0,
-          "ev_estilo": -1.0
+          "ev_estilo": -1.0,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154435,7 +1154688,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.29,
           "ev_pct": -7.8,
           "prob_estilo": 77.0,
-          "ev_estilo": -8.4
+          "ev_estilo": -8.4,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154447,7 +1154701,8 @@ const TRACKER_DATA = [
           "cuota_justa": 6.43,
           "ev_pct": -5.2,
           "prob_estilo": 15.8,
-          "ev_estilo": -3.7
+          "ev_estilo": -3.7,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154459,7 +1154714,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.18,
           "ev_pct": -7.1,
           "prob_estilo": 84.2,
-          "ev_estilo": -7.4
+          "ev_estilo": -7.4,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154471,7 +1154727,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.28,
           "ev_pct": -9.6,
           "prob_estilo": 77.3,
-          "ev_estilo": -10.3
+          "ev_estilo": -10.3,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154483,7 +1154740,8 @@ const TRACKER_DATA = [
           "cuota_justa": 4.52,
           "ev_pct": 6.1,
           "prob_estilo": 22.7,
-          "ev_estilo": 8.9
+          "ev_estilo": 8.9,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154495,7 +1154753,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.58,
           "ev_pct": -13.1,
           "prob_estilo": 62.5,
-          "ev_estilo": -14.4
+          "ev_estilo": -14.4,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154507,7 +1154766,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.74,
           "ev_pct": 6.7,
           "prob_estilo": 37.5,
-          "ev_estilo": 9.6
+          "ev_estilo": 9.6,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154519,7 +1154779,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.08,
           "ev_pct": -15.7,
           "prob_estilo": 46.8,
-          "ev_estilo": -18.0
+          "ev_estilo": -18.0,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154531,7 +1154792,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.93,
           "ev_pct": 3.7,
           "prob_estilo": 53.2,
-          "ev_estilo": 6.3
+          "ev_estilo": 6.3,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154543,7 +1154805,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.93,
           "ev_pct": -18.1,
           "prob_estilo": 32.7,
-          "ev_estilo": -21.6
+          "ev_estilo": -21.6,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154555,7 +1154818,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.52,
           "ev_pct": 0.8,
           "prob_estilo": 67.3,
-          "ev_estilo": 3.0
+          "ev_estilo": 3.0,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154567,7 +1154831,8 @@ const TRACKER_DATA = [
           "cuota_justa": 4.4,
           "ev_pct": -20.5,
           "prob_estilo": 21.3,
-          "ev_estilo": -25.5
+          "ev_estilo": -25.5,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154579,7 +1154844,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.29,
           "ev_pct": -1.1,
           "prob_estilo": 78.7,
-          "ev_estilo": 0.7
+          "ev_estilo": 0.7,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154591,7 +1154857,8 @@ const TRACKER_DATA = [
           "cuota_justa": 7.03,
           "ev_pct": -26.0,
           "prob_estilo": 13.0,
-          "ev_estilo": -32.3
+          "ev_estilo": -32.3,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154603,7 +1154870,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.17,
           "ev_pct": -2.2,
           "prob_estilo": 87.0,
-          "ev_estilo": -0.8
+          "ev_estilo": -0.8,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1154615,7 +1154883,8 @@ const TRACKER_DATA = [
           "cuota_justa": 11.85,
           "ev_pct": -35.9,
           "prob_estilo": 7.5,
-          "ev_estilo": -42.9
+          "ev_estilo": -42.9,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1154627,7 +1154896,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.09,
           "ev_pct": -2.0,
           "prob_estilo": 92.5,
-          "ev_estilo": -1.0
+          "ev_estilo": -1.0,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154637,7 +1154907,8 @@ const TRACKER_DATA = [
           "cuota": 1.07,
           "prob": 83.1,
           "cuota_justa": 1.2,
-          "ev_pct": -11.1
+          "ev_pct": -11.1,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154647,7 +1154918,8 @@ const TRACKER_DATA = [
           "cuota": 7.2,
           "prob": 16.9,
           "cuota_justa": 5.9,
-          "ev_pct": 21.9
+          "ev_pct": 21.9,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154657,7 +1154929,8 @@ const TRACKER_DATA = [
           "cuota": 1.15,
           "prob": 74.8,
           "cuota_justa": 1.34,
-          "ev_pct": -14.0
+          "ev_pct": -14.0,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154667,7 +1154940,8 @@ const TRACKER_DATA = [
           "cuota": 5.0,
           "prob": 25.2,
           "cuota_justa": 3.97,
-          "ev_pct": 25.9
+          "ev_pct": 25.9,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154677,7 +1154951,8 @@ const TRACKER_DATA = [
           "cuota": 1.28,
           "prob": 65.1,
           "cuota_justa": 1.54,
-          "ev_pct": -16.7
+          "ev_pct": -16.7,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154687,7 +1154962,8 @@ const TRACKER_DATA = [
           "cuota": 3.5,
           "prob": 34.9,
           "cuota_justa": 2.87,
-          "ev_pct": 22.1
+          "ev_pct": 22.1,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154697,7 +1154973,8 @@ const TRACKER_DATA = [
           "cuota": 1.47,
           "prob": 54.6,
           "cuota_justa": 1.83,
-          "ev_pct": -19.8
+          "ev_pct": -19.8,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154707,7 +1154984,8 @@ const TRACKER_DATA = [
           "cuota": 2.55,
           "prob": 45.4,
           "cuota_justa": 2.2,
-          "ev_pct": 15.9
+          "ev_pct": 15.9,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154717,7 +1154995,8 @@ const TRACKER_DATA = [
           "cuota": 1.8,
           "prob": 43.9,
           "cuota_justa": 2.28,
-          "ev_pct": -21.0
+          "ev_pct": -21.0,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154727,7 +1155006,8 @@ const TRACKER_DATA = [
           "cuota": 1.95,
           "prob": 56.1,
           "cuota_justa": 1.78,
-          "ev_pct": 9.4
+          "ev_pct": 9.4,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154737,7 +1155017,8 @@ const TRACKER_DATA = [
           "cuota": 2.3,
           "prob": 33.9,
           "cuota_justa": 2.95,
-          "ev_pct": -22.0
+          "ev_pct": -22.0,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154747,7 +1155028,8 @@ const TRACKER_DATA = [
           "cuota": 1.57,
           "prob": 66.1,
           "cuota_justa": 1.51,
-          "ev_pct": 3.8
+          "ev_pct": 3.8,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154757,7 +1155039,8 @@ const TRACKER_DATA = [
           "cuota": 3.05,
           "prob": 25.1,
           "cuota_justa": 3.98,
-          "ev_pct": -23.4
+          "ev_pct": -23.4,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154767,7 +1155050,8 @@ const TRACKER_DATA = [
           "cuota": 1.35,
           "prob": 74.9,
           "cuota_justa": 1.34,
-          "ev_pct": 1.1
+          "ev_pct": 1.1,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154777,7 +1155061,8 @@ const TRACKER_DATA = [
           "cuota": 4.2,
           "prob": 17.8,
           "cuota_justa": 5.61,
-          "ev_pct": -25.2
+          "ev_pct": -25.2,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154787,7 +1155072,8 @@ const TRACKER_DATA = [
           "cuota": 1.2,
           "prob": 82.2,
           "cuota_justa": 1.22,
-          "ev_pct": -1.4
+          "ev_pct": -1.4,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154797,7 +1155083,8 @@ const TRACKER_DATA = [
           "cuota": 5.9,
           "prob": 12.1,
           "cuota_justa": 8.25,
-          "ev_pct": -28.5
+          "ev_pct": -28.5,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154807,7 +1155094,8 @@ const TRACKER_DATA = [
           "cuota": 1.11,
           "prob": 87.9,
           "cuota_justa": 1.14,
-          "ev_pct": -2.5
+          "ev_pct": -2.5,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154817,7 +1155105,8 @@ const TRACKER_DATA = [
           "cuota": 1.33,
           "prob": 58.1,
           "cuota_justa": 1.72,
-          "ev_pct": -22.7
+          "ev_pct": -22.7,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154827,7 +1155116,8 @@ const TRACKER_DATA = [
           "cuota": 3.15,
           "prob": 41.9,
           "cuota_justa": 2.39,
-          "ev_pct": 31.9
+          "ev_pct": 31.9,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154837,7 +1155127,8 @@ const TRACKER_DATA = [
           "cuota": 1.5,
           "prob": 50.1,
           "cuota_justa": 2.0,
-          "ev_pct": -24.9
+          "ev_pct": -24.9,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154847,7 +1155138,8 @@ const TRACKER_DATA = [
           "cuota": 2.5,
           "prob": 49.9,
           "cuota_justa": 2.0,
-          "ev_pct": 24.8
+          "ev_pct": 24.8,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154857,7 +1155149,8 @@ const TRACKER_DATA = [
           "cuota": 1.72,
           "prob": 42.2,
           "cuota_justa": 2.37,
-          "ev_pct": -27.4
+          "ev_pct": -27.4,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154867,7 +1155160,8 @@ const TRACKER_DATA = [
           "cuota": 2.05,
           "prob": 57.8,
           "cuota_justa": 1.73,
-          "ev_pct": 18.4
+          "ev_pct": 18.4,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154877,7 +1155171,8 @@ const TRACKER_DATA = [
           "cuota": 2.02,
           "prob": 34.8,
           "cuota_justa": 2.87,
-          "ev_pct": -29.6
+          "ev_pct": -29.6,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154887,7 +1155182,8 @@ const TRACKER_DATA = [
           "cuota": 1.75,
           "prob": 65.2,
           "cuota_justa": 1.53,
-          "ev_pct": 14.0
+          "ev_pct": 14.0,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154897,7 +1155193,8 @@ const TRACKER_DATA = [
           "cuota": 2.45,
           "prob": 28.1,
           "cuota_justa": 3.56,
-          "ev_pct": -31.1
+          "ev_pct": -31.1,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154907,7 +1155204,8 @@ const TRACKER_DATA = [
           "cuota": 1.52,
           "prob": 71.9,
           "cuota_justa": 1.39,
-          "ev_pct": 9.3
+          "ev_pct": 9.3,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154917,7 +1155215,8 @@ const TRACKER_DATA = [
           "cuota": 3.0,
           "prob": 22.2,
           "cuota_justa": 4.5,
-          "ev_pct": -33.3
+          "ev_pct": -33.3,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154927,7 +1155226,8 @@ const TRACKER_DATA = [
           "cuota": 1.36,
           "prob": 77.8,
           "cuota_justa": 1.29,
-          "ev_pct": 5.8
+          "ev_pct": 5.8,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154937,7 +1155237,8 @@ const TRACKER_DATA = [
           "cuota": 3.75,
           "prob": 17.2,
           "cuota_justa": 5.82,
-          "ev_pct": -35.5
+          "ev_pct": -35.5,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154947,7 +1155248,8 @@ const TRACKER_DATA = [
           "cuota": 1.24,
           "prob": 82.8,
           "cuota_justa": 1.21,
-          "ev_pct": 2.7
+          "ev_pct": 2.7,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154957,7 +1155259,8 @@ const TRACKER_DATA = [
           "cuota": 1.27,
           "prob": 71.4,
           "cuota_justa": 1.4,
-          "ev_pct": -9.3
+          "ev_pct": -9.3,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154967,7 +1155270,8 @@ const TRACKER_DATA = [
           "cuota": 3.5,
           "prob": 28.6,
           "cuota_justa": 3.5,
-          "ev_pct": 0.0
+          "ev_pct": 0.0,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154977,7 +1155281,8 @@ const TRACKER_DATA = [
           "cuota": 1.4,
           "prob": 64.6,
           "cuota_justa": 1.55,
-          "ev_pct": -9.6
+          "ev_pct": -9.6,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1154987,7 +1155292,8 @@ const TRACKER_DATA = [
           "cuota": 2.8,
           "prob": 35.4,
           "cuota_justa": 2.82,
-          "ev_pct": -0.8
+          "ev_pct": -0.8,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1154997,7 +1155303,8 @@ const TRACKER_DATA = [
           "cuota": 1.6,
           "prob": 57.4,
           "cuota_justa": 1.74,
-          "ev_pct": -8.1
+          "ev_pct": -8.1,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1155007,7 +1155314,8 @@ const TRACKER_DATA = [
           "cuota": 2.27,
           "prob": 42.6,
           "cuota_justa": 2.35,
-          "ev_pct": -3.3
+          "ev_pct": -3.3,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1155017,7 +1155325,8 @@ const TRACKER_DATA = [
           "cuota": 1.83,
           "prob": 50.2,
           "cuota_justa": 1.99,
-          "ev_pct": -8.2
+          "ev_pct": -8.2,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1155027,7 +1155336,8 @@ const TRACKER_DATA = [
           "cuota": 1.91,
           "prob": 49.8,
           "cuota_justa": 2.01,
-          "ev_pct": -4.8
+          "ev_pct": -4.8,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1155037,7 +1155347,8 @@ const TRACKER_DATA = [
           "cuota": 2.15,
           "prob": 43.0,
           "cuota_justa": 2.32,
-          "ev_pct": -7.5
+          "ev_pct": -7.5,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1155047,7 +1155358,8 @@ const TRACKER_DATA = [
           "cuota": 1.65,
           "prob": 57.0,
           "cuota_justa": 1.76,
-          "ev_pct": -6.0
+          "ev_pct": -6.0,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1155057,7 +1155369,8 @@ const TRACKER_DATA = [
           "cuota": 2.6,
           "prob": 36.3,
           "cuota_justa": 2.76,
-          "ev_pct": -5.7
+          "ev_pct": -5.7,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1155067,7 +1155380,8 @@ const TRACKER_DATA = [
           "cuota": 1.45,
           "prob": 63.7,
           "cuota_justa": 1.57,
-          "ev_pct": -7.6
+          "ev_pct": -7.6,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1155077,7 +1155391,8 @@ const TRACKER_DATA = [
           "cuota": 3.2,
           "prob": 30.1,
           "cuota_justa": 3.33,
-          "ev_pct": -3.8
+          "ev_pct": -3.8,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1155087,7 +1155402,8 @@ const TRACKER_DATA = [
           "cuota": 1.32,
           "prob": 69.9,
           "cuota_justa": 1.43,
-          "ev_pct": -7.7
+          "ev_pct": -7.7,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1155099,7 +1155415,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.72,
           "ev_pct": -14.5,
           "prob_estilo": 57.1,
-          "ev_estilo": -16.1
+          "ev_estilo": -16.1,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1155111,7 +1155428,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.39,
           "ev_pct": 6.8,
           "prob_estilo": 42.9,
-          "ev_estilo": 9.5
+          "ev_estilo": 9.5,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1155123,7 +1155441,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.92,
           "ev_pct": -13.9,
           "prob_estilo": 50.9,
-          "ev_estilo": -16.0
+          "ev_estilo": -16.0,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1155135,7 +1155454,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.09,
           "ev_pct": 2.8,
           "prob_estilo": 49.1,
-          "ev_estilo": 5.5
+          "ev_estilo": 5.5,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1155147,7 +1155467,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.16,
           "ev_pct": -14.5,
           "prob_estilo": 44.9,
-          "ev_estilo": -17.0
+          "ev_estilo": -17.0,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1155159,7 +1155480,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.86,
           "ev_pct": 2.1,
           "prob_estilo": 55.1,
-          "ev_estilo": 4.8
+          "ev_estilo": 4.8,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1155171,7 +1155493,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.47,
           "ev_pct": -14.2,
           "prob_estilo": 39.0,
-          "ev_estilo": -17.4
+          "ev_estilo": -17.4,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1155183,7 +1155506,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.68,
           "ev_pct": -0.6,
           "prob_estilo": 61.0,
-          "ev_estilo": 1.9
+          "ev_estilo": 1.9,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1155195,7 +1155519,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.86,
           "ev_pct": -14.3,
           "prob_estilo": 33.4,
-          "ev_estilo": -18.1
+          "ev_estilo": -18.1,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1155207,7 +1155532,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.54,
           "ev_pct": -1.2,
           "prob_estilo": 66.6,
-          "ev_estilo": 1.2
+          "ev_estilo": 1.2,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1155219,7 +1155545,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.91,
           "ev_pct": -18.0,
           "prob_estilo": 51.5,
-          "ev_estilo": -19.2
+          "ev_estilo": -19.2,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1155231,7 +1155558,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.09,
           "ev_pct": 9.8,
           "prob_estilo": 48.5,
-          "ev_estilo": 11.6
+          "ev_estilo": 11.6,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1155243,7 +1155571,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.27,
           "ev_pct": -18.5,
           "prob_estilo": 43.1,
-          "ev_estilo": -20.3
+          "ev_estilo": -20.3,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1155255,7 +1155584,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.79,
           "ev_pct": 5.2,
           "prob_estilo": 56.9,
-          "ev_estilo": 7.0
+          "ev_estilo": 7.0,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1155267,7 +1155597,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.75,
           "ev_pct": -18.3,
           "prob_estilo": 35.2,
-          "ev_estilo": -20.8
+          "ev_estilo": -20.8,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1155279,7 +1155610,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.57,
           "ev_pct": 1.9,
           "prob_estilo": 64.8,
-          "ev_estilo": 3.7
+          "ev_estilo": 3.7,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1155291,7 +1155623,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.64,
           "ev_pct": -8.4,
           "prob_estilo": 60.5,
-          "ev_estilo": -9.2
+          "ev_estilo": -9.2,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1155303,7 +1155636,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.57,
           "ev_pct": -2.6,
           "prob_estilo": 39.5,
-          "ev_estilo": -1.3
+          "ev_estilo": -1.3,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1155315,7 +1155649,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.91,
           "ev_pct": -8.4,
           "prob_estilo": 51.6,
-          "ev_estilo": -9.7
+          "ev_estilo": -9.7,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1155327,7 +1155662,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.1,
           "ev_pct": -4.7,
           "prob_estilo": 48.4,
-          "ev_estilo": -3.2
+          "ev_estilo": -3.2,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1155339,7 +1155675,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.28,
           "ev_pct": -7.1,
           "prob_estilo": 42.9,
-          "ev_estilo": -9.1
+          "ev_estilo": -9.1,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1155351,7 +1155688,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.78,
           "ev_pct": -6.2,
           "prob_estilo": 57.1,
-          "ev_estilo": -4.6
+          "ev_estilo": -4.6,
+          "acerto": true
         },
         {
           "estadistica": "pases",
@@ -1155361,7 +1155699,8 @@ const TRACKER_DATA = [
           "cuota": 1.87,
           "prob": 32.6,
           "cuota_justa": 3.07,
-          "ev_pct": -39.0
+          "ev_pct": -39.0,
+          "acerto": true
         },
         {
           "estadistica": "pases",
@@ -1155371,7 +1155710,8 @@ const TRACKER_DATA = [
           "cuota": 1.87,
           "prob": 9.2,
           "cuota_justa": 10.87,
-          "ev_pct": -82.8
+          "ev_pct": -82.8,
+          "acerto": false
         },
         {
           "estadistica": "pases",
@@ -1155381,7 +1155721,8 @@ const TRACKER_DATA = [
           "cuota": 1.87,
           "prob": 60.0,
           "cuota_justa": 1.67,
-          "ev_pct": 12.2
+          "ev_pct": 12.2,
+          "acerto": true
         },
         {
           "estadistica": "palo",
@@ -1155391,7 +1155732,8 @@ const TRACKER_DATA = [
           "cuota": 2.1,
           "prob": 48.3,
           "cuota_justa": 2.07,
-          "ev_pct": 1.3
+          "ev_pct": 1.3,
+          "acerto": false
         },
         {
           "estadistica": "palo",
@@ -1155401,7 +1155743,8 @@ const TRACKER_DATA = [
           "cuota": 1.7,
           "prob": 51.7,
           "cuota_justa": 1.93,
-          "ev_pct": -12.0
+          "ev_pct": -12.0,
+          "acerto": true
         },
         {
           "estadistica": "palo",
@@ -1155411,7 +1155754,8 @@ const TRACKER_DATA = [
           "cuota": 4.75,
           "prob": 14.2,
           "cuota_justa": 7.06,
-          "ev_pct": -32.7
+          "ev_pct": -32.7,
+          "acerto": false
         },
         {
           "estadistica": "palo",
@@ -1155421,7 +1155765,8 @@ const TRACKER_DATA = [
           "cuota": 1.1,
           "prob": 85.8,
           "cuota_justa": 1.17,
-          "ev_pct": -5.6
+          "ev_pct": -5.6,
+          "acerto": true
         }
       ],
       "estilo": {
@@ -1155460,6 +1155805,36 @@ const TRACKER_DATA = [
             "local": 1.0104,
             "visit": 0.9826
           }
+        }
+      },
+      "real": {
+        "faltas": {
+          "local": 13.0,
+          "visit": 4.0
+        },
+        "offsides": {
+          "local": 0.0,
+          "visit": 0.0
+        },
+        "saques_meta": {
+          "local": 6.0,
+          "visit": 2.0
+        },
+        "saques_banda": {
+          "local": 19.0,
+          "visit": 25.0
+        },
+        "tackles": {
+          "local": 12.0,
+          "visit": 9.0
+        },
+        "pases": {
+          "local": 291.0,
+          "visit": 714.0
+        },
+        "palo": {
+          "local": 0.0,
+          "visit": 0.0
         }
       }
     },
@@ -1156343,8 +1156718,8 @@ const TRACKER_DATA = [
           "cuota": 1.36,
           "prob": 75.4,
           "ev_pct": 2.5,
-          "estado": "PENDIENTE",
-          "pl": null,
+          "estado": "GANADA",
+          "pl": 0.36,
           "cuota_justa": 1.29,
           "cuota_segura": 1.35,
           "acierto_hist": 77.7,
@@ -1156358,8 +1156733,8 @@ const TRACKER_DATA = [
           "cuota": 1.87,
           "prob": 54.6,
           "ev_pct": 2.1,
-          "estado": "PENDIENTE",
-          "pl": null
+          "estado": "PERDIDA",
+          "pl": -1.0
         },
         {
           "tipo": "COMBO",
@@ -1156368,8 +1156743,8 @@ const TRACKER_DATA = [
           "cuota": 1.26,
           "prob": 76.0,
           "ev_pct": -4.3,
-          "estado": "PENDIENTE",
-          "pl": null,
+          "estado": "GANADA",
+          "pl": 0.26,
           "patas": [
             "over05_visit",
             "hcp2_visit"
@@ -1156390,12 +1156765,121 @@ const TRACKER_DATA = [
           "cuota": 3.9,
           "prob": 32.9,
           "ev_pct": 28.3,
-          "estado": "PENDIENTE",
-          "pl": null,
+          "estado": "PERDIDA",
+          "pl": -1.0,
           "lineas_pasan": 4,
           "cruzaron_ambos": true
         }
       ]
+    },
+    "stats_reales": null,
+    "stats_provisional": {
+      "local_S": 2,
+      "visit_S": 15,
+      "local_ST": 2,
+      "visit_ST": 6,
+      "local_C": 2,
+      "visit_C": 7
+    },
+    "snapshot_resultados": {
+      "victoria_local": false,
+      "empate": false,
+      "victoria_visit": true,
+      "do1x": false,
+      "dox2": true,
+      "over15": true,
+      "over25": true,
+      "under25": false,
+      "over35": true,
+      "under35": false,
+      "under45": false,
+      "btts": false,
+      "over05_local": false,
+      "over05_visit": true,
+      "hcp2_des": false,
+      "hcp3_des": false,
+      "corners65": true,
+      "corners75": true,
+      "local_remates_over7.5": false,
+      "local_remates_over8.5": false,
+      "local_remates_over9.5": false,
+      "local_remates_over10.5": false,
+      "local_remates_over11.5": false,
+      "local_remates_over12.5": false,
+      "local_remates_over13.5": false,
+      "local_remates_over14.5": false,
+      "local_remates_over15.5": false,
+      "local_remates_over16.5": false,
+      "local_remates_over17.5": false,
+      "local_remates_over18.5": false,
+      "local_remates_over19.5": false,
+      "local_remates_over20.5": false,
+      "local_remates_over21.5": false,
+      "local_remates_over22.5": false,
+      "local_remates_over23.5": false,
+      "local_remates_over24.5": false,
+      "local_remates_over25.5": false,
+      "local_remates_over26.5": false,
+      "local_remates_over27.5": false,
+      "local_remates_puerta_over1.5": true,
+      "local_remates_puerta_over2.5": false,
+      "local_remates_puerta_over3.5": false,
+      "local_remates_puerta_over4.5": false,
+      "local_remates_puerta_over5.5": false,
+      "local_remates_puerta_over6.5": false,
+      "local_remates_puerta_over7.5": false,
+      "local_remates_puerta_over8.5": false,
+      "local_remates_puerta_over9.5": false,
+      "local_remates_puerta_over10.5": false,
+      "local_corners_equipo_over2.5": false,
+      "local_corners_equipo_over3.5": false,
+      "local_corners_equipo_over4.5": false,
+      "local_corners_equipo_over5.5": false,
+      "local_corners_equipo_over6.5": false,
+      "local_corners_equipo_over7.5": false,
+      "local_corners_equipo_over8.5": false,
+      "local_corners_equipo_over9.5": false,
+      "local_corners_equipo_over10.5": false,
+      "visit_remates_over7.5": true,
+      "visit_remates_over8.5": true,
+      "visit_remates_over9.5": true,
+      "visit_remates_over10.5": true,
+      "visit_remates_over11.5": true,
+      "visit_remates_over12.5": true,
+      "visit_remates_over13.5": true,
+      "visit_remates_over14.5": true,
+      "visit_remates_over15.5": false,
+      "visit_remates_over16.5": false,
+      "visit_remates_over17.5": false,
+      "visit_remates_over18.5": false,
+      "visit_remates_over19.5": false,
+      "visit_remates_over20.5": false,
+      "visit_remates_over21.5": false,
+      "visit_remates_over22.5": false,
+      "visit_remates_over23.5": false,
+      "visit_remates_over24.5": false,
+      "visit_remates_over25.5": false,
+      "visit_remates_over26.5": false,
+      "visit_remates_over27.5": false,
+      "visit_remates_puerta_over1.5": true,
+      "visit_remates_puerta_over2.5": true,
+      "visit_remates_puerta_over3.5": true,
+      "visit_remates_puerta_over4.5": true,
+      "visit_remates_puerta_over5.5": true,
+      "visit_remates_puerta_over6.5": false,
+      "visit_remates_puerta_over7.5": false,
+      "visit_remates_puerta_over8.5": false,
+      "visit_remates_puerta_over9.5": false,
+      "visit_remates_puerta_over10.5": false,
+      "visit_corners_equipo_over2.5": true,
+      "visit_corners_equipo_over3.5": true,
+      "visit_corners_equipo_over4.5": true,
+      "visit_corners_equipo_over5.5": true,
+      "visit_corners_equipo_over6.5": true,
+      "visit_corners_equipo_over7.5": false,
+      "visit_corners_equipo_over8.5": false,
+      "visit_corners_equipo_over9.5": false,
+      "visit_corners_equipo_over10.5": false
     }
   },
   {
@@ -1156422,7 +1156906,7 @@ const TRACKER_DATA = [
       "visit": 3
     },
     "notas": "",
-    "resultado_partido": null,
+    "resultado_partido": "1-1",
     "goles_esperados": "2.97",
     "apuestas": [
       {
@@ -1156433,8 +1156917,8 @@ const TRACKER_DATA = [
         "cuota": 1.26,
         "prob": 80.7,
         "ev_pct": 1.7,
-        "estado": "PENDIENTE",
-        "pl": null
+        "estado": "GANADA",
+        "pl": 0.26
       },
       {
         "tipo": "PICK",
@@ -1156444,8 +1156928,8 @@ const TRACKER_DATA = [
         "cuota": 1.33,
         "prob": 78.2,
         "ev_pct": 4.0,
-        "estado": "PENDIENTE",
-        "pl": null
+        "estado": "GANADA",
+        "pl": 0.33
       },
       {
         "tipo": "COMBO",
@@ -1156454,8 +1156938,8 @@ const TRACKER_DATA = [
         "cuota": 1.38,
         "prob": 72.0,
         "ev_pct": -0.7,
-        "estado": "PENDIENTE",
-        "pl": null,
+        "estado": "GANADA",
+        "pl": 0.38,
         "patas": [
           "over15",
           "hcp3_local"
@@ -1156476,8 +1156960,8 @@ const TRACKER_DATA = [
         "cuota": 3.95,
         "prob": 34.7,
         "ev_pct": 37.1,
-        "estado": "PENDIENTE",
-        "pl": null,
+        "estado": "PERDIDA",
+        "pl": -1.0,
         "lineas_pasan": 5,
         "cruzaron_ambos": false
       }
@@ -1156490,7 +1156974,8 @@ const TRACKER_DATA = [
         "cuota": 3.35,
         "prob": 35.9,
         "ev_pct": 20.3,
-        "regla_1x2_no_pick": true
+        "regla_1x2_no_pick": true,
+        "acerto": false
       },
       {
         "mercado": "empate",
@@ -1156498,7 +1156983,8 @@ const TRACKER_DATA = [
         "etiqueta": "Empate",
         "cuota": 3.35,
         "prob": 27.1,
-        "ev_pct": -9.2
+        "ev_pct": -9.2,
+        "acerto": true
       },
       {
         "mercado": "victoria_visit",
@@ -1156506,7 +1156992,8 @@ const TRACKER_DATA = [
         "etiqueta": "Victoria Brighton",
         "cuota": 2.22,
         "prob": 39.5,
-        "ev_pct": -12.3
+        "ev_pct": -12.3,
+        "acerto": false
       },
       {
         "mercado": "do1x",
@@ -1156515,7 +1157002,8 @@ const TRACKER_DATA = [
         "cuota": 1.7,
         "prob": 60.5,
         "ev_pct": 2.8,
-        "regla_no_elegible": true
+        "regla_no_elegible": true,
+        "acerto": true
       },
       {
         "mercado": "dox2",
@@ -1156527,7 +1157015,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.64,
         "cuota_segura": 1.87,
         "acierto_hist": 61.1,
-        "n_hist": 167
+        "n_hist": 167,
+        "acerto": true
       },
       {
         "mercado": "over25",
@@ -1156540,7 +1157029,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.82,
         "cuota_segura": 2.0,
         "acierto_hist": 55.1,
-        "n_hist": 354
+        "n_hist": 354,
+        "acerto": false
       },
       {
         "mercado": "under25",
@@ -1156548,7 +1157038,8 @@ const TRACKER_DATA = [
         "etiqueta": "Under 2.5",
         "cuota": 2.05,
         "prob": 42.6,
-        "ev_pct": -12.7
+        "ev_pct": -12.7,
+        "acerto": true
       },
       {
         "mercado": "over35",
@@ -1156556,7 +1157047,8 @@ const TRACKER_DATA = [
         "etiqueta": "Over 3.5",
         "cuota": 2.82,
         "prob": 34.5,
-        "ev_pct": -2.7
+        "ev_pct": -2.7,
+        "acerto": false
       },
       {
         "mercado": "under35",
@@ -1156568,7 +1157060,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.51,
         "cuota_segura": 1.64,
         "acierto_hist": 66.3,
-        "n_hist": 341
+        "n_hist": 341,
+        "acerto": true
       },
       {
         "mercado": "under45",
@@ -1156576,7 +1157069,8 @@ const TRACKER_DATA = [
         "etiqueta": "Under 4.5",
         "cuota": 1.17,
         "prob": 82.1,
-        "ev_pct": -3.9
+        "ev_pct": -3.9,
+        "acerto": true
       },
       {
         "mercado": "btts",
@@ -1156588,7 +1157082,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.6,
         "cuota_segura": 1.76,
         "acierto_hist": 62.7,
-        "n_hist": 260
+        "n_hist": 260,
+        "acerto": true
       },
       {
         "mercado": "over05_visit",
@@ -1156600,7 +1157095,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.29,
         "cuota_segura": 1.39,
         "acierto_hist": 77.7,
-        "n_hist": 233
+        "n_hist": 233,
+        "acerto": true
       },
       {
         "mercado": "hcp2_des",
@@ -1156608,7 +1157104,8 @@ const TRACKER_DATA = [
         "etiqueta": "HCP +2 Tottenham",
         "cuota": 1.23,
         "prob": 80.6,
-        "ev_pct": -0.9
+        "ev_pct": -0.9,
+        "acerto": true
       },
       {
         "mercado": "hcp3_des",
@@ -1156616,7 +1157113,8 @@ const TRACKER_DATA = [
         "etiqueta": "HCP +3 Tottenham",
         "cuota": 1.07,
         "prob": 92.4,
-        "ev_pct": -1.1
+        "ev_pct": -1.1,
+        "acerto": true
       },
       {
         "mercado": "corners65",
@@ -1156624,7 +1157122,8 @@ const TRACKER_DATA = [
         "etiqueta": "Over 6.5 corners",
         "cuota": 1.12,
         "prob": 85.6,
-        "ev_pct": -4.1
+        "ev_pct": -4.1,
+        "acerto": true
       },
       {
         "mercado": "corners75",
@@ -1156632,7 +1157131,8 @@ const TRACKER_DATA = [
         "etiqueta": "Over 7.5 corners",
         "cuota": 1.24,
         "prob": 75.8,
-        "ev_pct": -6.0
+        "ev_pct": -6.0,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo",
@@ -1156645,7 +1157145,8 @@ const TRACKER_DATA = [
         "prob_ml": 68.1,
         "ev_ml": -16.2,
         "prob_m3": 70.4,
-        "ev_m3": -13.4
+        "ev_m3": -13.4,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo",
@@ -1156662,7 +1157163,8 @@ const TRACKER_DATA = [
         "prob_ml": 52.7,
         "ev_ml": -20.9,
         "prob_m3": 55.4,
-        "ev_m3": -16.9
+        "ev_m3": -16.9,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo",
@@ -1156675,7 +1157177,8 @@ const TRACKER_DATA = [
         "prob_ml": 38.3,
         "ev_ml": -22.6,
         "prob_m3": 41.0,
-        "ev_m3": -17.1
+        "ev_m3": -17.1,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo",
@@ -1156688,7 +1157191,8 @@ const TRACKER_DATA = [
         "prob_ml": 26.3,
         "ev_ml": -24.6,
         "prob_m3": 28.7,
-        "ev_m3": -17.5
+        "ev_m3": -17.5,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo",
@@ -1156701,7 +1157205,8 @@ const TRACKER_DATA = [
         "prob_ml": 17.1,
         "ev_ml": -26.3,
         "prob_m3": 19.1,
-        "ev_m3": -17.7
+        "ev_m3": -17.7,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta",
@@ -1156714,7 +1157219,8 @@ const TRACKER_DATA = [
         "prob_ml": 82.0,
         "ev_ml": -4.1,
         "prob_m3": 83.0,
-        "ev_m3": -2.9
+        "ev_m3": -2.9,
+        "acerto": true
       },
       {
         "mercado": "local_remates_puerta",
@@ -1156731,7 +1157237,8 @@ const TRACKER_DATA = [
         "prob_ml": 65.7,
         "ev_ml": -6.8,
         "prob_m3": 67.2,
-        "ev_m3": -4.5
+        "ev_m3": -4.5,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta",
@@ -1156748,7 +1157255,8 @@ const TRACKER_DATA = [
         "prob_ml": 47.7,
         "ev_ml": -8.0,
         "prob_m3": 49.5,
-        "ev_m3": -4.5
+        "ev_m3": -4.5,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta",
@@ -1156761,7 +1157269,8 @@ const TRACKER_DATA = [
         "prob_ml": 31.4,
         "ev_ml": -11.4,
         "prob_m3": 33.1,
-        "ev_m3": -6.7
+        "ev_m3": -6.7,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta",
@@ -1156774,7 +1157283,8 @@ const TRACKER_DATA = [
         "prob_ml": 18.9,
         "ev_ml": -16.9,
         "prob_m3": 20.2,
-        "ev_m3": -11.0
+        "ev_m3": -11.0,
+        "acerto": false
       },
       {
         "mercado": "local_remates",
@@ -1156787,7 +1157297,8 @@ const TRACKER_DATA = [
         "prob_ml": 69.5,
         "ev_ml": -15.2,
         "prob_m3": 75.8,
-        "ev_m3": -7.5
+        "ev_m3": -7.5,
+        "acerto": true
       },
       {
         "mercado": "local_remates",
@@ -1156800,7 +1157311,8 @@ const TRACKER_DATA = [
         "prob_ml": 61.0,
         "ev_ml": -16.4,
         "prob_m3": 68.1,
-        "ev_m3": -6.6
+        "ev_m3": -6.6,
+        "acerto": false
       },
       {
         "mercado": "local_remates",
@@ -1156813,7 +1157325,8 @@ const TRACKER_DATA = [
         "prob_ml": 52.2,
         "ev_ml": -16.4,
         "prob_m3": 60.0,
-        "ev_m3": -4.1
+        "ev_m3": -4.1,
+        "acerto": false
       },
       {
         "mercado": "local_remates",
@@ -1156826,7 +1157339,8 @@ const TRACKER_DATA = [
         "prob_ml": 43.7,
         "ev_ml": -17.0,
         "prob_m3": 51.6,
-        "ev_m3": -1.9
+        "ev_m3": -1.9,
+        "acerto": false
       },
       {
         "mercado": "local_remates",
@@ -1156839,7 +1157353,8 @@ const TRACKER_DATA = [
         "prob_ml": 35.7,
         "ev_ml": -15.4,
         "prob_m3": 43.5,
-        "ev_m3": 3.2
+        "ev_m3": 3.2,
+        "acerto": false
       },
       {
         "mercado": "local_remates",
@@ -1156852,7 +1157367,8 @@ const TRACKER_DATA = [
         "prob_ml": 28.5,
         "ev_ml": -14.4,
         "prob_m3": 35.9,
-        "ev_m3": 7.8
+        "ev_m3": 7.8,
+        "acerto": false
       },
       {
         "mercado": "local_remates",
@@ -1156866,7 +1157382,8 @@ const TRACKER_DATA = [
         "ev_ml": -11.9,
         "prob_m3": 29.0,
         "ev_m3": 14.7,
-        "es_remate": true
+        "es_remate": true,
+        "acerto": false
       },
       {
         "mercado": "visit_corners_equipo",
@@ -1156879,7 +1157396,8 @@ const TRACKER_DATA = [
         "prob_ml": 81.9,
         "ev_ml": -2.6,
         "prob_m3": 82.3,
-        "ev_m3": -2.1
+        "ev_m3": -2.1,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo",
@@ -1156896,7 +1157414,8 @@ const TRACKER_DATA = [
         "prob_ml": 67.6,
         "ev_ml": -0.6,
         "prob_m3": 68.2,
-        "ev_m3": 0.2
+        "ev_m3": 0.2,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo",
@@ -1156909,7 +1157428,8 @@ const TRACKER_DATA = [
         "prob_ml": 52.1,
         "ev_ml": 4.3,
         "prob_m3": 52.8,
-        "ev_m3": 5.6
+        "ev_m3": 5.6,
+        "acerto": false
       },
       {
         "mercado": "visit_corners_equipo",
@@ -1156922,7 +1157442,8 @@ const TRACKER_DATA = [
         "prob_ml": 37.7,
         "ev_ml": 9.4,
         "prob_m3": 38.4,
-        "ev_m3": 11.4
+        "ev_m3": 11.4,
+        "acerto": false
       },
       {
         "mercado": "visit_corners_equipo",
@@ -1156935,7 +1157456,8 @@ const TRACKER_DATA = [
         "prob_ml": 25.8,
         "ev_ml": 18.5,
         "prob_m3": 26.4,
-        "ev_m3": 21.3
+        "ev_m3": 21.3,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_puerta",
@@ -1156948,7 +1157470,8 @@ const TRACKER_DATA = [
         "prob_ml": 82.4,
         "ev_ml": -4.4,
         "prob_m3": 84.3,
-        "ev_m3": -2.2
+        "ev_m3": -2.2,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta",
@@ -1156961,7 +1157484,8 @@ const TRACKER_DATA = [
         "prob_ml": 66.3,
         "ev_ml": -5.9,
         "prob_m3": 69.2,
-        "ev_m3": -1.8
+        "ev_m3": -1.8,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta",
@@ -1156974,7 +1157498,8 @@ const TRACKER_DATA = [
         "prob_ml": 48.4,
         "ev_ml": -7.6,
         "prob_m3": 51.7,
-        "ev_m3": -1.2
+        "ev_m3": -1.2,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta",
@@ -1156987,7 +1157512,8 @@ const TRACKER_DATA = [
         "prob_ml": 32.1,
         "ev_ml": -10.3,
         "prob_m3": 35.2,
-        "ev_m3": -1.4
+        "ev_m3": -1.4,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_puerta",
@@ -1157000,7 +1157526,8 @@ const TRACKER_DATA = [
         "prob_ml": 19.4,
         "ev_ml": -15.7,
         "prob_m3": 22.0,
-        "ev_m3": -4.5
+        "ev_m3": -4.5,
+        "acerto": false
       },
       {
         "mercado": "visit_remates",
@@ -1157013,7 +1157540,8 @@ const TRACKER_DATA = [
         "prob_ml": 60.4,
         "ev_ml": -27.0,
         "prob_m3": 67.0,
-        "ev_m3": -18.9
+        "ev_m3": -18.9,
+        "acerto": true
       },
       {
         "mercado": "visit_remates",
@@ -1157026,7 +1157554,8 @@ const TRACKER_DATA = [
         "prob_ml": 51.6,
         "ev_ml": -30.9,
         "prob_m3": 58.7,
-        "ev_m3": -21.3
+        "ev_m3": -21.3,
+        "acerto": true
       },
       {
         "mercado": "visit_remates",
@@ -1157039,7 +1157568,8 @@ const TRACKER_DATA = [
         "prob_ml": 43.0,
         "ev_ml": -34.2,
         "prob_m3": 50.3,
-        "ev_m3": -23.0
+        "ev_m3": -23.0,
+        "acerto": true
       },
       {
         "mercado": "visit_remates",
@@ -1157052,7 +1157582,8 @@ const TRACKER_DATA = [
         "prob_ml": 35.1,
         "ev_ml": -36.2,
         "prob_m3": 42.2,
-        "ev_m3": -23.1
+        "ev_m3": -23.1,
+        "acerto": true
       },
       {
         "mercado": "visit_remates",
@@ -1157065,7 +1157596,8 @@ const TRACKER_DATA = [
         "prob_ml": 27.9,
         "ev_ml": -38.0,
         "prob_m3": 34.7,
-        "ev_m3": -23.0
+        "ev_m3": -23.0,
+        "acerto": false
       },
       {
         "mercado": "visit_remates",
@@ -1157078,7 +1157610,8 @@ const TRACKER_DATA = [
         "prob_ml": 21.8,
         "ev_ml": -39.0,
         "prob_m3": 27.9,
-        "ev_m3": -21.9
+        "ev_m3": -21.9,
+        "acerto": false
       },
       {
         "mercado": "visit_remates",
@@ -1157091,7 +1157624,8 @@ const TRACKER_DATA = [
         "prob_ml": 16.6,
         "ev_ml": -41.0,
         "prob_m3": 22.0,
-        "ev_m3": -22.0
+        "ev_m3": -22.0,
+        "acerto": false
       },
       {
         "mercado": "over15+under45",
@@ -1157109,7 +1157643,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.59,
         "cuota_segura": 1.64,
         "acierto_hist": 62.9,
-        "n_hist": 3128
+        "n_hist": 3128,
+        "acerto": true
       },
       {
         "mercado": "over15+over05_local",
@@ -1157127,7 +1157662,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.46,
         "cuota_segura": 1.54,
         "acierto_hist": 68.5,
-        "n_hist": 835
+        "n_hist": 835,
+        "acerto": true
       },
       {
         "mercado": "over15+dox2",
@@ -1157145,7 +1157681,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.8,
         "cuota_segura": 2.0,
         "acierto_hist": 55.4,
-        "n_hist": 415
+        "n_hist": 415,
+        "acerto": true
       },
       {
         "mercado": "over15+hcp2_visit",
@@ -1157163,7 +1157700,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.58,
         "cuota_segura": 1.79,
         "acierto_hist": 63.1,
-        "n_hist": 179
+        "n_hist": 179,
+        "acerto": true
       },
       {
         "mercado": "over25+over05_local",
@@ -1157181,7 +1157719,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.95,
         "cuota_segura": 2.1,
         "acierto_hist": 51.4,
-        "n_hist": 802
+        "n_hist": 802,
+        "acerto": false
       },
       {
         "mercado": "over25+over05_visit",
@@ -1157199,7 +1157738,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.82,
         "cuota_segura": 2.05,
         "acierto_hist": 54.9,
-        "n_hist": 253
+        "n_hist": 253,
+        "acerto": false
       },
       {
         "mercado": "dox2+under45",
@@ -1157217,7 +1157757,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.91,
         "cuota_segura": 2.08,
         "acierto_hist": 52.5,
-        "n_hist": 632
+        "n_hist": 632,
+        "acerto": true
       },
       {
         "mercado": "dox2+hcp3_local",
@@ -1157235,7 +1157776,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.72,
         "cuota_segura": 1.91,
         "acierto_hist": 58.1,
-        "n_hist": 296
+        "n_hist": 296,
+        "acerto": true
       },
       {
         "mercado": "dox2+over05_visit",
@@ -1157253,7 +1157795,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.76,
         "cuota_segura": 2.04,
         "acierto_hist": 57.0,
-        "n_hist": 151
+        "n_hist": 151,
+        "acerto": true
       },
       {
         "mercado": "over05_visit+hcp2_local",
@@ -1157271,7 +1157814,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.68,
         "cuota_segura": 1.8,
         "acierto_hist": 59.6,
-        "n_hist": 582
+        "n_hist": 582,
+        "acerto": true
       },
       {
         "mercado": "over05_visit+visit_remates_puerta_over3.5",
@@ -1157289,7 +1157833,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.74,
         "cuota_segura": 1.97,
         "acierto_hist": 57.6,
-        "n_hist": 210
+        "n_hist": 210,
+        "acerto": true
       },
       {
         "mercado": "over05_local+hcp2_visit",
@@ -1157307,7 +1157852,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.75,
         "cuota_segura": 1.89,
         "acierto_hist": 57.2,
-        "n_hist": 512
+        "n_hist": 512,
+        "acerto": true
       },
       {
         "mercado": "btts+local_remates_puerta_over2.5",
@@ -1157325,7 +1157871,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.77,
         "cuota_segura": 1.94,
         "acierto_hist": 56.6,
-        "n_hist": 362
+        "n_hist": 362,
+        "acerto": true
       },
       {
         "mercado": "btts+hcp2_local",
@@ -1157343,7 +1157890,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.85,
         "cuota_segura": 2.05,
         "acierto_hist": 54.1,
-        "n_hist": 338
+        "n_hist": 338,
+        "acerto": true
       },
       {
         "mercado": "btts+hcp2_visit",
@@ -1157361,7 +1157909,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.93,
         "cuota_segura": 2.2,
         "acierto_hist": 51.9,
-        "n_hist": 231
+        "n_hist": 231,
+        "acerto": true
       },
       {
         "mercado": "under45+over05_visit",
@@ -1157379,7 +1157928,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.56,
         "cuota_segura": 1.7,
         "acierto_hist": 64.2,
-        "n_hist": 327
+        "n_hist": 327,
+        "acerto": true
       },
       {
         "mercado": "under45+over05_local",
@@ -1157397,7 +1157947,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.71,
         "cuota_segura": 1.91,
         "acierto_hist": 58.4,
-        "n_hist": 269
+        "n_hist": 269,
+        "acerto": true
       },
       {
         "mercado": "under45+hcp2_visit",
@@ -1157415,7 +1157966,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.49,
         "cuota_segura": 1.64,
         "acierto_hist": 67.1,
-        "n_hist": 246
+        "n_hist": 246,
+        "acerto": true
       },
       {
         "mercado": "under35+hcp2_visit",
@@ -1157433,7 +1157985,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.66,
         "cuota_segura": 1.84,
         "acierto_hist": 60.3,
-        "n_hist": 267
+        "n_hist": 267,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over3.5+local_remates_over11.5",
@@ -1157451,7 +1158004,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.55,
         "cuota_segura": 1.74,
         "acierto_hist": 64.4,
-        "n_hist": 191
+        "n_hist": 191,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta_over2.5+over05_local",
@@ -1157469,7 +1158023,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.37,
         "cuota_segura": 1.49,
         "acierto_hist": 73.0,
-        "n_hist": 230
+        "n_hist": 230,
+        "acerto": true
       },
       {
         "mercado": "local_remates_puerta_over3.5+over05_local",
@@ -1157487,7 +1158042,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.65,
         "cuota_segura": 1.85,
         "acierto_hist": 60.4,
-        "n_hist": 225
+        "n_hist": 225,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta_over3.5+over15",
@@ -1157505,7 +1158061,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.61,
         "cuota_segura": 1.82,
         "acierto_hist": 62.1,
-        "n_hist": 190
+        "n_hist": 190,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo_over2.5+local_remates_over12.5",
@@ -1157523,7 +1158080,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.76,
         "cuota_segura": 2.04,
         "acierto_hist": 56.8,
-        "n_hist": 155
+        "n_hist": 155,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo_over2.5+local_remates_over11.5",
@@ -1157541,7 +1158099,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.5,
         "cuota_segura": 1.7,
         "acierto_hist": 66.5,
-        "n_hist": 155
+        "n_hist": 155,
+        "acerto": false
       },
       {
         "mercado": "do1x+under45",
@@ -1157559,7 +1158118,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.83,
         "cuota_segura": 2.1,
         "acierto_hist": 54.7,
-        "n_hist": 192
+        "n_hist": 192,
+        "acerto": true
       },
       {
         "mercado": "do1x+over05_local",
@@ -1157577,7 +1158137,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.69,
         "cuota_segura": 1.93,
         "acierto_hist": 59.3,
-        "n_hist": 172
+        "n_hist": 172,
+        "acerto": true
       },
       {
         "mercado": "hcp2_local+local_remates_puerta_over3.5",
@@ -1157595,7 +1158156,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.71,
         "cuota_segura": 1.97,
         "acierto_hist": 58.6,
-        "n_hist": 157
+        "n_hist": 157,
+        "acerto": false
       },
       {
         "mercado": "local_remates_over12.5+local_remates_puerta_over3.5",
@@ -1157613,7 +1158175,8 @@ const TRACKER_DATA = [
         "cuota_justa": 1.97,
         "cuota_segura": 2.33,
         "acierto_hist": 50.6,
-        "n_hist": 154
+        "n_hist": 154,
+        "acerto": false
       }
     ],
     "mercados_snapshot": {
@@ -1157765,7 +1158328,8 @@ const TRACKER_DATA = [
         "hist": 61.1,
         "n": 167,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "over25",
@@ -1157776,7 +1158340,8 @@ const TRACKER_DATA = [
         "hist": 55.1,
         "n": 354,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "under35",
@@ -1157787,7 +1158352,8 @@ const TRACKER_DATA = [
         "hist": 66.3,
         "n": 341,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "btts",
@@ -1157798,7 +1158364,8 @@ const TRACKER_DATA = [
         "hist": 62.7,
         "n": 260,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "over05_visit",
@@ -1157809,7 +1158376,8 @@ const TRACKER_DATA = [
         "hist": 77.7,
         "n": 233,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over4.5",
@@ -1157820,7 +1158388,8 @@ const TRACKER_DATA = [
         "hist": 59.1,
         "n": 286,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta_over3.5",
@@ -1157831,7 +1158400,8 @@ const TRACKER_DATA = [
         "hist": 65.7,
         "n": 236,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta_over4.5",
@@ -1157842,7 +1158412,8 @@ const TRACKER_DATA = [
         "hist": 51.9,
         "n": 183,
         "cruza": true,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "visit_corners_equipo_over3.5",
@@ -1157853,7 +1158424,8 @@ const TRACKER_DATA = [
         "hist": 60.9,
         "n": 225,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "over15+under45",
@@ -1157864,7 +1158436,8 @@ const TRACKER_DATA = [
         "hist": 62.9,
         "n": 3128,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "over15+over05_local",
@@ -1157875,7 +1158448,8 @@ const TRACKER_DATA = [
         "hist": 68.5,
         "n": 835,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "over15+dox2",
@@ -1157886,7 +1158460,8 @@ const TRACKER_DATA = [
         "hist": 55.4,
         "n": 415,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "over15+hcp3_local",
@@ -1157897,7 +1158472,8 @@ const TRACKER_DATA = [
         "hist": 74.0,
         "n": 335,
         "cruza": true,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "over15+hcp2_visit",
@@ -1157908,7 +1158484,8 @@ const TRACKER_DATA = [
         "hist": 63.1,
         "n": 179,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "over25+over05_local",
@@ -1157919,7 +1158496,8 @@ const TRACKER_DATA = [
         "hist": 51.4,
         "n": 802,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "over25+over05_visit",
@@ -1157930,7 +1158508,8 @@ const TRACKER_DATA = [
         "hist": 54.9,
         "n": 253,
         "cruza": true,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "dox2+under45",
@@ -1157941,7 +1158520,8 @@ const TRACKER_DATA = [
         "hist": 52.5,
         "n": 632,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "dox2+hcp3_local",
@@ -1157952,7 +1158532,8 @@ const TRACKER_DATA = [
         "hist": 58.1,
         "n": 296,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "dox2+over05_visit",
@@ -1157963,7 +1158544,8 @@ const TRACKER_DATA = [
         "hist": 57.0,
         "n": 151,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "over05_visit+hcp2_local",
@@ -1157974,7 +1158556,8 @@ const TRACKER_DATA = [
         "hist": 59.6,
         "n": 582,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "over05_visit+visit_remates_puerta_over3.5",
@@ -1157985,7 +1158568,8 @@ const TRACKER_DATA = [
         "hist": 57.6,
         "n": 210,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "over05_local+hcp2_visit",
@@ -1157996,7 +1158580,8 @@ const TRACKER_DATA = [
         "hist": 57.2,
         "n": 512,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "btts+local_remates_puerta_over2.5",
@@ -1158007,7 +1158592,8 @@ const TRACKER_DATA = [
         "hist": 56.6,
         "n": 362,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "btts+hcp2_local",
@@ -1158018,7 +1158604,8 @@ const TRACKER_DATA = [
         "hist": 54.1,
         "n": 338,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "btts+hcp2_visit",
@@ -1158029,7 +1158616,8 @@ const TRACKER_DATA = [
         "hist": 51.9,
         "n": 231,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "under45+over05_visit",
@@ -1158040,7 +1158628,8 @@ const TRACKER_DATA = [
         "hist": 64.2,
         "n": 327,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "under45+over05_local",
@@ -1158051,7 +1158640,8 @@ const TRACKER_DATA = [
         "hist": 58.4,
         "n": 269,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "under45+hcp2_visit",
@@ -1158062,7 +1158652,8 @@ const TRACKER_DATA = [
         "hist": 67.1,
         "n": 246,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "under35+hcp2_visit",
@@ -1158073,7 +1158664,8 @@ const TRACKER_DATA = [
         "hist": 60.3,
         "n": 267,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over3.5+local_remates_over11.5",
@@ -1158084,7 +1158676,8 @@ const TRACKER_DATA = [
         "hist": 64.4,
         "n": 191,
         "cruza": true,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta_over2.5+over05_local",
@@ -1158095,7 +1158688,8 @@ const TRACKER_DATA = [
         "hist": 73.0,
         "n": 230,
         "cruza": true,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "local_remates_puerta_over3.5+over05_local",
@@ -1158106,7 +1158700,8 @@ const TRACKER_DATA = [
         "hist": 60.4,
         "n": 225,
         "cruza": true,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta_over3.5+over15",
@@ -1158117,7 +1158712,8 @@ const TRACKER_DATA = [
         "hist": 62.1,
         "n": 190,
         "cruza": true,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo_over2.5+local_remates_over12.5",
@@ -1158128,7 +1158724,8 @@ const TRACKER_DATA = [
         "hist": 56.8,
         "n": 155,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo_over2.5+local_remates_over11.5",
@@ -1158139,7 +1158736,8 @@ const TRACKER_DATA = [
         "hist": 66.5,
         "n": 155,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "do1x+under45",
@@ -1158150,7 +1158748,8 @@ const TRACKER_DATA = [
         "hist": 54.7,
         "n": 192,
         "cruza": true,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "do1x+over05_local",
@@ -1158161,7 +1158760,8 @@ const TRACKER_DATA = [
         "hist": 59.3,
         "n": 172,
         "cruza": true,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": true
       },
       {
         "mercado": "hcp2_local+local_remates_puerta_over3.5",
@@ -1158172,7 +1158772,8 @@ const TRACKER_DATA = [
         "hist": 58.6,
         "n": 157,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       },
       {
         "mercado": "local_remates_over12.5+local_remates_puerta_over3.5",
@@ -1158183,7 +1158784,8 @@ const TRACKER_DATA = [
         "hist": 50.6,
         "n": 154,
         "cruza": false,
-        "cruza_segura": false
+        "cruza_segura": false,
+        "acerto": false
       }
     ],
     "validadas": [
@@ -1158196,7 +1158798,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.64,
         "acierto_hist": 62.9,
         "n_hist": 3128,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "over15+over05_local",
@@ -1158207,7 +1158810,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.54,
         "acierto_hist": 68.5,
         "n_hist": 835,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "over25+over05_local",
@@ -1158218,7 +1158822,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.1,
         "acierto_hist": 51.4,
         "n_hist": 802,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "dox2+under45",
@@ -1158229,7 +1158834,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.08,
         "acierto_hist": 52.5,
         "n_hist": 632,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "over05_visit+hcp2_local",
@@ -1158240,7 +1158846,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.8,
         "acierto_hist": 59.6,
         "n_hist": 582,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "over05_local+hcp2_visit",
@@ -1158251,7 +1158858,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.89,
         "acierto_hist": 57.2,
         "n_hist": 512,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "over15+dox2",
@@ -1158262,7 +1158870,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.0,
         "acierto_hist": 55.4,
         "n_hist": 415,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "btts+local_remates_puerta_over2.5",
@@ -1158273,7 +1158882,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.94,
         "acierto_hist": 56.6,
         "n_hist": 362,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "over25",
@@ -1158284,7 +1158894,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.0,
         "acierto_hist": 55.1,
         "n_hist": 354,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "under35",
@@ -1158295,7 +1158906,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.64,
         "acierto_hist": 66.3,
         "n_hist": 341,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "btts+hcp2_local",
@@ -1158306,7 +1158918,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.05,
         "acierto_hist": 54.1,
         "n_hist": 338,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "over15+hcp3_local",
@@ -1158317,7 +1158930,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.45,
         "acierto_hist": 74.0,
         "n_hist": 335,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "under45+over05_visit",
@@ -1158328,7 +1158942,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.7,
         "acierto_hist": 64.2,
         "n_hist": 327,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "dox2+hcp3_local",
@@ -1158339,7 +1158954,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.91,
         "acierto_hist": 58.1,
         "n_hist": 296,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over4.5",
@@ -1158350,7 +1158966,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.88,
         "acierto_hist": 59.1,
         "n_hist": 286,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over15+hcp3_visit",
@@ -1158361,7 +1158978,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.56,
         "acierto_hist": 69.6,
         "n_hist": 283,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "under45+over05_local",
@@ -1158372,7 +1158990,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.91,
         "acierto_hist": 58.4,
         "n_hist": 269,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "under35+hcp2_visit",
@@ -1158383,7 +1159002,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.84,
         "acierto_hist": 60.3,
         "n_hist": 267,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "btts",
@@ -1158394,7 +1159014,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.76,
         "acierto_hist": 62.7,
         "n_hist": 260,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over3.5+local_remates_over9.5",
@@ -1158405,7 +1159026,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.51,
         "acierto_hist": 72.1,
         "n_hist": 258,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": false
       },
       {
         "mercado": "over05_local+hcp3_visit",
@@ -1158416,7 +1159038,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.49,
         "acierto_hist": 72.9,
         "n_hist": 255,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "over25+over05_visit",
@@ -1158427,7 +1159050,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.05,
         "acierto_hist": 54.9,
         "n_hist": 253,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "under45+hcp2_visit",
@@ -1158438,7 +1159062,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.64,
         "acierto_hist": 67.1,
         "n_hist": 246,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_remates_puerta_over3.5",
@@ -1158449,7 +1159074,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.68,
         "acierto_hist": 65.7,
         "n_hist": 236,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over05_visit",
@@ -1158460,7 +1159086,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.39,
         "acierto_hist": 77.7,
         "n_hist": 233,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "btts+hcp2_visit",
@@ -1158471,7 +1159098,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.2,
         "acierto_hist": 51.9,
         "n_hist": 231,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_remates_puerta_over2.5+over05_local",
@@ -1158482,7 +1159110,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.49,
         "acierto_hist": 73.0,
         "n_hist": 230,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over3.5",
@@ -1158493,7 +1159122,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.84,
         "acierto_hist": 60.9,
         "n_hist": 225,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_remates_puerta_over3.5+over05_local",
@@ -1158504,7 +1159134,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.85,
         "acierto_hist": 60.4,
         "n_hist": 225,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over05_visit+visit_remates_puerta_over3.5",
@@ -1158515,7 +1159146,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.97,
         "acierto_hist": 57.6,
         "n_hist": 210,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over4.5+local_remates_over9.5",
@@ -1158526,7 +1159158,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.08,
         "acierto_hist": 54.8,
         "n_hist": 210,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo_over2.5+local_remates_over9.5",
@@ -1158537,7 +1159170,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.46,
         "acierto_hist": 74.9,
         "n_hist": 207,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "do1x+under45",
@@ -1158548,7 +1159182,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.1,
         "acierto_hist": 54.7,
         "n_hist": 192,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over3.5+local_remates_over11.5",
@@ -1158559,7 +1159194,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.74,
         "acierto_hist": 64.4,
         "n_hist": 191,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "local_remates_puerta_over3.5+over15",
@@ -1158570,7 +1159206,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.82,
         "acierto_hist": 62.1,
         "n_hist": 190,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "do1x+hcp3_visit",
@@ -1158581,7 +1159218,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.22,
         "acierto_hist": 52.1,
         "n_hist": 188,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_over7.5+visit_remates_puerta_over2.5",
@@ -1158592,7 +1159230,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.49,
         "acierto_hist": 74.1,
         "n_hist": 185,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "local_remates_puerta_over4.5",
@@ -1158603,7 +1159242,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.24,
         "acierto_hist": 51.9,
         "n_hist": 183,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_over9.5+visit_remates_puerta_over2.5",
@@ -1158614,7 +1159254,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.7,
         "acierto_hist": 66.1,
         "n_hist": 180,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "over15+hcp2_visit",
@@ -1158625,7 +1159266,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.79,
         "acierto_hist": 63.1,
         "n_hist": 179,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "do1x+over05_local",
@@ -1158636,7 +1159278,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.93,
         "acierto_hist": 59.3,
         "n_hist": 172,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "dox2",
@@ -1158647,7 +1159290,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.87,
         "acierto_hist": 61.1,
         "n_hist": 167,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "over25+hcp3_visit",
@@ -1158658,7 +1159302,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.25,
         "acierto_hist": 52.2,
         "n_hist": 161,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_over9.5+visit_remates_puerta_over3.5",
@@ -1158669,7 +1159314,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.02,
         "acierto_hist": 57.1,
         "n_hist": 161,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "hcp2_local+local_remates_puerta_over3.5",
@@ -1158680,7 +1159326,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.97,
         "acierto_hist": 58.6,
         "n_hist": 157,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo_over2.5+local_remates_over12.5",
@@ -1158691,7 +1159338,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.04,
         "acierto_hist": 56.8,
         "n_hist": 155,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo_over2.5+local_remates_over11.5",
@@ -1158702,7 +1159350,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.7,
         "acierto_hist": 66.5,
         "n_hist": 155,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "local_remates_over12.5+local_remates_puerta_over3.5",
@@ -1158713,7 +1159362,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.33,
         "acierto_hist": 50.6,
         "n_hist": 154,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "local_remates_over9.5+local_remates_puerta_over3.5",
@@ -1158724,7 +1159374,8 @@ const TRACKER_DATA = [
         "cuota_segura": 1.73,
         "acierto_hist": 65.6,
         "n_hist": 154,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": false
       },
       {
         "mercado": "dox2+over05_visit",
@@ -1158735,7 +1159386,8 @@ const TRACKER_DATA = [
         "cuota_segura": 2.04,
         "acierto_hist": 57.0,
         "n_hist": 151,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       }
     ],
     "combinadas_extra": [
@@ -1158748,7 +1159400,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "local_remates_over7.5+local_remates_puerta_over2.5",
@@ -1158759,7 +1159412,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over2.5+local_remates_over7.5",
@@ -1158770,7 +1159424,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over2.5+local_remates_over8.5",
@@ -1158781,7 +1159436,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "local_remates_over9.5+local_remates_puerta_over2.5",
@@ -1158792,7 +1159448,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "under45+hcp3_local",
@@ -1158803,7 +1159460,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.23,
         "ev_pct": -4.2,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_over8.5+visit_remates_puerta_over2.5",
@@ -1158814,7 +1159472,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "local_remates_over10.5+local_remates_puerta_over2.5",
@@ -1158825,7 +1159484,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.32,
         "ev_pct": -0.7,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over2.5+visit_remates_over7.5",
@@ -1158836,7 +1159496,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "over05_local+hcp3_local",
@@ -1158847,7 +1159508,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.37,
         "ev_pct": 0.6,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over2.5+local_remates_over10.5",
@@ -1158858,7 +1159520,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.27,
         "ev_pct": -6.8,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over3.5+local_remates_over8.5",
@@ -1158869,7 +1159532,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": false
       },
       {
         "mercado": "visit_corners_equipo_over2.5+visit_remates_over8.5",
@@ -1158880,7 +1159544,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "over05_visit+local_remates_puerta_over2.5",
@@ -1158891,7 +1159556,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.37,
         "ev_pct": -2.5,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_remates_over7.5+local_remates_puerta_over3.5",
@@ -1158902,7 +1159568,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": false
       },
       {
         "mercado": "over05_visit+hcp3_local",
@@ -1158913,7 +1159580,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.3,
         "ev_pct": -8.1,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "over15+local_remates_puerta_over2.5",
@@ -1158924,7 +1159592,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.4,
         "ev_pct": -1.4,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "over15+over05_visit",
@@ -1158935,7 +1159604,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.35,
         "ev_pct": -5.0,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_remates_over8.5+local_remates_puerta_over3.5",
@@ -1158946,7 +1159616,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_puerta_over2.5+over05_local",
@@ -1158957,7 +1159628,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.5,
         "ev_pct": 5.0,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over3.5+local_remates_over7.5",
@@ -1158968,7 +1159640,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": false
       },
       {
         "mercado": "over05_visit+visit_remates_puerta_over2.5",
@@ -1158979,7 +1159652,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.3,
         "ev_pct": -9.9,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "over15+visit_remates_puerta_over2.5",
@@ -1158990,7 +1159664,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.38,
         "ev_pct": -5.4,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over2.5+visit_remates_over9.5",
@@ -1159001,7 +1159676,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_over10.5+visit_remates_puerta_over2.5",
@@ -1159012,7 +1159688,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "over05_local+hcp2_local",
@@ -1159023,7 +1159700,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.5,
         "ev_pct": 1.4,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "under45+hcp2_local",
@@ -1159034,7 +1159712,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.42,
         "ev_pct": -4.2,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over3.5+local_remates_over10.5",
@@ -1159045,7 +1159724,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.42,
         "ev_pct": -6.9,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_over7.5+visit_remates_puerta_over3.5",
@@ -1159056,7 +1159736,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "local_remates_over10.5+local_remates_puerta_over3.5",
@@ -1159067,7 +1159748,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.53,
         "ev_pct": -0.1,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "visit_remates_over8.5+visit_remates_puerta_over3.5",
@@ -1159078,7 +1159760,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over2.5+visit_remates_over10.5",
@@ -1159089,7 +1159772,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "under35+hcp3_local",
@@ -1159100,7 +1159784,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.52,
         "ev_pct": -5.1,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_remates_over11.5+local_remates_puerta_over3.5",
@@ -1159111,7 +1159796,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.67,
         "ev_pct": 1.4,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over05_visit+local_remates_puerta_over3.5",
@@ -1159122,7 +1159808,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.65,
         "ev_pct": -0.1,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "over15+hcp2_local",
@@ -1159133,7 +1159820,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.67,
         "ev_pct": 0.6,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_over10.5+visit_remates_puerta_over3.5",
@@ -1159144,7 +1159832,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta_over3.5+over05_local",
@@ -1159155,7 +1159844,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.83,
         "ev_pct": 8.3,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over3.5+visit_remates_over7.5",
@@ -1159166,7 +1159856,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over3.5+visit_remates_over8.5",
@@ -1159177,7 +1159868,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_puerta_over3.5+over15",
@@ -1159188,7 +1159880,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.65,
         "ev_pct": -4.5,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "btts+hcp3_local",
@@ -1159199,7 +1159892,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.65,
         "ev_pct": -6.2,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "under35+hcp2_local",
@@ -1159210,7 +1159904,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.67,
         "ev_pct": -5.8,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "hcp2_local+visit_remates_puerta_over3.5",
@@ -1159221,7 +1159916,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.88,
         "ev_pct": 6.1,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over3.5+visit_remates_over9.5",
@@ -1159232,7 +1159928,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over2.5+visit_remates_over11.5",
@@ -1159243,7 +1159940,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.38,
         "ev_pct": -23.5,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over3.5+local_remates_puerta_over3.5",
@@ -1159254,7 +1159952,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.7,
         "ev_pct": -6.0,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "btts+visit_remates_puerta_over2.5",
@@ -1159265,7 +1159964,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.7,
         "ev_pct": -6.3,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "visit_remates_over11.5+visit_remates_puerta_over3.5",
@@ -1159276,7 +1159976,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.55,
         "ev_pct": -14.7,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over3.5+local_remates_over12.5",
@@ -1159287,7 +1159988,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.8,
         "ev_pct": -2.3,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "under45+dox2",
@@ -1159298,7 +1160000,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.57,
         "ev_pct": -15.6,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "visit_corners_equipo_over3.5+visit_remates_over10.5",
@@ -1159309,7 +1160012,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": null,
         "ev_pct": null,
-        "cotizada": false
+        "cotizada": false,
+        "acerto": true
       },
       {
         "mercado": "local_corners_equipo_over4.5+local_remates_over10.5",
@@ -1159320,7 +1160024,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.7,
         "ev_pct": -10.2,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "do1x+local_remates_puerta_over2.5",
@@ -1159331,7 +1160036,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.9,
         "ev_pct": -2.6,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "under45+do1x",
@@ -1159342,7 +1160048,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.95,
         "ev_pct": -0.6,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": true
       },
       {
         "mercado": "over25+local_remates_puerta_over2.5",
@@ -1159353,7 +1160060,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.9,
         "ev_pct": -3.4,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       },
       {
         "mercado": "local_corners_equipo_over4.5+local_remates_over11.5",
@@ -1159364,7 +1160072,8 @@ const TRACKER_DATA = [
         "lift": null,
         "cuota": 1.85,
         "ev_pct": -7.0,
-        "cotizada": true
+        "cotizada": true,
+        "acerto": false
       }
     ],
     "remates_total": {
@@ -1159382,7 +1160091,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.37,
           "cuota": 1.27,
           "cotizada": true,
-          "ev_pct": -7.2
+          "ev_pct": -7.2,
+          "acerto": true
         },
         {
           "mercado": "total_remates_under",
@@ -1159393,7 +1160103,8 @@ const TRACKER_DATA = [
           "cuota_justa": 3.72,
           "cuota": 3.55,
           "cotizada": true,
-          "ev_pct": -4.5
+          "ev_pct": -4.5,
+          "acerto": false
         },
         {
           "mercado": "total_remates_over",
@@ -1159404,7 +1160115,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.49,
           "cuota": 1.38,
           "cotizada": true,
-          "ev_pct": -7.3
+          "ev_pct": -7.3,
+          "acerto": true
         },
         {
           "mercado": "total_remates_under",
@@ -1159415,7 +1160127,8 @@ const TRACKER_DATA = [
           "cuota_justa": 3.05,
           "cuota": 2.92,
           "cotizada": true,
-          "ev_pct": -4.2
+          "ev_pct": -4.2,
+          "acerto": false
         },
         {
           "mercado": "total_remates_over",
@@ -1159426,7 +1160139,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.64,
           "cuota": 1.52,
           "cotizada": true,
-          "ev_pct": -7.4
+          "ev_pct": -7.4,
+          "acerto": false
         },
         {
           "mercado": "total_remates_under",
@@ -1159437,7 +1160151,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.56,
           "cuota": 2.45,
           "cotizada": true,
-          "ev_pct": -4.2
+          "ev_pct": -4.2,
+          "acerto": true
         },
         {
           "mercado": "total_remates_over",
@@ -1159448,7 +1160163,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.84,
           "cuota": 1.7,
           "cotizada": true,
-          "ev_pct": -7.5
+          "ev_pct": -7.5,
+          "acerto": false
         },
         {
           "mercado": "total_remates_under",
@@ -1159459,7 +1160175,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.19,
           "cuota": 2.07,
           "cotizada": true,
-          "ev_pct": -5.6
+          "ev_pct": -5.6,
+          "acerto": true
         },
         {
           "mercado": "total_remates_over",
@@ -1159470,7 +1160187,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.09,
           "cuota": 1.93,
           "cotizada": true,
-          "ev_pct": -7.6
+          "ev_pct": -7.6,
+          "acerto": false
         },
         {
           "mercado": "total_remates_under",
@@ -1159481,7 +1160199,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.92,
           "cuota": 1.8,
           "cotizada": true,
-          "ev_pct": -6.2
+          "ev_pct": -6.2,
+          "acerto": true
         },
         {
           "mercado": "total_remates_over",
@@ -1159492,7 +1160211,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.41,
           "cuota": 2.25,
           "cotizada": true,
-          "ev_pct": -6.6
+          "ev_pct": -6.6,
+          "acerto": false
         },
         {
           "mercado": "total_remates_under",
@@ -1159503,7 +1160223,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.71,
           "cuota": 1.6,
           "cotizada": true,
-          "ev_pct": -6.4
+          "ev_pct": -6.4,
+          "acerto": true
         },
         {
           "mercado": "total_remates_over",
@@ -1159514,7 +1160235,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.82,
           "cuota": 2.65,
           "cotizada": true,
-          "ev_pct": -5.9
+          "ev_pct": -5.9,
+          "acerto": false
         },
         {
           "mercado": "total_remates_under",
@@ -1159525,7 +1160247,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.55,
           "cuota": 1.44,
           "cotizada": true,
-          "ev_pct": -7.1
+          "ev_pct": -7.1,
+          "acerto": true
         },
         {
           "mercado": "total_remates_over",
@@ -1159536,7 +1160259,8 @@ const TRACKER_DATA = [
           "cuota_justa": 3.35,
           "cuota": 3.15,
           "cotizada": true,
-          "ev_pct": -6.1
+          "ev_pct": -6.1,
+          "acerto": false
         },
         {
           "mercado": "total_remates_under",
@@ -1159547,9 +1160271,11 @@ const TRACKER_DATA = [
           "cuota_justa": 1.43,
           "cuota": 1.33,
           "cotizada": true,
-          "ev_pct": -6.6
+          "ev_pct": -6.6,
+          "acerto": true
         }
-      ]
+      ],
+      "real": null
     },
     "puerta_total": {
       "mu_local": 4.853,
@@ -1159566,7 +1160292,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.38,
           "cuota": 1.38,
           "cotizada": true,
-          "ev_pct": -0.2
+          "ev_pct": -0.2,
+          "acerto": true
         },
         {
           "mercado": "total_puerta_under",
@@ -1159577,7 +1160304,8 @@ const TRACKER_DATA = [
           "cuota_justa": 3.61,
           "cuota": 2.92,
           "cotizada": true,
-          "ev_pct": -19.1
+          "ev_pct": -19.1,
+          "acerto": false
         },
         {
           "mercado": "total_puerta_over",
@@ -1159588,7 +1160316,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.66,
           "cuota": 1.65,
           "cotizada": true,
-          "ev_pct": -0.8
+          "ev_pct": -0.8,
+          "acerto": false
         },
         {
           "mercado": "total_puerta_under",
@@ -1159599,7 +1160328,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.51,
           "cuota": 2.15,
           "cotizada": true,
-          "ev_pct": -14.2
+          "ev_pct": -14.2,
+          "acerto": true
         },
         {
           "mercado": "total_puerta_over",
@@ -1159610,7 +1160340,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.11,
           "cuota": 2.1,
           "cotizada": true,
-          "ev_pct": -0.5
+          "ev_pct": -0.5,
+          "acerto": false
         },
         {
           "mercado": "total_puerta_under",
@@ -1159621,7 +1160352,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.9,
           "cuota": 1.67,
           "cotizada": true,
-          "ev_pct": -12.2
+          "ev_pct": -12.2,
+          "acerto": true
         },
         {
           "mercado": "total_puerta_over",
@@ -1159632,7 +1160364,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.83,
           "cuota": 2.8,
           "cotizada": true,
-          "ev_pct": -0.9
+          "ev_pct": -0.9,
+          "acerto": false
         },
         {
           "mercado": "total_puerta_under",
@@ -1159643,9 +1160376,11 @@ const TRACKER_DATA = [
           "cuota_justa": 1.55,
           "cuota": 1.4,
           "cotizada": true,
-          "ev_pct": -9.6
+          "ev_pct": -9.6,
+          "acerto": true
         }
-      ]
+      ],
+      "real": null
     },
     "stats_extra": {
       "fuente": "sofascore",
@@ -1159761,7 +1160496,8 @@ const TRACKER_DATA = [
           "cuota": 1.8,
           "prob": 39.4,
           "cuota_justa": 2.54,
-          "ev_pct": -29.1
+          "ev_pct": -29.1,
+          "acerto": false
         },
         {
           "estadistica": "faltas",
@@ -1159771,7 +1160507,8 @@ const TRACKER_DATA = [
           "cuota": 1.93,
           "prob": 60.6,
           "cuota_justa": 1.65,
-          "ev_pct": 17.0
+          "ev_pct": 17.0,
+          "acerto": true
         },
         {
           "estadistica": "faltas",
@@ -1159781,7 +1160518,8 @@ const TRACKER_DATA = [
           "cuota": 1.93,
           "prob": 36.4,
           "cuota_justa": 2.74,
-          "ev_pct": -29.7
+          "ev_pct": -29.7,
+          "acerto": false
         },
         {
           "estadistica": "faltas",
@@ -1159791,7 +1160529,8 @@ const TRACKER_DATA = [
           "cuota": 1.82,
           "prob": 63.6,
           "cuota_justa": 1.57,
-          "ev_pct": 15.7
+          "ev_pct": 15.7,
+          "acerto": true
         },
         {
           "estadistica": "faltas",
@@ -1159801,7 +1160540,8 @@ const TRACKER_DATA = [
           "cuota": 1.95,
           "prob": 41.0,
           "cuota_justa": 2.44,
-          "ev_pct": -20.0
+          "ev_pct": -20.0,
+          "acerto": true
         },
         {
           "estadistica": "faltas",
@@ -1159811,7 +1160551,8 @@ const TRACKER_DATA = [
           "cuota": 1.8,
           "prob": 59.0,
           "cuota_justa": 1.7,
-          "ev_pct": 6.1
+          "ev_pct": 6.1,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1159821,7 +1160562,8 @@ const TRACKER_DATA = [
           "cuota": 1.27,
           "prob": 72.7,
           "cuota_justa": 1.37,
-          "ev_pct": -7.6
+          "ev_pct": -7.6,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1159831,7 +1160573,8 @@ const TRACKER_DATA = [
           "cuota": 3.5,
           "prob": 27.3,
           "cuota_justa": 3.67,
-          "ev_pct": -4.6
+          "ev_pct": -4.6,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1159841,7 +1160584,8 @@ const TRACKER_DATA = [
           "cuota": 1.67,
           "prob": 53.9,
           "cuota_justa": 1.85,
-          "ev_pct": -10.0
+          "ev_pct": -10.0,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1159851,7 +1160595,8 @@ const TRACKER_DATA = [
           "cuota": 2.1,
           "prob": 46.1,
           "cuota_justa": 2.17,
-          "ev_pct": -3.2
+          "ev_pct": -3.2,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1159861,7 +1160606,8 @@ const TRACKER_DATA = [
           "cuota": 2.45,
           "prob": 36.1,
           "cuota_justa": 2.77,
-          "ev_pct": -11.6
+          "ev_pct": -11.6,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1159871,7 +1160617,8 @@ const TRACKER_DATA = [
           "cuota": 1.5,
           "prob": 63.9,
           "cuota_justa": 1.56,
-          "ev_pct": -4.1
+          "ev_pct": -4.1,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1159881,7 +1160628,8 @@ const TRACKER_DATA = [
           "cuota": 3.9,
           "prob": 22.0,
           "cuota_justa": 4.55,
-          "ev_pct": -14.3
+          "ev_pct": -14.3,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1159891,7 +1160639,8 @@ const TRACKER_DATA = [
           "cuota": 1.23,
           "prob": 78.0,
           "cuota_justa": 1.28,
-          "ev_pct": -4.0
+          "ev_pct": -4.0,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1159901,7 +1160650,8 @@ const TRACKER_DATA = [
           "cuota": 6.2,
           "prob": 12.3,
           "cuota_justa": 8.13,
-          "ev_pct": -23.8
+          "ev_pct": -23.8,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1159911,7 +1160661,8 @@ const TRACKER_DATA = [
           "cuota": 1.1,
           "prob": 87.7,
           "cuota_justa": 1.14,
-          "ev_pct": -3.5
+          "ev_pct": -3.5,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1159921,7 +1160672,8 @@ const TRACKER_DATA = [
           "cuota": 1.57,
           "prob": 60.3,
           "cuota_justa": 1.66,
-          "ev_pct": -5.4
+          "ev_pct": -5.4,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1159931,7 +1160683,8 @@ const TRACKER_DATA = [
           "cuota": 2.3,
           "prob": 39.7,
           "cuota_justa": 2.52,
-          "ev_pct": -8.6
+          "ev_pct": -8.6,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1159941,7 +1160694,8 @@ const TRACKER_DATA = [
           "cuota": 2.67,
           "prob": 35.6,
           "cuota_justa": 2.81,
-          "ev_pct": -4.8
+          "ev_pct": -4.8,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1159951,7 +1160705,8 @@ const TRACKER_DATA = [
           "cuota": 1.44,
           "prob": 64.4,
           "cuota_justa": 1.55,
-          "ev_pct": -7.3
+          "ev_pct": -7.3,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1159961,7 +1160716,8 @@ const TRACKER_DATA = [
           "cuota": 5.0,
           "prob": 18.3,
           "cuota_justa": 5.47,
-          "ev_pct": -8.5
+          "ev_pct": -8.5,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1159971,7 +1160727,8 @@ const TRACKER_DATA = [
           "cuota": 1.15,
           "prob": 81.7,
           "cuota_justa": 1.22,
-          "ev_pct": -6.0
+          "ev_pct": -6.0,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1159981,7 +1160738,8 @@ const TRACKER_DATA = [
           "cuota": 1.14,
           "prob": 81.1,
           "cuota_justa": 1.23,
-          "ev_pct": -7.6
+          "ev_pct": -7.6,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1159991,7 +1160749,8 @@ const TRACKER_DATA = [
           "cuota": 5.2,
           "prob": 18.9,
           "cuota_justa": 5.28,
-          "ev_pct": -1.5
+          "ev_pct": -1.5,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1160001,7 +1160760,8 @@ const TRACKER_DATA = [
           "cuota": 1.65,
           "prob": 52.0,
           "cuota_justa": 1.92,
-          "ev_pct": -14.2
+          "ev_pct": -14.2,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1160011,7 +1160771,8 @@ const TRACKER_DATA = [
           "cuota": 2.15,
           "prob": 48.0,
           "cuota_justa": 2.08,
-          "ev_pct": 3.3
+          "ev_pct": 3.3,
+          "acerto": true
         },
         {
           "estadistica": "offsides",
@@ -1160021,7 +1160782,8 @@ const TRACKER_DATA = [
           "cuota": 2.85,
           "prob": 27.5,
           "cuota_justa": 3.64,
-          "ev_pct": -21.7
+          "ev_pct": -21.7,
+          "acerto": false
         },
         {
           "estadistica": "offsides",
@@ -1160031,7 +1160793,8 @@ const TRACKER_DATA = [
           "cuota": 1.39,
           "prob": 72.5,
           "cuota_justa": 1.38,
-          "ev_pct": 0.8
+          "ev_pct": 0.8,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160043,7 +1160806,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.25,
           "ev_pct": -7.3,
           "prob_estilo": 73.5,
-          "ev_estilo": -14.7
+          "ev_estilo": -14.7,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160055,7 +1160819,8 @@ const TRACKER_DATA = [
           "cuota_justa": 4.99,
           "ev_pct": -4.7,
           "prob_estilo": 26.5,
-          "ev_estilo": 25.6
+          "ev_estilo": 25.6,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160067,7 +1160832,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.39,
           "ev_pct": -7.7,
           "prob_estilo": 64.3,
-          "ev_estilo": -17.6
+          "ev_estilo": -17.6,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160079,7 +1160845,8 @@ const TRACKER_DATA = [
           "cuota_justa": 3.58,
           "ev_pct": -3.7,
           "prob_estilo": 35.7,
-          "ev_estilo": 23.0
+          "ev_estilo": 23.0,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160091,7 +1160858,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.58,
           "ev_pct": -8.2,
           "prob_estilo": 54.6,
-          "ev_estilo": -20.9
+          "ev_estilo": -20.9,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160103,7 +1160871,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.73,
           "ev_pct": -4.0,
           "prob_estilo": 45.4,
-          "ev_estilo": 19.0
+          "ev_estilo": 19.0,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160115,7 +1160884,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.85,
           "ev_pct": -8.0,
           "prob_estilo": 44.8,
-          "ev_estilo": -23.8
+          "ev_estilo": -23.8,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160127,7 +1160897,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.18,
           "ev_pct": -5.1,
           "prob_estilo": 55.2,
-          "ev_estilo": 14.2
+          "ev_estilo": 14.2,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160139,7 +1160910,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.22,
           "ev_pct": -7.8,
           "prob_estilo": 35.6,
-          "ev_estilo": -26.9
+          "ev_estilo": -26.9,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160151,7 +1160923,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.82,
           "ev_pct": -5.4,
           "prob_estilo": 64.4,
-          "ev_estilo": 10.7
+          "ev_estilo": 10.7,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160163,7 +1160936,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.75,
           "ev_pct": -7.3,
           "prob_estilo": 27.5,
-          "ev_estilo": -30.0
+          "ev_estilo": -30.0,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160175,7 +1160949,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.57,
           "ev_pct": -6.4,
           "prob_estilo": 72.5,
-          "ev_estilo": 6.6
+          "ev_estilo": 6.6,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160187,7 +1160962,8 @@ const TRACKER_DATA = [
           "cuota_justa": 3.5,
           "ev_pct": -7.2,
           "prob_estilo": 20.5,
-          "ev_estilo": -33.4
+          "ev_estilo": -33.4,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160199,7 +1160975,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.4,
           "ev_pct": -6.4,
           "prob_estilo": 79.5,
-          "ev_estilo": 4.2
+          "ev_estilo": 4.2,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160211,7 +1160988,8 @@ const TRACKER_DATA = [
           "cuota_justa": 4.58,
           "ev_pct": -7.2,
           "prob_estilo": 14.8,
-          "ev_estilo": -37.0
+          "ev_estilo": -37.0,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160223,7 +1161001,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.28,
           "ev_pct": -6.2,
           "prob_estilo": 85.2,
-          "ev_estilo": 2.2
+          "ev_estilo": 2.2,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160235,7 +1161014,8 @@ const TRACKER_DATA = [
           "cuota_justa": 6.16,
           "ev_pct": -9.1,
           "prob_estilo": 10.4,
-          "ev_estilo": -41.6
+          "ev_estilo": -41.6,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160247,7 +1161027,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.19,
           "ev_pct": -6.2,
           "prob_estilo": 89.6,
-          "ev_estilo": 0.3
+          "ev_estilo": 0.3,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160259,7 +1161040,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.21,
           "ev_pct": -3.9,
           "prob_estilo": 74.2,
-          "ev_estilo": -14.0
+          "ev_estilo": -14.0,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160271,7 +1161053,8 @@ const TRACKER_DATA = [
           "cuota_justa": 5.84,
           "ev_pct": -17.9,
           "prob_estilo": 25.8,
-          "ev_estilo": 24.0
+          "ev_estilo": 24.0,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160283,7 +1161066,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.39,
           "ev_pct": -3.5,
           "prob_estilo": 60.4,
-          "ev_estilo": -19.1
+          "ev_estilo": -19.1,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160295,7 +1161079,8 @@ const TRACKER_DATA = [
           "cuota_justa": 3.57,
           "ev_pct": -13.2,
           "prob_estilo": 39.6,
-          "ev_estilo": 22.7
+          "ev_estilo": 22.7,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160307,7 +1161092,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.68,
           "ev_pct": -1.8,
           "prob_estilo": 46.2,
-          "ev_estilo": -23.7
+          "ev_estilo": -23.7,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160319,7 +1161105,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.47,
           "ev_pct": -13.0,
           "prob_estilo": 53.8,
-          "ev_estilo": 15.6
+          "ev_estilo": 15.6,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160331,7 +1161118,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.14,
           "ev_pct": 0.7,
           "prob_estilo": 33.3,
-          "ev_estilo": -28.4
+          "ev_estilo": -28.4,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160343,7 +1161131,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.88,
           "ev_pct": -12.3,
           "prob_estilo": 66.7,
-          "ev_estilo": 10.0
+          "ev_estilo": 10.0,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160355,7 +1161144,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.85,
           "ev_pct": 5.3,
           "prob_estilo": 22.7,
-          "ev_estilo": -32.0
+          "ev_estilo": -32.0,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160367,7 +1161157,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.54,
           "ev_pct": -11.7,
           "prob_estilo": 77.3,
-          "ev_estilo": 5.2
+          "ev_estilo": 5.2,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160379,7 +1161170,8 @@ const TRACKER_DATA = [
           "cuota_justa": 3.98,
           "ev_pct": 8.0,
           "prob_estilo": 14.6,
-          "ev_estilo": -37.2
+          "ev_estilo": -37.2,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160391,7 +1161183,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.34,
           "ev_pct": -10.9,
           "prob_estilo": 85.4,
-          "ev_estilo": 1.6
+          "ev_estilo": 1.6,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160403,7 +1161196,8 @@ const TRACKER_DATA = [
           "cuota_justa": 5.81,
           "ev_pct": 6.6,
           "prob_estilo": 9.0,
-          "ev_estilo": -44.5
+          "ev_estilo": -44.5,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160415,7 +1161209,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.21,
           "ev_pct": -8.9,
           "prob_estilo": 91.0,
-          "ev_estilo": 0.2
+          "ev_estilo": 0.2,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160427,7 +1161222,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.32,
           "ev_pct": -11.4,
           "prob_estilo": 76.7,
-          "ev_estilo": -10.3
+          "ev_estilo": -10.3,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160439,7 +1161235,8 @@ const TRACKER_DATA = [
           "cuota_justa": 4.13,
           "ev_pct": 11.5,
           "prob_estilo": 23.3,
-          "ev_estilo": 7.4
+          "ev_estilo": 7.4,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160451,7 +1161248,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.6,
           "ev_pct": -14.8,
           "prob_estilo": 63.5,
-          "ev_estilo": -13.6
+          "ev_estilo": -13.6,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160463,7 +1161261,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.68,
           "ev_pct": 10.2,
           "prob_estilo": 36.5,
-          "ev_estilo": 7.6
+          "ev_estilo": 7.6,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160475,7 +1161274,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.05,
           "ev_pct": -16.9,
           "prob_estilo": 49.6,
-          "ev_estilo": -15.6
+          "ev_estilo": -15.6,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160487,7 +1161287,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.96,
           "ev_pct": 5.8,
           "prob_estilo": 50.4,
-          "ev_estilo": 4.3
+          "ev_estilo": 4.3,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160499,7 +1161300,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.77,
           "ev_pct": -18.8,
           "prob_estilo": 36.5,
-          "ev_estilo": -17.8
+          "ev_estilo": -17.8,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160511,7 +1161313,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.56,
           "ev_pct": 2.3,
           "prob_estilo": 63.5,
-          "ev_estilo": 1.5
+          "ev_estilo": 1.5,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160523,7 +1161326,8 @@ const TRACKER_DATA = [
           "cuota_justa": 3.96,
           "ev_pct": -21.8,
           "prob_estilo": 25.5,
-          "ev_estilo": -21.1
+          "ev_estilo": -21.1,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160535,7 +1161339,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.34,
           "ev_pct": -0.6,
           "prob_estilo": 74.5,
-          "ev_estilo": -0.9
+          "ev_estilo": -0.9,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160547,7 +1161352,8 @@ const TRACKER_DATA = [
           "cuota_justa": 5.95,
           "ev_pct": -24.4,
           "prob_estilo": 16.8,
-          "ev_estilo": -24.3
+          "ev_estilo": -24.3,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160559,7 +1161365,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.2,
           "ev_pct": -1.8,
           "prob_estilo": 83.2,
-          "ev_estilo": -1.8
+          "ev_estilo": -1.8,
+          "acerto": true
         },
         {
           "estadistica": "saques_meta",
@@ -1160571,7 +1161378,8 @@ const TRACKER_DATA = [
           "cuota_justa": 9.38,
           "ev_pct": -30.7,
           "prob_estilo": 10.6,
-          "ev_estilo": -31.3
+          "ev_estilo": -31.3,
+          "acerto": false
         },
         {
           "estadistica": "saques_meta",
@@ -1160583,7 +1161391,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.12,
           "ev_pct": -2.6,
           "prob_estilo": 89.4,
-          "ev_estilo": -2.5
+          "ev_estilo": -2.5,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160593,7 +1161402,8 @@ const TRACKER_DATA = [
           "cuota": 1.07,
           "prob": 90.6,
           "cuota_justa": 1.1,
-          "ev_pct": -3.1
+          "ev_pct": -3.1,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160603,7 +1161413,8 @@ const TRACKER_DATA = [
           "cuota": 7.6,
           "prob": 9.4,
           "cuota_justa": 10.62,
-          "ev_pct": -28.4
+          "ev_pct": -28.4,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160613,7 +1161424,8 @@ const TRACKER_DATA = [
           "cuota": 1.14,
           "prob": 84.2,
           "cuota_justa": 1.19,
-          "ev_pct": -4.1
+          "ev_pct": -4.1,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160623,7 +1161435,8 @@ const TRACKER_DATA = [
           "cuota": 5.2,
           "prob": 15.8,
           "cuota_justa": 6.31,
-          "ev_pct": -17.6
+          "ev_pct": -17.6,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160633,7 +1161446,8 @@ const TRACKER_DATA = [
           "cuota": 1.28,
           "prob": 75.7,
           "cuota_justa": 1.32,
-          "ev_pct": -3.1
+          "ev_pct": -3.1,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160643,7 +1161457,8 @@ const TRACKER_DATA = [
           "cuota": 3.5,
           "prob": 24.3,
           "cuota_justa": 4.11,
-          "ev_pct": -14.8
+          "ev_pct": -14.8,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160653,7 +1161468,8 @@ const TRACKER_DATA = [
           "cuota": 1.5,
           "prob": 65.5,
           "cuota_justa": 1.53,
-          "ev_pct": -1.8
+          "ev_pct": -1.8,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160663,7 +1161479,8 @@ const TRACKER_DATA = [
           "cuota": 2.5,
           "prob": 34.5,
           "cuota_justa": 2.9,
-          "ev_pct": -13.7
+          "ev_pct": -13.7,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160673,7 +1161490,8 @@ const TRACKER_DATA = [
           "cuota": 1.85,
           "prob": 54.3,
           "cuota_justa": 1.84,
-          "ev_pct": 0.5
+          "ev_pct": 0.5,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160683,7 +1161501,8 @@ const TRACKER_DATA = [
           "cuota": 1.88,
           "prob": 45.7,
           "cuota_justa": 2.19,
-          "ev_pct": -14.2
+          "ev_pct": -14.2,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160693,7 +1161512,8 @@ const TRACKER_DATA = [
           "cuota": 2.42,
           "prob": 43.1,
           "cuota_justa": 2.32,
-          "ev_pct": 4.3
+          "ev_pct": 4.3,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160703,7 +1161523,8 @@ const TRACKER_DATA = [
           "cuota": 1.52,
           "prob": 56.9,
           "cuota_justa": 1.76,
-          "ev_pct": -13.5
+          "ev_pct": -13.5,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160713,7 +1161534,8 @@ const TRACKER_DATA = [
           "cuota": 3.35,
           "prob": 32.7,
           "cuota_justa": 3.06,
-          "ev_pct": 9.4
+          "ev_pct": 9.4,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160723,7 +1161545,8 @@ const TRACKER_DATA = [
           "cuota": 1.3,
           "prob": 67.3,
           "cuota_justa": 1.49,
-          "ev_pct": -12.5
+          "ev_pct": -12.5,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160733,7 +1161556,8 @@ const TRACKER_DATA = [
           "cuota": 4.75,
           "prob": 23.6,
           "cuota_justa": 4.24,
-          "ev_pct": 12.2
+          "ev_pct": 12.2,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160743,7 +1161567,8 @@ const TRACKER_DATA = [
           "cuota": 1.16,
           "prob": 76.4,
           "cuota_justa": 1.31,
-          "ev_pct": -11.4
+          "ev_pct": -11.4,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160753,7 +1161578,8 @@ const TRACKER_DATA = [
           "cuota": 6.7,
           "prob": 16.3,
           "cuota_justa": 6.14,
-          "ev_pct": 9.1
+          "ev_pct": 9.1,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160763,7 +1161589,8 @@ const TRACKER_DATA = [
           "cuota": 1.09,
           "prob": 83.7,
           "cuota_justa": 1.19,
-          "ev_pct": -8.8
+          "ev_pct": -8.8,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160773,7 +1161600,8 @@ const TRACKER_DATA = [
           "cuota": 1.29,
           "prob": 71.4,
           "cuota_justa": 1.4,
-          "ev_pct": -7.8
+          "ev_pct": -7.8,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160783,7 +1161611,8 @@ const TRACKER_DATA = [
           "cuota": 3.4,
           "prob": 28.6,
           "cuota_justa": 3.5,
-          "ev_pct": -2.9
+          "ev_pct": -2.9,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160793,7 +1161622,8 @@ const TRACKER_DATA = [
           "cuota": 1.44,
           "prob": 64.1,
           "cuota_justa": 1.56,
-          "ev_pct": -7.8
+          "ev_pct": -7.8,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160803,7 +1161633,8 @@ const TRACKER_DATA = [
           "cuota": 2.67,
           "prob": 35.9,
           "cuota_justa": 2.78,
-          "ev_pct": -4.0
+          "ev_pct": -4.0,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160813,7 +1161644,8 @@ const TRACKER_DATA = [
           "cuota": 1.65,
           "prob": 56.3,
           "cuota_justa": 1.78,
-          "ev_pct": -7.1
+          "ev_pct": -7.1,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160823,7 +1161655,8 @@ const TRACKER_DATA = [
           "cuota": 2.15,
           "prob": 43.7,
           "cuota_justa": 2.29,
-          "ev_pct": -6.0
+          "ev_pct": -6.0,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160833,7 +1161666,8 @@ const TRACKER_DATA = [
           "cuota": 1.93,
           "prob": 48.5,
           "cuota_justa": 2.06,
-          "ev_pct": -6.4
+          "ev_pct": -6.4,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160843,7 +1161677,8 @@ const TRACKER_DATA = [
           "cuota": 1.82,
           "prob": 51.5,
           "cuota_justa": 1.94,
-          "ev_pct": -6.3
+          "ev_pct": -6.3,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160853,7 +1161688,8 @@ const TRACKER_DATA = [
           "cuota": 2.32,
           "prob": 40.9,
           "cuota_justa": 2.44,
-          "ev_pct": -5.1
+          "ev_pct": -5.1,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160863,7 +1161699,8 @@ const TRACKER_DATA = [
           "cuota": 1.57,
           "prob": 59.1,
           "cuota_justa": 1.69,
-          "ev_pct": -7.2
+          "ev_pct": -7.2,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160873,7 +1161710,8 @@ const TRACKER_DATA = [
           "cuota": 2.85,
           "prob": 33.8,
           "cuota_justa": 2.96,
-          "ev_pct": -3.6
+          "ev_pct": -3.6,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160883,7 +1161721,8 @@ const TRACKER_DATA = [
           "cuota": 1.39,
           "prob": 66.2,
           "cuota_justa": 1.51,
-          "ev_pct": -8.0
+          "ev_pct": -8.0,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160893,7 +1161732,8 @@ const TRACKER_DATA = [
           "cuota": 3.6,
           "prob": 27.4,
           "cuota_justa": 3.65,
-          "ev_pct": -1.4
+          "ev_pct": -1.4,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160903,7 +1161743,8 @@ const TRACKER_DATA = [
           "cuota": 1.27,
           "prob": 72.6,
           "cuota_justa": 1.38,
-          "ev_pct": -7.8
+          "ev_pct": -7.8,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160913,7 +1161754,8 @@ const TRACKER_DATA = [
           "cuota": 1.3,
           "prob": 75.3,
           "cuota_justa": 1.33,
-          "ev_pct": -2.2
+          "ev_pct": -2.2,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160923,7 +1161765,8 @@ const TRACKER_DATA = [
           "cuota": 3.35,
           "prob": 24.7,
           "cuota_justa": 4.04,
-          "ev_pct": -17.1
+          "ev_pct": -17.1,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160933,7 +1161776,8 @@ const TRACKER_DATA = [
           "cuota": 1.47,
           "prob": 67.7,
           "cuota_justa": 1.48,
-          "ev_pct": -0.5
+          "ev_pct": -0.5,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160943,7 +1161787,8 @@ const TRACKER_DATA = [
           "cuota": 2.57,
           "prob": 32.3,
           "cuota_justa": 3.1,
-          "ev_pct": -17.0
+          "ev_pct": -17.0,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160953,7 +1161798,8 @@ const TRACKER_DATA = [
           "cuota": 1.7,
           "prob": 59.6,
           "cuota_justa": 1.68,
-          "ev_pct": 1.3
+          "ev_pct": 1.3,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160963,7 +1161809,8 @@ const TRACKER_DATA = [
           "cuota": 2.07,
           "prob": 40.4,
           "cuota_justa": 2.48,
-          "ev_pct": -16.4
+          "ev_pct": -16.4,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160973,7 +1161820,8 @@ const TRACKER_DATA = [
           "cuota": 2.02,
           "prob": 51.3,
           "cuota_justa": 1.95,
-          "ev_pct": 3.6
+          "ev_pct": 3.6,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1160983,7 +1161831,8 @@ const TRACKER_DATA = [
           "cuota": 1.75,
           "prob": 48.7,
           "cuota_justa": 2.05,
-          "ev_pct": -14.8
+          "ev_pct": -14.8,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1160993,7 +1161842,8 @@ const TRACKER_DATA = [
           "cuota": 2.47,
           "prob": 43.1,
           "cuota_justa": 2.32,
-          "ev_pct": 6.5
+          "ev_pct": 6.5,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1161003,7 +1161853,8 @@ const TRACKER_DATA = [
           "cuota": 1.5,
           "prob": 56.9,
           "cuota_justa": 1.76,
-          "ev_pct": -14.7
+          "ev_pct": -14.7,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1161013,7 +1161864,8 @@ const TRACKER_DATA = [
           "cuota": 3.1,
           "prob": 35.4,
           "cuota_justa": 2.82,
-          "ev_pct": 9.9
+          "ev_pct": 9.9,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1161023,7 +1161875,8 @@ const TRACKER_DATA = [
           "cuota": 1.34,
           "prob": 64.6,
           "cuota_justa": 1.55,
-          "ev_pct": -13.5
+          "ev_pct": -13.5,
+          "acerto": true
         },
         {
           "estadistica": "saques_banda",
@@ -1161033,7 +1161886,8 @@ const TRACKER_DATA = [
           "cuota": 4.0,
           "prob": 28.5,
           "cuota_justa": 3.51,
-          "ev_pct": 13.8
+          "ev_pct": 13.8,
+          "acerto": false
         },
         {
           "estadistica": "saques_banda",
@@ -1161043,7 +1161897,8 @@ const TRACKER_DATA = [
           "cuota": 1.22,
           "prob": 71.5,
           "cuota_justa": 1.4,
-          "ev_pct": -12.7
+          "ev_pct": -12.7,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1161055,7 +1161910,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.8,
           "ev_pct": -18.3,
           "prob_estilo": 54.4,
-          "ev_estilo": -20.0
+          "ev_estilo": -20.0,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1161067,7 +1161923,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.25,
           "ev_pct": 13.2,
           "prob_estilo": 45.6,
-          "ev_estilo": 16.2
+          "ev_estilo": 16.2,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1161079,7 +1161936,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.0,
           "ev_pct": -19.1,
           "prob_estilo": 48.6,
-          "ev_estilo": -21.2
+          "ev_estilo": -21.2,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1161091,7 +1161949,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.0,
           "ev_pct": 10.1,
           "prob_estilo": 51.4,
-          "ev_estilo": 13.0
+          "ev_estilo": 13.0,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1161103,7 +1161962,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.25,
           "ev_pct": -19.2,
           "prob_estilo": 42.9,
-          "ev_estilo": -21.9
+          "ev_estilo": -21.9,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1161115,7 +1161975,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.8,
           "ev_pct": 7.3,
           "prob_estilo": 57.1,
-          "ev_estilo": 10.2
+          "ev_estilo": 10.2,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1161127,7 +1161988,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.57,
           "ev_pct": -20.1,
           "prob_estilo": 37.4,
-          "ev_estilo": -23.3
+          "ev_estilo": -23.3,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1161139,7 +1162001,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.64,
           "ev_pct": 5.0,
           "prob_estilo": 62.6,
-          "ev_estilo": 7.6
+          "ev_estilo": 7.6,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1161151,7 +1162014,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.95,
           "ev_pct": -19.8,
           "prob_estilo": 32.2,
-          "ev_estilo": -23.6
+          "ev_estilo": -23.6,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1161163,7 +1162027,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.51,
           "ev_pct": 2.5,
           "prob_estilo": 67.8,
-          "ev_estilo": 5.0
+          "ev_estilo": 5.0,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1161175,7 +1162040,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.03,
           "ev_pct": -21.2,
           "prob_estilo": 48.4,
-          "ev_estilo": -22.6
+          "ev_estilo": -22.6,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1161187,7 +1162053,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.97,
           "ev_pct": 14.3,
           "prob_estilo": 51.6,
-          "ev_estilo": 16.2
+          "ev_estilo": 16.2,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1161199,7 +1162066,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.44,
           "ev_pct": -22.0,
           "prob_estilo": 40.0,
-          "ev_estilo": -24.0
+          "ev_estilo": -24.0,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1161211,7 +1162079,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.7,
           "ev_pct": 9.1,
           "prob_estilo": 60.0,
-          "ev_estilo": 11.0
+          "ev_estilo": 11.0,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1161223,7 +1162092,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.99,
           "ev_pct": -23.1,
           "prob_estilo": 32.3,
-          "ev_estilo": -25.7
+          "ev_estilo": -25.7,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1161235,7 +1162105,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.5,
           "ev_pct": 4.5,
           "prob_estilo": 67.7,
-          "ev_estilo": 6.3
+          "ev_estilo": 6.3,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1161247,7 +1162118,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.92,
           "ev_pct": -13.2,
           "prob_estilo": 51.1,
-          "ev_estilo": -14.6
+          "ev_estilo": -14.6,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1161259,7 +1162131,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.08,
           "ev_pct": 0.9,
           "prob_estilo": 48.9,
-          "ev_estilo": 2.6
+          "ev_estilo": 2.6,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1161271,7 +1162144,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.25,
           "ev_pct": -12.1,
           "prob_estilo": 43.4,
-          "ev_estilo": -14.2
+          "ev_estilo": -14.2,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1161283,7 +1162157,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.8,
           "ev_pct": -1.0,
           "prob_estilo": 56.6,
-          "ev_estilo": 0.8
+          "ev_estilo": 0.8,
+          "acerto": false
         },
         {
           "estadistica": "tackles",
@@ -1161295,7 +1162170,8 @@ const TRACKER_DATA = [
           "cuota_justa": 2.69,
           "ev_pct": -10.8,
           "prob_estilo": 36.0,
-          "ev_estilo": -13.6
+          "ev_estilo": -13.6,
+          "acerto": true
         },
         {
           "estadistica": "tackles",
@@ -1161307,7 +1162183,8 @@ const TRACKER_DATA = [
           "cuota_justa": 1.59,
           "ev_pct": -3.9,
           "prob_estilo": 64.0,
-          "ev_estilo": -2.1
+          "ev_estilo": -2.1,
+          "acerto": false
         },
         {
           "estadistica": "pases",
@@ -1161317,7 +1162194,8 @@ const TRACKER_DATA = [
           "cuota": 1.87,
           "prob": 26.4,
           "cuota_justa": 3.79,
-          "ev_pct": -50.7
+          "ev_pct": -50.7,
+          "acerto": false
         },
         {
           "estadistica": "pases",
@@ -1161327,7 +1162205,8 @@ const TRACKER_DATA = [
           "cuota": 1.88,
           "prob": 42.5,
           "cuota_justa": 2.35,
-          "ev_pct": -20.1
+          "ev_pct": -20.1,
+          "acerto": false
         },
         {
           "estadistica": "pases",
@@ -1161337,7 +1162216,8 @@ const TRACKER_DATA = [
           "cuota": 1.87,
           "prob": 23.8,
           "cuota_justa": 4.2,
-          "ev_pct": -55.5
+          "ev_pct": -55.5,
+          "acerto": false
         },
         {
           "estadistica": "palo",
@@ -1161347,7 +1162227,8 @@ const TRACKER_DATA = [
           "cuota": 1.8,
           "prob": 48.3,
           "cuota_justa": 2.07,
-          "ev_pct": -13.1
+          "ev_pct": -13.1,
+          "acerto": true
         },
         {
           "estadistica": "palo",
@@ -1161357,7 +1162238,8 @@ const TRACKER_DATA = [
           "cuota": 1.95,
           "prob": 51.7,
           "cuota_justa": 1.93,
-          "ev_pct": 0.9
+          "ev_pct": 0.9,
+          "acerto": false
         },
         {
           "estadistica": "palo",
@@ -1161367,7 +1162249,8 @@ const TRACKER_DATA = [
           "cuota": 3.65,
           "prob": 14.2,
           "cuota_justa": 7.06,
-          "ev_pct": -48.3
+          "ev_pct": -48.3,
+          "acerto": true
         },
         {
           "estadistica": "palo",
@@ -1161377,7 +1162260,8 @@ const TRACKER_DATA = [
           "cuota": 1.18,
           "prob": 85.8,
           "cuota_justa": 1.17,
-          "ev_pct": 1.3
+          "ev_pct": 1.3,
+          "acerto": false
         }
       ],
       "estilo": {
@@ -1161416,6 +1162300,36 @@ const TRACKER_DATA = [
             "local": 0.8611,
             "visit": 1.0058
           }
+        }
+      },
+      "real": {
+        "faltas": {
+          "local": 8.0,
+          "visit": 17.0
+        },
+        "offsides": {
+          "local": 2.0,
+          "visit": 1.0
+        },
+        "saques_meta": {
+          "local": 7.0,
+          "visit": 6.0
+        },
+        "saques_banda": {
+          "local": 23.0,
+          "visit": 15.0
+        },
+        "tackles": {
+          "local": 14.0,
+          "visit": 31.0
+        },
+        "pases": {
+          "local": 493.0,
+          "visit": 416.0
+        },
+        "palo": {
+          "local": 2.0,
+          "visit": 1.0
         }
       }
     },
@@ -1162383,8 +1163297,8 @@ const TRACKER_DATA = [
           "cuota": 1.83,
           "prob": 57.4,
           "ev_pct": 5.0,
-          "estado": "PENDIENTE",
-          "pl": null,
+          "estado": "PERDIDA",
+          "pl": -1.0,
           "cuota_justa": 1.82,
           "cuota_segura": 2.0,
           "acierto_hist": 55.1,
@@ -1162398,8 +1163312,8 @@ const TRACKER_DATA = [
           "cuota": 1.3,
           "prob": 78.2,
           "ev_pct": 1.7,
-          "estado": "PENDIENTE",
-          "pl": null
+          "estado": "GANADA",
+          "pl": 0.3
         },
         {
           "tipo": "COMBO",
@@ -1162408,8 +1163322,8 @@ const TRACKER_DATA = [
           "cuota": 1.36,
           "prob": 72.0,
           "ev_pct": -2.1,
-          "estado": "PENDIENTE",
-          "pl": null,
+          "estado": "GANADA",
+          "pl": 0.36,
           "patas": [
             "over15",
             "hcp3_local"
@@ -1162430,12 +1163344,121 @@ const TRACKER_DATA = [
           "cuota": 4.2,
           "prob": 34.7,
           "ev_pct": 45.7,
-          "estado": "PENDIENTE",
-          "pl": null,
+          "estado": "PERDIDA",
+          "pl": -1.0,
           "lineas_pasan": 6,
           "cruzaron_ambos": false
         }
       ]
+    },
+    "stats_reales": null,
+    "stats_provisional": {
+      "local_S": 11,
+      "visit_S": 15,
+      "local_ST": 3,
+      "visit_ST": 5,
+      "local_C": 3,
+      "visit_C": 4
+    },
+    "snapshot_resultados": {
+      "victoria_local": false,
+      "empate": true,
+      "victoria_visit": false,
+      "do1x": true,
+      "dox2": true,
+      "over15": true,
+      "over25": false,
+      "under25": true,
+      "over35": false,
+      "under35": true,
+      "under45": true,
+      "btts": true,
+      "over05_local": true,
+      "over05_visit": true,
+      "hcp2_des": true,
+      "hcp3_des": true,
+      "corners65": true,
+      "corners75": false,
+      "local_remates_over7.5": true,
+      "local_remates_over8.5": true,
+      "local_remates_over9.5": true,
+      "local_remates_over10.5": true,
+      "local_remates_over11.5": false,
+      "local_remates_over12.5": false,
+      "local_remates_over13.5": false,
+      "local_remates_over14.5": false,
+      "local_remates_over15.5": false,
+      "local_remates_over16.5": false,
+      "local_remates_over17.5": false,
+      "local_remates_over18.5": false,
+      "local_remates_over19.5": false,
+      "local_remates_over20.5": false,
+      "local_remates_over21.5": false,
+      "local_remates_over22.5": false,
+      "local_remates_over23.5": false,
+      "local_remates_over24.5": false,
+      "local_remates_over25.5": false,
+      "local_remates_over26.5": false,
+      "local_remates_over27.5": false,
+      "local_remates_puerta_over1.5": true,
+      "local_remates_puerta_over2.5": true,
+      "local_remates_puerta_over3.5": false,
+      "local_remates_puerta_over4.5": false,
+      "local_remates_puerta_over5.5": false,
+      "local_remates_puerta_over6.5": false,
+      "local_remates_puerta_over7.5": false,
+      "local_remates_puerta_over8.5": false,
+      "local_remates_puerta_over9.5": false,
+      "local_remates_puerta_over10.5": false,
+      "local_corners_equipo_over2.5": true,
+      "local_corners_equipo_over3.5": false,
+      "local_corners_equipo_over4.5": false,
+      "local_corners_equipo_over5.5": false,
+      "local_corners_equipo_over6.5": false,
+      "local_corners_equipo_over7.5": false,
+      "local_corners_equipo_over8.5": false,
+      "local_corners_equipo_over9.5": false,
+      "local_corners_equipo_over10.5": false,
+      "visit_remates_over7.5": true,
+      "visit_remates_over8.5": true,
+      "visit_remates_over9.5": true,
+      "visit_remates_over10.5": true,
+      "visit_remates_over11.5": true,
+      "visit_remates_over12.5": true,
+      "visit_remates_over13.5": true,
+      "visit_remates_over14.5": true,
+      "visit_remates_over15.5": false,
+      "visit_remates_over16.5": false,
+      "visit_remates_over17.5": false,
+      "visit_remates_over18.5": false,
+      "visit_remates_over19.5": false,
+      "visit_remates_over20.5": false,
+      "visit_remates_over21.5": false,
+      "visit_remates_over22.5": false,
+      "visit_remates_over23.5": false,
+      "visit_remates_over24.5": false,
+      "visit_remates_over25.5": false,
+      "visit_remates_over26.5": false,
+      "visit_remates_over27.5": false,
+      "visit_remates_puerta_over1.5": true,
+      "visit_remates_puerta_over2.5": true,
+      "visit_remates_puerta_over3.5": true,
+      "visit_remates_puerta_over4.5": true,
+      "visit_remates_puerta_over5.5": false,
+      "visit_remates_puerta_over6.5": false,
+      "visit_remates_puerta_over7.5": false,
+      "visit_remates_puerta_over8.5": false,
+      "visit_remates_puerta_over9.5": false,
+      "visit_remates_puerta_over10.5": false,
+      "visit_corners_equipo_over2.5": true,
+      "visit_corners_equipo_over3.5": true,
+      "visit_corners_equipo_over4.5": false,
+      "visit_corners_equipo_over5.5": false,
+      "visit_corners_equipo_over6.5": false,
+      "visit_corners_equipo_over7.5": false,
+      "visit_corners_equipo_over8.5": false,
+      "visit_corners_equipo_over9.5": false,
+      "visit_corners_equipo_over10.5": false
     }
   },
   {
