@@ -5936,11 +5936,16 @@ const DIS_FAV=0.4, DIS_N=50;
 function _disSep(l,ok){ const F=new Map(_DATA.map(p=>[+p.id,(+p.lambda_final_l)-(+p.lambda_final_v)])); return {si:l.filter(x=>ok(F.get(x.id),x)),no:l.filter(x=>!ok(F.get(x.id),x))}; }
 const _m3dSep=Lm=>_disSep(_m3lSep(Lm).b,d=>d>D1D_DIF);
 const _k1dSep=Lm=>_disSep(_k1fSep(Lm).fav,(d,x)=>(x.lado==='local'?d:-d)>=DIS_FAV);
+// A PUERTA sin local débil, 1 línea menos (2026-12-31, a pedido): las mismas apuestas de _m3dSep, con la cuota real de la línea de abajo (si no se cotizó, no cuenta).
+// Busca menos volatilidad, no más ganancia. #001–#273 (optimista): 57 ap., 67 %, +20.9u, +37 % ±21, caída máxima 3.0u, frente a 49 %, +28.0u, ±33 y 6.0u. Prueba real: id > D1D_CORTE_ID, DIS_N apuestas.
+function _m3dMenos1(Lm){ const P=new Map(_DATA.map(p=>[+p.id,p]));
+  return _m3dSep(Lm).si.map(x=>{ const w=(P.get(+x.id).watchlist||[]).find(w=>w.tipo==='POR_EQUIPO'&&w.mercado==='local_remates_puerta'&&Math.abs(+w.linea-(+x.linea-1))<0.01&&+w.cuota>0&&w.acerto!=null);
+    return w?{id:+x.id,lado:'local',linea:+w.linea,cuota:+w.cuota,win:!!w.acerto}:null; }).filter(Boolean); }
 function _disFilas(n,no,W){      // cuatro filas (la regla y lo que deja fuera, antes y prueba real), con su propio corte: van fuera del desglose de la tarjeta
   const g=t=>' <span style="color:var(--text3);font-size:11px">· '+t+'</span>', nd=l=>l.filter(x=>x.id>D1D_CORTE_ID);
   const pd=(n,l,b)=>_hipFila(n+g('muestra en la que se pensó (#001–#'+D1D_CORTE_ID+')'),l.filter(x=>x.id<=D1D_CORTE_ID),{sub:1})
     +_hipFila((b?'<b>'+n+'</b>':n)+g('PRUEBA REAL (#'+(D1D_CORTE_ID+1)+' en adelante)'),nd(l),b?{b:1}:{sub:1});
-  return {filas:pd(n,W.si,true)+pd('Lo que deja fuera: '+no,W.no,false),k:nd(W.si).length};
+  return {filas:pd(n,W.si,true)+(W.m1?pd(n+', 1 línea menos',W.m1,true):'')+pd('Lo que deja fuera: '+no,W.no,false),k:nd(W.si).length};
 }
 const _disNota=(q,k)=>'<p style="font-size:12px;margin:10px 0">'+q+' Se fijó el '+D1D_FECHA+' y lleva su propia cuenta: <b>'+k+'</b> de '+DIS_N+' apuestas nuevas. '
   +'Se sostiene si, con esas '+DIS_N+', cumple en PRUEBA REAL ROI − ±90% &gt; 0 <b>y</b> u/partido − ±90% &gt; 0, y además rinde más que lo que deja fuera; se descarta si ROI + ±90% &lt; 0.</p>';
@@ -6101,14 +6106,14 @@ function _m3lHtml(Lm){
   const f=par('M3 solo LOCAL (principal)',D.a,true)+par('↳ local FAVORITO',D.a.filter(x=>F.get(x.id)),false)+par('↳ local NO favorito',D.a.filter(x=>!F.get(x.id)),false)
     +par('M3 solo LOCAL con cuota ≥ 2.50 (variante)',D.b,true)+par('Comparación · S1 solo local, con el engine',s1,false)
     +par('Control · M3 solo VISITANTE',D.va,false)+par('Control · M3 solo VISITANTE con cuota ≥ 2.50',D.vb,false);
-  const des=_desFin('m3l',K1F_CORTE_ID), W=_disFilas('A PUERTA con M3, solo local, sin local débil','local débil',_m3dSep(Lm));
+  const des=_desFin('m3l',K1F_CORTE_ID), W=_disFilas('A PUERTA con M3, solo local, sin local débil','local débil',{..._m3dSep(Lm),m1:_m3dMenos1(Lm)});
   return '<div id="m3l-out" style="margin-top:22px"><div style="font-size:13px;font-weight:600;margin:0 0 6px">A PUERTA con M3, solo local</div>'
     +'<p style="font-size:12px;color:var(--text3);margin:0 0 10px">Remates a puerta «Más de» del <b>equipo local</b>, sea favorito o no. De sus líneas con EV de M3 mayor que 0 se elige <b>una</b>: la de mayor EV × probabilidad. La principal acepta cuotas desde 1.60; la variante, solo desde 2.50. La muestra anterior es optimista: salen de explorar miles de reglas con esos mismos partidos.</p>'
     +'<div style="display:flex;align-items:center;gap:10px;font-size:12px;margin:0 0 10px"><div style="flex:0 0 200px;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden"><div style="width:'+pct+'%;height:100%;background:var(--accent,#378add)"></div></div>'
     +'<span><b>'+k+'</b> de '+M3L_N+' apuestas nuevas de la principal y <b>'+kb+'</b> de la variante (fijadas el '+K1F_FECHA+', partido #'+c3(K1F_CORTE_ID+1)+' en adelante)</span></div>'
     +'<p style="font-size:12px;margin:0 0 10px">Cada una se sostiene si, con '+M3L_N+' apuestas, cumple en PRUEBA REAL ROI − ±90% &gt; 0 <b>y</b> u/partido − ±90% &gt; 0, y rinde más que su control de visitante; se descarta si ROI + ±90% &lt; 0. M3 aporta algo solo si además le gana a «S1 solo local».</p>'
     +_hipTabla('Remates a puerta (una apuesta por partido)',f+W.filas)
-    +_disNota('«<b>Sin local débil</b>» es la variante de cuota ≥ 2.50, pero no se juega si el local espera al menos 0.4 goles menos que el visitante.',W.k)+des+'</div>';
+    +_disNota('«<b>Sin local débil</b>» es la variante de cuota ≥ 2.50, pero no se juega si el local espera al menos 0.4 goles menos que el visitante. «<b>1 línea menos</b>» son esas mismas apuestas con la línea de abajo y su cuota: acierta más y varía menos, pero paga menos.',W.k)+des+'</div>';
 }
 // ── Candidata R-alta: remates totales con la línea al menos 2 sobre la media esperada (solo d2, 2026-11-28, a pedido) ────────────
 // Regla escrita ANTES de ver partidos nuevos: no se cambian umbrales ni criterio. Salió de mirar #001–#079 (muestra en la que se pensó: optimista); la
@@ -6192,6 +6197,7 @@ function _remRenderResumen(){
     ['A PUERTA con M3, solo local','fijada 23-dic',f(_m3lSep(Lm).a),K1F_CORTE_ID],
     ['A PUERTA con M3, solo local, cuota ≥ 2.50','fijada 23-dic',f(_m3lSep(Lm).b),K1F_CORTE_ID],
     ['A PUERTA con M3, solo local, cuota ≥ 2.50 · sin débil','fijada 31-dic',f(_m3dSep(Lm).si),D1D_CORTE_ID],
+    ['A PUERTA con M3, solo local, cuota ≥ 2.50 · sin débil · 1 línea menos','fijada 31-dic',f(_m3dMenos1(Lm)),D1D_CORTE_ID],
     ['S1 solo local (lo registrado)','referencia',f(s1loc),null],
     ['S1 con la probabilidad de M2 (misma regla)','sombra M2',f(_m2Elegir(Lm,'remates_puerta','m','pos')),null],
     ['S1 con la probabilidad de M3 (misma regla)','sombra M3',f(_m2Elegir(Lm,'remates_puerta','3','pos')),null],
