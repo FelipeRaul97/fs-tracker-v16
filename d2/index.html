@@ -966,6 +966,14 @@
         <div id="hip-ueq"></div>
       </div>
     </div>
+    <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Candidata λ-S — Under 3.5 u Over 2.5 cuando la λ y los remates se contradicen (fijada el 2027-01-01)</div>
+    <div class="grid2" style="margin-bottom:16px">
+      <div class="card card-full">
+        <div class="card-title">Goles esperados bajos con muchos remates esperados (A) y al revés (B): cuál de los dos mercados convenía</div>
+        <p style="font-size:12px;color:var(--text3);margin:0 0 10px">Solo medición: no cambia ninguna apuesta. Hoy se va al Under 3.5 con λ total menor a 3.0 y al Over 2.5 con 3.0 o más. Los dos mercados se comparan en los mismos partidos, 1u cada uno; con 3 goles ganan los dos.</p>
+        <div id="hip-ls"></div>
+      </div>
+    </div>
     <div style="font-size:14px;font-weight:700;margin:22px 0 4px;color:var(--text)">Candidata O05 — Over 0.5 del local por rango de cuota (fijada el 2026-12-01)</div>
     <div class="grid2" style="margin-bottom:16px">
       <div class="card card-full">
@@ -5852,7 +5860,7 @@ function renderHipotesis(){
   if(!document.getElementById('hip-resumen')) return;
   const B=_hipBets(), D=_mejDatos();
   _mejRenderHipotesis(D); _mejRenderD2Combo();      // tarjetas que viven en este tab; la de hipotesis fija _hipBajas
-  _hipRenderResumen(B); _hipRenderRemate(B); _hipRenderPuerta(B); _hipRenderCuota(B); _hipRenderAcum(B); _hipRenderUnderEq(); _hipRenderOver05(); _hipRenderComboCand(); _hipRenderRemGoles();
+  _hipRenderResumen(B); _hipRenderRemate(B); _hipRenderPuerta(B); _hipRenderCuota(B); _hipRenderAcum(B); _hipRenderUnderEq(); _hipRenderLamRem(); _hipRenderOver05(); _hipRenderComboCand(); _hipRenderRemGoles();
 }
 // Por que NO se apostó cada selección de goles del watchlist (lo contrario de una hipótesis). ROI < 0 = el descarte acertó.
 function _hipRazon(p,w){
@@ -6680,6 +6688,41 @@ function _hipRenderUnderEq(){
     +'<p style="font-size:12px;margin:0 0 10px">'+(elegibles<UEQ_N?'Faltan <b>'+(UEQ_N-elegibles)+'</b> partidos elegibles para decidir. ':'')
     +'Se sostiene solo si, en la fila PRUEBA REAL de A (y de B), ROI − ±90% &gt; 0 y u/partido − ±90% &gt; 0, <b>y además</b> C pierde y D no rinde lo mismo que A. Los umbrales (0.4, Under 2.5/3.5/4.5) salieron de mirar #001–#'+cn+': esa fila es optimista.</p>'
     +_hipTabla('Regla (todas las líneas cotizadas de goles simples)',filas);
+}
+// ── Candidata λ-S — Under 3.5 u Over 2.5 cuando la λ y los remates se contradicen (solo d2, 2027-01-01, a pedido) ──────────
+// Solo medición: no cambia ninguna apuesta. Regla fijada con los #001–#274 (optimistas); prueba real = id > LS_CORTE_ID. No cambiar cortes.
+//   Hoy el d2 usa λ total: < 3.0 → Under 3.5; ≥ 3.0 → Over 2.5.  Remates = media esperada del engine, local + visita.
+//   A · λ < 3.0 y remates ≥ LS_ALTO (tercio alto de #001–#274): el Under y el Over 2.5 en los MISMOS partidos.
+//   B · espejo: λ ≥ 3.0 y remates < LS_BAJO (tercio bajo).   Contraste: λ y remates de acuerdo.
+// Entran solo los partidos con cuota de los dos mercados (apostados o no, cualquier cuota).
+const LS_CORTE_ID=274, LS_N=40, LS_LAM=3.0, LS_ALTO=29.0, LS_BAJO=27.2;
+function _lsPartidos(){
+  const out=[];
+  _DATA.forEach(p=>{
+    const m=p.mu_equipo; if(!p.resultado_partido||p.lambda_final_l==null||!m||!m.local||!m.visit||m.local.remates==null||m.visit.remates==null) return;
+    const g=String(p.resultado_partido).split('-').map(Number), t=g[0]+g[1]; if(!Number.isFinite(t)) return;
+    const c={}; (p.apuestas||[]).filter(a=>a.tipo==='PICK').concat((p.watchlist||[]).filter(w=>!w.tipo)).forEach(x=>{ if(x.cuota&&c[x.mercado]==null) c[x.mercado]=+x.cuota; });
+    if(!c.under35||!c.over25) return;
+    out.push({id:+p.id,lam:+p.lambda_final_l+ +p.lambda_final_v,S:+m.local.remates+ +m.visit.remates,
+      u:{id:+p.id,cuota:c.under35,win:t<=3},o:{id:+p.id,cuota:c.over25,win:t>=3}});
+  });
+  return out;
+}
+function _hipRenderLamRem(){
+  const el=document.getElementById('hip-ls'); if(!el) return;
+  const L=_lsPartidos(), baja=x=>x.lam<LS_LAM, pre=x=>x.id<=LS_CORTE_ID, nue=x=>x.id>LS_CORTE_ID;
+  const G=[['A · λ &lt; 3.0 con muchos remates (≥ 29)',x=>baja(x)&&x.S>=LS_ALTO,'u'],['B · λ ≥ 3.0 con pocos remates (&lt; 27.2)',x=>!baja(x)&&x.S<LS_BAJO,'o'],
+    ['Contraste · λ &lt; 3.0 sin muchos remates',x=>baja(x)&&x.S<LS_ALTO,'u'],['Contraste · λ ≥ 3.0 sin pocos remates',x=>!baja(x)&&x.S>=LS_BAJO,'o']];
+  const NM={u:'Under 3.5',o:'Over 2.5'}, g3=' <span style="color:var(--text3);font-size:11px">';
+  const tab=(f)=>G.map(([n,c,hoy])=>{ const l=L.filter(x=>c(x)&&f(x)), ot=hoy==='u'?'o':'u';
+    return _hipFila('<b>'+n+'</b> → '+NM[hoy]+g3+'(lo que dice hoy la regla)</span>',l.map(x=>x[hoy]),{b:1})+_hipFila('Los mismos partidos → '+NM[ot],l.map(x=>x[ot]),{sub:1}); }).join('');
+  const na=L.filter(x=>G[0][1](x)&&nue(x)), nb=L.filter(x=>G[1][1](x)&&nue(x)), pl=b=>b.win?b.cuota-1:-1;
+  const par=(l,a,b)=>{ const d=l.map(x=>pl(x[a])-pl(x[b])), n=d.length; if(n<2) return '—'; const m=d.reduce((s,v)=>s+v,0)/n, sd=Math.sqrt(d.reduce((s,v)=>s+(v-m)*(v-m),0)/(n-1)); return (m>=0?'+':'')+m.toFixed(2)+'u ±'+(1.645*sd/Math.sqrt(n)).toFixed(2); };
+  el.innerHTML='<p style="font-size:12px;margin:0 0 10px"><b>'+na.length+'</b> de '+LS_N+' partidos de A y <b>'+nb.length+'</b> de '+LS_N+' de B en la prueba real (#'+(LS_CORTE_ID+1)+' en adelante). '
+    +'Ventaja por partido de cambiar de mercado: A, Over 2.5 en vez de Under 3.5: <b>'+par(na,'o','u')+'</b>; B, Under 3.5 en vez de Over 2.5: <b>'+par(nb,'u','o')+'</b>.</p>'
+    +'<p style="font-size:12px;margin:0 0 10px">Con '+LS_N+' partidos: conviene <b>cambiar</b> de mercado si esa ventaja − ±90% &gt; 0 y el otro mercado gana; conviene <b>no apostar</b> si lo que dice hoy la regla tiene ROI + ±90% &lt; 0. Si no, todo sigue igual.</p>'
+    +_hipTabla('PRUEBA REAL (#'+(LS_CORTE_ID+1)+' en adelante)',tab(nue))
+    +'<div style="height:12px"></div>'+_hipTabla('Muestra en la que se pensó (#001–#'+LS_CORTE_ID+', optimista)',tab(pre));
 }
 // ── Candidata RG — remates que espera Betano frente a su propia λ de goles (solo d2, 2026-12-09, a pedido) ─────────────────
 // Regla escrita ANTES de ver partidos nuevos: no se cambian coeficientes ni cortes. Salió de mirar los #001–#166 del d2 (out/pistas_casa.py,
